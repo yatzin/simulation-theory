@@ -41,7 +41,7 @@ Each topic picked from [TOPICS.md](TOPICS.md) gets one deep dive. The same resea
 sim/
   TOPICS.md                     links to each finished deep dive
   topics/                       unchanged
-  deep-dives/
+  docs/
     phl-1-bostrom-multiverse.md   the content, the only place text is edited
     phl-1-bostrom-multiverse.html generated, never edited by hand
   tools/

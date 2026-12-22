@@ -7,7 +7,7 @@ One agent writes one deep-dive page. The prompt gives the page id, file name and
 - `DEEP_DIVE_DESIGN.md`: the sections, ratings and research rules.
 - "Content file format" in `DEEP_DIVE_PLAN.md`.
 - The covered entries in `topics/`.
-- `deep-dives/phl-1-bostrom-multiverse.md`: the standard to match. Read it in parts.
+- `docs/phl-1-bostrom-multiverse.md`: the standard to match. Read it in parts.
 
 ## Sources
 
@@ -28,8 +28,8 @@ One agent writes one deep-dive page. The prompt gives the page id, file name and
 
 ## Finish
 
-1. `python tools/build.py deep-dives/NAME.md`
-2. `python tools/check.py deep-dives/NAME.md` until it prints clean.
+1. `python tools/build.py docs/NAME.md`
+2. `python tools/check.py docs/NAME.md` until it prints clean.
 3. `python -m pytest tools -q`
 4. Screenshot the page with headless Chrome at desktop and phone width and fix what looks broken. Scratch files go in the scratchpad.
 5. Correct errors found in the covered `topics/` entries.

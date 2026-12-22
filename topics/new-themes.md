@@ -130,7 +130,7 @@
 - **Best counterargument:** Susskind argued it fails because information can't pass through a black hole into a baby universe, and others raised multiversal-time and black-hole-maximisation objections. The neutron-star mass prediction had to be revised from 1.6 to 2.0 solar masses.
 - **Evidence label:** Speculation
 - **Sources:** [Smolin, The status of cosmological natural selection, 2006](https://arxiv.org/abs/hep-th/0612185); [Wikipedia, Cosmological natural selection](https://en.wikipedia.org/wiki/Cosmological_natural_selection)
-- **Deep-dive questions:** What do neutron-star mass measurements say today about the original prediction (answered in the [deep dive](../deep-dives/opn-12-cosmic-selection-and-coincidences.md): 1.97 in 2010, 2.14 in 2019, both above the 1.6 figure and the 2.14 above the revised 2.0 by about 1.5 sigma); could a simulator run a population of universes and select among them?
+- **Deep-dive questions:** What do neutron-star mass measurements say today about the original prediction (answered in the [deep dive](../docs/opn-12-cosmic-selection-and-coincidences.md): 1.97 in 2010, 2.14 in 2019, both above the 1.6 figure and the 2.14 above the revised 2.0 by about 1.5 sigma); could a simulator run a population of universes and select among them?
 
 <a id="opn-13"></a>
 

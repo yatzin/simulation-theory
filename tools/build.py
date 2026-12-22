@@ -1,4 +1,4 @@
-"""Usage: python tools/build.py deep-dives/NAME.md  ->  deep-dives/NAME.html"""
+"""Usage: python tools/build.py docs/NAME.md  ->  docs/NAME.html"""
 import base64, html, re, sys
 from pathlib import Path
 

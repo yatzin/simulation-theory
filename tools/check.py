@@ -1,4 +1,4 @@
-"""Usage: python tools/check.py deep-dives/NAME.md  — prints problems, exits 1 if any."""
+"""Usage: python tools/check.py docs/NAME.md  — prints problems, exits 1 if any."""
 import re, sys, unicodedata
 from pathlib import Path
 

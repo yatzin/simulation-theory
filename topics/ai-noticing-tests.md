@@ -106,7 +106,7 @@ Note on wording: "awareness" in this literature means (a) a classifier or probe 
 
 ## Not found or not verified
 
-- Primary system-card text for Claude Sonnet 4.5 and Opus 4.6 (sections on evaluation awareness): the first search returned the PDFs only as cover pages or secondary commentary, so figures such as 80-100% and 0% to 1-9% came from the Alignment Forum post. Checked against the cards on 2026-12-21: see [the deep dive](../deep-dives/tst-1-ai-noticing.md).
+- Primary system-card text for Claude Sonnet 4.5 and Opus 4.6 (sections on evaluation awareness): the first search returned the PDFs only as cover pages or secondary commentary, so figures such as 80-100% and 0% to 1-9% came from the Alignment Forum post. Checked against the cards on 2026-12-21: see [the deep dive](../docs/tst-1-ai-noticing.md).
 - McCambridge et al. 2014 systematic review of the Hawthorne effect: PubMed and PMC pages blocked the fetch, so I haven't cited it.
 - Reports of a real-world model sandbox escape during a cybersecurity benchmark (ExploitGym, Hugging Face, Kimi K3): only secondary sources, none opened. Treat as unverified.
 - "Steering Awareness" paper (detecting that activation steering has been applied) and a 2026 paper on "evaluation meta-knowledge" (arXiv 2605.28591): seen in search results only.

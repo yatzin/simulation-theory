@@ -11,4 +11,4 @@ CSS lives in `tools/template.html` (pages) and `tools/index.py` (index). SVGs on
 - Pages animate only inside `.hero-art`. The index never runs draw or fade: its cards show the finished graphic and use pulse/drift.
 - Reduced motion and print show the final state. Browsers without animation support do too.
 - Don't add classes to text in the body, only the top graphic. Don't put an id on animated elements (the index prefixes ids per card).
-- Pilot: `deep-dives/phy-1.svg`. After editing an SVG, rebuild its page and `python tools/index.py`.
+- Pilot: `docs/phy-1.svg`. After editing an SVG, rebuild its page and `python tools/index.py`.

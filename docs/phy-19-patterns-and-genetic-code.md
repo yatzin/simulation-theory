@@ -203,10 +203,10 @@ Someone could still run:
 
 ## Rabbit holes
 
-- Why does maths work so well on nature at all? See [OPN-1](../deep-dives/opn-1-why-math-works.html). The golden-ratio myth is a small case of finding mathematics where you want it.
-- Gates and the error-correcting codes in physics equations is the other “code” claim, and asks a different question. See the [code in physics deep dive](../deep-dives/phy-11-code-in-physics.html).
-- Fine-tuning has the same “improbable if random, so designed” shape. See the [fine-tuning deep dive](../deep-dives/phy-8-fine-tuning.html).
-- The name “Wow!” invites a comparison with the sky. See the [Fermi paradox deep dive](../deep-dives/phy-18-fermi-paradox.html).
+- Why does maths work so well on nature at all? See [OPN-1](../docs/opn-1-why-math-works.html). The golden-ratio myth is a small case of finding mathematics where you want it.
+- Gates and the error-correcting codes in physics equations is the other “code” claim, and asks a different question. See the [code in physics deep dive](../docs/phy-11-code-in-physics.html).
+- Fine-tuning has the same “improbable if random, so designed” shape. See the [fine-tuning deep dive](../docs/phy-8-fine-tuning.html).
+- The name “Wow!” invites a comparison with the sky. See the [Fermi paradox deep dive](../docs/phy-18-fermi-paradox.html).
 - Why does the code use only left-handed amino acids? Nobody knows. [9]
 - Where did the code come from? Wikipedia lists three families of ideas: random freeze, chemical affinity and optimality. [9]
 - For your two hypotheses: nothing here shows a central model steering life, so [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md) gets no support. For [hypothesis B](../topics/hypothesis-b-thinking-in-words.md), the genetic code is a lookup table, a fixed mapping from three-letter words to parts. That’s my reading, and it’s a long way from a language that carries a thought.

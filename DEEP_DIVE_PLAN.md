@@ -19,7 +19,7 @@
 - [x] **2. Pick a style.** Mike picked C (the crowd) with B's side-by-side evidence panels. *Switch to Sonnet now.*
 - [x] **3. `tools/build.py` and `tools/template.html`.**
 - [x] **4. `tools/check.py`.**
-- [x] **5. Research and write `deep-dives/phl-1-bostrom-multiverse.md`.** *Switch back to Opus first.*
+- [x] **5. Research and write `docs/phl-1-bostrom-multiverse.md`.** *Switch back to Opus first.*
 - [x] **6. Review the page with Mike, adjust the format, link it from TOPICS.md.** Linked. Later pages: one subagent each, following DEEP_DIVE_BRIEF.md.
 
 ## Content file format (tasks 3, 4 and 5 share this)
@@ -45,7 +45,7 @@ Text with a citation [1], or two [1, 4].
 
 ## Task 3: build
 
-`python tools/build.py deep-dives/NAME.md` writes `deep-dives/NAME.html`.
+`python tools/build.py docs/NAME.md` writes `docs/NAME.html`.
 
 - `load(path) -> (meta: dict, sections: list[tuple[str, str]])` splits front matter and `##` sections, in file order.
 - `render(meta, sections, template: str) -> str` returns the whole page.
@@ -72,7 +72,7 @@ Done when: `python -m pytest tools -q` passes and the sample content builds to t
 
 ## Task 4: check
 
-`python tools/check.py deep-dives/NAME.md` prints each problem and exits 1 if there are any.
+`python tools/check.py docs/NAME.md` prints each problem and exits 1 if there are any.
 
 - `check(path, log_path) -> list[str]` returns the problems, empty when clean.
 
