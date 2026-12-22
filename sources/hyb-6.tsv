@@ -1,0 +1,40 @@
+200	http://export.arxiv.org/api/query?search_query=all:%22continuous+thought%22+OR+all:%22latent+chain-of-thought%22&sortBy=submittedDate&sortOrder=descending&max_results=10	arXiv Query: search_query=all:"continuous thought" OR all:"latent chain-of-thought"&id_list=&start=0&max_results=10	2026-12-21
+200	http://export.arxiv.org/api/query?search_query=all:%22latent+reasoning%22&sortBy=submittedDate&sortOrder=descending&max_results=15	arXiv Query: search_query=all:"latent reasoning"&id_list=&start=0&max_results=15	2026-12-21
+200	http://export.arxiv.org/api/query?search_query=all:%22latent+reasoning%22+AND+all:monitorability&sortBy=submittedDate&sortOrder=descending&max_results=10	arXiv Query: search_query=all:"latent reasoning" AND all:monitorability&id_list=&start=0&max_results=10	2026-12-21
+200	https://arxiv.org/abs/2301.06627	[2301.06627] Dissociating language and thought in large language models	2026-12-21
+200	https://arxiv.org/abs/2404.15758	[2404.15758] Let's Think Dot by Dot: Hidden Computation in Transformer Language Models	2026-12-21
+200	https://arxiv.org/abs/2412.06769	[2412.06769] Training Large Language Models to Reason in a Continuous Latent Space	2026-12-21
+200	https://arxiv.org/abs/2502.05171	[2502.05171] Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach	2026-12-21
+200	https://arxiv.org/abs/2505.05410	[2505.05410] Reasoning Models Don't Always Say What They Think	2026-12-21
+200	https://arxiv.org/abs/2507.11473	[2507.11473] Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety	2026-12-21
+200	https://arxiv.org/abs/2604.23460	[2604.23460] Ulterior Motives: Detecting Misaligned Reasoning in Continuous Thought Models	2026-12-21
+200	https://arxiv.org/abs/2611.17495	[2611.17495] An Operationalization of Opaque Serial Depth	2026-12-21
+200	https://arxiv.org/abs/2611.31015	[2611.31015] Can Latent Reasoning Drive LLM Outputs Without a Trace?	2026-12-21
+200	https://arxiv.org/abs/2612.26327	[2612.26327] Structural Limits of Parallel Search in Continuous Chain-of-Thought	2026-12-21
+200	https://chd.ucsd.edu/_files/winter2009/emery.04.pdf	PDF	2026-12-21
+200	https://eclass.uoa.gr/modules/document/file.php/PSYCH139/03.%20%CE%98%CE%B5%CF%89%CF%81%CE%AF%CE%B5%CF%82%20%CE%95%CE%B9%CE%B4%CE%B9%CE%BA%CE%BF%CF%8D%20%CE%A0%CE%B5%CE%B4%CE%AF%CE%BF%CF%85%20%CE%B3%CE%B9%CE%B1%20%CF%84%CE%B7%20%CE%9D%CF%8C%CE%B7%CF%83%CE%B7/Spelke_Kinzler_2007_Core%20Knowledge.pdf	PDF	2026-12-21
+200	https://ideas.repec.org/a/nat/nature/v630y2024i8017d10.1038_s41586-024-07522-w.html	Language is primarily a tool for communication rather than thought	2026-12-21
+200	https://langcog.stanford.edu/papers/winawer2007.pdf	PDF	2026-12-21
+200	https://mcgovern.mit.edu/2024/06/19/what-is-language-for	What is language for? - MIT McGovern Institute	2026-12-21
+200	https://plato.stanford.edu/entries/linguistics/whorfianism.html	Philosophy of Linguistics > Whorfianism (Stanford Encyclopedia of Philosophy)	2026-12-21
+200	https://pmc.ncbi.nlm.nih.gov/articles/PMC12091770/	Object knowledge representation in the human visual cortex requires a connection with the language system - PMC	2026-12-21
+200	https://pmc.ncbi.nlm.nih.gov/articles/PMC12360486/	Inner speech in motor cortex and implications for speech neuroprostheses - PMC	2026-12-21
+200	https://pmc.ncbi.nlm.nih.gov/articles/PMC12663947/	The cost of thinking is similar between large reasoning models and humans - PMC	2026-12-21
+200	https://pmc.ncbi.nlm.nih.gov/articles/PMC13123893/	Reply to Hu: Reasoning traces need not be faithful to account for the cost of human thinking - PMC	2026-12-21
+200	https://pmc.ncbi.nlm.nih.gov/articles/PMC552939	The independence of language and mathematical reasoning - PMC	2026-12-21
+200	https://www.anthropic.com/news/tracing-thoughts-language-model	Tracing the thoughts of a large language model \ Anthropic	2026-12-21
+200	https://www.anthropic.com/research/global-workspace	A global workspace in language models \ Anthropic	2026-12-21
+200	https://www.anthropic.com/research/natural-language-autoencoders	Natural Language Autoencoders \ Anthropic	2026-12-21
+200	https://www.biorxiv.org/content/10.1101/2025.07.26.666979v1.full	Evidence from Formal Logical Reasoning Reveals that the Language of Thought is not Natural Language | bioRxiv	2026-12-21
+200	https://www.ebi.ac.uk/europepmc/webservices/rest/MED/38898296/citations?format=json&pageSize=100		2026-12-21
+200	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=1&query=EXT_ID:41499467%20AND%20SRC:MED		2026-12-21
+200	https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=1&query=EXT_ID:42406951%20AND%20SRC:MED		2026-12-21
+200	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22inner%20speech%22%20AND%20(aphasia%20OR%20anendophasia%20OR%20%22inner%20voice%22)%20AND%20PUB_YEAR:[2025%20TO%202026]&format=json&resultType=lite&pageSize=20&sort=P_PDATE_D%20desc		2026-12-21
+200	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22language%20is%20primarily%20a%20tool%20for%20communication%22%20AND%20PUB_YEAR:[2024%20TO%202026]&format=json&resultType=lite&pageSize=20		2026-12-21
+200	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41586-024-07522-w&format=json&resultType=lite		2026-12-21
+200	https://www.frontiersin.org/articles/10.3389/fpsyg.2017.00837/full	Frontiers | Visible Social Interactions Do Not Support the Development of False Belief Understanding in the Absence of Linguistic Input: Evidence from Deaf Adult Homesigners	2026-12-21
+200	https://www.hurlburt.faculty.unlv.edu/hurlburt-heavey-kelsey-2013-inner-speaking.pdf	PDF	2026-12-21
+200	https://www.scientificamerican.com/article/not-everyone-has-an-inner-voice-streaming-through-their-head/	Not Everyone Has an Inner Voice Streaming through Their Head | Scientific American	2026-12-21
+403	https://journals.sagepub.com/doi/10.1177/17456916251398539		2026-12-21
+THIN	https://pmc.ncbi.nlm.nih.gov/articles/PMC10910013	Checking your browser - reCAPTCHA	2026-12-21
+THIN	https://www.nature.com/articles/s41586-024-07522-w	Client Challenge	2026-12-21

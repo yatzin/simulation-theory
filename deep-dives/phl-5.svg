@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" font-family="sans-serif">
+<g fill="none" stroke="#7c3aed" stroke-width="3">
+<rect class="a-fade" x="250" y="40" width="300" height="50" rx="6" fill="#facc15" stroke="#7c3aed" style="--d:1.2s"/>
+<line class="a-draw" x1="270" y1="90" x2="270" y2="150" pathLength="1" style="--d:0s"/><line class="a-draw" x1="530" y1="90" x2="530" y2="150" pathLength="1" style="--d:.4s"/>
+<line class="a-draw" x1="270" y1="120" x2="530" y2="120" stroke-width="2" pathLength="1" style="--d:.8s"/>
+</g>
+<text class="a-fade" x="400" y="72" text-anchor="middle" font-size="22" fill="#1e1b4b" style="--d:1.2s">chair</text>
+<rect class="a-fade" x="150" y="160" width="500" height="44" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="2" style="--d:.5s"/>
+<text class="a-fade" x="400" y="189" text-anchor="middle" font-size="20" fill="#1e1b4b" style="--d:1.35s">atoms</text>
+<rect class="a-fade" x="150" y="212" width="500" height="44" rx="6" fill="#ddd6fe" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" style="--d:.75s"/>
+<text class="a-fade" x="400" y="241" text-anchor="middle" font-size="20" fill="#1e1b4b" style="--d:1.55s">bits (if we are simulated)</text>
+<rect class="a-fade" x="150" y="264" width="500" height="44" rx="6" fill="#c4b5fd" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4" style="--d:.95s"/>
+<text class="a-fade" x="400" y="293" text-anchor="middle" font-size="20" fill="#1e1b4b" style="--d:1.7s">a computer</text>
+</svg>
