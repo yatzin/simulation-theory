@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes d1-a{0%{transform:translate(-175px,0)}35%,100%{transform:translate(0,0)}}
+.d1-a{animation:d1-a 8s linear infinite}
+@keyframes d1-b{0%{transform:translate(175px,0)}35%,100%{transform:translate(0,0)}}
+.d1-b{animation:d1-b 8s linear infinite}
+@keyframes d1-l{0%,40%{opacity:0}43%,95%{opacity:1}100%{opacity:0}}
+.d1-l{animation:d1-l 8s linear infinite}
+}</style>
+<text x="450" y="30" fill="#fff" text-anchor="middle" font-weight="bold">Step 1: link the two electrons</text><rect x="30" y="80" width="200" height="150" rx="8" style="fill:#2e2870" stroke="#c4bdf3" stroke-width="2" /><rect x="670" y="80" width="200" height="150" rx="8" style="fill:#2e2870" stroke="#c4bdf3" stroke-width="2" /><text x="130" y="112" fill="#fff" text-anchor="middle" >Lab A</text><text x="770" y="112" fill="#fff" text-anchor="middle" >Lab B</text><circle cx="130" cy="160" r="15" style="fill:var(--accent)"/><circle cx="770" cy="160" r="15" style="fill:var(--accent)"/><text x="130" y="210" fill="#c4bdf3" text-anchor="middle" font-size="19" >one electron</text><text x="770" y="210" fill="#c4bdf3" text-anchor="middle" font-size="19" >one electron</text><path d="M230 265H670" stroke="#6f63cf" stroke-width="2"/><path d="M230 255v20M670 255v20" stroke="#6f63cf" stroke-width="2"/><text x="450" y="292" fill="#c4bdf3" text-anchor="middle" >1.3 km between A and B</text><rect x="405" y="125" width="90" height="70" rx="8" style="fill:#2e2870" stroke="#c4bdf3" stroke-width="2" /><text x="450" y="153" fill="#fff" text-anchor="middle" font-size="19" >Station</text><text x="450" y="178" fill="#fff" text-anchor="middle" font-size="19" >C</text><circle class="d1-a" cx="385" cy="160" r="9" style="fill:#fff"/><circle class="d1-b" cx="515" cy="160" r="9" style="fill:#fff"/><text x="310" y="140" fill="#c4bdf3" text-anchor="middle" font-size="19" >photon</text><text x="590" y="140" fill="#c4bdf3" text-anchor="middle" font-size="19" >photon</text><g class="d1-l"><path d="M130 144C250 45 650 45 770 144" style="fill:none;stroke:var(--accent)" stroke-width="4" stroke-dasharray="10 8"/><text x="450" y="105" fill="#fff" text-anchor="middle" >entangled</text></g>
+</svg>

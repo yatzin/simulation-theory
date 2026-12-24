@@ -2,10 +2,10 @@
 id: rel-5
 title: Did medieval Islamic thinkers describe a world that is re-made every moment?
 covers: [rel-5, rel-6, rel-7]
-updated: 2026-12-22
-phenomenon: {rating: Contested, reason: "The three teachings are in the texts and scholars agree on their outline. They still disagree on how far al-Ghazali held strict occasionalism, what the Preserved Tablet covers, and whether two Sufi and philosophical worlds of image are the same."}
-link: {rating: Weak, reason: "Three loose echoes: a world re-created each instant, a complete record kept apart, and a layer between spirit and body. Each is about God and judgment, and there's no machine, builder or probability argument."}
-art: {file: rel-5.svg, alt: "A row of five dark frames joined by short arrows, with a yellow dot inside each frame, labelled God re-creates the world each moment. A second row below shows a book icon labelled the record, and a ladder of three levels labelled spirit, in-between, body.", caption: "Three teachings, drawn as I read them: a world made anew at each moment, a record kept apart, and a level between spirit and body. Drawn to show the ideas, not as a claim that they are a simulation."}
+updated: 2026-12-23
+phenomenon: {rating: Contested, reason: "The three teachings are in the texts. Scholars disagree on how far al-Ghazali held that God causes everything directly, one scholar challenges the view that two worlds of image are the same, and Muslim schools differ on destiny."}
+link: {rating: Weak, reason: "Three loose echoes: a world re-created each instant, a record kept apart, and a level between spirit and body. Each belongs to an account of God, and none has a machine, a maker inside a larger physical world or a probability argument."}
+art: {file: rel-5-hero.svg, alt: "Three panels. The first shows three small frames with a dot in a different place in each, labeled a world made anew at every moment. The second shows an open book, labeled a record of what people do. The third shows three stacked levels with the middle one highlighted, labeled a world between spirit and body.", caption: "Three teachings from the Islamic tradition. The drawing shows the ideas in outline."}
 sources:
   1: {title: "al-Ghazali (section 7, Causality in al-Ghazali)", who: "Frank Griffel, Stanford Encyclopedia of Philosophy", year: 2026, url: "https://plato.stanford.edu/entries/al-ghazali/", read: part}
   2: {title: "Occasionalism", who: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/occasionalism/", read: part}
@@ -18,212 +18,169 @@ sources:
 ---
 ## Hook
 
-Three teachings from medieval Islam get quoted in simulation talk. In one, God creates the world anew at every moment and nothing in it has real causal power of its own. In another, every person's deeds are written in a record that is "laid open" at the end. In a third, the whole cosmos is a kind of image that is both God and not God. [1, 4, 7] Each has a loose echo in simulation ideas. Each is about God, judgment and perception, not about a machine.
+Some Muslim theologians taught, more than a thousand years ago, that nothing in the world carries itself from one moment to the next, so God creates its qualities afresh each time. [1]
 
-## Verdict
+That can sound a lot like a computer redrawing a screen. The Islamic tradition also speaks of a record of each person's deeds, and one of its great mystics described a level of reality between spirit and body. [4, 7]
 
-The teachings are real and well documented. The simulation link is Weak, and it's an echo, not a description.
+The resemblances are real but limited. To judge them you have to know what these teachings say, what questions they were answering, and where Muslims and scholars disagree.
 
-The best match is the first. Ash'arite atomism has God re-arranging every atom and creating every attribute afresh each moment, and that does look like a world updated in steps. [1] But the teaching exists to protect God's total power and the possibility of miracles. Scholars disagree on whether al-Ghazali himself held it strictly. [1, 2] The Preserved Tablet and the record of deeds are about the source of the Quran and about moral accountability. [3, 4] Ibn Arabi's imagination is a way God shows himself, and scholars warn that "world of image" means different things for different authors. [6, 7]
+## Three kinds of writers
 
-My read: these thinkers solved a problem about divine power, judgment and perception, and the same words can be laid over a simulation. That's a fair comparison. It's not fair to say they described one. [My reasoning.]
+The Quran is the scripture of Islam. Muslims hold it to be revelation from God, and the verses quoted here are in Dr. Mustafa Khattab's English translation, The Clear Quran. [3, 4]
 
-## The theory
+Around that scripture grew several ways of thinking. One was theology, called kalam in Arabic, which argued about God, creation and human action. [2] Its schools didn't always agree. The one that matters most here is the Ash'arite school, named after al-Ash'ari (873 to 935). [1]
 
-Al-Ghazali (c. 1055 to 1111) belonged to the Ash'arite school of Islamic theology. Its founder al-Ash'ari (873 to 935) rejected the idea of "natures" and of causal links between created things. [1] In that cosmology, material things are atoms that carry attributes ("accidents"), and none of these attributes lasts from one moment to the next. In the SEP's words, God "creates new accidents", and in this way creates "a new world every moment". [1] If a ball keeps its colour, God creates two identical colours in two moments in a row. [1] Al-Ghazali's own famous example is fire and cotton: he writes that the true cause of the burning is God, "either through the mediation of the angels or without mediation". [1]
+Another was philosophy in the Greek tradition. Its Muslim writers, the best known being Avicenna (Ibn Sina), worked from Aristotle and later Greek thinkers. [1]
 
-The Quran gives the second teaching its words. Surah 85, verse 22, says the Quran is "recorded in a Preserved Tablet". [3] Surah 17, verse 13, says God will bring forth for each person "a record which they will find laid open", and the next verse tells the reader to read it and be their own accountant that day. [4] Later Sunni teaching reads the Tablet more widely: Wikipedia's summary says God wrote down in it "all that has happened and will happen". [5] That wider reading comes from later tradition, not from the verse itself, and I did not read a classical commentary to check how far it reaches. [My note.]
+The third was Sufism, the mystical side of Islam, which seeks direct insight into God that goes beyond reasoning, sometimes described as an "unveiling". [7]
 
-The third is Sufi. Ibn Arabi (died 1240) used the Arabic word for imagination in three senses. In the widest, it means "everything other than God", the whole cosmos, which he calls both God's face and God's veil, or "He/not He". [7] In a narrower sense it is the in-between world, which the SEP calls "a real, external realm", "more real than the visible, sensible, physical realm, but less real than the invisible, intelligible, spiritual realm". [7] Ibn Arabi also taught that the cosmos is re-created at each instant and that "There is no repetition in [God's] self-disclosure". [7]
+These lines crossed. Al-Ghazali (about 1055 to 1111) was trained in Ash'arite theology, wrote a famous attack on the philosophers, borrowed a good deal from them, and later in life changed how he lived under the influence of Sufi writing. [1]
 
-Simulation fans pick up these ideas by analogy. Bostrom's own argument rests on a different thing: a "technologically mature" civilization with "enormous computing power" running ancestor simulations. [8] I'll call the Islamic echoes the log-and-update reading of these three teachings. That label is mine.
+## A world that doesn't carry over
 
-## In plain words
+Start with how you'd normally describe a rolling ball. It's here now, it'll be a little farther along in a moment, and its being here is part of why it gets there.
 
-Think of a film. On the reel there are still frames, none of which causes the next. The projector shows them in order, and the motion you see is not in any one frame. Al-Ash'ari's picture is close to that, with God as the one who produces every frame. A "habit of nature" is only the order he usually uses. [1]
+![Three frames of a ball moving from left to right, with an arrow from each frame to the next.](rel-5-step-lasting.svg "The everyday picture: each moment leads on to the next. A simplified diagram.")
 
-The Preserved Tablet and the record of deeds are like a ledger that sits outside the room and is read out at the end. Ibn Arabi's imagination is like the mirror image in the film: not the screen and not the object, neither wholly real nor wholly unreal. [7]
+Al-Ash'ari rejected that last part. He denied that things have "natures" that make them behave as they do, and he denied causal connections among created things. [1]
 
-The picture breaks in three places. Nobody in these texts runs the film for entertainment or for a study. Divine will is not a program, and God is not inside the world he makes. And in every one of the three the aim is a life lived in front of God, not an account of how the world works.
+His school held that material things are made of atoms, which give a body its shape. Color, weight, smell and even a person's thoughts are qualities that the atoms carry. Theologians called these qualities "accidents". [1]
 
-## Evidence for
+The key step is that no accident lasts from one moment to the next. When a moment ends, God creates new ones, and those in the second moment have no causal relation to those in the first. If a ball stays the same color, God creates the same color twice, once in each moment. [1]
 
-This is the best case that the three teachings echo simulation ideas, strongest first. It isn't a case that the authors described a simulation.
+Motion works the same way. God re-arranges the atoms, and in the next moment the ball's atoms are created some distance from where they were. How far it is sets how fast the ball moves. The ball, in effect, jumps across the field in leaps, and so do the players. [1] As the Stanford Encyclopedia of Philosophy sums it up, God is "thus creating a new world every moment". [1]
 
-### Ash'arite time moves in steps
+![Three frames of the same ball, each with its own arrow coming from a box labeled God, and no arrows between the frames.](rel-5-step-anew.svg "The Ash'arite picture: the ball appears in a new place because God creates it there, not because of where it was a moment before. A simplified diagram.")
 
-In the cosmology the SEP describes for al-Ash'ari, attributes don't last from one moment to the next, and God creates them again each time. [1] Motion is then a series of jumps: a ball moves when its atoms "happen to be created in a certain distance" from where they were, and the distance sets the speed. [1] That's close to a world updated frame by frame, where nothing carries over unless the update rewrites it. All Ash'arite theologians up to al-Ghazali's generation, including al-Ghazali's teacher al-Juwayni, subscribed to this model. [1]
+A view like this, in which God is the only real cause and created things merely provide the occasions on which God acts, is called occasionalism. According to the Stanford Encyclopedia, the first philosophers to state it openly were these Muslim theologians. [2] All Ash'arite theologians up to al-Ghazali's generation held this kind of atomism, including al-Ghazali's own teacher, al-Juwayni, though he also explored other models. [1]
 
-### Continuous creation is an old, argued idea
+The order you see in the world doesn't go away. On this account it's God's habit: God usually creates the same things in the same sequence, and can depart from the habit when performing a miracle. [1]
 
-The SEP on occasionalism says the first philosophers to state the position openly were the Islamic occasionalists. [2] Malebranche later gave it the argument that "conservation is but continuous creation", meaning that keeping a world in existence takes the same power as making it. [2] If a world needs constant upkeep from outside, a reader can ask what that upkeep looks like. That question is the simulation fan's, not the theologians'. [My reasoning.]
+## Does fire burn cotton?
 
-### Ibn Arabi has re-creation and layers
+Al-Ghazali took up the question of causes in a book called The Incoherence of the Philosophers, in the part known as the 17th discussion. [1]
 
-The SEP says Ibn Arabi holds that "everything other than God" is "re-created at each instant". [7] It also describes a ladder of worlds: the Unseen, the Visible, and an in-between realm that is "more real than the visible, sensible, physical realm, but less real than the invisible, intelligible, spiritual realm". [7] A stack of levels, with the physical one near the bottom, is the shape a layered simulation also has.
+His reason may surprise you. According to the scholar Frank Griffel, who wrote the Stanford article on him, the discussion isn't driven by opposition to causes as such. It aims to make the philosophers admit that the miracles reported in the Quran are possible. [1] Avicenna had taught that causes produce their effects necessarily, which seemed to rule some of those miracles out. [1]
 
-### A record kept apart and read at the end
+So al-Ghazali attacked the word "necessarily". The link between what we call a cause and what we call an effect, he argued, is not necessary. God could have made a world in which fire touches cotton and nothing burns, and the reason it does burn is that God decided the two would go together. [1]
 
-Two verses give the scaffolding. A book is kept, and on the last day each person is handed a record "laid open". [3, 4] Later Sunni teaching says that God wrote everything down in the Tablet before creation. [5] A complete record held outside the world is the nearest thing in these texts to a state log, though the verses themselves don't describe it that way.
+He added a point about evidence. Watching can show you that the burning happens when the fire touches the cotton. It can't show you that it happens because of the fire. [1]
 
-## Evidence against
+In the English given in the Stanford article, which cites Michael Marmura's edition of the book, al-Ghazali says that the one who brings about the burning is God, "either through the mediation of the angels or without mediation". [1] Read that phrase carefully, because it allows two things. God might create the burning directly.
 
-### Occasionalism exists to protect miracles
+![A box labeled God with one arrow to fire touching cotton and another to cotton burning. No arrow joins the two events.](rel-5-step-direct.svg "One possibility: God creates the touching and the burning directly, side by side. A simplified diagram.")
 
-The 17th discussion of al-Ghazali's *Incoherence of the Philosophers* is "not triggered by any opposition to causality". [1] Its job is to force the philosophers to admit that the Quran's miracles are possible. [1] Read that way, the teaching is a defence of divine power, with nothing to say about how a world is built.
+Or God might bring it about through a chain of other causes that God has created, which philosophers call secondary causes. [1]
 
-### Scholars disagree on what al-Ghazali held
+![The same boxes, but the arrows now run from God to angels and other intermediaries, then to fire touching cotton, then to cotton burning.](rel-5-step-through.svg "The other possibility: God is still the source, and works through causes God has made. A simplified diagram.")
 
-For decades the reading was that he was a strict global occasionalist. The SEP says recent interpretations challenge it, and that he may have kept room for real causes in creatures. [1, 2] Marmura held that al-Ghazali "never deviated from occasionalism". [1] Griffel and Moad take him to have treated occasionalism and secondary causes as both possible explanations. [1] The SEP also says al-Ghazali "does not deny the existence of a connection between a cause and its effect", only that it is necessary. [1] The simulation echo is strongest on the reading that scholars now doubt.
+The book works out both. One response denies natures and causal connections and has God create every event directly. Another accepts natures and fixed connections, and says miracles may come about through natural causes that humans don't yet understand. A stick turning into a snake, as happens in the story of Moses, might be the ordinary slow recycling of matter, enormously sped up. [1]
 
-### Occasionalism costs human responsibility
+## Did al-Ghazali think God does everything directly?
 
-The SEP notes that "A purely occasionalist model finds it difficult to explain how God can make humans responsible for their own actions". [1] A game engine has no such problem, because a character isn't judged. The record-of-deeds verses assume the opposite: people act, and are held to account for it. [4]
+For a long time he was read as a thoroughgoing occasionalist. Recent work has challenged that, and the argument isn't over. [1, 2]
 
-### The Tablet and the record are not data stores
+Michael Marmura held that al-Ghazali "never deviated from occasionalism", and that where al-Ghazali talks like a believer in causes, the language was probably a way of drawing philosophers toward the Ash'arite view. [1]
 
-Verse 85:22 is about the Quran: it is "recorded in a Preserved Tablet". [3] Verse 17:13 is about moral accountability on the Day of Judgment. [4] The wider reading of the Tablet comes from later tradition, which Wikipedia summarises. [5] The old debate over whether fixed destiny leaves room for choice is a separate matter. Wikipedia notes that the Mu'tazila found it "unthinkable" that God would punish people for what God had commanded. [5] I did not open a classical commentary, so I can't say how widely the "everything" reading is held. [My note.]
+Griffel and another scholar, Moad, hold that al-Ghazali treated both accounts as possible. [1] One piece of their evidence comes from later in the same book, where al-Ghazali asks whether a change happens purely by God's power or through causes, and answers: [1]
 
-### Ibn Arabi's "world of image" is not one thing
+> Both these two views are possible for us [1]
 
-Van Lit writes that scholars widely believe Suhrawardi and Ibn Arabi mean the same world of image, and argues that this belief, which Corbin pushed, is wrong. [6] He concludes that resemblance "does not mean they are exactly the same". [6] The SEP adds that "imagination" for Ibn Arabi covers three senses, one of them the whole cosmos. [7] A vague "layer between spirit and body" blurs three different uses.
+Griffel concludes that al-Ghazali never settled the question, because no observation, argument or revelation decides it. [1] One thing isn't in dispute on either reading: God is the source of what happens. The quarrel is over whether God uses intermediaries.
 
-### The builder is missing
-
-In all three teachings the maker acts by will and is not a being inside a larger physical world. Ibn Arabi says each thing is "He/not He", God's face and God's veil. [7] Bostrom's argument needs a civilization with "enormous computing power" and a probability count across many runs. [8] Nothing in the three teachings supplies either.
-
-## Existing studies
-
-These are scholarly readings of texts. There are no experiments, so the table lists who read what and what they concluded. I read Marmura, Griffel and Moad only through the SEP's summary.
-
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Frank Griffel, SEP entry on al-Ghazali [1] | 2026 revision | Reads the *Incoherence* and the *Revival* on causality | One entry, section 7 read | Occasionalism and secondary causes both stay open in al-Ghazali | Disputed: Marmura reads strict occasionalism [1] |
-| Marmura (reported in [1]) | 1965 to 1995 | Reading al-Ghazali's texts | Not given | Al-Ghazali "never deviated from occasionalism" | Disputed by Griffel and Moad [1] |
-| Griffel 2009, Moad 2023 (reported in [1]) | 2009, 2023 | Reading, using the 20th discussion on resurrection | Not given | Two explanations both treated as possible | Not independently checked by me |
-| SEP, Occasionalism [2] | n.d. | Survey of Islamic and European occasionalism | One entry | Islamic occasionalists first; al-Ghazali's own view disputed | Not applicable |
-| Cornelis van Lit [6] | 2017 | Compares "world of image" in Suhrawardi, Ibn Arabi and commentators | One article, read in part | The same term means different worlds for different authors | Challenges Corbin's earlier view |
-| SEP, Ibn Arabi [7] | n.d. | Survey of Ibn Arabi's thought | One entry | Three senses of imagination; the cosmos re-created each instant | Not applicable |
-
-Nothing I found tests the simulation parallels. No source I opened sets all three teachings beside Bostrom's argument.
-
-## What people get wrong
-
-The popular version on the left, and what the sources I opened say.
-
-| The claim | What the source shows | Source |
+| Who | When | What they concluded about al-Ghazali |
 |---|---|---|
-| "Al-Ghazali said nothing causes anything." | He denied that the link between cause and effect is necessary, and the SEP says secondary causes were an option he was willing to accept. | SEP al-Ghazali [1] |
-| "Occasionalism is the Islamic version of a physics engine." | Its job was to defend God's power and the possibility of miracles. | SEP al-Ghazali [1] |
-| "The Preserved Tablet is a database of everything." | The verse says the Quran is recorded in it. A wider reading of destiny comes from later tradition. | Quran 85:22 [3]; Wikipedia [5] |
-| "On the last day your life is replayed." | The verse says a record is brought out and laid open, and the reader is told to read it. It doesn't mention a replay. | Quran 17:13 [4] |
-| "Ibn Arabi said the world is an illusion." | He said each thing is "He/not He", both real and unreal, and the in-between realm is a real, external realm. | SEP Ibn Arabi [7] |
-| "Corbin showed Sufis and philosophers share one imaginal world." | Van Lit argues the two use the term differently. | van Lit [6] |
-| "The simulation argument is in the Quran." | Bostrom's argument needs ancestor simulations and a count of simulated minds, which these texts don't have. | Bostrom [8] |
+| Michael Marmura | 1965 to 1995 | He never left occasionalism [1] |
+| Frank Griffel | 2007, 2009 | He leaves room for real causes among created things, with both accounts possible [1, 2] |
+| Moad | 2023 | Both accounts are possible for him [1] |
+| Frank Griffel, encyclopedia article | 2026 revision | He left the question undecided all his life [1] |
 
-## People and story
+## If God creates every act, who is responsible?
 
-Al-Ghazali was a theologian and philosopher of the Ash'arite school, whose founder al-Ash'ari had made occasionalism the school's view. [1, 2] His *Incoherence of the Philosophers* attacked Avicenna on causality, because Avicenna's model would make some of the Quran's miracles impossible. [1] The scholars who read him now differ on how far he went, and the dispute is open. [1]
+A problem follows at once. If God creates each movement of your hand, in what sense did you do anything? A purely occasionalist account has trouble explaining how God can hold people responsible for acts they don't cause. [1]
 
-Ibn Arabi was born in Murcia in 1165. [7] The SEP records that around 1180 his father took him to meet Averroes, and that he explained "the limits of rational perception" in an elliptical talk. [7] Corbin read that meeting as a symbolic parting of ways between Islam and the West, a reading the SEP reports and doesn't endorse. [7] Corbin (1958) and Izutsu (1966) are the two scholars credited with making Ibn Arabi known as an original thinker in the West. [7]
+Muslim thinkers argued hard about this. The Mu'tazila, an early school of theology, rejected predestination, arguing that it was "unthinkable" that God would punish people for what God had commanded. [5] They taught that humans are the creators of their own actions. [1, 5]
 
-Van Lit's article is a direct challenge to Corbin. Corbin used the single term "imaginal world" for Suhrawardi and Ibn Arabi alike, and van Lit says Suhrawardi himself never used the term. [6]
+Ash'arites answered with the idea of "acquisition" (kasb). God creates every act, good or bad, but the person who performs it acquires it, and is responsible for it for that reason. [5] The Maturidi school, another major Sunni one, holds that God creates the possibilities and that humans act according to their own free intention in choosing among them. [5]
 
-## Existing media
+Shi'i Muslims have their own positions. Predestination isn't among the five articles of faith of Shi'i Islam, and some sources describe the dominant Twelver branch as rejecting it. [5]
 
-I opened no film, video, podcast or article in this category, so I name none and can't say what's overdone or missing in them. The media section is empty by design.
+Al-Ghazali himself leaned far toward determination. In Griffel's words, "Humans have only the impression of a free will", since people are in fact compelled to choose whatever they judge best among the options in front of them. [1]
 
-What I can say from the sources: I found no piece that sets the three teachings and the scholars' disputes beside Bostrom. That may be a gap in my search.
+## The Preserved Tablet and the record of deeds
 
-## What would prove it wrong
+Two passages in the Quran can sound as if they belong in talk about simulations. They're about different things.
 
-### Already tried
+The first concerns the Quran itself. After calling it a glorious Quran, the text says it is: [3]
 
-- Reading al-Ghazali's texts for whether he held strict occasionalism. The result is a standing dispute between Marmura and Griffel and Moad. [1]
-- Comparing Suhrawardi and Ibn Arabi on the world of image. Van Lit found different meanings under one term. [6]
+> ˹recorded˺ in a Preserved Tablet. [3]
 
-### Not yet run
+Half brackets like these are a translator's way of marking words added to make the sense clear. Sunni teaching about destiny gives the Tablet a wide reach: God wrote in it all that has happened and will happen. [5]
 
-- Survey classical commentaries on 85:22 and 17:13 for how far each says the Tablet and the record reach, and whether any calls it a total log. [My suggestion. I did not open one.]
-- Ask whether the Ash'arite model predicts anything measurable. Atoms and moments that come in indivisible units predict a smallest step of time. Physics tests of a grain in space or time are covered in [PHY-12](phy-12-tests.md) and [PHY-10](phy-10-digital-physics.md). [My suggestion.]
-- Ask the simulation fans for what in the texts would count against the echo. A teaching that fits every outcome isn't a test. [My suggestion.]
+The second concerns judgment. The verse says that God has bound every person's destiny to their neck, and continues: [4]
 
-## Rabbit holes
+> And on the Day of Judgment We will bring forth to each ˹person˺ a record which they will find laid open. [4]
 
-- Averroes answered al-Ghazali in the *Incoherence of the Incoherence*, which the SEP lists in its bibliography. [2] I haven't read it or any summary, so I can't say what the reply was.
-- Berkeley: the SEP says that for Berkeley a stove boiling a pot is "God causing the relevant sensations in us in a regular fashion". [2] That's the occasionalist idea in an idealist coat. Compare [REL-12](rel-12-yogacara.md) on Buddhist mind-only.
-- The SEP says Ibn Arabi never used the phrase "oneness of being" that is often credited to him. [7] Compare [REL-8](rel-8-hinduism.md) on a single reality behind many minds.
-- [REL-26](rel-26-simulation-religion.md) covers simulation talk as religion, and [PHL-8](phl-8-ancient-precursors.md) covers other ancient forerunners. [PHL-1](phl-1-bostrom-multiverse.md) has Bostrom's argument in full.
-- Hypothesis A, many personas from one source: Ibn Arabi's line that "nothing is known but God" is a very different claim, since no persona stands apart from God. [7] See [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md). The comparison is my speculation.
+The next verse tells the person what to do with it: [4]
 
-## Content kit
+> “Read your record. You ˹alone˺ are sufficient this Day to take account of yourself.” [4]
 
-### 60-second script
+A complete record, kept apart from the events and opened at the end, is easy to compare with the log a computer keeps. The comparison drops what the verses are for. They describe a person answering to God, who is asked to read the record and take account of their own life. [4] The verses don't describe a replay or a store of data.
 
-Nine hundred years ago a Muslim school of theology said something that sounds like a game engine. The world isn't a thing that lasts. God makes it again at every moment, atoms and attributes both. [1]
+Books of deeds and judgment after death appear in other traditions too, as the page on [themes across religions](rel-28-themes-across-traditions.md) describes.
 
-A ball doesn't roll. Its atoms are made in a new spot each time. [1] And fire doesn't burn cotton. In al-Ghazali's example, God does the burning. [1]
+## A cosmos renewed at every breath
 
-Then add two more pieces. A heavenly record: a "Preserved Tablet" and a book of deeds laid open to each person on the last day. [3, 4] And Ibn Arabi, who said the whole cosmos is "He/not He", with a real in-between world between spirit and body. [7]
+Ibn Arabi was born in Murcia, in what is now Spain, in 1165, and died in Damascus in 1240. [7] He is often classed as a Sufi, though he didn't call himself one. [7] His writing is famously difficult, and much of what follows relies on the scholar William Chittick's account in the Stanford Encyclopedia.
 
-Is that a simulation? Scholars don't even agree al-Ghazali meant it literally. [1] The point of it was to defend miracles and divine power. And there's no computer, no builder inside a bigger world, no odds. [1, 8]
+He taught that "everything other than God", the standard definition of the cosmos, is re-created at each instant, so that everything is constantly changing. [7]
 
-It's a fair echo. It isn't a description. [My reasoning.]
+His reason starts from God, who is infinite and discloses, or shows, something of the divine self in every created thing. A basic principle for him was that "There is no repetition in [God's] self-disclosure". No moment of any thing is ever an exact copy of another. [7]
 
-### Slide outline
+What, then, is a created thing? Ibn Arabi compares the cosmos to an image. Think of your face in a mirror. In one way it is you, and in another it plainly isn't; it is both the mirror and the object, and also neither. [7]
 
-1. Title over the three-part picture
-2. Al-Ash'ari and the school that said nothing lasts [1]
-3. A new world every moment [1]
-4. Fire and cotton, in al-Ghazali's words [1]
-5. Why he said it: protecting miracles [1]
-6. The dispute: Marmura against Griffel and Moad [1]
-7. The Preserved Tablet and the record laid open [3, 4]
-8. Ibn Arabi: He/not He, and the in-between world [7]
-9. Van Lit on one term, different worlds [6]
-10. Side by side with Bostrom: what matches, what doesn't [8]
-11. Rating: Contested, simulation link Weak
+So each thing is God's face, showing something of God, and also God's veil, hiding the rest. His shortest way of putting it was "He/not He". [7] In so far as a thing exists, it is nothing but God, who is the only Real existence, and in so far as it doesn't, it is other than God. [7] In this widest sense, Ibn Arabi calls the whole cosmos "imagination". [7]
 
-### Short quotes
+## The world in between
 
-Each is matched against its source by the page checker.
+Ibn Arabi also uses the word in a narrower sense. The Quran speaks of the Unseen and the Visible, often explained as a world of spirits and a world of bodies. It also speaks of the heavens, the earth and what is between them, and Ibn Arabi drew out what an in-between realm would be. [7]
 
-> "a new world every moment" [1]
+![Three stacked levels: the world of spirits on top, the world of images in the middle, and the world of bodies below, with an arrow pointing upward labeled more real.](rel-5-ladder.svg "Ibn Arabi's in-between world, more real than the world of bodies and less real than the world of spirits. A simplified diagram.")
 
-> "not triggered by any opposition to causality" [1]
+It is where spiritual beings take on bodily form, as when the angel Gabriel appeared to Mary as a man, and where bodily experiences such as pleasure and pain take on a spiritual one, as after death. [7] It isn't imaginary in our sense. The Stanford article calls it "a real, external realm", "more real than the visible, sensible, physical realm, but less real than the invisible, intelligible, spiritual realm". [7]
 
-> "never deviated from occasionalism" [1]
+He often calls such a go-between a barzakh, a Quranic word for a barrier between two things, like the line between sunlight and shade. [7]
 
-> "conservation is but continuous creation" [2]
+The philosophers had a "world of image" too. It began with Avicenna's question of how ordinary people might experience reward or punishment after death without their old bodies, and was developed by Suhrawardi (died 1191) and his commentators. [6] The French scholar Henry Corbin argued in the 1960s that Suhrawardi and Ibn Arabi meant the same thing, and called it the "imaginal world". The idea has been repeated often since. [6]
 
-> "in a Preserved Tablet" [3]
+The scholar Cornelis van Lit disagrees. He finds no proof that one influenced the other and notes that Suhrawardi never used the Arabic term Corbin attributed to the pair. The philosophers built their world upward, as an extension of bodily experience without matter's drawbacks. Ibn Arabi's side worked from the top down, asking what holds the cosmos together. [6]
 
-> "a record which they will find laid open" [4]
+![Two columns. On the left, an arrow rises from the bodily world to a world of image. On the right, a world of image sits between a spiritual side and a bodily side.](rel-5-two-images.svg "One term, two ideas, as van Lit reads them. A simplified diagram.")
 
-> "everything other than God" [7]
+The two share enough to be confused, but in van Lit's words "resemblance does not mean they are exactly the same". [6]
 
-> "There is no repetition in" [7]
+## How far the simulation comparison goes
 
-> "does not mean they are exactly the same" [6]
+The simulation hypothesis is the idea that our world, including us, is a computer simulation run by someone else. The best-known argument about it is the philosopher [Nick Bostrom's](phl-1-bostrom-multiverse.md), from 2003. It says that at least one of three things is true: almost no civilizations like ours survive to become vastly more advanced; almost none that do run many simulations of their ancestors; or we are almost certainly in a simulation. It doesn't say that we are. [8] Bostrom remarks that the argument suggests analogies to some traditional religious ideas. [8]
 
-### Visual ideas
+The closest analogy is the Ash'arite one. A screen is redrawn frame by frame, and a ball on it "moves" by appearing in new places, much as in al-Ash'ari's account.
 
-- The three-part picture at the top. Drawn for this project, so it's free to use.
-- A flip-book of five frames with a ball jumping between them, to show Ash'arite motion. Needs drawing; uses [1].
-- A ladder of three worlds, from the Unseen through the in-between realm to the Visible. Needs drawing; uses [7].
-- Manuscript pages and photographs of the Quran belong to their holders. Ask before reusing.
+It also has a limit that's easy to miss. A typical computer simulation works out each frame from the one before, so the earlier state does help cause the later one. The Ash'arite account denies exactly that.
 
-## Sources and gaps
+![Three frames of a ball, with arrows from a computer into each frame and also from each frame to the next.](rel-5-step-program.svg "A comparison, not a teaching of either school: a typical program updates every frame, but uses the last one to do it. A simplified diagram.")
 
-What I couldn't open or settle:
+The other echoes are looser. A record of deeds resembles a log, and Ibn Arabi's levels resemble the layers of a simulated world. But his in-between realm is a way God is disclosed, his "He/not He" says that nothing stands wholly apart from God, and a programmer who is separate from the program has no obvious place in that. Nor does any of these teachings supply what Bostrom's argument runs on, a civilization with "enormous computing power" and a count of how many minds are simulated. [8]
 
-- I read the SEP al-Ghazali entry in part, section 7 on causality only. Marmura, Griffel 2009 and Moad 2023 are known to me only through that summary. I haven't opened al-Ghazali's *Incoherence* or the *Revival*.
-- I read the SEP entries on occasionalism and Ibn Arabi in part. The occasionalism entry's Islamic section is short, and I didn't read its Averroes material.
-- The Quran verses were read on Quran.com in the Clear Quran translation only. The Ibn Kathir commentary link and a Wikipedia article on the Tablet returned errors or redirected to a general page on predestination. No classical commentary on the Tablet was opened, so how far the Tablet reaches is read from Wikipedia, which is secondary.
-- Van Lit's article was read in part (introduction, the sections on Suhrawardi and Ibn Arabi, and the conclusion). I haven't read Corbin, Chittick or Izutsu.
-- The SEP's page on Islamic theology returned a 404, so the Ash'arite and Mu'tazila schools rest on the entries above and Wikipedia.
-- Averroes's reply to al-Ghazali is unread. So is Ibn Arabi's own text.
-- Bostrom was read in part for his definition and the "enormous computing power" line.
-- No film, video, podcast or article media was opened, so section 10 names none.
-- Status for 2026: I looked for no scholarship newer than the 2026 SEP revision and 2023 Moad, so there may be more.
+Could the old teachings count as evidence? Think about what would be observed. Al-Ghazali's point was that watching fire and cotton can't tell you whether God acts directly or through causes. [1] The same goes for a simulation that reproduces every regularity: it would look like the world we already see. You might expect a world made moment by moment to have a smallest step of time, which physics could look for, but the teaching as summarized here gives no length for a moment, so there's nothing to measure. Ways people have proposed to look for signs of a simulation are covered in [the page on tests](phy-12-tests.md).
 
+## What we can say
+
+The teachings are well attested. Ash'arite theologians held that the qualities of things are created anew each moment. The Quran speaks of a Preserved Tablet and of a record laid open at judgment. Ibn Arabi described a cosmos re-created at each instant, with an in-between world of images. [1, 3, 4, 7]
+
+Several things are disputed. Scholars disagree on whether al-Ghazali held that God causes everything directly. [1] Muslim schools differ on destiny and responsibility. [5] One scholar argues that the two "worlds of image" are not one idea. [6] Whether the teachings are true is a question of faith and philosophy that this comparison can't settle.
+
+The link to simulation is weak. These writers were asking how God relates to the world, how miracles are possible and how people answer for their lives. Their words can be laid beside a computer's frames, logs and layers, and the comparison helps you see each idea. It doesn't show that they described a simulation, and it gives no reason to think we're in one.
+
+## Sources
+
+Most of the scholarly sources were read in part. The views of Marmura, Moad and Griffel's books come through encyclopedia summaries, the writings of al-Ghazali and Ibn Arabi are quoted through modern scholars, and the account of the schools' positions on destiny rests mainly on Wikipedia.

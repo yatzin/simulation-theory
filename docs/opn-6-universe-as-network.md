@@ -2,10 +2,10 @@
 id: opn-6
 title: Is physics built from something simpler, like a network, one electron or entanglement?
 covers: [opn-6, opn-9, opn-10]
-updated: 2026-12-22
-phenomenon: {rating: Speculation, reason: "Each idea is a published proposal. Only the entanglement one has a body of worked-out maths, and that is for toy universes unlike ours. None has made a prediction that was then confirmed."}
+updated: 2026-12-23
+phenomenon: {rating: Speculation, reason: "Each idea is a published proposal. Only the entanglement one has a large body of worked-out math, and that is for toy universes unlike ours. None has made a prediction that was then confirmed."}
 link: {rating: None, reason: "All three describe a simpler layer under physics, but none needs an outside operator or machine. Calling that layer a computer is an extra step nobody has tested."}
-art: {file: opn-6.svg, alt: "Three small pictures side by side. A web of linked dots labelled network. One zigzag line crossing a dashed line, with two dots at crossings, labelled one electron. Two large dots joined by a short curved thread, labelled entanglement.", caption: "Three proposals for what sits under physics. Drawn for this page; the shapes are mine, not figures from the papers."}
+art: {file: opn-6.svg, alt: "Three small pictures side by side. A web of linked dots labeled network. One zigzag line crossing a dashed line, with two dots at crossings, labeled one electron. Two large dots joined by a short curved thread, labeled entanglement.", caption: "Three proposals for what might sit under physics. Simple sketches, not figures from the research."}
 sources:
   1: {title: "The world as a neural network", who: Vitaly Vanchurin, year: 2020, url: "https://arxiv.org/abs/2008.01540", read: abstract}
   2: {title: "Emergent Quantumness in Neural Networks", who: Mikhail Katsnelson and Vitaly Vanchurin, year: 2020, url: "https://arxiv.org/abs/2012.05082", read: abstract}
@@ -17,218 +17,155 @@ sources:
   8: {title: "Holographic Derivation of Entanglement Entropy from AdS/CFT", who: Shinsei Ryu and Tadashi Takayanagi, year: 2006, url: "https://arxiv.org/abs/hep-th/0603001", read: abstract}
   9: {title: "Nobel Lecture", who: Richard Feynman, year: 1965, url: "https://www.nobelprize.org/prizes/physics/1965/feynman/lecture/", read: part}
   10: {title: "Comment on 'Traversable wormhole dynamics on a quantum processor'", who: "Bryce Kobrin, Thomas Schuster and Norman Yao", year: 2023, url: "https://arxiv.org/abs/2302.07897", read: abstract}
+  11: {title: "Comment on 'Comment on \"Traversable wormhole dynamics on a quantum processor\"'", who: "Daniel Jafferis and others", year: 2023, url: "https://arxiv.org/abs/2303.15423", read: abstract}
+  12: {title: "AdS/CFT correspondence", who: Wikipedia, url: "https://en.wikipedia.org/wiki/AdS/CFT_correspondence", read: part}
 ---
 ## Hook
 
-Could the strange variety of physics come from one very simple thing underneath? Three published proposals say yes, each with a different "thing": a learning network, a single electron, and quantum entanglement. [1, 3, 5] The honest answer is that they are ideas with real maths behind them, and none has passed a test that could have sunk it.
+Every electron has the same electric charge and the same mass, and one physicist once suggested a startling reason: there's only one electron. [3, 9]
 
-## Verdict
+That idea belongs to a family. Physics describes a huge variety of things, and some researchers ask whether all of it is built from something much simpler underneath. Three proposals say what that something might be: one electron, a network that learns, and a quantum connection called entanglement. [1, 3, 5]
 
-The phenomenon is Speculation. Vanchurin's network is a 2020 paper whose abstract says it "discusses a possibility". [1] Feynman said he took Wheeler's one-electron idea less seriously than the positron picture that came out of it. [9] The entanglement programme is the strongest of the three, but its results are worked out for model universes, and the one lab experiment I found claiming a piece of it was challenged in a published comment. [6, 10]
+It's tempting to hear "something simpler underneath" and think of computer code under a video game. Whether that follows depends on what each proposal says, and on what any of them has shown.
 
-The simulation link is None. A simpler layer under physics is a different thing from a machine someone runs. I found no source in which any of the three needs an operator, and the entanglement papers I read don't mention one.
+## What would count as an answer
 
-My read: these are good examples of how physicists look for a simpler base. They show what would make "built from X" a real claim: a number it predicts that standard physics doesn't. I found none for the first two, and only early signs for the third.
+Some everyday things turn out to be made of something that looks nothing like them. The temperature of a cup of tea is a measure of how vigorously its enormous number of molecules are jiggling. No single molecule is "warm". Warmth is what the crowd of them looks like from far away, and physicists say such a property "emerges".
 
-As of late 2026 I found no experiment that tests the neural-network or one-electron ideas directly. I only read abstracts for most of the papers, so a published critique could exist that I missed.
+Each of the three proposals says something of this kind about physics itself. Particles, or the laws they follow, or even space, would come out of a layer below.
 
-## The theory
+Writing down such a layer is the easier part. A good proposal has to get back the physics we already know. To be more than a new way of telling the same story, it also has to predict something that standard physics doesn't, so that an experiment could prove it wrong. That is the standard to hold each of the three against.
 
-Three proposals, each from a different corner of physics.
+## One electron, going back and forth in time
 
-The first is Vitaly Vanchurin's. He asks whether "the entire universe on its most fundamental level is a neural network". [1] He splits the network's variables in two kinds: "trainable" ones such as weights, and "hidden" ones such as the states of the neurons. [1] He argues that near equilibrium the trainable variables follow the Madelung equations, a form of the Schrödinger equation, and that further from equilibrium they follow the Hamilton-Jacobi equations of classical mechanics. [1] In a second paper with Mikhail Katsnelson, the Schrödinger equation comes out with "Planck's constant" set by a chemical potential of the hidden variables. [2] The 2020 paper also argues that a curved spacetime, and a term from Einstein's gravity theory, can emerge from the network's learning. [1]
+Electrons are the small charged particles that form the outer part of every atom. They don't come in slightly different sizes, the way factory-made bolts do. Each has the same charge and the same mass. [3, 9]
 
-The second is John Wheeler's one-electron universe. In a phone call to Richard Feynman in the spring of 1940, Wheeler suggested that every electron is the same electron, running back and forth through time. [3] Drawn in spacetime, one tangled line would cross any moment in time many times, and each crossing would look like an electron. [3] The stretches running backwards in time would look like positrons, the electron's antiparticle. [3] That would explain why all electrons have the same charge and mass: there's only one. [3, 9]
+In the spring of 1940 the physicist John Wheeler telephoned Richard Feynman, who was then at Princeton's graduate college. [3, 9] Twenty-five years later, in his Nobel Prize lecture, Feynman recalled Wheeler saying he knew why all electrons have the same charge and mass. [9]
 
-The third is the idea that space itself is built from entanglement, the link between quantum systems that behave as one. Mark Van Raamsdonk argues that a connected spacetime is "intimately related to the quantum entanglement" of the underlying parts, so that removing the entanglement between two regions makes them pull apart. [5] Ryu and Takayanagi had already proposed in 2006 that the entanglement of a quantum system can be read off the area of a minimal surface in a curved spacetime. [8] Maldacena and Susskind suggested that entangled black holes are connected by a wormhole. [7] Cao, Carroll and Michalakis start from a bare quantum state and show how a space and its curvature could be read from its entanglement pattern. [6]
+> Because, they are all the same electron! [9]
 
-The simulation reading, which I've seen in popular versions and which is not in the papers I opened, goes: a network or a data layer under space is like the code under a game. Call this the "base layer" story.
+To see what Wheeler meant, draw a chart with time running up the page and position running across it. A particle sitting somewhere leaves a line that goes straight up. A moving particle leaves a slanted line. Physicists call this line the particle's world line.
 
-## In plain words
+Normally every electron gets its own world line, and every line only goes up. Wheeler suggested that there is just one line, folded into a huge tangled knot. [9] It runs forward in time, turns around, runs backward, turns again, and so on. [3]
 
-Think of a screen showing a rich picture. Up close, it's thousands of pixels, each one a tiny coloured dot made from the same few parts. The three proposals say physics could be like that: the picture is the world, and the pixels are a network, or one electron's path, or a web of entanglement.
+Now pick one moment, which on the chart is a flat horizontal slice. The slice cuts through the knot in many places, and each cut looks like a separate particle existing at that moment. [3, 9] In the picture below, watch the white line climb, as time passes, through a single zigzag.
 
-Each proposal is a different guess at the pixel. The network says the pixel is a learning step. Wheeler says every electron pixel is one pixel drawn again and again. Van Raamsdonk says the distance between two points on the screen is how tightly their pixels are tied together.
+![A chart with time running upward and one zigzag line. A horizontal line marking one moment climbs the chart, and the places where it cuts the zigzag appear as particles: first one electron, then pairs appear and later vanish. When it cuts five times there are three electrons and two positrons.](opn-6-worldline.svg "One line, many particles. Each place where the moment cuts the line looks like a particle. A simplified diagram of the idea, not data.")
 
-The picture breaks in two places. A screen has a computer and a person who built it. None of these proposals has either. They only say the picture is built from something simpler. And a real screen can be checked by pulling it apart; nobody can yet pull the universe apart to see which, if any, of these pixels is there.
+Where the line runs forward, you see an electron. Where it runs backward, you see something with the electron's mass and the opposite charge. [9] That particle exists and is called a positron, the electron's antiparticle. [3]
 
-## Evidence for
+The picture does something else for free. Where the line turns around, an electron and a positron seem to appear together or vanish together. The physicist Yoichiro Nambu later applied this to all creation and destruction of particle pairs: nothing is really created or destroyed, only a path changing its direction in time. [3] E. C. G. Stueckelberg had independently devised a similar zigzag picture at the same time as Wheeler. [3]
 
-This is the best case for each idea, strongest first. It's a case that the ideas are worth taking seriously, not that they're true.
+## Why the single electron doesn't add up
 
-### Entanglement and space have a worked-out link in model universes
+Feynman saw a problem during the phone call itself. A line that zigzags has to come back down before it can go up again, so at any moment the number of forward pieces and the number of backward pieces can differ by no more than one. A universe built this way should hold about as many positrons as electrons.
 
-Ryu and Takayanagi proposed that entanglement entropy equals the area of a minimal surface in a curved spacetime, and found that it "perfectly reproduces" the known result for a two-dimensional case. [8] Van Raamsdonk's essay builds on that: pulling apart the entanglement between two regions makes them "pinch off" from each other, in a way "quantified by standard measures of entanglement". [5] These are results about specific model universes, which is their limit, but the maths ties together two things that looked unrelated.
+The world doesn't look like that. Far more electrons have been observed than positrons. [3] As Feynman recalled it, he objected that there weren't as many positrons as electrons, and Wheeler answered, "Well, maybe they are hidden in the protons or something". [9] A proton is one of the particles in the center of an atom. Nothing cited here shows that answer being worked out into a theory.
 
-### Space can be rebuilt from a quantum state alone
+Feynman kept half of the idea. He said he didn't take the one electron as seriously as the observation that a positron can be described as an electron going from the future to the past. "That, I stole!" [9] He used that description in a 1949 paper, "The Theory of Positrons". [3] So the zigzag gave physics a useful tool, while the claim that there is only one electron went a different way.
 
-Cao, Carroll and Michalakis start with an abstract quantum state and no space at all. They use mutual information to define a distance, then read off a best-fit number of dimensions and show that small changes in entanglement give curvature obeying "a (spatial) analog of Einstein's equation". [6] That's a stronger claim than a slogan: space is derived, not assumed. The authors also recover a version of the ER=EPR idea, in which entangled pairs are linked by a wormhole. [6, 7]
+You might still ask what else could make electrons identical. In the standard theory of particle physics, an electron is treated as a ripple in a field that fills all of space. There is one electron field and many ripples in it, so the ripples share their properties without being one traveling object.
 
-### The network reproduces quantum equations from learning dynamics
+Quantum theory also says something strange about identical particles: if you swap two of the same kind, no observation at any time can tell that anything changed. [4] Philosophers disagree about what this means. The theory fits a view in which each electron is an individual and a view in which it isn't, which the Stanford Encyclopedia of Philosophy calls "underdetermination of the relevant metaphysics by the physics". [4] In plain words, the physics doesn't settle what an electron "really" is, and it doesn't need Wheeler's single traveler to work.
 
-Vanchurin derives the Madelung equations from the statistics of trainable variables, and Katsnelson and Vanchurin go on to the full Schrödinger equation, with "Planck's constant" set by the chemical potential of hidden variables. [1, 2] The strongest point is that one framework gives both quantum behaviour near equilibrium and classical behaviour further from it. [1] I read abstracts only, so I can't judge the derivation steps.
+## A universe that learns like a neural network
 
-### Identical particles are exactly identical
+The second proposal starts from the software behind much of today's AI. A neural network is a large set of simple units, called neurons, joined by connections. Each connection has a strength, and the network learns by gradually adjusting those strengths.
 
-Wheeler's idea answers a real puzzle: every electron has exactly the same charge and mass. [3] The standard theory handles this with the "Indistinguishability Postulate", under which swapping two same-type particles changes no measurable probability. [4] The puzzle is real. It's the solution that's contested.
+In 2020 the physicist Vitaly Vanchurin wrote a paper that begins, "We discuss a possibility that the entire universe on its most fundamental level is a neural network." [1] He means the deepest layer of nature itself, with particles and space coming out of it.
 
-### Part of the positron idea paid off
+His argument relies on there being two kinds of changing quantities in a network. [1] The picture shows them.
 
-Feynman said he didn't take the single-electron claim as seriously as the idea that a positron is an electron going backwards in time on a section of its world line. "That, I stole!" [9] He used it in his 1949 paper "The Theory of Positrons", and Nambu later applied it to all pair creation and annihilation. [3] So Wheeler's zigzag was productive even though the one-electron claim wasn't adopted.
+![A small network of circles joined by lines of different thickness. Circles are labeled as neurons, whose current values are the hidden variables. Lines are labeled as connections, whose adjustable strengths are trainable variables.](opn-6-network.svg "A neural network has things that are adjusted by learning and things that are changing moment to moment. A simplified diagram.")
 
-## Evidence against
+The strengths that learning adjusts are the "trainable" variables. What the neurons are doing at any moment makes up the "hidden" variables. [1] Vanchurin then studies how these quantities behave on average, much as one studies the temperature of the tea and not each molecule.
 
-### Wheeler's count doesn't work
+His first result concerns the trainable variables. When the network is close to a settled, balanced state, their average behavior is well approximated by the Madelung equations. [1] They are a form of the Schrödinger equation, the central rule of quantum physics, written so that it looks like the flow of a fluid. [2] Far from that balanced state, the same variables follow the Hamilton-Jacobi equations, a standard way of writing ordinary, pre-quantum mechanics. [1] One system would give quantum behavior in one regime and everyday behavior in another.
 
-If every electron and positron were one line crossing each moment in time, half the crossings would be positrons. [3] Many more electrons than positrons have been observed. [3] Wheeler's reply, per Feynman, was that the missing positrons "might be hidden within protons"; Feynman's account in the Nobel lecture has him raising the problem. [3, 9] I found no source showing that answer was ever worked out.
+His second result concerns space and time, and it needs extra conditions. Vanchurin splits the hidden variables into parts that don't affect each other and takes a special limit for the pattern of connections. The parts can then be described like strings moving in a spacetime, the combination of space and time used in Einstein's physics. [1] If the parts interact a little, that spacetime becomes curved, and curvature is how Einstein's theory describes gravity. [1] With one very simple and symmetric further choice, the mathematics produces the key term from which Einstein's gravity equations follow. [1]
 
-### Identical particles don't need one object
+A second paper, by Mikhail Katsnelson and Vanchurin, tightens the quantum side. The fluid-like equations fall slightly short of the full Schrödinger equation. The authors let the network exchange neurons with an outside reservoir and impose one more mathematical condition, and the Schrödinger equation comes out. [2] The number that sets the size of all quantum effects, Planck's constant, is then fixed by a property of the hidden variables that measures, roughly, the cost of adding one more. [2]
 
-The Stanford Encyclopedia says quantum theory is compatible with two metaphysical packages, one where particles are individuals and one where they aren't, and calls this "underdetermination of the relevant metaphysics by the physics". [4] It also notes that in quantum field theory it's been argued one has non-individual "quanta". [4] My reading: that is the point against Wheeler. Identical particles are already explained without a single traveller, so the one-electron idea isn't needed to explain them.
+These are claims that certain networks, under stated conditions, behave approximately like the equations of physics. [1, 2] They don't show that the universe is such a network. The same law of physics can often be written in several forms that look unrelated at first, something Feynman said "remains a mystery". [9] Finding one more form, this time in the language of networks, doesn't by itself show which one nature "is".
 
-### No independent test of the network idea
+The follow-up has Vanchurin as a co-author, so it isn't an independent check. [2] Neither paper's summary reports an experiment or a prediction that differs from standard physics. [1, 2]
 
-The Vanchurin abstract says the paper "discusses a possibility". [1] The conclusions depend on stated conditions: stochastic evolution of the trainable variables, "non-interacting subsystems", and a limit in which the weight matrix is a permutation matrix. [1] I found no published test and no independent follow-up beyond the Katsnelson and Vanchurin paper, which has Vanchurin as co-author. [2] That could be a gap in my search.
+## Space held together by entanglement
 
-### Matching equations isn't the same as being the thing
+The third proposal starts with a real and well-tested effect. Two particles can be prepared so that quantum theory describes only the pair, and not either one on its own. Measure them and the results match up in a way that ordinary pre-arranged instructions can't produce. This is entanglement, and [Bell tests](phy-3-bell-tests.md) have checked it in the lab. It doesn't let anyone send a message.
 
-My reasoning: a network that can be set up to follow the Schrödinger equation shows the equation can be written in that language. It doesn't show that the world's basic parts are neurons and weights. Physics already has many equivalent ways to write the same law, which Feynman called "a mystery". [9]
+Larger systems can be entangled too, a little or a lot, and physicists have a measure of how much, called entanglement entropy.
 
-### Entanglement-builds-space is proven for toy settings
+The surprise came from a theoretical setup called AdS/CFT. Picture a space with gravity inside, and on its outer boundary, a quantum system without gravity. The conjecture, which is not proven but widely used, is that the two are different descriptions of the same physics. [12] It is the best-developed example of the [holographic principle](phy-6-holographic-principle.md).
 
-Ryu and Takayanagi's result is for the "AdS/CFT correspondence". [8] My understanding, which I did not check in a source, is that anti-de Sitter space is a universe with a different shape from ours, and the abstracts I read don't claim otherwise. Cao and colleagues' work is on "abstract" states with an assumption they call "redundancy-constrained". [6] These are real results about models, not about the sky.
+In 2006 Shinsei Ryu and Tadashi Takayanagi proposed that the entanglement between parts of the boundary system can be worked out from the area of a surface stretched into the space inside. [8] They checked it in a low-dimensional case, where the answer was already known, and reported that their proposal "perfectly reproduces" it. [8] A quantity about quantum connections had turned into a quantity about geometry.
 
-### The lab test was challenged
+In 2010 Mark Van Raamsdonk took the thought further. He argued that a connected spacetime is "intimately related to the quantum entanglement" of the underlying quantum parts. [5] His test case is a thought experiment on paper. Take two regions of space and steadily remove the entanglement between the parts that describe them.
 
-The one quantum-computer experiment I found that was described as showing "traversable wormhole dynamics" was criticised by Kobrin, Schuster and Yao in 2023. [10] Their comment says the learned Hamiltonian "does not exhibit thermalization" and that the teleportation signal "only resembles the SYK model for operators that were used in the machine-learning training". [10] I read the comment's abstract and not the Nature paper (it wouldn't open), so I haven't seen the original authors' reply.
+![Three stages. With lots of entanglement the two regions form one connected shape crossed by many threads. With much less, they pull apart and are joined by a thin neck with few threads. With none, they are two separate shapes.](opn-6-pinch.svg "Van Raamsdonk's argument: remove the entanglement and the two regions pull apart and separate. A simplified diagram.")
 
-## Existing studies
+The two regions pull apart and end up "pinching off" from each other. [5] On this view, entanglement acts like the stitching that holds space together. This is a result about a mathematical description of quantum gravity, and nobody has removed the entanglement from a piece of our space to watch it tear.
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Vanchurin [1] | 2020 | Derivation: neural-network dynamics against quantum and gravity equations | Theory paper | Madelung and Hamilton-Jacobi forms near and away from equilibrium; emergent curved spacetime | No independent test found |
-| Katsnelson and Vanchurin [2] | 2020 | Derivation with a grand canonical ensemble of networks | Theory paper | Schrödinger equation with "Planck's constant" set by a chemical potential | No independent test found |
-| Wheeler, as told by Feynman [3, 9] | 1940 | Thought experiment: one world line | None | Explains equal charge and mass; fails on the electron-positron count | Not adopted; positron reading adopted [3] |
-| Ryu and Takayanagi [8] | 2006 | Holographic formula, checked on a two-dimensional case | Theory paper | Entanglement entropy from the area of a minimal surface | Reproduces the known 2D result |
-| Van Raamsdonk [5] | 2010 | Essay on entanglement and connected space | Theory paper | Disentangling regions pulls them apart | Not applicable |
-| Maldacena and Susskind [7] | 2013 | Argument from general relativity | Theory paper | Entangled black holes linked by a wormhole | Not applicable |
-| Cao, Carroll and Michalakis [6] | 2016 | Build geometry from mutual information in a quantum state | Theory paper | Dimension and curvature read off entanglement | Not applicable |
-| Kobrin, Schuster and Yao [10] | 2023 | Comment on a quantum-processor wormhole experiment | Seven Majorana fermions, per the comment | Learned Hamiltonian did not thermalize | The comment disputes the claim; reply not read |
+## Building a space from nothing but a quantum state
 
-None of these rows is a test that could have shown the proposal wrong. Every number in the "Size" column is "theory paper" because the papers are derivations, not data.
+In 2016 ChunJun Cao, Sean Carroll and Spyridon Michalakis asked whether space could be recovered without putting it in at the start. They began with a quantum state, the complete quantum description of a system, divided into many pieces. [6] No piece has a position.
 
-## What people get wrong
+They then looked at how much each pair of pieces shares, using a measure called mutual information: roughly, how much knowing about one tells you about the other. Pairs that share a lot are defined to be close, and pairs that share little to be far apart. [6]
 
-The popular version on the left, and what the sources I opened say.
+![Three stages. First, six labeled pieces with no positions. Second, the same pieces joined by thick lines where a pair shares a lot and thin lines where it shares very little. Third, the pieces move so that heavy sharers sit next to each other, forming a flat grid.](opn-6-distance.svg "Distance defined by sharing: once strongly linked pieces are placed close together, a shape appears. A simplified diagram with six pieces; the real calculation uses many.")
 
-| The claim | What the source shows | Source |
-|---|---|---|
-| "Physicists proved the universe is a neural network." | A 2020 paper discusses it as a "possibility" and shows that network dynamics can approximate quantum and gravity equations. | Vanchurin [1] |
-| "Wheeler proved all electrons are the same electron." | It was an idea in a phone call. Feynman took the positron part seriously and the one-electron part less so. | Wikipedia [3]; Feynman [9] |
-| "Wheeler's idea explains why electrons are identical, so it must be right." | Identical particles are already handled without it, and the count of electrons against positrons is a plain problem. | SEP [4]; Wikipedia [3] |
-| "Space is made of entanglement, as an established fact." | It's a result for model spacetimes, proposed in 2006 and developed since. The authors write about emergence being "intimately related" to entanglement, not proven for our universe. | Van Raamsdonk [5]; Ryu and Takayanagi [8] |
-| "A quantum computer made a wormhole." | A published comment says the experiment's own Hamiltonian doesn't behave as claimed. | Kobrin and others [10] |
-| "A base layer of information means we're simulated." | None of the papers I opened mentions a simulator. Simpler physics and a run program are different claims. | [1, 5, 6] |
+With distances in hand, a standard mathematical method finds the number of dimensions that fits them best. [6] The authors then disturbed the entanglement slightly, in their mathematics, and found that the space's curvature changed in a way obeying "a (spatial) analog of Einstein's equation". [6] "Spatial" matters here: this is about the shape of space, not a full theory of space and time.
 
-## People and story
+The starting point isn't a blank slate. The authors chose a special class of quantum states whose entanglement already follows a particular pattern, and assumed a way of dividing the system into pieces. [6] Within those choices, geometry comes out of entanglement.
 
-Vitaly Vanchurin is a physicist who wrote the 2020 paper and co-wrote the follow-up with Mikhail Katsnelson. [1, 2] I read only the abstract pages, so I know nothing more about either author's standing.
+One more idea fits here. Einstein's theory allows two distant black holes to be joined through their insides by a wormhole, a kind of tunnel in spacetime. In 2013 Juan Maldacena and Leonard Susskind noted that such solutions can be read as two entangled black holes, and suggested that similar bridges might exist for other entangled things. [7] The idea goes by the name ER=EPR, and Cao and colleagues found a version of it in their setup: entangling distant parts of their space produced something like a very quantum wormhole. [6]
 
-John Wheeler rang Richard Feynman, then a graduate student at Princeton, in the spring of 1940. [3, 9] Feynman's Nobel lecture quotes the call: "Feynman, I know why all electrons have the same charge and the same mass." The answer, "Because, they are all the same electron!" [3] Feynman kept the positron part and wrote it up in 1949, and also said "That, I stole!" [3, 9] The physicist E. C. G. Stueckelberg independently devised a similar zigzag world line at the same time. [3]
+## From toy universes to the lab
 
-Mark Van Raamsdonk wrote the 2010 essay for the Gravity Research Foundation, based on an earlier paper. [5] Juan Maldacena and Leonard Susskind's 2013 paper named the idea that entangled pairs are linked by wormholes, which is now called ER=EPR. [7] Sean Carroll, ChunJun Cao and Spyridon Michalakis wrote the 2016 paper on building space from a quantum state. [6]
+"AdS" stands for anti-de Sitter space, a kind of universe with a different overall shape from ours. It doesn't expand or contract. Our universe is expanding, and faster all the time. [12] Ryu and Takayanagi's result is set in that other kind of space. [8] Physicists use it as a model because the calculations can be done there, much as an engineer tests an idea on a simplified design first.
 
-## Existing media
+In 2022 a team reported that an experiment on a quantum computer chip had shown "traversable wormhole dynamics". [10] They didn't open a tunnel in the laboratory. They ran a procedure that passes quantum information from one part of a very small system to another, using settings found by machine learning so that it would imitate a simple model, called SYK, that has a gravity-like description. [10]
 
-I haven't watched or read any of these. What I know about them comes from the pages I opened, which are not evidence.
+Three other physicists, Bryce Kobrin, Thomas Schuster and Norman Yao, published a critique in 2023. They found that the small system "does not exhibit thermalization", roughly meaning it doesn't thoroughly mix up information the way the model it imitates should. They also found that its signal resembled that model only for the cases used to train it, and that a supposed sign of gravity shows up in small systems of this sort generally. [10]
 
-The Wikipedia article on the one-electron universe lists a PBS Space Time episode, "The One-Electron Universe", by Matt O'Dowd, dated 10 August 2017, as an external link. [3] I didn't open the video itself: my fetch of a YouTube address returned an empty page, so I can't say what it covers beyond its title. Feynman's Nobel lecture is the primary account of the 1940 phone call and is free to read. [9]
+Daniel Jafferis and colleagues from the experiment's team replied the same year. They argued that the critique agrees with them on two key points: how the signal gets across, and that the system does mix information at the moment the transfer happens. They also said the objections concern situations the experiment never ran. [11] The dispute is about whether that small system deserves the gravitational description. Either way, a quantum computer imitating a model doesn't test whether our own space is made of entanglement.
 
-For the network and entanglement ideas, I opened no film, video, podcast or popular article. What I could find to read were the papers. What I couldn't find is any plain-English piece that puts the three side by side, with what each has predicted. I haven't searched video sites or podcasts.
+## Does any of this point to a simulation?
 
-## What would prove it wrong
+The case for a connection goes like this. All three proposals say the world we see is derived from a simpler layer. A network is something that computes, and entanglement is a basic resource of quantum computers. To a programmer, one object reused everywhere is also a neat way to make every electron identical. If there's a data layer under space, maybe someone is running it.
 
-### Already tried
+The last step is where it fails. A simpler layer under physics and a program that somebody runs are different claims. None of the summaries of these papers mentions a simulator, and none of the three proposals needs a builder, a computer or an outside operator. [1, 2, 5, 6, 7, 8] The tea's warmth comes from molecules, and nobody concludes that someone is operating the molecules.
 
-- Count the electrons and positrons. Wheeler's picture needs half the crossings to be positrons, and the observed numbers don't show that. [3] The "hidden in protons" answer wasn't accepted. [3, 9]
-- Challenge the laboratory wormhole result. The comment finds the experiment's behaviour doesn't match the claim. [10]
+The words can mislead too. Calling something a neural network names its mathematical structure and doesn't say it was designed. Entanglement is an ordinary physical effect. Wheeler's single electron would be a fact about nature's geometry, and its plain electron count problem applies whether anyone built it or not. [3]
 
-### Not yet run
+It's also easy to overstate each result. A 2020 paper "discusses a possibility" of a network universe; it didn't prove one. [1] Wheeler's idea was a suggestion on the phone, not a proof that all electrons are one. [3, 9] Space emerging from entanglement has been worked out in models, not established for our universe. [5, 6, 8] And the wormhole experiment was a disputed calculation on a chip. [10, 11]
 
-- A network prediction that differs from standard quantum theory. My suggestion: if the "Planck's constant" in the Katsnelson and Vanchurin derivation is set by a chemical potential of hidden variables, it might vary slightly in a way ordinary quantum theory forbids. [2] I haven't seen anyone work out a measurable size, and I may be wrong that this is possible.
-- A test that tells identical-but-separate particles from one reused object. My suggestion: the Stanford Encyclopedia says the physics leaves the metaphysics open, so it may be that no experiment can separate them. [4] That would make the one-electron claim untestable in principle.
-- A direct test of emergent space. The papers I read are derivations. [5, 6] A real test would need a calculation in our own universe's kind of spacetime that something other than the entanglement picture can't reproduce. I don't know of one.
+Could a version of any of these be tested? What follows is reasoning, not something the authors propose. If Planck's constant really were set by a property of hidden variables, you might ask whether it could differ slightly from place to place or time to time, which ordinary quantum theory doesn't allow. The cited work doesn't say that it would, or by how much. [2] For the single electron, the physics of identical particles may leave no experiment that separates "many alike" from "one reused". And emergent space would need a calculation for a universe like ours that predicts something the usual theory doesn't.
 
-## Rabbit holes
+Even a success would only tell us what physics is made of. Learning that space is woven from entanglement would leave open whether anyone is doing the weaving.
 
-- Does "built from something simpler" mean anything beyond a new way of writing the same equations? Feynman says the same physics can appear in forms that "are not apparently identical at first". [9] If two descriptions give the same predictions, picking one is a taste, not a finding. This is my point, not a settled one.
-- The Vanchurin abstract also raises "a possibility that the two descriptions are holographic duals of each other". [1] Compare with [PHY-6](phy-6-holographic-principle.md) on the holographic principle and what it does and doesn't say about a simulation.
-- [PHY-10](phy-10-digital-physics.md) covers the other family of "the world is made of information" ideas, including Fredkin and Wheeler's "it from bit".
-- Hypothesis A, a language model driving a persona: a learning network as the base layer reads like the same idea at a different scale. See [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md). The link is my speculation, not something either paper says.
-- My speculation: "one object, many references" is how a programmer would build identical particles. The sources I opened don't make that comparison, and physics gives no reason to prefer it. See [4] for the physics view.
+## What is known and what isn't
 
-## Content kit
+Some pieces here are solid. Every electron has the same charge and mass, and positrons can be described as electrons going backward in time. [3, 9] Entanglement is a [tested](phy-3-bell-tests.md) feature of nature.
 
-### 60-second script
+The proposals that reach further are not. Wheeler's one electron runs into the lopsided count of electrons and positrons. [3] The network universe is a mathematical possibility with stated conditions and no reported test. [1, 2] The link between entanglement and space is the most developed of the three, with results from several groups, but those results belong to model settings and theoretical arguments. [5, 6, 7, 8]
 
-Every electron in the universe is exactly the same. Same charge, same mass, no manufacturing flaws. [3]
+As for simulation, none of the three gives evidence for it. They are attempts to find a simpler base for physics, and a simpler base is not a machine someone runs.
 
-In 1940 John Wheeler rang Richard Feynman with an answer: they're all the same electron, zigzagging back and forth through time. [3, 9] Feynman kept one half of it, that a positron is an electron going backwards. He said of that half, "That, I stole!" [9]
+The work behind them, in order:
 
-The other half has a plain problem. If it were true, half the crossings would be positrons, and we see far more electrons. [3]
+| Year | Who | What they did | What came of it |
+|---|---|---|---|
+| 1940 | Wheeler, as recalled by Feynman [3, 9] | Suggested all electrons are one, zigzagging in time | Electron count is a problem; Feynman used the positron half |
+| 2006 | Ryu and Takayanagi [8] | Proposed getting entanglement from the area of a surface | Matched a known result in a low-dimensional case |
+| 2010 | Van Raamsdonk [5] | Argued that connected space depends on entanglement | Theoretical argument |
+| 2013 | Maldacena and Susskind [7] | Linked entangled black holes to wormholes | Theoretical argument, with a wider suggestion |
+| 2016 | Cao, Carroll and Michalakis [6] | Built a space from a quantum state | Dimensions and curvature, under chosen assumptions |
+| 2020 | Vanchurin [1] | Modeled the universe as a neural network | Approximate quantum and gravity equations; a possibility |
+| 2020 | Katsnelson and Vanchurin [2] | Extended the network model | Schrödinger equation, with one added condition |
+| 2023 | Kobrin, Schuster and Yao [10] | Critiqued the wormhole chip experiment | Disputed the interpretation |
+| 2023 | Jafferis and others [11] | Replied as authors of the experiment | Defended the interpretation |
 
-Two newer ideas try something bigger. One says the whole world is a neural network that learns. [1] The other says space itself is built from quantum entanglement. [5]
+## Sources
 
-Do they prove we're simulated? No. None of the papers needs a machine or an operator, and none has passed a test that could have sunk it.
-
-### Slide outline
-
-1. Title over the three-shape picture
-2. The 1940 phone call [3, 9]
-3. Why the electron count breaks it [3]
-4. What Feynman kept [9]
-5. Identical particles without one electron [4]
-6. A neural network as the base layer [1, 2]
-7. Space from entanglement [5, 6, 8]
-8. The wormhole experiment and its critics [10]
-9. What each proposal has predicted: nothing tested yet
-10. Rating: Speculation, simulation link None
-
-### Short quotes
-
-Each is matched against its source by the page checker.
-
-> "the entire universe on its most fundamental level is a neural network" [1]
-
-> "Because, they are all the same electron!" [3]
-
-> "That, I stole!" [9]
-
-> "underdetermination of the relevant metaphysics by the physics" [4]
-
-> "intimately related to the quantum entanglement" [5]
-
-> "a (spatial) analog of Einstein's equation" [6]
-
-> "does not exhibit thermalization" [10]
-
-### Visual ideas
-
-- The three-shape picture at the top. Drawn for this project, so it's free to use.
-- A world-line diagram: one zigzag crossing a dotted time slice many times, with forward and backward stretches marked. Needs drawing; uses [3].
-- A distance-from-entanglement map: dots joined by lines of different thickness, with the thickest pairs drawn closest. Needs drawing; uses [6].
-- Journal figures and photos belong to their publishers. Ask before reusing.
-
-## Sources and gaps
-
-What I couldn't open or settle:
-
-- The two Vanchurin papers, Van Raamsdonk, Cao and colleagues, Maldacena and Susskind, Ryu and Takayanagi, and the Kobrin comment were read as arXiv abstract pages only. I haven't read their derivations, assumptions in full, or limits, and I can't judge the maths.
-- The Stanford Encyclopedia entry is long. I read the opening, the section on permutations and the Indistinguishability Postulate, and the section on metaphysical underdetermination, not all of it.
-- Feynman's Nobel lecture was read around the passage about Wheeler's call, not in full.
-- The Nature 2022 wormhole paper wouldn't open (it returned a security challenge page), so I only know its claims from the Kobrin comment, and I haven't seen a reply.
-- The PBS Space Time video didn't open. I haven't heard it and don't cite it as evidence.
-- The "hidden in protons" answer and the count of electrons against positrons come from Wikipedia and Feynman's lecture, which are secondary or recalled accounts of a 1940 call.
-- I found no independent test or critique of the neural-network proposal. That could be a gap in my search.
-- Anti-de Sitter space is a different shape of universe from ours. That is my background knowledge and isn't in a source I opened.
-- I found no source tying any of the three ideas to a simulation. The simulation reading is the topic notes' and mine.
+Most of the research papers here were read only as their published summaries, so this page reports what they claim and hasn't checked their derivations.

@@ -2,10 +2,10 @@
 id: rel-1
 title: Does Christianity describe a world that depends on its creator, the way a simulation depends on a computer?
 covers: [rel-1, rel-2]
-updated: 2026-12-22
-phenomenon: {rating: Established, reason: "The teachings on creation, the Word and providence are well documented in the Bible, the creeds and centuries of commentary. Christians disagree among themselves on predestination, and that disagreement is documented too."}
+updated: 2026-12-23
+phenomenon: {rating: Established, reason: "The teachings on creation, the Word and providence are well documented in the Bible, the creeds and centuries of commentary. Christians disagree among themselves on predestination, and that disagreement is documented too. Established here means the teaching exists as described, not that it is true."}
 link: {rating: Weak, reason: "A world that exists only while its maker keeps it in being is a real structural match. The Word as a person, creation from nothing, real creatures and a judged, loved humanity are not."}
-art: {file: rel-1.svg, alt: "Two columns. On the left a yellow circle labelled Creator is joined by a thick line to a ring labelled world, with the words every moment. On the right a box labelled computer is joined by a line to a ring labelled world, with the words while it runs. Below, the words Same dependence. Different maker.", caption: "Aquinas's picture beside Bostrom's. Both worlds depend on something that keeps them going. Drawn for this project to show the idea."}
+art: {file: rel-1-hero.svg, alt: "Two panels side by side. In the left panel, labeled Christian teaching, a source of light marked God is joined by a line to a world. In the right panel, labeled a simulation, a computer is joined by a line to a world.", caption: "The comparison this page examines: a world kept in existence by God, and a simulated world kept running by a computer."}
 sources:
   1: {title: "John 1:1-5, 14 (NRSVUE)", who: Bible Gateway, url: "https://www.biblegateway.com/passage/?search=John+1%3A1-5%2C14&version=NRSV", read: full}
   2: {title: "Genesis 1:1-5, 26-31 (NRSVUE)", who: Bible Gateway, url: "https://www.biblegateway.com/passage/?search=Genesis+1%3A1-5%2C26-31&version=NRSV", read: full}
@@ -27,238 +27,120 @@ sources:
 ---
 ## Hook
 
-In one respect, yes. Christian teaching says the world exists only because God keeps it in being, and a simulation likewise stops when its machine stops. [4, 5] Past that point the match thins out. The Word in John is a person, the world is made from nothing rather than on hardware, and the people in it are judged and loved. [1, 14] The philosopher who wrote the most developed simulation theology says it fits Neoplatonism better than Christianity. [8]
+Switch off a computer and any world running inside it is gone, and Christian thinkers have long said something that sounds similar about our own world and God. In their teaching God didn't only start the universe. God keeps it in existence, now, at every moment.
 
-## Verdict
+That has caught the attention of people interested in the simulation hypothesis, the idea that our world is a [computer simulation](phl-1-bostrom-multiverse.md) run by someone else. If both pictures have a world that depends on something outside it, are they describing the same kind of thing?
 
-The teachings are real and carefully recorded. The simulation link is Weak, and it is strongest in a place the topic list doesn't point to.
+To answer that, you need to know what Christians actually teach, where they disagree with each other, and which parts of the teaching a computer comparison can't hold.
 
-The best parallel isn't the Prologue of John. It's Thomas Aquinas's argument that every creature depends on God for its being, "not for a moment" able to subsist alone. [4] A simulation has the same shape: take away the machine and the world goes. The Word as a "code" for the world is the weakest parallel, because in John the Word is a person who "was God" and "became flesh". [1]
+## How Christians describe the creation of the world
 
-Predestination (REL-2) is looser still. The Reformed confession insists that God's decree doesn't take away the freedom of created causes, and other Christian traditions reject strong predestination outright. [7, 15] The puzzle about God's foreknowledge and human freedom is real. It's a puzzle about any mind that knows the future, not a hint that we're programmed. [6]
+The Bible opens with God making the world by speaking. God says "Let there be light," and there is light. [2] In the translation used here, the New Revised Standard Version Updated Edition, the book of Genesis begins "When God began to create the heavens and the earth," and a footnote offers the more familiar "In the beginning God created." [2] After the sixth day, "God saw everything that he had made, and indeed, it was very good." [2]
 
-My read: Christianity and the simulation argument both say "the world depends on a maker outside it". That's a shared skeleton. It doesn't make the tradition a forerunner, and Steinhart, who built the fullest theology from the simulation argument, says the result is closer to Neoplatonism than to Christian theism. [8] [My reasoning on the rest.]
+The Gospel of John, one of the four accounts of Jesus's life in the New Testament, returns to that beginning:
 
-## The theory
+> "In the beginning was the Word, and the Word was with God, and the Word was God." [1]
 
-Four teachings matter here. I give each as the tradition holds it, then set the simulation idea beside it in later sections.
+John goes on to say that "All things came into being through him," and then that "the Word became flesh and lived among us." [1] Christians understand this Word to be a someone, not a something: it is Jesus, God become a human being. [13] In 381 a council of church leaders at Constantinople decreed that the Word is God, distinct from God the Father and of the same substance. [13]
 
-The Word. John's Gospel opens: "In the beginning was the Word, and the Word was with God, and the Word was God." [1] It adds that "All things came into being through him", and later that "the Word became flesh and lived among us." [1] The Greek word is logos. The First Council of Constantinople, in 381, decreed that the Logos is God, begotten and so distinguishable from the Father, and of the same substance. [13] Genesis has a similar pattern: God said "Let there be light," and there was light. [2]
+Christian theology also holds that God made the world out of nothing. There was no raw material lying around first. The idea was stated explicitly by the late second century, when Theophilus, a bishop of Antioch, wrote that "God made all things out of nothing." [13, 14] Scholars dispute whether the opening words of Genesis already say this, because the Hebrew can be read in more than one way. [14] Christian writers also rejected a rival Greek picture, in which the world flows out of God in stages. [14]
 
-Dependence. Aquinas, in the Summa Theologiae, argues that creatures need God not only to begin but to go on existing: "all creatures need to be preserved by God", because the being of every creature depends on God as an effect depends on its cause. [4] Later writers pushed this further. Jonathan Edwards said God's upholding of things at each moment is "altogether equivalent to an immediate production out of nothing". [5] The Stanford Encyclopedia calls this the predominant traditional view, and notes that Aquinas himself disagreed on one point: creatures can help preserve each other, so preservation isn't identical to creation. [5]
+So there is a maker, a beginning and a made world. The next teaching is about what happens after the beginning.
 
-Creation from nothing. Christian theology says God made the world out of nothing (creatio ex nihilo) and rejects the Neoplatonist idea that the world flows out of God like an emanation. [14] It's spelled out in the second century. Theophilus of Antioch wrote that "God made all things out of nothing". [13]
+## Why the world doesn't carry on by itself
 
-Providence and predestination. Paul asks in Romans 9, "Has the potter no right over the clay?" [3] Reformed Christians built strong predestination on passages like this. The Westminster Confession says God did "freely, and unchangeably ordain whatsoever comes to pass", and that some are "predestinated unto everlasting life". [7] Calvinists call this choice unconditional election, and the fate of the others reprobation. [16] It also says this doesn't make God the author of sin or remove "the liberty or contingency of second causes". [7] Arminians, a movement from the early 17th century, hold that election rests on God's foreknowledge and that people have real free will. [15] Philosophers add a separate question: can a being who infallibly knows the future leave humans free? [6]
+The medieval theologian Thomas Aquinas explained this with two everyday cases. A builder puts up a house and walks away, and the house stays standing. The builder caused the house to come about, but the wood and stone hold it up afterwards. [4]
 
-## In plain words
+The sun lighting the air is different. Take the sun away and the air doesn't stay bright, not even for a moment, because the air has no light of its own. [4] Here are the two cases side by side.
 
-Think of a song on a radio. It exists only while the signal is playing. Turn the transmitter off and the song stops mid-note. Aquinas's own image is light in the air, which exists "by the continual influence of the sun". [5] A simulation works the same way, and that's the real overlap.
+![Two rows. In the first, a builder stands beside a house; after the builder walks away, the house still stands. In the second, the sun lights the air; after the sun is gone, the air is dark at once.](rel-1-light.svg "Aquinas's two cases. A house stays when its builder leaves. Lit air goes dark as soon as the sun stops shining on it.")
 
-The picture breaks in three places. A radio signal comes from a station that sits inside our world, on land, drawing power. The Christian Creator isn't a thing inside a bigger world. The song is also less than the singer, and the tradition says the Word is a person who became part of the world. [1] And a song doesn't answer for what it does, while Christianity treats people as responsible and loved. [3, 7]
+Aquinas says that the world's relationship to God is like the second case. God alone exists by nature, and everything else only receives its existence, the way air receives light. [4] He puts it this way, in the English translation of the Dominican Fathers:
 
-## Evidence for
+> "For the being of every creature depends on God, so that not for a moment could it subsist, but would fall into nothingness were it not kept in being by the operation of the Divine power" [4]
 
-This is the best case that Christian teaching and a simulation share something real, strongest first. It isn't proof that either describes our world.
+"Creature" here means anything created, from a stone to a person. Christians call this side of God's care conservation, and it belongs to the larger idea of providence, God's ongoing care and direction of the world. The Westminster Confession, a statement of faith used by many Reformed (Calvinist) Protestants, says God "doth uphold, direct, dispose, and govern all creatures, actions, and things." [7]
 
-### Aquinas's dependence argument has the same shape
+Is keeping the world in being the same act as creating it? Many thinkers have said yes. The Spanish theologian Francisco Suárez wrote in 1597 that the two are "only conceptually distinct," and in 1758 the American theologian Jonathan Edwards called God's upholding of things in each moment "altogether equivalent to an immediate production out of nothing." [5] The Stanford Encyclopedia of Philosophy calls this "continuous creation" view the predominant traditional one, and reports similar views from Descartes, Malebranche, Leibniz and Berkeley. [5] Muslim theologians had their own debate about [a world re-made every moment](rel-5-islam-and-sufism.md).
 
-Aquinas says "the being of every creature depends on God, so that not for a moment could it subsist, but would fall into nothingness were it not kept in being". [4] He also says God "cannot grant to a creature to be preserved in being after the cessation of the Divine influence". [4] Replace "God's influence" with "the processor" and you have a simulation. [My reasoning.] That's a structural match, not a verbal one.
+It isn't the whole story, though. Aquinas also held that created things really do things, including helping to keep one another in existence, as salt keeps meat from spoiling. God remains the first cause behind them. [4] The worry on the other side is that if God makes everything afresh at every instant, then nothing in the world seems to cause anything. Some Muslim theologians and a few European philosophers accepted that conclusion, but most theists, Aquinas and Suárez among them, firmly rejected it. [5]
 
-### Continuous creation is a mainstream Christian view
+## What the comparison with a computer gets right
 
-Suárez said creation and conservation are "only conceptually distinct", and Edwards called upholding things at each moment "altogether equivalent to an immediate production out of nothing". [5] Descartes, Malebranche, Leibniz and Berkeley are listed as expressing similar views. [5] A world re-created at each moment is easy to picture as frames in a running program. [My reasoning.]
+Put Aquinas's case next to a simulation. A simulated world has no power to run itself. It exists while the computer keeps working, and it stops when the computer stops. The picture below sets the two side by side. The second row is a modern comparison, not anything Aquinas said.
 
-### The creator is outside the world, and the idea is coherent
+![Two rows. In the first, God sustains a world, and if the sustaining were withdrawn the world would cease to exist. In the second, a computer runs a simulated world, and if the computer stops the simulated world stops.](rel-1-machine.svg "The shared shape: a world that lasts only while something outside it keeps it going. Aquinas holds that God could withdraw this support but never will.")
 
-Chalmers defines the Creation Hypothesis as the claim that the physical world "was created by beings outside physical space-time". [9] He says that if you believe God created the world and God is outside space-time, you hold it. [9] He treats it as a coherent view that can't be ruled out, and says it isn't a sceptical one, because ordinary beliefs would still be true. [9] Bostrom grants the resemblance: the posthumans running a simulation are "like gods" to those inside it, in creating the world, in knowing more, in being able to interfere and to watch everything. [10]
+This is the strongest point of contact, and it's closer than the more common one about God creating with a "word." The dependence runs the same way in both: take away what is outside the world and the world doesn't linger.
 
-### Creation by a spoken word looks like creation by a command
+Philosophers have noticed related likenesses. David Chalmers defines what he calls the Creation Hypothesis as the claim that space, time and everything in them were created by beings outside them. [9] Anyone who believes that a God outside space and time made the world already holds this hypothesis, he says, and so would someone who thought an ordinary being in a "next universe up" had built ours. [9] He finds it coherent, can't rule it out, and argues that it doesn't make our everyday beliefs false: you would still have hands. [9] His argument about [whether a simulated world is still real](phl-5-chalmers-reality-plus.md) builds on this.
 
-Genesis has God speak and the thing appear. [2] John says everything came to be through the Word. [1] If you read "word" as "instruction", that's a pattern a programmer would recognise. [My reasoning. The texts don't say this.]
+Nick Bostrom, who set out the simulation argument in 2003, grants a resemblance too. To the people inside, he writes, those running a simulation would be "like gods": they made the world, know far more, can interfere with it and can watch everything that happens. [10] He calls these "loose analogies" with religious ideas, and notes that everything in his picture can be natural, even physical. [10]
 
-### Eternity looks like a view from outside the run
+A 2017 essay by Jamin Hübner in the magazine Christianity Today takes the comparison up from the Christian side. Hübner points out that theology has always worked through analogies and figures of speech, sees no immediate reason why computers or video games couldn't supply another one for creation, "acknowledging inadequacies," and urges caution. [11]
 
-Boethius, in the 6th century, argued that God is not in time and has all of time "before the mind of God at once". [6] The same entry says Aquinas also held that God is not in time. [6] A simulator outside the simulation who can see the whole run at once has that shape. [My reasoning.] This is one of the main ways Christian thinkers answer the freedom puzzle, so the parallel runs through the tradition's own best answer.
+## Where the comparison breaks down
 
-### Some Christian writers accept the comparison with care
+The first break is about what the world is made on. A simulation runs on hardware that already exists in some larger world, built from that world's materials. Christian creation uses no prior material and no machine. [14] God isn't a bigger being sitting inside a bigger universe.
 
-A 2017 Christianity Today essay says Christian theology works through "analogies, metaphor, parable, and symbolism", and that computer or video-game analogies for creation aren't off the table, "acknowledging inadequacies". [11] It calls the conversation "a unique opportunity" and says to use the analogy with caution. [11]
+The second is about time. A computer works step by step: it has to keep doing something, one moment after the next. Aquinas says the action by which God preserves things is "without either motion or time." [4] The sunlight picture shows the dependence, but God isn't a process that is running.
 
-## Evidence against
+The third is the Word. In John, the Word through whom everything was made "was God" and "became flesh." [1] The maker enters the made world as one of its people, and Christian teaching about salvation turns on that event. A computer program is not a person, and running one doesn't require its programmer to be born inside it.
 
-### The Creator isn't a bigger machine
+The fourth is the standing of the creatures. Genesis calls the finished world very good. [2] The Westminster Confession and Aquinas both insist that created things act as real causes. [5, 7] In a simulation it's harder to say that an object does anything on its own, since the computer carries out every step. That resembles the view most theists turned down.
 
-A simulation runs on hardware that already exists in some larger world. Christian creation is from nothing, with no prior material or machine. [14] The Church Fathers rejected emanation, the idea that the world flows out of God in steps. [14] Steinhart, who wrote a theology from the simulation argument, says the picture "does not depict God as the traditional Judeo-Christian creator" and is closer to Neoplatonism. [8]
+Eric Steinhart, a philosopher, worked out what kind of theology you get if you start from Bostrom's argument and follow its chain of simulators, each one perhaps simulated by another. His answer is that you don't get the creator of traditional Jewish and Christian belief:
 
 > "The Simulation Argument does not depict God as the traditional Judeo-Christian creator." [8]
 
-### The Word is a person, not information
+What you get, Steinhart says, is quite similar to Neoplatonism, the Greek philosophy in which reality descends from a single source through level after level. [8] That is the very picture Christian writers had turned down. [14]
 
-In John the Word "was God" and "became flesh and lived among us". [1] The councils fixed the Logos as God, of the same substance as the Father. [13] The Creator enters creation as one of its members. A program doesn't have a programmer who becomes a character, and the tradition's whole logic of salvation runs through that event. [My reasoning on the last point.]
+## Is John's "Word" a kind of code?
 
-### Creatures are real, good and have real causes
+A popular reading runs like this: God creates with a word, a word carries information, so John is saying the world is made of code. The Greek term John uses, logos, can mean word or reason, and it had a long history before the Gospel.
 
-Genesis ends the sixth day with "God saw everything that he had made, and indeed, it was very good." [2] The Westminster Confession says God ordains all things "yet so" that the "liberty or contingency of second causes" is "established". [7] Aquinas holds that created things really cause things and that some depend on other creatures for their preservation, as well as on God. [5] A simulation's objects get all their powers from the code. [My reasoning.] Christian thinkers fought exactly that idea in the medieval debate over secondary causation. [5]
+Philo, a Jewish philosopher who lived in Alexandria from about 20 BCE to 40 CE, wrote of a Logos that stands between God and the world and holds the universe together. [12] Some scholars think this influenced John; C. H. Dodd said it may have, and Stephen L. Harris claims John adapted Philo's idea and applied it to Jesus. [12, 13] Around 150 the Christian writer Justin Martyr used the Logos of the Stoics, a school of Greek philosophy, to explain Jesus to readers who knew that philosophy. [13]
 
-### Predestination is about grace and salvation, and Christians disagree
+None of those sources treats the Word as data or instructions. "Code" is a modern image laid over a much older idea, and it drops the part of John's claim that Christians care most about, that the Word is a person who lived a human life. [1]
 
-The Reformed teaching is that God chooses some people for salvation "without any foresight of faith, or good works". [7] That's a claim about grace and salvation, not about physics. [My reading.] Arminians read election as "predestination by foreknowledge" and hold that free will is incompatible with determinism. [15] Augustine rejected the fatalist argument from foreknowledge, but he also denied free will apart from grace, on other grounds. [6] The tradition has no single view for a simulation to match.
+## Does God decide everything that happens?
 
-### Molina's knowledge comes before creation, not from running it
+A second comparison starts here. A programmer can fix everything a program will do. Some Christians teach that God has decided everything, so are people like characters following a script?
 
-In Molinism, God knows what any possible creature would freely do in any possible situation, and uses that to decide what to create. [6] That's knowing outcomes before creating. A simulator who learns by running trial branches would learn after starting. [My reasoning.] The two stories differ on exactly the point where the parallel looked tidy.
+The apostle Paul, writing to Christians in Rome, raises the question of whether God is unfair in showing mercy to some and not others, and answers with a picture: "Has the potter no right over the clay?" [3] Reformed Christians built a strong doctrine of predestination, God deciding people's final destiny in advance, on passages like this one. The Westminster Confession says:
 
-### The vocabulary comes from the modern reader
+> "God, from all eternity, did, by the most wise and holy counsel of his own will, freely, and unchangeably ordain whatsoever comes to pass" [7]
 
-The Greek logos has a long history before John. Philo, a Jewish philosopher in Alexandria, wrote about a Logos that mediates between God and the world and holds the universe together. [12] Justin Martyr, in the 2nd century, used the Stoic idea of the Logos to speak to a Greek audience. [13] "Code" is a 20th-century image placed on the older concept. Bostrom himself calls the religious resemblances "loose analogies" and "naturalistic". [10] [My reasoning: part of the resemblance comes from the modern idea being described in religious terms from the start.]
+It teaches that some are chosen for everlasting life and others appointed to everlasting death, and that the choice of the saved rests on God's grace and love alone, "without any foresight of faith, or good works." [7] Calvinists call this unconditional election, and call the other side reprobation. [16] The same chapter says that none of this makes God the author of sin or takes away the freedom of created causes, but rather establishes it. [7] The Confession presents this choice as cause for praising God's "glorious grace." [7]
 
-## Existing studies
+Other Christians disagree. Arminians, followers of the Dutch theologian Jacobus Arminius, set out their differences in 1610. [15] They hold that God's election takes into account what God foreknows people will believe, and that real free will can't exist if everything is determined. [15]
 
-This is a theology and philosophy topic, so the table lists readings and arguments, not experiments. I know the older authors through the encyclopedia entries and the translations I opened.
+Much earlier, Augustine also taught predestination: God decides who will be saved "before the constitution of the world," outside of time, and people can't know the outcome in this life. [17] So there is no single Christian position for a simulation to match.
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Aquinas, Summa Theologiae I, Q.104 [4] | Medieval | Scholastic argument | One question | Every creature needs God to be kept in being, as an effect needs its cause | Disputed: Suárez and Edwards say conservation is creation, Aquinas says it differs [5] |
-| Suárez and Edwards, via [5] | 1597; 1758 | Philosophical argument | Not given | Conservation is continuous creation, "only conceptually distinct" | One side of a live debate [5] |
-| Pike and the debate that followed, via [6] | 1965 onward | Logical argument about foreknowledge | A large literature | Infallible foreknowledge seems to make acts necessary, and many replies exist | No agreed answer [6] |
-| Westminster Confession, chapters 3 and 5 [7] | Reformed confession | Statement of doctrine | Two chapters | Decree covers all events, and second causes keep their liberty | Other traditions disagree [15] |
-| Chalmers [9] | 2003 | Philosophical analysis | One essay | The Creation Hypothesis is coherent and not sceptical | Not applicable |
-| Steinhart [8] | 2010 | Theology built from Bostrom's argument | One paper | Closer to Neoplatonism than to Christian theism | Not applicable |
-| Hübner [11] | 2017 | Opinion essay in a Christian magazine | One article | Computer analogies for creation may help, with limits | Not applicable |
+## Can God know your choice and leave you free?
 
-No row is a test. The table maps what each writer concluded.
+There is a second puzzle that doesn't need predestination at all. Suppose God only knows what you will do, without causing it. Say that yesterday God believed, with no possibility of error, that you will answer your phone at 9:00 tomorrow. You can't change what was believed yesterday, and the belief can't be wrong. It seems you can't do anything but answer. [6]
 
-## What people get wrong
+Thinkers have tried to get out at different points in that chain, as the diagram shows.
 
-The popular version first, then what the sources I opened say.
+![A chain of steps. God knew yesterday that you will answer the phone tomorrow; the past can't be changed; God can't be wrong; so you can't do otherwise; so you aren't free. Beside the steps are four replies, each attached to the step it rejects.](rel-1-freedom.svg "The argument step by step, with the point where each reply stops it. A simplified diagram of a long debate.")
 
-### "John 1 says the world is made of code"
+Boethius, in the sixth century, replied that God isn't in time, so God never believed anything "yesterday." All events are before God's mind at once, and Aquinas took up this answer. [6] William of Ockham, in the fourteenth century, argued that God's past beliefs about your future aren't fixed in the way other past events are. [6] A modern movement called open theism takes another route and says God doesn't infallibly foreknow free choices, so God can take risks and be surprised. [6] Augustine's reply, on one reading, challenges the last step: you might act freely even if you couldn't have done otherwise. [6]
 
-John says the world came to be through the Word, and that the Word "was God". [1] Logos was a word with a long history in Greek and Jewish thought before John, and Philo, who wrote about a Logos that mediates between God and the world, is one place scholars look. [12] A Wikipedia entry notes that one writer claims John adapted Philo, and that Justin Martyr later used the Stoic Logos with Greek readers. [13] None of this treats the Word as data.
+Luis de Molina, in the sixteenth century, offered an account of how God could know. Before creating anything, God knows what every possible free person would freely do in every possible situation, and uses that knowledge in deciding which world to make. [6] This is called middle knowledge, and it was fiercely argued over. [6] Nelson Pike restated the whole puzzle in 1965 and set off a large debate that hasn't reached agreement. [6]
 
-### "Predestination means Christians believe we're programmed"
+Here the computer comparison is tempting. Someone running a simulation from outside might see the whole run laid out, a little like Boethius's God. A simulator who has to run the program to find out what happens would be more like the God of open theism, who learns as things unfold. Molina's God knows the outcomes before anything exists, which running trial versions can't do, since a trial version is already something that exists and happens. These are comparisons, not findings, and the puzzle belongs to any mind that knows the future. It gives no sign that we're programmed.
 
-The Reformed confession says God ordains everything, and in the same chapter says the "liberty or contingency of second causes" is "established". [7] Other Christians, the Arminians, hold the opposite: free will is incompatible with determinism and election follows foreknowledge. [15] The Stanford Encyclopedia says theists who deny libertarian freedom are typically motivated by divine sovereignty, not by foreknowledge. [6]
+## What this shows and what it doesn't
 
-### "The Bible says God made the world from nothing"
+The teachings themselves are well documented: creation, the Word, God's upholding of the world, and a long and unsettled argument about predestination and freedom. What Christians believe about them is a matter of faith and theology, and nothing on this page tests whether those beliefs are true.
 
-Genesis 1 in this translation begins "When God began to create the heavens and the earth, the earth was complete chaos", with a footnote offering "In the beginning God created". [2] The doctrine of creation from nothing is stated in Christian writing by the second century, for instance by Theophilus of Antioch. [13, 14] The text and the doctrine are connected, but the doctrine is a later reading.
+The match with a simulation is real in one place. In both pictures the world depends, moment by moment, on something outside itself. Beyond that shared shape the two part ways over what the maker is, whether anything existed to build with, whether the maker works in time, whether the maker is a person who entered the world, and how real the creatures are.
 
-### "Christians all agree God keeps creating the world moment by moment"
+A shared shape also isn't evidence. That an old teaching and a modern idea both describe a dependent world doesn't raise the odds that the world is running on a computer, and it doesn't show that Christian writers foresaw computers. Neither picture, as described here, predicts an observation that would tell them apart. That is why the link to the simulation hypothesis is rated weak.
 
-The Stanford Encyclopedia calls continuous creation the predominant traditional view, and also records a dispute over whether it conflicts with creatures having real causal powers. [5] Aquinas, according to that entry, held that preservation differs from creation. [5]
+Some questions remain open for anyone who wants to push the comparison. Could a simulator's pause and restart mean anything in Aquinas's terms, where preserving the world doesn't happen in time? Would theologians who follow Aquinas and theologians in the Reformed tradition call "kept in being" and "kept running" the same relation, or only similar ones? Traditions differ from one another on the underlying picture too, from Kabbalah's account of a God who [withdraws to make room](rel-3-kabbalah.md) for the world to a Buddhist school that describes [a world with no maker at all](rel-12-yogacara.md). And some people have tried to build [new religious ideas out of the simulation argument itself](rel-26-simulation-religion.md).
 
-### "Christian thinkers have already worked out the simulation link"
+## Sources
 
-I found one Christian-magazine essay, from 2017, and it says the comparison is possible with caution. [11] I found no systematic reply by a Christian theologian in the pages I opened. That could be a gap in my search.
-
-## People and story
-
-Aquinas, a medieval theologian, wrote the Summa Theologiae, where the argument about creatures being kept in being appears. [4] Francisco Suárez, in 1597, and Jonathan Edwards, in 1758, are the two the Stanford Encyclopedia uses for the "continuous creation" side. [5] Boethius, in the 6th century, gave the earliest version of the eternity answer to the freedom puzzle. [6] Augustine saw predestination as a decision made "before the constitution of the world", in a non-temporal way that fits God's eternal being. [17]
-
-William of Ockham answered the freedom puzzle by arguing that the necessity of the past doesn't cover God's past beliefs. [6] Luis de Molina, in the 16th century, proposed "middle knowledge", and the doctrine was "vehemently debated" then. [6] Jacobus Arminius, a Dutch Reformed theologian, started the movement that answered Calvinist predestination. His followers wrote the Five Articles of Remonstrance in 1610. [15]
-
-Philo, who lived in Alexandria, is the Jewish thinker whose Logos is the closest ancient parallel to John's. [12] Eric Steinhart wrote the theology of the simulation argument and Chalmers wrote the philosophical case that a creator hypothesis is coherent. [8, 9] Jamin Hübner wrote the Christianity Today essay. [11]
-
-## Existing media
-
-I haven't watched any film or video, and I've listened to no podcast. What I opened are written pieces, and none of them is evidence.
-
-Chalmers's essay "The Matrix as Metaphysics" was first written for the philosophy section of the official website of The Matrix in 2003, then printed in a book from Oxford University Press in 2005. [9] It's the clearest short statement I found that a creator outside space-time is a coherent idea. [9] The Christianity Today essay by Hübner is the only piece I found that takes the Christian side directly. [11]
-
-Overdone, in my view: the line "the Bible already describes a simulation" or "Christianity is simulation theory", which I saw nothing to support. What I couldn't find is a careful side-by-side of Aquinas's argument for dependence on God and the simulation argument that keeps the differences in view. I haven't searched video sites.
-
-## What would prove it wrong
-
-### Already tried
-
-- Steinhart tested the fit by building a theology on the simulation argument. His own answer: closer to Neoplatonism than to Christian theism. [8]
-- Medieval and early modern writers argued over whether God's keeping things in being is a second act or the same act as creating them. That's an internal Christian version of "does the world need an operator every moment". It stayed open. [5]
-- Philosophers have spent decades on whether foreknowledge removes freedom. Proposed answers include timelessness, Ockham's, Molina's and open theism. None is agreed. [6]
-
-### Not yet run
-
-- Ask a Thomist and a Reformed scholar whether "being kept in being" matches "a program running on a machine", or only resembles it. [My suggestion]
-- Check whether any Christian writer treats a pause or restart of creation as a coherent idea. Aquinas allows that God "can withdraw His influence", which isn't the same as a restart. [My suggestion; [4] gives the nearest text]
-- Compare how an open-theist God and a simulator who can't predict the run without running it would each learn the future. [My suggestion. I found nothing that does this.]
-- Search the early Christian writers for any picture of creation that isn't about a maker, a material or a hierarchy. If none, the "code" reading has no ancient anchor. [My suggestion]
-
-## Rabbit holes
-
-- If a simulation is too complex to predict without running it, its builders would learn the outcome only as it unfolds. That's closer to the open-theist God than to the classical one. [My speculation; the open-theist view is in [6].]
-- Boethius's God sees all of time at once. A simulator who stores the whole run sees the same. But the simulator can also rerun it. Can the Boethian God? [My question.]
-- Molinism's "counterfactuals of freedom" resemble saved game states: what would this person do in that room. [My speculation. [6] explains the doctrine.]
-- Aquinas's light and sun image fits a world that goes dark if the source stops, which is also how a monitor works. [My reasoning, from [5].]
-- Compare with [REL-12](rel-12-yogacara.md) for a world with no outside matter and no builder, and [REL-26](rel-26-simulation-religion.md) for Steinhart's theology and the churches built around AI. The two give the other half of the comparison: Yogacara has the world without a maker, Christianity has the maker and the dependence.
-- See also [REL-3](../topics/religion-and-spirituality.md#rel-3) on the Kabbalah idea of a withdrawn God who leaves room for the world, and [REL-5](../topics/religion-and-spirituality.md#rel-5) on al-Ghazali's occasionalism, where God is the only cause. The Stanford Encyclopedia lists occasionalism as a thesis close to continuous creation, and some object that continuous creation leads to it. [5]
-- Related: [PHL-1, Bostrom's argument](phl-1-bostrom-multiverse.md), [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md) and [hypothesis B](../topics/hypothesis-b-thinking-in-words.md). The hypotheses are about how minds run, and nothing in the Christian material I read bears on them.
-
-## Content kit
-
-### 60-second script
-
-Is the Bible a description of a simulation? Not quite, but one idea is close.
-
-In the 13th century Thomas Aquinas argued that the world doesn't just need God to start. It needs God every moment. Without that, it would "fall into nothingness". [4] Switch off the computer and a simulation falls into nothing too. That's a real match. [My reasoning.]
-
-Then it falls apart. In John, the Word is a person who "was God" and "became flesh". [1] Christian creation is from nothing, not on hardware. [14] And predestination is a fight inside Christianity: the Reformed say God ordains all and freedom survives, and the Arminians say election follows foreknowledge. [7, 15]
-
-Steinhart, who built a theology from the simulation argument, says it fits Neoplatonism better than Christian theism. [8]
-
-So: the same skeleton, a different body.
-
-### Slide outline
-
-1. Title over the two-column picture
-2. John 1: the Word, a person [1]
-3. Aquinas: not for a moment [4]
-4. Edwards: creation at every moment [5]
-5. Chalmers: the Creation Hypothesis [9]
-6. Where it matches: dependence on a maker outside [4, 9]
-7. Where it breaks: creation from nothing, a person, real creatures [1, 14, 5]
-8. Romans 9 and the Reformed confession [3, 7]
-9. Arminians, open theists and the freedom puzzle [6, 15]
-10. Boethius and Molina against the simulator [6]
-11. Steinhart's verdict [8]
-12. Rating: Established, simulation link Weak
-
-### Short quotes
-
-Each is matched against its source by the page checker.
-
-> "not for a moment could it subsist, but would fall into nothingness were it not kept in being by the operation of the Divine power" [4]
-
-> "so also the light in the air is by the continual influence of the sun" [5]
-
-> "altogether equivalent to an immediate production out of nothing" [5]
-
-> "nor is the liberty or contingency of second causes taken away, but rather established" [7]
-
-> "The Creation Hypothesis is not a skeptical hypothesis." [9]
-
-> "the posthumans running a simulation are like gods in relation to the people inhabiting the simulation" [10]
-
-> "acknowledging inadequacies" [11]
-
-### Visual ideas
-
-- The two-column picture at the top. Drawn for this project, so it's free to use.
-- A pair of frames: a world drawn at "moment 1", "moment 2", "moment 3", each held by a hand. For continuous creation. Needs drawing.
-- A map of the freedom puzzle with four exits: timelessness, Ockham, Molina, open theism. Needs drawing; uses [6].
-- Images of the Summa or of manuscripts: image rights not checked.
-
-## Sources and gaps
-
-What I couldn't open or settle:
-
-- I read the Stanford Encyclopedia entries on creation and conservation, on foreknowledge, and on Augustine in part. I didn't open the Molinism entry (it returned 404) or any entry on predestination or on Aquinas.
-- Aquinas is read in one English translation of one question, and Edwards, Suárez, Boethius and Ockham only through the Stanford Encyclopedia.
-- The Westminster Confession is read as a web text from a Presbyterian church, chapters 3 and 5 only. I didn't open Calvin's Institutes, the Canons of Dort, or Arminius.
-- I opened no Catholic, Orthodox or Lutheran source on predestination. My comments on "other traditions" rest on Wikipedia's Arminianism entry. The topics entry names the Orthodox as holding that the same texts allow human freedom, and I couldn't confirm that.
-- Wikipedia entries on Logos, creation from nothing, Arminianism and Calvinism are secondary. They cite works I didn't open, and they are summaries.
-- I tried a journal article on the Logos in John (Scriptura) and a history of creation from nothing (BYU), but neither opened. I rely on the IEP entry on Philo and Wikipedia for the Logos background, and I didn't read Brown, Schnackenburg or other commentaries on John.
-- Genesis 1 and John 1 were read in the NRSVUE, in the passages in the topics list, not whole chapters. Other translations render some words differently.
-- Steinhart's paper was read in part (introduction, sections 4 and 5, conclusion). I didn't open the full book-length treatment.
-- Hübner's essay is one writer's view in a Christian magazine, not a statement from a church.
-- I found no direct reply from a Christian theologian to Bostrom's argument beyond the Hübner essay. That may be a gap in my search.
+Aquinas is quoted from one English translation of one section of his work. Suárez, Edwards, Boethius, Ockham, Molina and Pike are reported through the Stanford Encyclopedia of Philosophy, and several points on history and on Arminianism rest on Wikipedia summaries. No Catholic, Orthodox or Lutheran church statement on predestination was consulted, so those traditions' positions aren't described here. Hübner's essay is one writer's view, not a church's, and it was the only direct Christian response to the simulation hypothesis found for this page. Most longer works were read in part.

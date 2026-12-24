@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" font-family="sans-serif" font-size="22">
+<style>@media (prefers-reduced-motion: no-preference){@keyframes phy-12-s2-up{0%{transform:translate(0,0);opacity:1}35%{transform:translate(120px,-110px);opacity:1}100%{transform:translate(412px,-110px);opacity:1}}
+@keyframes phy-12-s2-lo{0%{transform:translate(0,0)}35%{transform:translate(160px,0)}100%{transform:translate(560px,0)}}
+.phy-12-s2-u{animation:phy-12-s2-up 6s linear infinite}
+.phy-12-s2-l{animation:phy-12-s2-lo 6s linear infinite}}</style>
+<text x="20" y="30" fill="#fff" style="fill:#fff" font-size="24" text-anchor="start" font-weight="bold">Setup 2: a wall stops the partner</text>
+<polyline points="60.0,200.0 150.0,200.0 270.0,90.0 710.0,90.0" style="fill:none" stroke="#6f63cf" stroke-width="2" stroke-linejoin="round"/>
+<line x1="150" y1="200" x2="700" y2="200" stroke="#6f63cf" stroke-width="2"/>
+<rect x="30" y="180" width="50" height="40" rx="4" style="fill:none" stroke="#c4bdf3" stroke-width="2"/>
+<text x="55" y="252" fill="#c4bdf3" style="fill:#c4bdf3" font-size="18" text-anchor="middle">laser</text>
+<rect x="138" y="178" width="24" height="44" rx="4" style="fill:#8f83e6"/>
+<text x="150" y="252" fill="#c4bdf3" style="fill:#c4bdf3" font-size="18" text-anchor="middle">crystal</text>
+<rect x="300" y="140" width="10" height="45" rx="4" style="fill:#c4bdf3"/>
+<rect x="300" y="194" width="10" height="12" rx="4" style="fill:#c4bdf3"/>
+<rect x="300" y="215" width="10" height="45" rx="4" style="fill:#c4bdf3"/>
+<text x="305" y="285" fill="#c4bdf3" style="fill:#c4bdf3" font-size="18" text-anchor="middle">two slits,</text>
+<text x="305" y="307" fill="#c4bdf3" style="fill:#c4bdf3" font-size="18" text-anchor="middle">each tags its light</text>
+<rect x="470" y="165" width="14" height="70" rx="4" style="fill:none" stroke="#c4bdf3" stroke-width="2"/>
+<line x1="470" y1="235" x2="484" y2="165" stroke="#c4bdf3" stroke-width="2"/>
+<text x="477" y="285" fill="#c4bdf3" style="fill:#c4bdf3" font-size="18" text-anchor="middle">filter removes</text>
+<text x="477" y="307" fill="#c4bdf3" style="fill:#c4bdf3" font-size="18" text-anchor="middle">the tag here</text>
+<rect x="710" y="165" width="70" height="70" rx="4" style="fill:none" stroke="#ffc62e" stroke-width="2"/>
+<text x="745" y="206" fill="#fff" style="fill:#fff" font-size="18" text-anchor="middle">screen</text>
+<text x="745" y="285" fill="#c4bdf3" style="fill:#c4bdf3" font-size="18" text-anchor="middle">counts hits at</text>
+<text x="745" y="307" fill="#c4bdf3" style="fill:#c4bdf3" font-size="18" text-anchor="middle">each position</text>
+<text x="330" y="75" fill="#c4bdf3" style="fill:#c4bdf3" font-size="18" text-anchor="start">partner photon</text>
+<rect x="710" y="55" width="70" height="70" rx="4" style="fill:none" stroke="#c4bdf3" stroke-width="2"/>
+<text x="745" y="96" fill="#fff" style="fill:#fff" font-size="17" text-anchor="middle">partner</text>
+<text x="745" y="146" fill="#c4bdf3" style="fill:#c4bdf3" font-size="18" text-anchor="middle">detector</text>
+<rect x="575" y="50" width="18" height="80" rx="4" style="fill:#ffc62e"/>
+<text x="584" y="45" fill="#ffc62e" style="fill:#ffc62e" font-size="19" text-anchor="middle">wall</text>
+<g transform="translate(0,0)"><circle cx="150" cy="200" r="9" style="fill:#ffc62e" class="phy-12-s2-l" transform="translate(520,0)"/><circle cx="150" cy="200" r="9" style="fill:#8f83e6" class="phy-12-s2-u" transform="translate(412,-110)"/></g>
+<text x="450" y="352" fill="#fff" style="fill:#fff" font-size="22" text-anchor="middle">Which slit was used never reaches a log.</text>
+</svg>

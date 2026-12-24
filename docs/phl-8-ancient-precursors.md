@@ -1,11 +1,11 @@
 ---
 id: phl-8
-title: Did ancient thinkers already ask "is the world real?", and how close did they get?
+title: "Did early thinkers already ask \"is the world real?\", and how close did they get?"
 covers: [phl-8, phl-9, phl-11, phl-14]
-updated: 2026-12-22
-phenomenon: {rating: Established, reason: "The four texts exist, are well preserved and are quoted below from translations. What each one means is argued over."}
+updated: 2026-12-23
+phenomenon: {rating: Established, reason: "The four texts exist and have come down to us. They are quoted or summarized here in English, the Gnostic one from a summary. What each one means is argued over."}
 link: {rating: Weak, reason: "Each text shares one idea with simulation theory (a world that isn't what it seems). None has a computer, and none has a counting argument."}
-art: {file: phl-8.svg, alt: "A timeline with four dots for Plato, Zhuangzi, the Gnostics and al-Ghazali, then a dashed gap and a yellow box labelled Computer, Bostrom 2003", caption: "Four old texts, then a long gap with no computer. Dates are rough. Drawn for this project."}
+art: {file: phl-8-hero.svg, alt: "Four small drawings in a row: shadows on a cave wall for Plato, a butterfly for Zhuangzi, a figure shaping a smaller figure for the Apocryphon of John, and a sleeper with a dream bubble for al-Ghazali.", caption: "Four old texts in which the world, or waking life, may be less than it seems. Dates are approximate."}
 sources:
   1: {title: "Plato, On the Allegory of the Cave (Republic, Book VII, Jowett translation)", who: "The Originals: Classic Readings in Western Philosophy, SUNY Oneonta", url: "https://courses.lumenlearning.com/suny-oneonta-classicreadings/chapter/plato-on-the-allegory-of-the-cave/", read: full}
   2: {title: "Plato's Ethics and Politics in The Republic", who: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/plato-ethics-politics/", read: part}
@@ -18,7 +18,6 @@ sources:
   9: {title: "Al-Ghazali", who: "Internet Encyclopedia of Philosophy", url: "https://iep.utm.edu/al-ghazali/", read: part}
   10: {title: "Are You Living in a Computer Simulation?", who: Nick Bostrom, year: 2003, url: "https://simulation-argument.com/simulation", read: part}
   11: {title: "Are We Living in a Simulation? An Age-Old Inquiry", who: Substack post (sattyananda), url: "https://sattyananda.substack.com/p/are-we-living-in-a-simulation-an", read: part}
-  12: {title: "The Simulation Hypothesis: A Comprehensive Philosophical Exploration", who: "thequran.love, post dated 2025-12-10", year: 2025, url: "https://thequran.love/2025/12/10/the-simulation-hypothesis-a-comprehensive-philosophical-exploration/", read: part}
   13: {title: "Simulation Theory: The Simulation Hypothesis Explained", who: PhilosophizeMe, url: "https://www.philosophizemeapp.com/guides/simulation-theory", read: part}
   14: {title: "Simulations and the Gamification of our Reality", who: "Substack post (unseeninternet)", url: "https://unseeninternet.substack.com/p/simulations-and-the-gamification", read: part}
   15: {title: "The Matrix as Metaphysics", who: David J. Chalmers, url: "https://consc.net/papers/matrix.html", read: part}
@@ -26,250 +25,161 @@ sources:
 ---
 ## Hook
 
-Yes, they asked it. Plato, Zhuangzi, the Gnostics and al-Ghazali each raised a version of "is this world what it seems?". They didn't ask the simulation question. Every one of them is missing a machine, and every one is missing the numbers argument that makes Bostrom's version bite. The honest summary is four old doubts about appearance, which modern writers like to line up as ancestors of a computer idea. [1, 3, 5, 8, 10]
+Long before anyone built a computer, people were already asking whether the world in front of them is the whole story. A Greek philosopher imagined prisoners who mistake shadows for real things. A Chinese sage dreamed he was a butterfly and woke up unsure what to make of it.
 
-## Verdict
+Today these stories are often lined up as early versions of the idea that we live in a computer simulation. To judge that, you have to read what each one says and what it was for.
 
-The texts are solid and the quotes below are checkable. The simulation link is weak: it's a shared mood, not a shared claim.
+## What the modern idea says
 
-Each ancient text gets one piece right. Plato has a real world behind the appearances. Zhuangzi has the "which one is the dream?" puzzle. The Gnostic myth has a flawed maker of our world. Al-Ghazali has a waking life that could be a dream relative to something higher. [1, 3, 5, 8]
+The simulation hypothesis is the idea that our world, including us, is a computer simulation run by someone else. Its best-known defense in philosophy is a paper Nick Bostrom published in 2003, and the paper is more careful than the slogan.
 
-What none of them has is the structure that makes the simulation argument an argument. Bostrom asks "how come you are not living in such a simulation?" because simulated people would outnumber real ones. [10] Nothing like that sits in any of the four texts I opened. [My reasoning.]
+Bostrom starts with an assumption: a mind doesn't need to be made of brain cells, so the right kind of computer could be conscious too. Then he imagines a far more advanced future civilization, which he calls "posthuman", with enough computing power to run "hugely many" detailed simulations of its own ancestors. [10]
 
-## The theory
+Here the counting starts. Suppose there is one original human history and 99 simulated copies of it, with as many people in each, all having experiences like yours. You can't tell from inside which one you're in. With those made-up numbers, 99 people out of every 100 in your position are in a copy. Bostrom puts the question this way: "how come you are not living in such a simulation?" [10]
 
-The claim being tested is the one you'll see in blog posts and videos: simulation theory isn't new, and ancient people already described it. One post says "the inquiry into simulation is ancient". [11] Another says "Simulation theory isn't remotely new". [14] A third calls Plato's cave "the oldest version of it". [16]
+![One square labeled original history and 99 squares labeled simulated copies, which appear group by group. A person who can't tell them apart is in a copy in 99 cases out of 100.](phl-8-count.svg "The counting step in Bostrom's argument, with invented numbers: 99 copies out of 100 histories.")
 
-Supporters point to four texts.
+The paper doesn't conclude that we are simulated. It argues that at least one of three things is true: humans will very likely die out before becoming posthuman, or posthuman civilizations are extremely unlikely to run many such simulations, or we are almost certainly living in one. The full argument has [its own page](phl-1-bostrom-multiverse.md).
 
-Plato's Republic, Book VII, has prisoners chained in a cave who see only shadows on a wall and take them for the real thing. [1]
+So the modern idea has three parts you can look for in an old text: a world that isn't the deepest reality, someone or something that runs it on a computer, and a reason from counting to think you're probably inside.
 
-The Zhuangzi, a Chinese text from roughly the fourth century BC, has a man who dreams he is a butterfly and wakes unsure which he is. [3]
+Some writers online say the ancients got there first. One post says "the inquiry into simulation is ancient". [11] Another says "Simulation theory isn't remotely new". [14] A third says Plato's cave "might be the oldest version of it". [16] Four texts come up in this kind of discussion, starting with the cave.
 
-The Apocryphon of John, a Gnostic text from the second century AD or a little later, tells of a creator god, Yaltabaoth, who believes he is the only god and makes the human body. [5, 6]
+## Plato's prisoners and their shadows
 
-Al-Ghazali, writing around 1100, says that waking life may relate to some higher state as a dream relates to waking. [8]
+Plato was a Greek philosopher, and his book the Republic is written as a conversation. In Book VII, his teacher Socrates, the main speaker, asks a man named Glaucon to picture a strange scene. [1]
 
-Supporters read these as one thought: what we call reality may be a lesser or false layer over a truer one. That is the shape of a simulation claim. [My summary of [11, 12, 14, 16].]
+People have lived in an underground den since childhood, with their legs and necks chained so that they can look only at the wall in front of them. Behind them a fire burns. Between the fire and the prisoners runs a raised path with a low wall, like the screen at a puppet show, and people walk along it carrying vessels, statues and figures of animals. [1]
 
-## In plain words
+The prisoners see none of this. They see only the shadows that the carried things throw on the wall in front of them. When a carrier speaks, the echo makes the voice seem to come from a shadow. Having never seen anything else, they take the shadows to be the real things. [1]
 
-Think of a stage play watched from the back row. You see the actors and the sets, and you could be fooled about what's backstage. Each ancient text says "the back row is not the whole theatre." None says "someone is running the show from a control room full of servers", and none says "there are a thousand copies of this play".
+![The cave seen from above. Carriers move figures along a low wall in front of a fire, and larger shadows of the figures move on the wall the chained prisoners face.](phl-8-cave-1.svg "Seen from above: the carried figures move, and their shadows move on the wall. The bright parts are all the prisoners can see. A simplified diagram.")
 
-The picture breaks where the claim gets specific. A play has a stage that is real. In Plato the cave is real too, and in the Gnostic myth the world is real but badly made. In a simulation the stage itself is made of computation. [My reasoning.]
+Now one prisoner is released and made to turn around. It hurts. The firelight dazzles him, and when he's told that the objects are more real than the shadows, he is confused and thinks the shadows were truer. [1]
 
-## Evidence for
+![The same cave. One prisoner has turned around, and the fire and the carried figures are now bright.](phl-8-cave-2.svg "A freed prisoner turns and sees the fire and the figures that made the shadows. A simplified diagram.")
 
-### Plato says the visible world is the cave
+Next he is dragged up a steep path and out into daylight. He can't see at first. He manages shadows, then reflections in water, then the things themselves, then the moon and stars, and last of all the sun. [1]
 
-This is the strongest match, and it's stronger than the usual "it's only about education" defence allows. After the story, Socrates tells Glaucon how to read it:
+![The same cave. The freed prisoner travels past the fire and out of the cave mouth to where the sun shines.](phl-8-cave-3.svg "The climb out of the cave, ending with the sun. A simplified diagram.")
+
+The story doesn't end happily. If he went back down, his eyes would be full of darkness. The others would laugh at him, say the trip had ruined his sight, and put to death anyone who tried to lead them up. [1]
+
+## What Plato says the cave means
+
+Socrates then tells Glaucon how to read it, in Benjamin Jowett's English translation:
 
 > "the prison-house is the world of sight, the light of the fire is the sun" [1]
 
-He then says learning means turning the soul "from the world of becoming into that of being". [1] So the cave isn't only a picture of ignorance. It's a picture of the ordinary, seen world as a lower grade of reality than the unchanging forms. The Stanford Encyclopedia says the form of the good is a shadowy presence behind the images of Sun, Line and Cave. [2]
+The cave stands for the everyday world you see with your eyes. The climb out is the soul's ascent into a world that can only be grasped by thinking. [1] Plato held that this higher world contains unchanging realities, often called the Forms (perfect patterns such as Beauty or Justice, of which visible things are passing examples). The highest of them is the Form of the Good, which in the story corresponds to the sun outside. The Stanford Encyclopedia of Philosophy describes it as a shadowy presence behind the cave image. [1, 2]
 
-That is a real ancestor of "what you see is a lesser layer". [My reasoning.]
+So the outdoor scenery isn't meant to be a second physical world. The trees, stars and sun in the story are picture-language for things the mind reaches.
 
-### The cave contains a staged show
+The story is also about education. Socrates introduces it as a picture of "how far our nature is enlightened or unenlightened", and says learning means turning the soul "from the world of becoming into that of being", from things that change to what really and lastingly is. [1]
 
-The prisoners watch shadows thrown by "men passing along the wall carrying all sorts of vessels, and statues and figures of animals". [1] An echo even makes them think the shadows speak. [1] Someone, then, is carrying the props, and the prisoners' whole world is a produced display. Plato never says who the carriers are. [1] The match with "a world someone is feeding you" is loose but visible. [My reasoning.]
+This is a close match for one part of the modern idea: what you see is a lesser layer of reality. It's also a little eerie that someone is carrying the props, so that the prisoners' whole world is a display. Plato never says who the carriers are or why they do it. [1]
 
-### Zhuangzi says you can't settle which state is the dream
+The other parts are missing. Nothing is computed, and no one counts copies.
 
-After waking, the text says Zhuang Zhou doesn't know whether he is "Zhuang Zhou who had dreamt he was a butterfly, or a butterfly dreaming he was Zhuang Zhou". [3] A.C. Graham reads this as making the point that "the distinction between waking and dreaming is another false dichotomy" and asks "how can I tell whether I am now dreaming or awake?". [3] That question sits at the heart of the modern "can you tell from inside?" worry. [My reasoning.]
+## Zhuangzi's butterfly
 
-The Stanford Encyclopedia ties it to a passage about waking up. It has Zhuangzi say that after awakening "there could be another greater awakening in which we know a greater dream". [4] A nested-levels idea does appear in the text. [4]
+The second story comes from China. The Zhuangzi is a classic of Daoism (also spelled Taoism), named after a thinker called Zhuang Zhou who lived in the fourth century BC. The book was put together from writings of several centuries, but its seven "Inner chapters", which include this story, are generally accepted as his own. [3]
 
-### The Gnostic myth has an ignorant maker and a trapped inner self
+Zhuang Zhou dreams he is a butterfly, fluttering around happily, with no idea that he is Zhuang Zhou. Then he wakes and is himself again. In Burton Watson's translation, the passage finishes like this:
 
-In the Apocryphon of John, "Yaltabaoth believes that he is god", makes Adam, and is tricked into giving him life. A Savior then comes to "remind those with the light in them of their origin". [5] The Internet Encyclopedia of Philosophy describes the Demiurge as ignorant, and says he "hubristically declares himself the only existing God". [7] A flawed sub-creator who runs a bounded world, plus beings who carry something from outside it, is the closest thing in these four texts to a "someone built this" story. [My reasoning.]
+> "But he didn't know if he was Zhuang Zhou who had dreamt he was a butterfly, or a butterfly dreaming he was Zhuang Zhou. Between Zhuang Zhou and a butterfly there must be some distinction! This is called the Transformation of Things." [3]
 
-### Al-Ghazali spells out the higher-level waking
+![Two pictures side by side. On the left a sleeping man dreams of a butterfly. On the right a sleeping butterfly dreams of the man.](phl-8-butterfly.svg "The two possibilities in the story. The text says there must be a distinction between the two, and doesn't say which one is dreaming.")
 
-Al-Ghazali writes that "while asleep you assume your dreams to be indisputably real", and says you might "enter upon another state of being which will bear the same relation to your present state as this does to your condition when asleep". [8] He ties it to a saying: "Men are asleep; when they die, they wake." [8] This is a clear statement of "this world may be to a higher one as a dream is to waking". It comes five centuries before Descartes. [8, 9]
+The story is often retold as "Zhuangzi proved you can't know whether life is a dream". Read the last two sentences again. The passage keeps a difference between the man and the butterfly, and calls what connects them a transformation. [3]
 
-### Scholars accept some of the family resemblance
+Scholars draw different things from it. The translator A. C. Graham reads it as saying that the split between waking and dreaming is one more false either-or, and asks: if I distinguish them, how can I tell whether I am now dreaming or awake? Graham also notes a related theme, in which our picture of a world divided into many separate things is compared with a dream from which the wise person awakens. [3]
 
-The Internet Encyclopedia of Philosophy says Platonism and Gnosticism were "tightly" intertwined in the early centuries AD. [7] It says many modern commentators have studied al-Ghazali and Descartes side by side, and it finds "striking similarities" between their engagement with scepticism. [9] A guide aimed at general readers lists Zhuangzi, Plato, Descartes and the brain in a vat as "older relatives" of the simulation idea, and adds that "None of these older stories involves a computer." [13]
+Chad Hansen, writing in the Stanford Encyclopedia, sees mild skepticism, meaning doubt that stops short of saying nothing can be known. The feeling of having woken up to a truer view "may go both ways". [4] Elsewhere in the same chapter of the Zhuangzi, in the version Hansen prints, waking from a dream leaves open that "there could be another greater awakening in which we know a greater dream". [4]
 
-Chalmers has a related point in a different place. He lists a Creation Hypothesis: "Physical space-time and its contents were created by beings outside physical space-time." [15] He calls it familiar and widely held. [15] On that framing a created world is old news. The new part is the computer. [My reasoning.]
+That last line sounds a little like worlds inside worlds, and the worry that you can't tell your state from inside is one the modern discussion shares. But nobody in the story built the dream or runs it. The subject is how one point of view gives way to another.
 
-## Evidence against
+## A maker who thinks he is the only God
 
-### Nothing in the four texts has a computer or a counting argument
+The third text is religious. "Gnostic" comes from the Greek word for knowledge, and Gnosticism is an umbrella name for a loose set of movements that flourished in the first and second centuries AD. They differed from one another, so it's safer to speak of what a particular text says than of what "the Gnostics" believed. [7]
 
-Bostrom's argument rests on substrate-independence (a mind could run on silicon as well as on neurons) and on the numbers. [10] A posthuman civilisation could run "hugely many" simulations, so most people with experiences like ours would be simulated. [10] I found nothing like either step in the four ancient texts. They give the reader a doubt, a pain of waking, or a myth. They don't give a probability. [My reasoning.]
+The one usually cited is the Apocryphon of John, also called the Secret Book of John. It's framed as a revelation given to the apostle John by the risen Christ. [6] It was written in Greek, the original is lost, and it survives in Coptic (a late form of Egyptian) and in an ancient summary. The versions differ, and scholars haven't determined which is the original. [5, 6]
 
-### Plato's cave is about knowledge and education, and the world outside is also physical
+It tells how the highest, indescribable spirit stands above everything, and how a lower creator called Yaltabaoth comes into being. A summary from the Wesley Center puts his central mistake in a few words: "Yaltabaoth believes that he is god". [5] Scholars call such a lower craftsman-god the demiurge. The Internet Encyclopedia of Philosophy describes him as ignorant of the higher realm and says he "hubristically declares himself the only existing God". [7]
 
-Plato opens by saying "let me show in a figure how far our nature is enlightened or unenlightened". [1] The point is the soul's climb toward the good. The freed prisoner sees reflections, then objects, then the stars and sun. [1] That is a tour of the same visible world. The cave itself is a place with a fire, a wall and carriers. [1] And the climb is a lesson in philosophy, so the prisoners who stay are people who never studied. [1, 2] A simulation has no such moral. [My reasoning.]
+Yaltabaoth and the servants he created make the first man, Adam. He is then tricked into giving Adam life by breathing into him, and some of his own power passes into the man. [5] That power had come to Yaltabaoth from his mother, Wisdom, so the human now carries something from the higher world that the creator doesn't control. [6]
 
-The sources I opened that discuss this say the same. A post on the topic grants that "Plato wasn't talking about a literal simulation". [12]
+The story goes on through Genesis-like episodes, including a flood. A Savior then has to come and "remind those with the light in them of their origin". If they remember, they will be saved. [5]
 
-### Zhuangzi doesn't conclude that waking life is a dream
+![A flow of five steps: a highest spirit above all; Yaltabaoth, a lower creator who believes he is god; he makes Adam and breathes life into him, passing on higher power; humans carry a light from above; a Savior reminds them of their origin.](phl-8-gnostic.svg "The main line of the Apocryphon of John, much shortened.")
 
-The passage ends with "Between Zhuang Zhou and a butterfly there must be some distinction!" [3] That's Watson's translation, and the last words are "This is called the Transformation of Things". [3] The Stanford Encyclopedia reads it as "mild skepticism": the feeling of waking up to a truer view "may go both ways". [4] Graham puts it alongside the Way, a ground that can't be named, and not alongside a built world. [3] Nobody is running anything. [My reasoning.]
+Of the four texts, this one comes closest to a "someone built this" story. It has a flawed maker of our world, who doesn't know what lies above him, and people inside who belong to something outside it.
 
-### The Gnostic creator is a moral figure and the texts disagree
+The differences matter too. In this tradition the hostility of the world is moral and spiritual: the Encyclopedia says Gnostics saw nature as "actively hostile" to human striving, the result of the demiurge's malign designs. [7] The answer on offer is salvation through knowledge of where you come from. [5, 7] Nobody is running a test or a game, although one popular post says the central Gnostic premise was that we are "here playing some unknowable game". [14] Neither the summary nor the encyclopedia entry mentions one. [5, 7]
 
-The Apocryphon of John survives in four versions, and the Early Christian Writings page says "scholars have not determined which version is the original". [6] The Internet Encyclopedia of Philosophy says that in Gnostic thought nature is "actively hostile" to human striving, a feature of the Demiurge's malice, not a lab setup. [7] The Apocryphon's own ending is a call to remember where you come from and be saved. [5] "Gnosticism" is also an umbrella for many groups: one popular post lists Sethian, Valentinian, Manichaean and Simonian strands with the demiurge differing between them. [14] [My reasoning: so "the Gnostics believed X" needs a named text.]
+Plato and these movements weren't strangers. The Encyclopedia says Platonism and Gnosticism were "tightly" intertwined in the early centuries of our era. [7]
 
-### Al-Ghazali's dream targets reason, not the outside world, and he treats it as an illness
+## Al-Ghazali asks whether he is awake
 
-The Internet Encyclopedia of Philosophy is explicit that the dream doubt "targets the reliability of the primary truths of the intellect". [9] That differs from Descartes, whose dream doubt questions the external world. [9] And al-Ghazali says his doubt lasted about two months, that no argument cured it, and that "God at last deigned to heal me of this mental malady". [8] The Encyclopedia stresses that, unlike Descartes, he was "rescued from skepticism through a divine intervention". [9] So the higher-level waking is a stage of doubt and not a settled claim about reality. [8, 9]
+The fourth author is medieval rather than ancient. Al-Ghazali was a Muslim theologian and philosopher, born around 1056, who died in 1111. [9] Around 1100 he wrote a short account of his own intellectual life called Deliverance from Error. The English quoted here is Claud Field's translation in a modernized form. [8]
 
-### The plain explanation
+He wanted knowledge so certain that nothing could shake it, and he tested what he had. His eyes told him a shadow was standing still, yet watching longer showed that it moves. A star looked as small as a gold piece, yet mathematics showed it was larger than the earth. The senses could be overruled by reason. [8]
 
-People in every period have known dreams, shadows, tricks of the eye and the limits of reason. Each text uses one of these as a tool for its own purpose: education in Plato, freedom of mind in Zhuangzi, a story of salvation in the Gnostics, a crisis of certainty in al-Ghazali. [1, 3, 5, 8] The modern lineup only works by dropping those purposes. [My reasoning.]
+So perhaps reason could be trusted: ten is more than three, whatever anyone says. But then he imagined the senses answering back. You trusted us until reason corrected us. What if there is a judge above reason, who would correct reason in the same way? [8]
 
-## Existing studies
-
-This is a history-of-ideas topic. The table lists how each text has been read, not experiments. I know the scholars below only through the encyclopedia entries and the translations I opened.
-
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Plato, Republic VII [1] | c. 375 BC (date as given in [16]) | Dialogue with an allegory | One passage | Seen world is the prison, the unseen world of being is the goal | n/a |
-| SEP on the Republic [2] | n/a | Survey of scholarship | One entry | The form of the good sits behind Sun, Line and Cave | n/a |
-| Zhuangzi, Inner Chapters [3, 4] | 4th to 3rd century BC | Text and commentary | One passage | A shift in perspective may go either way, and the text gives no final answer | Read both ways by commentators |
-| Graham on Zhuangzi [3] | 1981 | Translation and commentary | Whole inner chapters | The dream tale makes waking vs dreaming a false dichotomy | One view |
-| Apocryphon of John [5, 6] | 2nd to 3rd century AD | Four Coptic copies plus a summary in Irenaeus | Four versions | Ignorant creator, saving remembrance. Original version not settled | Dating and versions disputed |
-| IEP on Gnosticism [7] | n/a | Survey | One entry | Platonism and Gnosticism closely tied. Nature is hostile in the Gnostic view | n/a |
-| Al-Ghazali, Deliverance [8] | c. 1100 | First-person account | One excerpt | Dream doubt, two months of doubt, cured by divine light | n/a |
-| IEP on al-Ghazali [9] | n/a | Survey | One entry | Dream doubt targets reason. Descartes parallel exists but is not the same. Influence unlikely | Open debate |
-
-Nothing in this table is a test of whether we are simulated.
-
-## What people get wrong
-
-### "Plato described the Matrix"
-
-The cave isn't an AI or a computer. Plato's own gloss is that it describes how an unschooled soul sees, and that the journey up is "the ascent of the soul into the intellectual world". [1] The supporter who says the allegory "maps directly" onto simulation is right about the shape and silent on the difference. [My reasoning.]
-
-### "Zhuangzi doubted whether reality is real"
-
-The text asks which state he is in, then says a distinction exists and calls it a transformation of things. [3] The Stanford Encyclopedia puts the tone as mild scepticism. [4] The "reality is a fluid process" reading in one popular post is a reading, not what the passage says on its face. [16]
-
-### "The Gnostics believed in a simulation"
-
-They believed the world was made by an ignorant power, and they wanted out. [5, 7] One popular post goes further and says the central premise was "we are here playing some unknowable game". [14] I found no game in the Apocryphon summary or the encyclopedia entry. [5, 7] The same post says the word "Gnostic" "originates from Plato". [14] I didn't check that, and I wouldn't rely on it.
-
-### "Al-Ghazali invented the dream argument before Descartes"
-
-Al-Ghazali's dream doubt is real and earlier. But the encyclopedia says his version aims at reason, and his doubt ends by divine help, not by an argument. [9] It also says the Deliverance wasn't translated until 1842 and that a route to Descartes is unlikely. [9] Similarity is not influence. [9]
-
-### "It's the same idea, just old"
-
-Several of the posts I read move from "the same doubt returned across history" to "this is the same idea". [11, 12] My reading is that the doubt is the same and the claim isn't. The ancient texts raise a question. Bostrom's paper gives an argument with premises and a conclusion. [10, My reasoning.]
-
-## People and story
-
-Plato wrote the Republic as a dialogue, with Socrates telling Glaucon the cave story. [1] Zhuang Zhou, commonly called Zhuangzi, has dates tentatively given as 369 to 256 BC, and we know little of his life beyond the stories in the book that bears his name. [3] The seven Inner chapters, which hold the butterfly tale, are generally recognised as his work. [3]
-
-The Apocryphon of John is dated to the third century AD "probably based on a 2nd century antecedent" by one source, and to 120–180 AD by another. [5, 6] The main teachings are known to have existed before about 185 AD, when Irenaeus wrote against them. [6] The Nag Hammadi collection, found in Egypt in 1945, holds several of the texts. [7]
-
-Al-Ghazali wrote the Deliverance from Error around 1100. [8] The Encyclopedia says he reported about two months of sceptical crisis, and that the comparison with Descartes has drawn many modern commentators. [9]
-
-## Existing media
-
-I opened no film or video. The pieces I read are web posts and one academic paper.
-
-The popular posts are the source of the claims above, so they're the best place to see what people say. One Substack post treats Plato's cave and Zhuangzi as classical versions of the question and builds on Gnostic roots. [14] Another post, dated December 2025, lists Plato's cave and Descartes as ancestors and says Plato "wasn't talking about a literal simulation". [12] A third, a general guide, says plainly that none of the older stories involves a computer. [13] Two more posts put the ancient texts next to modern argument, one adding Indian traditions. [11, 16]
-
-Chalmers's paper is a philosophy paper and not a popular piece. [15] I read it only in parts.
-
-What I didn't find in what I read is a piece that quotes the primary text, shows what the passage says, and then shows where the simulation comparison fails. This page tries to be that. None of this media counts as evidence.
-
-## What would prove it wrong
-
-### Already tried
-
-- Charge: Plato was describing the physical world as fake. The text does say the world of sight is the prison. It also says the climb is about knowledge and the good, and the freed prisoner leaves for a world with a sun and stars. [1]
-- Charge: Zhuangzi says waking life is a dream. The passage ends on a distinction and the Transformation of Things. [3]
-- Charge: al-Ghazali held that this world is a dream. He raised it as a doubt and called it an illness he was cured of. [8]
-
-### Not yet run
-
-- Read the Greek, Chinese, Coptic and Arabic originals with specialists, and ask whether any passage describes a made, run or copied world. I only read English translations and summaries. [My suggestion.]
-- Count how often a computer-like idea (a world run by something, or many copies) appears in a larger set of ancient texts. I didn't search beyond the four. [My suggestion.]
-- Ask a historian of philosophy whether the "ancient precursor" framing appeared before Putnam's 1981 brain-in-a-vat or Bostrom's 2003 paper. I didn't trace where it started. [My suggestion.]
-
-## Rabbit holes
-
-- The Gnostic story has a creator who is ignorant of what lies above him. Hypothesis A says organisms run on prompts and memory from a few main models. A Gnostic reader could ask whether the maker knows what he runs. That's playful and I'm not claiming the myth says it. [My reasoning.]
-- "Remember your origin" appears in the Apocryphon summary. [5] It's a salvation theme, so it doesn't map onto a simulation exit without adding something. [My reasoning.]
-- Zhuangzi's "greater awakening" and al-Ghazali's "another state of being" are both nested-level ideas. Nested simulations are a modern cousin. Neither text counts levels or says there are many. [4, 8, My reasoning.]
-- Yogacara in India is a closer match on "a lawful shared world with no matter". See [REL-12](rel-12-yogacara.md).
-- The cave, the dream and the demon return in Descartes and Putnam. See [PHL-5, Reality+](phl-5-chalmers-reality-plus.md) and [PHL-1, Bostrom's argument](phl-1-bostrom-multiverse.md).
-- Maya in Advaita Vedanta (PHL-10) and Berkeley (PHL-12) are two more "ancestor" claims with their own pages still to write.
-
-## Content kit
-
-### 60-second script
-
-You'll hear that the ancients already knew we live in a simulation. Let's check.
-
-Plato, around 375 BC: prisoners chained in a cave watch shadows. Socrates says the prison-house is the world of sight. [1] That's real, and it's about the climb toward the good.
-
-Zhuangzi: a man dreams he's a butterfly and can't tell which is which. He ends on "there must be some distinction". [3]
-
-The Gnostics: an ignorant creator makes our world and thinks he's the only god. [5, 7]
-
-Al-Ghazali, about 1100: waking life may be to a higher state what a dream is to waking. Then he calls it an illness and says God cured him. [8]
-
-Four old doubts about appearance. No computer in any of them. No "how many copies?" either. That second part is Bostrom's. [10] The mood is old, and the argument is new. [My reasoning.]
-
-### Slide outline
-
-1. Title over the timeline picture
-2. The popular claim, with one quote from a post [11, 14]
-3. Plato: the cave, and "the prison-house is the world of sight" [1]
-4. What Plato is really doing: education and the good [1, 2]
-5. Zhuangzi: the butterfly and "some distinction" [3]
-6. Gnostics: an ignorant maker and a hidden light [5, 7]
-7. Al-Ghazali: the higher waking, then the cure [8]
-8. What scholars accept: Platonism and Gnosticism entwined, Ghazali and Descartes similar, not the same [7, 9]
-9. Where it breaks: no computer, no count [10]
-10. Bostrom's question: how come you are not living in such a simulation? [10]
-11. Verdict: old mood, new argument
-
-### Short quotes
-
-Each is checked against its source by the page checker.
-
-> "let me show in a figure how far our nature is enlightened or unenlightened" [1]
-
-> "the prison-house is the world of sight, the light of the fire is the sun" [1]
-
-> "Between Zhuang Zhou and a butterfly there must be some distinction!" [3]
-
-> "there could be another greater awakening in which we know a greater dream" [4]
-
-> "Yaltabaoth believes that he is god" [5]
+Dreaming gave the question its bite:
 
 > "while asleep you assume your dreams to be indisputably real" [8]
 
+On waking you see that the dream was empty. Who can promise that there isn't a further state that stands to your waking life as waking stands to sleep? Perhaps, he wrote, it is the ecstasy described by Sufis (Muslim mystics), or perhaps it is death. He quotes a saying he attributes to the Prophet Muhammad: [8]
+
 > "Men are asleep; when they die, they wake." [8]
 
-> "None of these older stories involves a computer." [13]
+![Three levels stacked. The senses say a shadow is still and a star is small. Reason corrects them. Above reason a question mark: could a higher state correct reason, as waking corrects a dream?](phl-8-ghazali.svg "Al-Ghazali's doubt in three steps. Each level can overrule the one below, so what overrules reason?")
 
-> "how come you are not living in such a simulation" [10]
+For about two months he was, by his own account, a thorough skeptic. No proof could rescue him, because any proof would have to rest on the very principles he doubted. He writes that God at last healed him of "this mental malady" with a light in his heart, and his trust in the basic principles of reason returned. [8]
 
-### Visual ideas
+He didn't conclude that waking life is a dream. He also didn't decide that there is nothing above reason: the same account goes on to hold that mystical experience and prophecy reach knowledge reason can't. [8]
 
-- The timeline picture at the top. Drawn for this project, so it's free to use.
-- A four-panel strip: cave shadows, butterfly, a lesser god, a sleeper waking. Needs drawing.
-- A "what's missing" checklist graphic: machine, builder, counting argument, with ticks and crosses per text. Needs drawing.
-- Manuscript photos of the Nag Hammadi codices or the Zhuangzi: image rights not checked.
+If this reminds you of the French philosopher René Descartes, who asked five centuries later how he could know he wasn't dreaming, you're in good company. Many modern commentators have compared the two, and the Internet Encyclopedia finds "striking similarities" in how they handle doubt. [8, 9] There are differences. Al-Ghazali aimed the dream doubt at the basic truths of reason, while Descartes used it to question whether the outside world exists, and Al-Ghazali was rescued by God, not by an argument. [9]
 
-## Sources and gaps
+Resemblance also isn't influence. The book wasn't translated into a European language until 1842, when it appeared in French, and the Encyclopedia judges it unlikely that Descartes read a Latin version. Whether the ideas reached him some other way hasn't been shown. [9]
 
-What I couldn't open or settle:
+## How close do they come?
 
-- Original-language texts. I read English translations: Jowett for Plato, Watson and Graham for Zhuangzi, a summary and a notes page for the Apocryphon, and an English excerpt for al-Ghazali. I didn't open a full Apocryphon translation, only a summary and a notes page about it. [5, 6]
-- The Stanford Encyclopedia pages were searched for the passages I cite, not read cover to cover. [2, 4] The Plato entry mentions the cave only in passing, so my account of its meaning rests mainly on the Jowett text. [1, 2]
-- I took the date of c. 375 BC for the Republic from one popular post. [16] I didn't open a scholarly source for it.
-- I didn't verify the claim that "Gnostic" comes from Plato. [14]
-- The Gnostic Sethian label in the topic entry isn't supported by any page I opened, so I removed it from the topic entry.
-- Scholarly work on al-Ghazali and Descartes (Albertini, Azadpur, Moad, Zamir and others) is known to me only from the Internet Encyclopedia's reference list and summary. [9]
-- No ancient Chinese Zhuangzi commentary, and no Gnostic text other than the Apocryphon, was read.
-- Status in 2025 to 2026: I found no new scholarly work on these four texts as simulation precursors. What I found is a steady stream of blog posts, one dated December 2025, repeating the lineup. [12] I can't say what published journals say beyond what I opened.
+Lay the three parts of the modern idea beside the four texts.
+
+| Written | Text | A deeper reality? | Who is behind our world or experience? | A computer, or counting of copies? |
+|---|---|---|---|---|
+| c. 375 BC [16] | Plato, Republic, Book VII [1] | Yes, a realm reached by thought | Unnamed carriers, within the story | Neither |
+| 4th century BC [3] | Zhuangzi, butterfly dream [3, 4] | Left open | Nobody | Neither |
+| 2nd century AD [5, 6] | Apocryphon of John [5, 6] | Yes, a realm above the creator | Yaltabaoth, a lower creator | Neither |
+| c. 1100 [8] | Al-Ghazali, Deliverance from Error [8] | Raised as a possibility; he affirms knowledge beyond reason | Not the point of the dream doubt | Neither |
+
+The shared part is real. Each text questions whether ordinary experience is the last word. A general guide to the subject calls stories like Plato's and Zhuangzi's "older relatives" of the simulation idea, and adds: "None of these older stories involves a computer." [13]
+
+The missing counting step matters most. A doubt says you might be wrong about your world. Bostrom's paper says that under certain conditions you are probably wrong, and gives a calculation. [10] The four texts offer an allegory, a puzzle, a sacred story and a personal crisis, and none of them offers a probability.
+
+Each also has its own purpose: education in Plato, a looser hold on one's own point of view in Zhuangzi, salvation in the Apocryphon, and the search for certainty in al-Ghazali. [1, 3, 5, 8] Lining them up as forecasts of computer simulation works only if you set those purposes aside. The doubt recurs. The claims made about it differ.
+
+A created world, taken by itself, is no new idea either. The philosopher David Chalmers states a "Creation Hypothesis", that physical space and time and everything in them were made by beings outside them, and notes that many people already believe a version of it. [15] Chalmers argues that the scenario in the film The Matrix amounts to that hypothesis joined with two others, about computation and about minds. On this view, being in [such a world wouldn't make it unreal](phl-5-chalmers-reality-plus.md): you'd still have hands, and there'd still be tables. [15] That is a different mood from the cave, where leaving the illusion is the whole aim. Religious teachings about a creator have [their own comparisons](rel-5-islam-and-sufism.md), as do Indian teachings on [illusion](rel-8-hinduism.md) and on [mind and experience](rel-12-yogacara.md).
+
+## What could change the answer
+
+Whether these texts resemble the simulation idea is a question about reading, so no laboratory can settle it. Closer reading could.
+
+Specialists working in the original Greek, Chinese, Coptic and Arabic might find that a passage describes a made, run or copied world more (or less) clearly than the English suggests. This account rests on English versions, and for the Apocryphon on summaries.
+
+A search through many more ancient and medieval writings might turn up something nearer to a counting argument, such as many copied worlds used to judge which one you're probably in. These four were picked because they're the usual examples, so they can't show that no such text exists anywhere.
+
+Neither result would tell us whether we are simulated. An old idea isn't more likely to be true for being old, and a new one isn't more likely for having ancestors.
+
+## What the old texts show
+
+These four texts show that doubts about appearances are old and have been voiced in very different traditions. That much is secure: the texts exist and you can read them. What each one means is argued over.
+
+They don't show that anyone foresaw computer simulation. Plato gives a higher reality behind what we see, Zhuangzi a dream you can't simply sort from waking, the Apocryphon a mistaken maker, and al-Ghazali a possible awakening beyond reason. None gives a computer or a count of copies, so the link to the simulation hypothesis is weak. It's a family resemblance in the question, and it adds no evidence for any answer.
+
+## Sources
+
+Plato, Zhuangzi and al-Ghazali are quoted from English translations, the Apocryphon of John from summaries and notes, and most of the longer works listed here were read in part.

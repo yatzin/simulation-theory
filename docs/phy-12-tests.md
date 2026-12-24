@@ -2,10 +2,10 @@
 id: phy-12
 title: Could we test whether we're in a simulation?
 covers: [phy-12, phy-7]
-updated: 2026-12-21
+updated: 2026-12-23
 phenomenon: {rating: Speculation, reason: "Some proposed tests are real experiments and some have been run. That any of them would catch a simulator rests on guesses about how the simulator works."}
-link: {rating: None, reason: "Every result I found is what ordinary physics predicts, or leaves the question where it was."}
-art: {file: phy-12.svg, alt: "Two graphs. The upper one has stripes, the lower one is a single smooth hump of measured dots.", caption: "Campbell's team predicted stripes with the second detector out of action. The dots are CUSAC's published counts with it unplugged. The upper curve is a sketch."}
+link: {rating: None, reason: "Every reported result is what ordinary physics predicts, or leaves the question where it was."}
+art: {file: phy-12-hero.svg, alt: "Two drawings. On the left, a magnifying glass held over a grid, labeled 'Look for a grid'. On the right, a detector with its cable unplugged, labeled 'Look where nobody can'.", caption: "Two ways people have proposed to catch a simulation: look closely for the cells that space is built from, or look for a shortcut taken where nobody can check."}
 sources:
   1: {title: "Constraints on the Universe as a Numerical Simulation", who: "Silas Beane, Zohreh Davoudi and Martin Savage", year: 2012, url: "https://arxiv.org/pdf/1210.1847", read: part}
   2: {title: "On testing the simulation theory", who: "Tom Campbell, Houman Owhadi, Joe Sauvageau and David Watkinson", year: 2017, url: "https://arxiv.org/pdf/1703.00058", read: part}
@@ -31,262 +31,192 @@ sources:
 ---
 ## Hook
 
-You can test particular kinds of simulation. You can't test the idea as a whole. The two best-known proposals look for a grid under space, or for a universe that only draws what someone can see. Neither has turned up anything, and one of them now has lab data against it.
+If our world were running on somebody's computer, the computer's limits might show up somewhere, and a few people have gone looking. One group asked whether space is secretly a grid, like the pixels on a screen. Another built a way to check whether the universe bothers to work things out when nobody can ever find out.
 
-## Verdict
+These are unusual proposals because they say what you should see. The catch is that each one tests a guess about how the simulator works, and nobody knows how a simulator would work.
 
-A test needs a prediction, and "we're simulated" doesn't make one until you add how the simulator cuts corners. Guess wrong about that and a negative result tells you only that your guess was wrong. [1, 18]
+## Why a test needs a guess
 
-The news here is about Tom Campbell's experiments, long reported as unfinished. The nonprofit that funded them now has a website with data from a version of the simplest one: detect which way a particle went, and don't record it. Campbell's paper predicted stripes. There were none. [2, 3, 4]
+A test works when an idea tells you what you should see and what you shouldn't. "We're in a simulation" tells you neither, because a good enough simulator could show you anything at all. You have to add something to it first.
 
-My read: a test could come out in favour, in the sense that something very odd could turn up. It hasn't, and a "yes" would still have to beat every other explanation for the same oddity.
+The usual addition is that the computer is limited, so it has to save effort somehow. A particular way of saving effort might leave a mark that you could find from inside. [1, 2] Then you have a prediction, and a prediction can fail.
 
-## The theory
+It also limits what a failure means. If you don't find the mark, you've learned that the simulator doesn't cut that particular corner, or that there's no simulator. The experiment can't tell you which. Nick Bostrom, the philosopher whose [argument](phl-1-bostrom-multiverse.md) started the modern debate, points out that simulators could use cleverer methods than the ones a test assumes. [18]
 
-A computer has limits. If our world runs on one, the limits might show from inside. [1, 2] People have looked for them in three places.
+## Looking for a grid under space
 
-### A grid under space
+Physicists already run small simulations of nature. To work out how the particles inside an atom's nucleus behave, they can't compute every point of space, because there are endlessly many. They chop a tiny box of space and time into a grid and calculate only at the grid points. [1]
 
-Physicists already simulate tiny patches of the universe by chopping space and time into a grid. In 2012 Silas Beane, Zohreh Davoudi and Martin Savage supposed our universe is done the same way, with a simple cubic grid, and asked what would give it away. [1]
+In 2012 three physicists, Silas Beane, Zohreh Davoudi and Martin Savage, turned the question around. Suppose our own universe is computed like that, on a simple grid of tiny cubes. What would give it away? [1]
 
-The best giveaway is in cosmic rays, which are particles arriving from space. A grid caps how much energy a particle can carry. If that cap is what ends the cosmic ray spectrum, the most energetic rays should arrive unevenly, in a pattern with the symmetry of a cube. [1]
+Their answer started with cosmic rays, which are particles that reach us from space, some with enormous energy. A grid puts a ceiling on how much energy a moving particle can have, and the finer the grid, the higher the ceiling. Cosmic rays with very high energy do arrive, so the ceiling must be at least that high. On the team's assumptions, that means the grid cells are smaller than about 10<sup>-27</sup> meters across. [1]
 
-### Drawing only what's seen
+The number of cosmic rays also drops off sharply above a certain energy. Ordinary physics already has an explanation: particles that energetic lose energy by colliding with the faint light that fills space. But if a grid were the real cause of the drop, the very fastest cosmic rays would carry its shape. They'd arrive more often from some directions than others, in a pattern with the symmetry of a cube. [1]
 
-Video games don't draw what no player is looking at. Campbell, Houman Owhadi, Joe Sauvageau and David Watkinson proposed that a simulator would do the same, and would settle what a particle did only when a person could find out. A detector that nobody can read shouldn't count. [2]
+A sky with no preferred direction, a lopsided sky and a cube-shaped sky look different, as in these three imagined ones.
 
-Their test uses the double slit. Particles sent through two slits build up stripes on a screen, unless something marks which slit each one used. Ordinary quantum mechanics says the marking is enough. The proposal says what matters is whether the mark is available to an observer. [2]
+![Three circles filled with dots. In the first the dots are spread evenly, in the second they crowd toward one side, and in the third they gather in spots arranged like the faces of a cube.](phy-12-cube.svg "Three imagined skies. A grid like the one Beane's team studied would, under one condition, produce the third kind of pattern among the highest-energy cosmic rays. Invented dots, not measured data.")
 
-### A limit on information or cost
+In 2018 the team at the Pierre Auger Observatory published a large study of where cosmic rays come from. It found that cosmic rays above a very high energy arrive somewhat more from one side of the sky than the other, in a direction pointing outside our galaxy. A finer two-sided kind of unevenness wasn't statistically significant. [15]
 
-Others argue from how much computing a universe would need, or from a new law about information. These mostly produce arguments, with one proposed experiment among them. [16, 20]
+Neither of those is a cube. A cube looks the same from opposite sides, so it can't show up as a one-sided lopsidedness, and its pattern is finer than a two-sided one. The Auger result therefore isn't a test of the grid. The cube pattern would need a search of its own. [1, 15]
 
-## In plain words
+So the grid idea survives, with room to spare. Physicists expect ordinary ideas about space to break down at about 10<sup>-35</sup> meters, a size called the Planck length. [12] A grid could be tens of millions of times finer than the cosmic ray limit before it got down to that.
 
-You're inside a video game and want to prove it. One way is to press your nose to a wall and look for pixels. Another is to leave a camera running in an empty room and see whether the game bothered to draw anything.
+## Timing light from distant explosions
 
-The picture breaks because you know what pixels and game engines are like. Nobody knows how a universe simulator would be built. Finding no pixels might mean there's no game, or only that the graphics are better than you assumed.
+There's a second way to hunt for grain in space, and it has nothing to do with computers in particular. Einstein's relativity says that empty space has no special direction and no special state of rest. Physicists call this Lorentz invariance. A fixed grid would break it, because a grid has axes and it sits still. [11, 12]
 
-## Evidence for
+One thing that can happen when it breaks is that light of different energies travels at very slightly different speeds. The difference would be far too small to notice in a laboratory, but over billions of years of travel it could add up to a measurable delay.
 
-These are reasons to think a test could work. None is a result pointing to a simulation.
+![Two races between a high-energy and a lower-energy pulse of light from an explosion to a telescope. In the first they arrive together. In the second the high-energy pulse arrives later.](phy-12-light.svg "If energy changes the speed of light even slightly, a long trip turns the difference into a delay in arrival. The delay here is hugely exaggerated.")
 
-### A crude grid really would leave marks
+Nature provides the race. Gamma-ray bursts are enormous explosions in distant galaxies that send out light across a huge range of energies in a short flash. If the high-energy light arrives on time with the rest, the speeds can't differ by much.
 
-Beane's team worked out the effects properly, using the same mathematics physicists use for their own grid calculations. Their conclusion is hopeful:
+In 2009 the team running the Fermi space telescope timed one burst, including a single very energetic particle of light. They looked for the simplest kind of delay, one that grows in step with energy, and found none. Their conclusion was that if such an effect exists, it can only become strong at energies above the Planck scale. [10] In 2024 the LHAASO observatory in China used a much brighter burst and pushed that limit past 10 times the Planck energy. [11]
 
-> "in principle there always remains the possibility for the simulated to discover the simulators." [1]
+A subtler kind of delay grows with the square of the energy, and it is much harder to catch. Here LHAASO's limit reaches only 6 hundred-millionths of the Planck energy. [11] This matters for the grid, because in Beane's model the change to how particles move first appears in that subtler form. [1]
 
-That rests on their assumption that a finite simulator has to use a grid spacing above zero. [1]
+A simple grid may have a worse problem than timing light. In 2004 John Collins and colleagues showed that if space had a preferred state of rest at the tiniest scales, the effect should spill over into ordinary particle physics at the level of about a percent, which would be obvious, unless the numbers were adjusted with extreme care. [12] Beane's team argue that their particular kind of grid has enough symmetry to avoid the worst of this. [1] A simulator could also simply adjust the numbers.
 
-### Some shortcuts make firm predictions
+Grain also doesn't have to break anything. An approach called causal set theory builds space and time out of separate points scattered at random, with no rows or axes, and it keeps Lorentz invariance. [13] Other theories have a smallest meaningful length that isn't the size of any tile. [14]
 
-Campbell's proposal deserves credit for this. It names a setup and says what the screen should show, so it could fail. [2]
+So a clean timing result doesn't show that space is perfectly smooth, and finding grain wouldn't show that anyone programmed it. No experiment so far has found a smallest length of any kind. [14]
 
-### On-demand detail is a natural design
+## Catching a universe that only draws what's seen
 
-Nick Bostrom, whose argument started the modern debate, also expects simulators to fill in much detail only when someone looks or experiments. [18] Bostrom's picture doesn't say a detector's record fails to count.
+Video games save work by drawing only what a player can see. Bostrom expects that simulators might do something similar, filling in many details only when somebody looks or runs an experiment. [18] In 2017 Tom Campbell, Houman Owhadi, Joe Sauvageau and David Watkinson turned that thought into a specific experiment. [2]
 
-### There's still room underneath
+### Stripes from two slits
 
-The cosmic ray limit allows any grid spacing below about 10<sup>-27</sup> metres. [1] The Planck length, where physicists expect ordinary ideas of space to break down, is about 10<sup>-35</sup> metres. [12] By my arithmetic that leaves a factor of about 100 million that the cosmic ray argument doesn't reach.
+The experiment rests on a famous one called the double slit. Fire particles of light at a barrier with two narrow openings, with a screen behind it. When nothing records which opening each particle used, the hits build up in stripes. [2]
 
-## Evidence against
+Stripes are what waves do. A wave is a repeating rise and fall, and two waves in the same place add together. When their crests line up you get a bigger wave, and when one's crest meets the other's trough they cancel.
 
-### The one test I found data for failed
+![On the left, two waves in step add to a wave twice as tall. On the right, two waves out of step add to a flat line.](phy-12-add.svg "Two waves in step reinforce each other. Two waves out of step cancel.")
 
-Campbell's paper offers a version using pairs of linked photons. One goes to the screen, and its partner carries the which-slit information to other detectors. Take away the equipment that matches the two records, or switch off the partner's detectors, and the paper expects stripes on the screen. [2]
+Each slit sends out its own spreading wave. At some places on the screen the two arrive in step, and at others out of step, so the screen gets bright and dim bands in turn. This is called interference.
 
-The Center for the Unification of Science and Consciousness (CUSAC), set up by Campbell to fund this work, has published a version with the partner's detector unplugged, using one such detector where Campbell's diagram has several. No stripes. [2, 3, 4] I downloaded its raw file: the screen counts rise and fall once, smoothly, and the unplugged channel reads zero throughout. CUSAC's own summary:
+![Two sets of rings spread from two slits and overlap, with a screen beyond showing alternating bright and dim bands.](phy-12-waves.svg "The waves from the two slits overlap. The screen is bright where they arrive in step and dim where they cancel.")
 
-> "Blocking the idler or unplugging the detector doesn't change the physics" [3]
+In quantum physics the wave describes the odds of where each particle will land, and thousands of single hits fill in the stripes. If something does record which slit each particle used, the stripes disappear. The [double-slit page](phy-1-double-slit.md) tells that story in full, including why the "recorder" doesn't need to be a person.
 
-This is what quantum mechanics predicts. [3, 5]
+### The question Campbell's group asked
 
-### Older experiments already pointed there
+Campbell's group asked what exactly has to happen for the stripes to vanish. Standard quantum physics says that once the which-slit information has been physically marked somewhere, that's enough. The proposal says the mark only counts if a person could get hold of it. A detector inside a simulated world is just part of the computation, so a simulator wouldn't need to settle anything until the information reached a player. [2]
 
-In 2010 Shan Yu and Danko Nikolić went through earlier work to test whether consciousness is needed to collapse a quantum state. Where the which-way information was held only in an atom or a photon, out of any person's reach, the stripes still vanished. [9]
-
-### Relativity keeps passing
-
-A grid picks out a special direction and a special state of rest. Einstein's relativity says there is none, and the name for that symmetry is Lorentz invariance. One way to break it is for light of different energies to travel at slightly different speeds. [11, 12]
-
-Two teams have timed light from gamma-ray bursts, huge distant explosions. Fermi in 2009 and LHAASO in 2024 found no such effect at the levels they could reach. [10, 11] For the simplest kind of effect, LHAASO puts the scale where it could appear above 10 times the Planck energy. For the next kind up, the limit is far weaker, at 6 hundred-millionths of the Planck energy. [11]
-
-A grid like Beane's would show up first in that weaker kind, or so I read their equations. [1] My rough sum puts LHAASO's figure near the cosmic ray limit, but the two measure different effects and I found nobody who has converted one into the other.
-
-### A naive grid may be in bigger trouble
-
-John Collins and colleagues showed that a preferred frame at the Planck scale should leak into everyday particle physics at the percent level, unless the numbers are tuned with great care. [12] Beane's team chose a grid whose symmetry blocks the worst of this. [1] A simulator could also tune the numbers, which is the trouble with testing a simulator.
-
-### Grains don't have to break anything
-
-Causal set theory builds space-time from discrete points scattered at random, and keeps Lorentz invariance. [13] Other theories have a smallest length that isn't a tile size at all. [14] So passing these tests doesn't show space is smooth, and finding grain wouldn't show anyone programmed it.
-
-### The simulator can do better than a grid
-
-Bostrom sees little reason to expect such a crude method from anyone able to build a world, and calls a uniform grid over the whole visible universe wildly wasteful. [18] Beane's team say themselves that better grid methods hide most of the signs. [1]
-
-## Existing studies
-
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Beane and others [1] | 2012 | Theory of a cubic grid, against cosmic ray data | Published cosmic ray spectra | Spacing below about 10<sup>-27</sup> m | No study of the cube pattern found |
-| Pierre Auger [15] | 2018 | Arrival directions of cosmic rays | Rays above 4 EeV | A one-sided excess pointing outside our galaxy. Not a grid test | Dipole reported earlier |
-| Fermi [10] | 2009 | Timing a gamma-ray burst | One burst, including a 31 GeV photon | No linear speed difference | LHAASO went further |
-| LHAASO [11] | 2024 | Timing a gamma-ray burst | One burst, GRB 221009A | Tighter limits, still nothing | Not checked |
-| CUSAC [3] | by 2026 | Unplugged detector, entangled photons | One setup, repeated sweeps | No stripes | Agrees with standard physics [9] |
-| Vazza [16] | 2025 | Energy calculation | No experiment | A universe with our physics couldn't simulate this one | Bostrom says it misses the point [18] |
-| Ringel and Kovrizhin [17] | 2017 | Mathematics of a simulation method | No experiment | One classical technique hits an obstacle | Not about our universe |
-| Vopson [20, 21] | 2022 | Proposed particle annihilation experiment | Not run | None | Not run |
-
-An EeV is a billion GeV, a unit of energy used in particle physics.
-
-The Auger row needs a warning. A cube-shaped pattern is finer than the one-sided or two-sided unevenness Auger reports. That's my reading of the two papers. Nobody in the studies I found has looked for the cube itself. [1, 15]
-
-### What happened to the Campbell experiments
-
-- 2017: the paper appears. [2]
-- 2018: a crowdfunding campaign raises $236,590. [4]
-- 2019: a team at Cal Poly Pomona, led by Farbod Khoshnoud, gets the grant. A Campbell-linked page still says the jury on results is out. [6]
-- By late 2026: CUSAC's Testing Reality site presents seven experiments with data, described as a white paper on the funded work. [3, 4]
-- David Chartrand, CUSAC's executive director in 2026, told a Psi Encyclopedia author that three years of tests at Polytechnique Montréal had falsified one version of Campbell's hypothesis. [7, 8]
-
-The last point is a personal message, not a publication. [7] The pages I read on Testing Reality name no authors and no journal, and don't mention Campbell's prediction by comparison. The link between their unplugged detector and that prediction is mine. [2, 3]
-
-Campbell proposed more than one test. I found no results for the versions that destroy stored data later, predict which data will be erased, or try to force a paradox. [2, 3]
-
-## What people get wrong
-
-### "Campbell proved it" or "they never did the experiments"
-
-Both are out of date or wrong. There is data from a Campbell-funded effort, and on the unplugged detector it goes against the prediction. [2, 3]
-
-### "The quantum eraser shows observation creates reality"
-
-In the standard eraser, the screen alone never shows stripes, whatever you later do to the partner particle. Stripes appear only when you sort the screen hits using the partner's results. CUSAC's own pages say the same. [3, 5]
-
-### "Space is made of Planck-sized pixels"
-
-No experiment has shown any smallest length. [14]
-
-### "Gamma-ray bursts proved there are no pixels"
-
-They limit particular effects that some kinds of grain would cause. Other kinds cause none. [11, 13]
-
-### "Scientists proved we're not in a simulation"
-
-After Ringel and Kovrizhin's 2017 paper, some news reports said this. The paper is about a limit on one way of simulating certain quantum systems on ordinary computers. [17] Bostrom's answer is that a simulator could use a quantum computer, or fake the appearances. [18]
-
-A 2025 paper by Mir Faizal, Lawrence Krauss and others makes a similar claim from Gödel's theorems: reality can't be fully computed, so it can't be a simulation. It's an argument that depends on their model of quantum gravity, and no experiment. [19]
-
-## People and story
-
-Beane, Davoudi and Savage work on grid calculations in nuclear physics, and turned their own tool on the universe. The paper admits the odd position: a simulator might well use something cleverer, but this is the method physicists know how to analyse. [1]
-
-Campbell is a physicist by training who spent years on altered states at the Monroe Institute and wrote a trilogy called *My Big TOE*. It argues that consciousness is fundamental and the physical world is a virtual reality. [7] That's a wider claim than a computer in someone's basement, and it's why the test is about observers. [2]
-
-The turn I find most interesting is that the funder's own site now teaches readers, step by step with lab data, why the unplugged detector changes nothing. [3] CUSAC has moved on to other projects, including AI and video games, and says new tools are available to expand the testing. [4]
-
-## Existing media
-
-I haven't watched or listened to any of the video.
-
-- Campbell's videos explaining each of the five experiments, linked from the *My Big TOE* site. They're the case from its author. [6]
-- CUSAC's *Testing Reality* has photos of the bench, raw data and animations. It's a good primer on the double slit whatever you think of the theory. [3, 5]
-- Vopson's article, first published in The Conversation, pitches a new "law of infodynamics" as support for a simulation. [20]
-- Vazza's paper points to the 2016 Isaac Asimov Memorial Debate, a panel of physicists on this question. [16]
-
-Overdone: the double slit told as "looking changes reality". Not covered in anything I came across: the unplugged detector result, which would make a short, concrete video.
-
-## What would prove it wrong
-
-Nothing can prove "we're simulated" wrong outright. Each version can be tested.
-
-### Already tried
-
-- Drawing only for observers, in its unplugged-detector form. It failed. [2, 3]
-- Grids coarser than about 10<sup>-27</sup> metres, of the simple cubic kind. Ruled out on Beane's assumptions. [1]
-- Energy-dependent light speed. Not seen, down to the limits above. [11]
-
-### Could still be done
-
-- Search the highest-energy cosmic rays for cube symmetry. There are very few such rays, and magnetic fields bend them, so I'd expect a weak test. [1, 15]
-- Push the weaker light-speed limit towards the Planck energy. [11]
-- Run Vopson's annihilation experiment. It looks for two extra faint photons when an electron meets a positron. In 2023 Vopson wrote: [20, 21]
-
-> "I proposed a possible experiment, but it remains untested today." [20]
-
-A positive result there would be big physics news about information having mass. Getting from that to a simulator is a further step that the experiment doesn't test. [21]
-
-### Could any of them say yes?
-
-This is my reasoning. Yes, in principle: a cube in the cosmic sky, stripes where quantum mechanics forbids them, or a message written into nature would be startling. The odds are lopsided, though. A "yes" would raise the question of what else makes a grid or an odd quantum effect, and a "no" removes only the design you guessed. The one kind of result that would be hard to explain away is the deliberate kind, such as a window popping up to tell you, which is Bostrom's example. [18]
-
-## Rabbit holes
-
-- Should anyone run these? Bostrom's FAQ points to Preston Greene's argument that a decisive test risks getting a simulation switched off. See [WHO-9](../topics/who-runs-it.md#who-9). [18]
-- The quantum eraser on its own terms. See [PHY-1](../topics/physics.md#phy-1) and [PHY-2](../topics/physics.md#phy-2).
-- A cap on information per region of space. See [PHY-13](../topics/physics.md#phy-13).
-- Vopson's information mass. See [PHY-14](../topics/physics.md#phy-14).
-- The argument that doesn't need any experiment: [Are we living in a simulation?](phl-1-bostrom-multiverse.md)
-- For your two hypotheses: a grid test says nothing about who is doing the thinking. Campbell's version does give observers a special job, which is close in spirit to [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md), and it's the version with data against it. That comparison is mine.
-
-## Content kit
-
-### 60-second script
-
-Can you prove you're in a simulation? People have tried to work out how.
-
-Idea one: look for the pixels. If space is a grid, the fastest particles from space should arrive in a cube-shaped pattern. Nobody has seen one, and I found nobody who has properly looked. [1]
-
-Idea two: catch the game not rendering. Fire light at two slits, put a detector on it, then unplug the detector. If the universe only bothers when someone can know, stripes should come back. [2]
-
-A group funded by the idea's own backers has posted the data. No stripes. [3]
-
-Does that mean we're not simulated? No. It means that if we are, it doesn't cut that corner.
-
-What corner would you cut?
-
-### Slide outline
-
-1. Title over the two graphs
-2. A test needs a guess about the simulator
-3. Guess one: it uses a grid
-4. What a grid would do to cosmic rays
-5. Guess two: it only draws what's seen
-6. The unplugged detector, predicted
-7. The unplugged detector, measured
-8. Light from exploding stars: still on time
-9. Why "no" never closes the question
-10. Close: what corner would you cut?
-
-### Short quotes
+To test this, you need a detector that does its job while nobody can ever read the result. The paper suggests one way to do that with pairs of linked, or entangled, particles of light. One of each pair goes through the slits to the screen. Its partner goes elsewhere and carries the information about which slit was used. Remove the equipment that matches up the two records, or switch off the partner's detectors, and the paper predicts stripes on the screen. [2]
 
 > "D0 should display the wave pattern if the experiment is successful." [2]
 
+D0 is the paper's name for the screen detector.
+
+### Why ordinary physics expects no stripes
+
+This is a bold prediction, because standard quantum physics says the screen should show no stripes. The reason is easiest to see in the version of the setup later run by a group Campbell founded.
+
+A crystal splits laser light into pairs. Each slit has a polarizing filter that tags the light passing through it, one with a horizontal tag and one with a vertical tag, and the partner photon carries a matching tag. A third filter in front of the screen removes the tag from the light that reaches the screen, so only the partner still holds it. [3, 5]
+
+![A laser feeds a crystal that sends one photon to a partner detector and the other through two slits to a screen detector. The partner detector writes to a log.](phy-12-setup-recorded.svg "The normal arrangement. The partner is detected and logged, so each hit on the screen can later be matched with its partner's result.")
+
+You can then ask the partner one of two questions. One question reads the tag, and tells you which slit was used. The other mixes the two tags so completely that the answer says nothing about the slit. This second choice is called quantum erasing. [5]
+
+With the erasing question, stripes do appear, but only if you sort the screen hits by the partner's answer. Hits with one answer form stripes. Hits with the other answer form stripes too, shifted so that their bright bands fill the first group's dim ones. Put all the hits together and you get one smooth hump. [3, 5]
+
+![One curve with stripes, a second curve with stripes in the opposite positions, and their sum, a smooth hump.](phy-12-sum.svg "The two sorted groups have opposite stripes, so together they make a smooth hump. Without the partners' answers there is no way to separate them. A simplified diagram, not measured data.")
+
+The screen alone therefore never shows stripes, whatever happens to the partner. [3, 5] Campbell's proposal says that when the partner's information can't reach anyone, the screen will show them anyway. The two predictions clearly differ, which makes this a real test.
+
+## What happened when the experiment was run
+
+Campbell raised money for the work. In 2018 a crowdfunding campaign brought in $236,590 from 1,127 backers, and in the same year Campbell set up the Center for the Unification of Science and Consciousness (CUSAC), a nonprofit. [4, 6] In 2019 CUSAC gave a grant to a team at Cal Poly Pomona led by Farbod Khoshnoud. [6]
+
+CUSAC now has a website called Testing Reality, which it describes as a white paper documenting the funded experiments. [4] It presents seven experiments with data. The seventh covers two ways of keeping the partner's information from ever being recorded. [3]
+
+In the first, a wall stands in the partner's path, so the partner never reaches its detector. [3]
+
+![The same setup with a wall blocking the partner photon before its detector.](phy-12-setup-wall.svg "A wall absorbs each partner before it can be detected. No log of which slit was used is ever made.")
+
+In the second, the partner reaches its detector, but the detector is unplugged and records nothing. [3]
+
+![The same setup with the partner detector's cable unplugged.](phy-12-setup-unplugged.svg "The partner arrives at a detector that saves nothing.")
+
+The paper doesn't mention a wall, but its reasoning points the same way for both runs: nobody can ever learn which slit was used, so stripes should appear. Neither run showed any. The screen counts rise and fall once, smoothly. CUSAC's own summary reads:
+
 > "Blocking the idler or unplugging the detector doesn't change the physics" [3]
 
-> "Contrary to what is often stated, a fundamental spacetime discreteness need not contradict Lorentz invariance." [13]
+The "idler" is the partner photon. Below are the published counts for both runs. Beside them, for comparison, is the site's erasing experiment on matched and sorted hits, where stripes do show up. [3, 5]
 
-> "gives rise to Lorentz violation at the percent level" [12]
+![Three graphs of counts across the screen. The matched and sorted hits have three bumps. The wall run and the unplugged run each have a single smooth hump.](phy-12-result.svg "CUSAC's published counts, averaged. Left: hits matched with a recorded, erased partner show bumps. Middle and right: with the partner blocked or unrecorded, there are none.")
 
-### Visual ideas
+This is what quantum physics predicts. [3, 5] It counts against Campbell's prediction, but you should know how much weight it can bear.
 
-- The two graphs at the top. The lower one is plotted from CUSAC's published counts; the pages carry a Creative Commons non-commercial mark, so check the licence before using anything from them in paid work. [3]
-- A sky map with an imaginary cube pattern, clearly labelled as imaginary. Needs drawing.
-- A game camera showing a half-drawn room behind the player. Needs drawing.
-- Photos of the CUSAC bench belong to CUSAC. [5]
+The results are on a website, not in a journal, and the pages name no authors. They also don't say they're testing Campbell's prediction. [3] The apparatus differs from the one drawn in the 2017 paper. [2, 3]
 
-## Sources and gaps
+There's also a mismatch in the unplugged run. The site's diagram shows the filter in front of the screen set at 45 degrees, but the downloadable data file records it at about 90 degrees. [3] Taken at face value, that setting would let light from only one slit reach the screen, and then no theory would expect stripes. It may be a labeling slip. The file for the wall run records 45 degrees, so that run doesn't have this problem. [3]
 
-What I couldn't find, open or settle:
+One more report exists. David Chartrand, CUSAC's executive director in 2026, told a Psi Encyclopedia author that three years of tests at Polytechnique Montréal had falsified one version of Campbell's hypothesis. That was a personal message, not a publication. [7, 8]
 
-- No journal paper reporting the Campbell experiments. The results are a website, plus one second-hand report of a personal message.
-- I don't know how the Cal Poly Pomona work relates to the Montréal tests, or which lab produced the files on Testing Reality.
-- I couldn't tell when Testing Reality went online. The Psi Encyclopedia entry, updated September 2026, already cites it.
-- I found no search of cosmic ray directions for a cubic grid. A short search can't show none exists.
-- Vopson's AIP Advances papers and the University of Portsmouth research records wouldn't open (error 403). I used Vopson's own article and a news report.
-- The Science Advances version of Ringel and Kovrizhin wouldn't open (403). I read the authors' arXiv abstract.
-- The Oxford news story on that paper and a 2024 report on Campbell's experiments also returned 403.
-- I didn't check Vazza's energy figures.
+### Older experiments point the same way
+
+You don't have to rely on CUSAC. In 2010 Shan Yu and Danko Nikolić went back through earlier experiments to ask whether a conscious observer matters to quantum results. They found cases where the which-slit information could in principle have been obtained but nobody tried to extract it, and others where it was stored only in a single atom or particle of light, out of any person's reach. In both, there were no stripes. [9]
+
+Those experiments weren't designed with Campbell's proposal in mind. Still, they match the situation he described closely, and they came out the way ordinary physics says.
+
+### Campbell's other tests
+
+Campbell, a physicist by training, spent years studying altered states of consciousness at the Monroe Institute and wrote a trilogy called *My Big TOE*, short for theory of everything. It argues that consciousness is the basic thing and the physical world is a virtual reality. [7] That's why his tests give observers a special job.
+
+His group proposed more than the unplugged detector. Other versions destroy stored which-slit data later, try to predict which data will be erased, or try to force the universe into a contradiction. [2] None of these is among the experiments on Testing Reality. [3, 4]
+
+A website devoted to Campbell's work also says in advance that if the experiments don't come out as predicted, that wouldn't necessarily favor a material world. More likely, it says, the simulation is computed or drawn in a different way. [6] That may be so, but it shows the limit of the whole approach: a failed test can always be followed by a new guess about the simulator.
+
+## Arguments that don't need a new experiment
+
+Some people have tried to settle the question from a desk, by asking how much computing a universe would take.
+
+In 2025 the astrophysicist Franco Vazza calculated the energy needed to simulate the universe, the Earth, or even a rough version of the Earth. Vazza concluded that no universe with the same physics as ours could be doing it. [16] Bostrom replies that this assumes everything must be computed in full, when a simulator could leave most details out. [18]
+
+In 2017 Zohar Ringel and Dmitry Kovrizhin found a mathematical obstacle to one common method of simulating certain quantum systems on ordinary computers. [17] Some news reports turned this into proof that we aren't simulated. Bostrom's answer is that a simulator could use a quantum computer, or just fake the appearances. [18]
+
+A 2025 paper by Mir Faizal, Lawrence Krauss and others uses results about the limits of mathematics to argue that reality can't be fully computed, and so can't be a simulation. [19] It's an argument that depends on their model of physics at the smallest scales, not an experiment. It has its [own page](agn-4-godel-proof.md).
+
+One proposal does ask for a new experiment. Melvin Vopson of the University of Portsmouth argues that information has mass. When an electron meets its antimatter twin, both vanish in a flash of two gamma rays. Vopson predicts two extra faint flashes of infrared light, released as the particles' information is erased. [20, 21] In 2023 Vopson wrote:
+
+> "I proposed a possible experiment, but it remains untested today." [20]
+
+Finding those flashes would be big news in physics. Getting from there to a simulator is a further step that the experiment doesn't test. [21] The idea is covered on the page about [information and physics](phy-14-infodynamics.md).
+
+## Could any test come back "yes"?
+
+In principle, yes. A cube pattern in the cosmic rays, or stripes where quantum physics forbids them, would be startling. Bostrom gives a more dramatic case: a window could pop up in front of you announcing that you're in a simulation. [18]
+
+The odds are lopsided, though. An odd pattern in the sky or in a laboratory would first send physicists looking for new physics, since a grid or a strange quantum effect needn't have a programmer behind it. A message addressed to you would be much harder to explain away than any pattern. Meanwhile a "no" removes only the one design you guessed.
+
+There's even a case for not looking. Bostrom's FAQ reports the philosopher Preston Greene's argument that if we found proof, our world would stop behaving like a realistic history, and a simulator might then have a reason to end it. [18] The [page on nested simulations and pulling the plug](who-5-nested-simulations.md) weighs that worry.
+
+## What the tests have and haven't shown
+
+Three guesses about a simulator have been narrowed. A simple cubic grid coarser than about 10<sup>-27</sup> meters is ruled out, on Beane's assumptions. [1] Light's speed doesn't depend on its energy down to the limits measured so far. [11] And keeping which-slit information away from every observer doesn't bring the stripes back, going by older experiments and, with the reservations above, CUSAC's. [3, 9]
+
+None of this shows we're not simulated. A grid could be finer, or built some cleverer way; Beane's team say themselves that better grid methods hide most of the signs. [1] A simulator could respond to physical records instead of to people. The highest-energy cosmic rays could still be searched for a cube, though they're rare and magnetic fields bend their paths. [1, 15] The subtler light delay could be pushed much further, and Vopson's experiment hasn't been run. [11, 20]
+
+As for the simulation connection, there is none so far. Every result is either what ordinary physics predicts or leaves the question where it was. The tests are worth something because they could have come out otherwise, which most talk about simulations can't say.
+
+| Year | Who | What they did | What they found |
+|---|---|---|---|
+| 2009 | Fermi team [10] | Measurement: timed light from a gamma-ray burst | No delay of the simplest kind |
+| 2010 | Yu and Nikolić [9] | Review of earlier experiments | Unread which-slit information still removes stripes |
+| 2012 | Beane, Davoudi and Savage [1] | Theory of a cubic grid, checked against existing data | Cells must be smaller than about 10<sup>-27</sup> m |
+| 2017 | Campbell and others [2] | Proposal for double-slit tests | Predicted stripes; no data |
+| 2017 | Ringel and Kovrizhin [17] | Mathematics of a simulation method | An obstacle for one ordinary-computer method |
+| 2018 | Pierre Auger team [15] | Measurement: directions of cosmic rays | Lopsided sky; not a test of a grid |
+| 2022 | Vopson [20, 21] | Proposed particle experiment | Not run |
+| 2024 | LHAASO team [11] | Measurement: a later, brighter burst | Tighter limits, still no delay |
+| 2025 | Vazza [16] | Energy calculation | Not possible in a universe like ours |
+| 2025 | Faizal, Krauss and others [19] | Argument from the limits of mathematics | Concluded the universe can't be simulated |
+| By 2026 | CUSAC [3] | Experiment: partner blocked or unrecorded | No stripes; not peer reviewed |
+
+## Sources
+
+Many of the papers were read in part, and two only as summaries. The CUSAC results have no journal publication, and it isn't clear which laboratory produced the files or how the Cal Poly Pomona work relates to the Montréal tests.

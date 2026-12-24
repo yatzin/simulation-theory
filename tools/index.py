@@ -226,7 +226,7 @@ def render(cards, order):
 </div>{chart(cards)}</div></header>
 <nav class="jump" aria-label="Themes"><div class="in">{jump}</div></nav>
 <main>{groups}</main>
-<footer><p>Grouped by the themes in the topic list.</p></footer>
+<footer><p>Grouped by the themes in the topic list. Researched and written with help from Claude, an AI model made by Anthropic; every page cites its sources.</p></footer>
 </html>
 '''
 

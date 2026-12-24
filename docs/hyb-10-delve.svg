@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 414" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes hyb-10-dv-draw{0%{stroke-dashoffset:1}65%,96%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.hyb-10-dv-line{stroke-dasharray:1 1;animation:hyb-10-dv-draw 10s linear infinite}
+@keyframes hyb-10-dv-ak{0%,40%{opacity:0}44%,96%{opacity:1}100%{opacity:0}}
+.hyb-10-dv-a{animation:hyb-10-dv-ak 10s linear infinite}
+@keyframes hyb-10-dv-bk{0%,65%{opacity:0}69%,96%{opacity:1}100%{opacity:0}}
+.hyb-10-dv-b{animation:hyb-10-dv-bk 10s linear infinite}
+}</style>
+<text x="20" y="30" style="fill:#ffffff" text-anchor="start" font-weight="bold">The word “delve” in science and technology podcasts</text><text x="20" y="60" style="fill:#c4bdf3" text-anchor="start" font-size="18">Compared with the estimate of how often it would have been said without ChatGPT</text><path d="M90 275.0H860" style="stroke:#c4bdf3;fill:none" stroke-width="3" stroke-dasharray="9 7"/><text x="90" y="261.0" style="fill:#c4bdf3" text-anchor="start" font-size="17">no-ChatGPT estimate</text><path d="M270 90V330" style="stroke:#6f63cf;fill:none" stroke-width="2"/><text x="270" y="354" style="fill:#c4bdf3" text-anchor="middle" font-size="18">ChatGPT released, Nov 2022</text><path class="hyb-10-dv-line" pathLength="1" d="M90 275.0L150 272.4L210 277.6L270 275.0C350 267.2 400 197.0 470 171.0S560 150.2 600 181.39999999999998S720 314.0 830 314.0" style="fill:none;stroke:var(--accent)" stroke-width="6" stroke-linecap="round"/><g class="hyb-10-dv-a"><text x="520" y="100" style="fill:#ffffff" text-anchor="middle" font-size="21" font-weight="bold">about 44% above</text><text x="520" y="123" style="fill:#c4bdf3" text-anchor="middle" font-size="17">months 13 to 18 after release</text></g><g class="hyb-10-dv-b"><text x="790" y="354.0" style="fill:#ffffff" text-anchor="middle" font-size="21" font-weight="bold">about 15% below</text><text x="790" y="377.0" style="fill:#c4bdf3" text-anchor="middle" font-size="17">last six months recorded</text></g><text x="20" y="400" style="fill:#c4bdf3" text-anchor="start" font-size="18">A simplified diagram of the reported gaps, not the measured curve.</text>
+</svg>

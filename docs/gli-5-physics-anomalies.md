@@ -2,10 +2,10 @@
 id: gli-5
 title: Are the physics anomalies glitches in the code?
 covers: [gli-5, gli-6, gli-7, gli-8]
-updated: 2026-12-22
-phenomenon: {rating: Contested, reason: "All four were real measurements. One has closed (muon g-2), two are open disagreements between methods (neutron lifetime, Hubble constant), and one is a handful of detections whose source is unknown (the cosmic rays)."}
-link: {rating: None, reason: "Each case has a plain explanation in progress, and the one simulation test I found that touches them (a grid pattern in cosmic-ray directions) has no reported result that I could find."}
-art: {file: gli-5.svg, alt: "Four horizontal tracks. Muon g-2 has two overlapping markers. Neutron lifetime and Hubble constant each have two markers joined by a yellow bar. Cosmic ray energy has a dashed line and a marker beyond it.", caption: "The four cases in one picture: one gap closed, two methods still disagreeing, one particle past its expected limit. Each row has its own scale, and positions are schematic."}
+updated: 2026-12-23
+phenomenon: {rating: Contested, reason: "All four were real measurements. One (muon g-2) shows no gap with the current prediction, though a dispute over its inputs remains; two are open disagreements between methods (neutron lifetime, Hubble constant), and one is a handful of detections whose source is unknown (the cosmic rays)."}
+link: {rating: None, reason: "Each case still has ordinary explanations to work through, and the one proposed simulation test that touches them (a grid pattern in cosmic-ray directions) has no known reported result."}
+art: {file: gli-5-hero.svg, alt: "Four panels: a wobbling particle, two clocks, galaxies moving apart, and a particle striking from the sky.", caption: "Four unsolved or recently unsolved puzzles that get called glitches: a particle that wobbles, a particle that dies, a universe that expands and a particle from space."}
 sources:
   1: {title: "Muon g-2 achieves record precision, but theoretical tensions remain", who: Alex Keshavarzi, Physics World, year: 2025, url: "https://physicsworld.com/?p=122774", read: full}
   2: {title: "Measurement of the Positive Muon Anomalous Magnetic Moment to 127 ppb", who: Muon g-2 Collaboration, year: 2025, url: "https://arxiv.org/abs/2506.03069", read: abstract}
@@ -23,215 +23,185 @@ sources:
   14: {title: "Detection of a Cosmic Ray with Measured Energy Well Beyond the Expected Spectral Cutoff due to Cosmic Microwave Radiation", who: "D. J. Bird and others (Fly's Eye)", year: 1994, url: "https://arxiv.org/abs/astro-ph/9410067", read: abstract}
   15: {title: "Oh-My-God particle", who: Wikipedia, year: 2026, url: "https://en.wikipedia.org/wiki/Oh-My-God_particle", read: part}
   16: {title: "Constraints on the Universe as a Numerical Simulation", who: "Silas Beane, Zohreh Davoudi and Martin Savage", year: 2012, url: "https://arxiv.org/pdf/1210.1847", read: part}
-  17: {title: "Simulation hypothesis", who: Wikipedia, year: 2026, url: "https://en.wikipedia.org/wiki/Simulation_hypothesis", read: part}
   18: {title: "Government Physics Experiment Suggests Something Unknown Is Influencing Reality", who: "Becky Ferreira, Vice", year: 2021, url: "https://www.vice.com/en/article/major-physics-experiment-suggests-something-unknown-is-influencing-reality/", read: part}
 ---
 ## Hook
 
-Four famous physics puzzles get called "glitches in the matrix" online: a muon that wobbled wrongly, a neutron that decays at two different speeds, an expanding universe with two different rates, and a cosmic ray that shouldn't exist. The short answer is that none of them behaves like a glitch. The muon puzzle was settled by a better calculation in 2025. The other three are real, open and unexplained, but they look like measurement or astrophysics problems, and nobody has shown a link to a simulation.
+Online, four puzzles from real physics experiments and telescopes get passed around as glitches in the Matrix. A tiny particle wobbled the wrong amount. Another one seems to die on two different schedules. The universe appears to be expanding at two different speeds, and a particle arrived from space carrying more energy than it should have been able to keep.
 
-## Verdict
+All four began as real measurements made by careful people, which is why they're worth a closer look. If our world were a computer program, mismatches like these might be where the program shows. To judge that, you need to know what each puzzle is, and how physicists decide that a mismatch is real.
 
-The anomalies are real as measurements, and they differ a lot in status. Muon g-2: the final Fermilab result and a new lattice-based prediction agree, so the old gap is gone, though a tension between two ways of computing the prediction remains. [1, 3] Neutron lifetime: beam and bottle experiments still differ by roughly 5 sigma, and the community is waiting for new results. [4] Hubble tension: the local and early-universe values still differ, and 2026 papers argue about whether the dispute is in the data, the analysis or the physics. [8, 9, 10] Cosmic rays: the detections are secure, and the source of the two record events is unknown. [12, 13]
+## When do two numbers really disagree?
 
-For the simulation link, my read is None. I found no source in which a physicist working on these cases proposes a simulation reading as a serious explanation. The one proper simulation paper that touches them uses them as bounds, not as glitches. [16]
+An anomaly, in physics, is a place where two things that should match don't. A measurement differs from a prediction, or two ways of measuring the same quantity give different answers.
 
-## The theory
+No measurement is exact, so every good result comes with an uncertainty, a range showing how far off it could plausibly be. You've seen this written as something like 10 ± 2. If two results have ranges that overlap, the difference between them may be nothing but chance. If the ranges sit far apart, chance becomes a poor explanation.
 
-The popular version goes like this. A simulation runs on finite hardware, and finite hardware has rounding errors, approximations and limits. So a place where physics gives two answers, or an energy that goes past a limit, might be the code showing through. The topic entries behind this page list the fringe versions: method-dependent constants as "approximate physics", a cosmic ray over the limit as a cap that wasn't enforced, and a rendering budget that changes with scale. I couldn't find those readings in any of the papers or news reports I opened, so treat them as online speculation and not as a published argument.
+![Two pairs of results drawn as dots with error lines. The first pair's lines overlap, the second pair's are far apart.](gli-5-errorbars.svg "The same idea applies to every puzzle here: what counts is the size of a gap compared with the uncertainty. A simplified diagram, not measured data.")
 
-There is a serious cousin of the idea. In 2012 Beane, Davoudi and Savage asked what a simulation on a space-time grid would look like, using the way physicists simulate the strong force today as a guide. They bounded the grid spacing using the muon g-2, the fine-structure constant and the cutoff in the cosmic-ray energy spectrum. The cutoff gave the tightest bound. [16] Their paper says a simulation of that kind "could reveal itself in the distributions of the highest energy cosmic rays". [16] That's a test with a stated prediction, which a glitch story lacks. It doesn't claim the anomalies themselves are evidence.
+Physicists measure a gap in units of the combined uncertainty, called sigma. A gap of one sigma happens by luck all the time. Five sigma is the usual bar for announcing a discovery, often quoted as a chance of about 1 in 3.5 million. [18]
 
-## In plain words
+Sigma has a blind spot. It tells you how unlikely a random fluke is, and says nothing about a mistake built into the method, such as a miscalibrated instrument or a wrong assumption in a calculation. Physicists call that a systematic error. It pushes the result the same way every time, so repeating the measurement doesn't remove it.
 
-Think of two shopkeepers who weigh the same sack of flour and get different weights. One weighs it on a scale and one counts the cups it fills. A tourist might say the sack changes weight depending on who looks. A shop inspector says one of them has a miscalibrated tool, and goes to check both. That's the neutron and the Hubble constant.
+## Why anyone calls these glitches
 
-The analogy breaks in two places. A sack can be weighed a third way by anyone, and for the neutron and the expansion rate people are building third ways now. And a real "glitch" in a game is the same every time you hit it. These disagreements shift as methods improve, which is what errors do.
+The idea behind the online posts is the [simulation hypothesis](phl-1-bostrom-multiverse.md): our world, including us, is a computer simulation run by someone else. A computer has limited memory and speed, so a simulation might have to round numbers, use shortcuts or set maximum values. A spot where physics gives two answers, or where something exceeds a limit, might then be a shortcut showing through.
 
-## Evidence for
+That is a reasonable thing to wonder about. It also has to compete with the explanations physicists meet every week: a systematic error, something unknown out in space, or a law of nature that nobody has written down yet. So for each puzzle, the question is whether anything about it points to a computer in particular.
 
-### Two of the cases are still open and unexplained
+## The muon that wobbled
 
-The Hubble tension has lasted a decade, exceeds what a statistical fluke would give, and, in the 2025 community report's words, has "withstood extensive scrutiny of both observational data and analysis techniques". [9] The neutron beam-bottle gap is roughly 5 sigma. [4] Neither is a case of one lone outlier. If you wanted to say "physics doesn't fully close here", these are the strongest examples.
+A muon is a heavier cousin of the electron, about 200 times as massive. [18] It behaves like a tiny magnet. Put it in a magnetic field and that magnet swings round in a circle, the way the axis of a tilted spinning top does.
 
-### Two correct methods giving two answers looks odd
+![A particle with an arrow that swings in a circle inside a magnetic field.](gli-5-muon.svg "A muon's own magnet swings round in a magnetic field, and the speed of the swing reveals how strong that magnet is. A simplified diagram, not to scale.")
 
-Beam experiments give a neutron lifetime of 888.1 ± 2.0 s and bottle experiments 877.8 ± 0.3 s. [4] The early-universe route gives a Hubble constant of 67.4 km/s/Mpc, while most local measurements fall around 73. [8] A reader who likes the simulation idea can say a world with approximate physics might give method-dependent answers. That's my paraphrase of the topic entries, and I didn't find a paper that makes the argument.
+The speed of that swing reveals the strength of the muon's magnet. The simplest version of the theory gives a round number for it, 2. The real value is slightly higher, because of subtle quantum effects in which other particles briefly come and go around the muon. The small excess is what physicists call "g minus 2". [1]
 
-### The cosmic rays sit past an expected limit
+Physicists can also calculate the excess from the Standard Model, their established theory of particles and forces. If the calculation and the measurement disagree, something is affecting the muon that the theory leaves out. For decades the measured value ran higher than the predicted one. [1]
 
-The 1991 Fly's Eye event had an energy of 320 ± 90 EeV (about 51 joules). The authors wrote that a cutoff in the cosmic-ray spectrum from collisions with background light "should occur below this energy" unless the particle came from less than about 30 Mpc away. [14] The 2021 Amaterasu event, at 244 EeV, points back to an empty region, and its discoverers list "an incomplete knowledge of particle physics" among the possible explanations. [13] Co-author John Belz said he was "just spit-balling crazy ideas" like defects in spacetime, since there is no conventional explanation. [12]
+In April 2021, a new experiment at Fermilab near Chicago backed up an earlier one, and the gap reached 4.2 sigma, odds of about 1 in 40,000 against a statistical fluke. News coverage said the result suggested "something unknown is influencing reality". [18]
 
-### A grid simulation could, in principle, cap particle energies
+The hard part of the calculation involves short-lived bits of the strong force, the force that holds atomic nuclei together. There are two ways to work out that piece. The older way feeds in data from other experiments, in which electrons collide with their antimatter partners. The newer way, called lattice QCD, chops space and time into a fine grid of points and simulates the strong force on a supercomputer. [1]
 
-Beane and colleagues show that a hypercubic lattice puts a ceiling on the energies that can be represented, which is why the cosmic-ray cutoff sets the tightest bound on the grid spacing. [16] So a "hard cap" glitch is the kind of thing a grid simulation would produce. The same paper adds that the direction pattern of the highest-energy rays is where it would show. [16]
+The older way ran into trouble. A recent experiment called CMD-3 disagreed sharply with decades of earlier data, so sharply that the international group responsible for the recommended prediction, the Muon g-2 Theory Initiative, couldn't combine the results in a meaningful way. It switched to the grid calculations, on which several independent teams agree. That moved the prediction upward. [1, 3]
 
-## Evidence against
+In June 2025 the Fermilab team released its final result, from more than a trillion muons, precise to 127 parts per billion. [1, 2] It agrees with the new prediction. [1, 3]
 
-### The muon case closed
+![The 2025 predicted and measured values as dots with uncertainty lines that overlap.](gli-5-muon-compare.svg "Prediction and measurement in 2025. The measured dot sits well inside the range of the prediction. Drawn from the published values.")
 
-For decades the measured value ran above the prediction. [1] In 2025 the Muon g-2 experiment released its final result at 127 parts per billion after measuring more than a trillion muons, and the Theory Initiative's new prediction, with the hardest piece calculated by lattice QCD (simulating the strong force on supercomputers), agrees with it. [1, 2, 3] Multiple independent lattice groups got consistent values. [1] So the "gap" came from the older way of getting one input, not from the muon. A tension remains between the lattice values plus the CMD-3 data on one side and decades of older data on the other, and its origin is unknown. [1]
+In the units of the picture, the measurement is about 116,592,071 and the prediction 116,592,033. The published difference is 38, with an uncertainty of about 63, so the gap is smaller than the doubt about it. [2, 3] Notice where that doubt comes from: the prediction is about four times fuzzier than the measurement. [3]
 
-### The neutron gap points at measurement error
+So there is no gap today, and also no final word. Nobody knows why CMD-3 and the grid calculations clash with the older data. [1] If new data end up supporting the older numbers, the gap comes back. The Theory Initiative itself says the matter is far from settled. [1]
 
-The beam method counts protons and neutron flux and depends on an absolute detector calibration, which the NIST team has worked hard on. [4] The bottle method counts surviving ultracold neutrons, and the UCN-tau result of 877.75 s came from three blinded analyses. [5] The CERN Courier meeting report says other studies "largely excluded" exotic decay channels as the explanation. [4] New results from Los Alamos, NIST, J-PARC and PSI "should clarify" things in the coming years, and J-PARC uses an entirely different detection method. [4]
+The 2021 excitement shows what sigma can't do. A 1 in 40,000 gap made a fluke unlikely, but the open question turned out to be what went into the prediction.
 
-### The Hubble measurements disagree with each other, not just with the early universe
+## The neutron with two lifetimes
 
-The Chicago-Carnegie team gets 70.39 ± 1.22 (stat) ± 1.33 (sys) from red-giant stars with Hubble and Webb data, and says this is consistent with standard cosmology. [6] A surface-brightness-fluctuation team gets 73.8 and a lensed-quasar team gets 72.1. [8] Duke's Dan Scolnic says the CCHP result changes back to a higher value if its supernova sample is completed. [8] Webb observations of Cepheids found no photometric crowding bias in the Hubble data. [7] The 2025 community report puts the local value at 73.50 ± 0.81, 7.1 sigma from the cosmic microwave background value and 5.0 sigma from a DESI-based value. [9] Meanwhile the early-universe side is moving too. DESI's 2025 data prefer dark energy that evolves, and Turner and Huterer showed in 2026 that analysing local data with those models can lower the local H0 by up to 2.5 km/s/Mpc. [10, 11] A cosmologist quoted by Physics World says the two sides are "in only mild disagreement" at the level of calibration choices. [8]
+Neutrons are one of the building blocks of atomic nuclei. Pull one out on its own and it doesn't last. It breaks apart, leaving a proton behind, along with other light particles. How long a neutron lasts varies from one to the next, so physicists quote the average, about 880 seconds, or just under 15 minutes. [4]
 
-### The cosmic-ray energies are less extreme than the headlines
+There are two main ways to measure it. In the bottle method, you trap a batch of very slow neutrons using magnetism and gravity, wait, and count how many are left. In the beam method, you send a stream of neutrons through a counting zone and catch the protons that appear as some of them break apart. Knowing how many neutrons went through, you can work out how fast they are dying. [4]
 
-Utah's release says the particle "should not exist" for a cosmic ray from other galaxies, and the Telescope Array team says the event might involve particle physics not yet known, with unknown sources and magnetic deflection also on the list. [12, 13] The Fly's Eye energy has a 90 EeV uncertainty (my arithmetic: about 230 to 410 EeV). [14] The Amaterasu energy has a systematic range from 168 to 295 EeV. [13] A 2025 study cited on Wikipedia finds fewer than about 70% of very-high-energy cosmic rays are protons, and and my understanding, not checked in a source I opened, is that heavier nuclei would change the cutoff arithmetic. [15] The Telescope Array has since seen more than 30 ultra-high-energy cosmic rays, none near the 1991 energy, and hundreds of events above 5.7 × 10^19 eV. [12, 15] None of this needs the code to misbehave.
+![On the left, neutrons in a bottle disappear one by one. On the right, a stream of neutrons passes through a zone and protons drop into a detector.](gli-5-neutron.svg "The bottle counts which neutrons are still there. The beam counts the protons left by those that broke apart. A simplified diagram, not to scale.")
 
-### A glitch should be reproducible and structural
+The two should agree, and they don't. Bottle experiments give 877.8 ± 0.3 seconds. Beam experiments give 888.1 ± 2.0 seconds. [4]
 
-My reasoning, not a sourced claim: a simulation artefact would be tied to a grid, a limit or a rounding rule, and would look the same however you measured it. These cases moved when the methods changed. The muon gap closed when a calculation changed. The neutron and Hubble numbers disagree by method, and the direction of the answer depends on the sample. That's the signature of an error to be found, not of a fixed rule.
+The gap is 10.3 seconds. Combining the two uncertainties (the square root of 2.0² + 0.3²) gives about 2.0 seconds, and 10.3 divided by 2.0 is about 5. A 5 sigma gap is very hard to blame on luck. [4]
 
-## Existing studies
+One exciting explanation was that some neutrons vanish in an unknown way that produces no proton. The bottle would count them as gone, while the beam would never see them, find too few protons and conclude that neutrons live longer. That matches the direction of the gap. Other studies have largely ruled it out, along with other exotic processes. [4]
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Muon g-2 Collaboration [2] | 2025 | Storage ring, muon precession | More than a trillion muons [1] | 127 ppb precision | Final of a series, theory side cross-checked by lattice groups [1] |
-| Theory Initiative [3] | 2025 | Standard Model prediction, lattice QCD for hadronic part | Many groups | Agrees with the experiment [1] | Several lattice groups agree [1] |
-| Gonzalez and others [5] | 2021 | Magneto-gravitational bottle (UCN-tau) | About 38 million neutrons counted | 877.75 s | Bottle average 877.8 ± 0.3 s [4] |
-| Beam experiments [4] | Averaged | Cold neutron beam, proton counting | Several experiments | 888.1 ± 2.0 s | Beam–bottle gap unresolved |
-| Freedman and others [6] | 2024 | Red-giant tip, Hubble plus Webb | 24 supernova calibrators | 70.39 ± 1.22 ± 1.33 | Disputed [8] |
-| Riess and others [7] | 2023 | Webb check on Cepheids | More than 330 Cepheids | No crowding bias | Not found |
-| H0DN [9] | 2025 | Network of distance indicators | Community effort | 73.50 ± 0.81 | Critiqued in 2026 preprints I haven't opened |
-| DESI [11] | 2025 | Baryon acoustic oscillations | 14 million galaxies and quasars | Consistent with flat LCDM; evolving dark energy also fits | Needs other surveys |
-| Bird and others [14] | 1994 | Fly's Eye air-shower detector | One event | 320 ± 90 EeV | Later events, none as high [12] |
-| Telescope Array [13] | 2023 | Surface detector array | One event | 244 EeV, points to a void | Single event |
-| Beane and others [16] | 2012 | Lattice-spacing bounds from g-2, alpha and the cutoff | Calculation | Inverse spacing above about 10^11 GeV | No experimental test found |
+The less exciting explanation is a systematic error in one method or both. The beam method depends on knowing exactly how many neutrons its detector misses or catches, and a team at the US National Institute of Standards and Technology has put great effort into that calibration. [4] The most precise bottle experiment, UCNtau at Los Alamos, counted about 38 million surviving neutrons and analyzed them three independent ways without knowing the answer in advance. It got 877.75 seconds. [5]
 
-None of these is a test of a simulation, except the last row, which is a calculation with a prediction.
+This doesn't mean a neutron has two lifetimes. It means two kinds of experiment get different averages, and nobody has yet found out why. When 40 representatives of the running experiments met in Switzerland in September 2025, the expectation was that new results from four laboratories should clear things up in the coming years. One of them, in Japan, uses a quite different technique. [4]
 
-## What people get wrong
+## The universe with two expansion rates
 
-### "The muon result proves new physics"
+The universe is expanding. Space between distant galaxies is stretching, so from where we sit, nearly all of them are moving away. The farther off a galaxy is, the more stretching space lies in between, and the faster it recedes.
 
-The 2021 coverage said the first Fermilab result suggested "something unknown is influencing reality". [18] The final 2025 result and the lattice prediction agree, so that headline didn't hold. [1] I only read the Vice article, not the underlying 2021 papers.
+![Four galaxies in a row, shown earlier and later. All the gaps grow, and the farthest galaxy moves farthest.](gli-5-expansion.svg "When every gap grows by the same proportion, a galaxy three times as far away moves away three times as fast. A simplified diagram, not to scale.")
 
-### "The neutron has two lifetimes"
+The rate is called the Hubble constant. A value of 70 means that a galaxy one megaparsec away (about 3.3 million light years) is receding at 70 kilometers per second, and one twice as far at twice that speed.
 
-It has one. Two kinds of experiment get different averages, and the likely culprit is something systematic that no one has found yet. [4]
+The first way to find it starts long ago. A faint glow of microwaves, left over from the hot young universe, still fills the sky. Physicists measure the patterns in that glow, then use their standard model of cosmology to work forward to what the expansion rate should be today. The answer is about 67. [8]
 
-### "The Hubble tension proves the Big Bang is wrong"
+The second way looks nearby. You measure how far away galaxies are and how fast they're receding. Speed is the easier part, read from how much a galaxy's light has been stretched. Distance is hard, so astronomers build it in steps, like a ladder: nearby stars of known brightness calibrate brighter beacons, such as exploding stars called supernovae, which can be seen much farther away. [8]
 
-Physics World frames it as two options: unknown systematic errors in the measurements, or standard cosmology needs new physics. [8] The same article quotes researchers on both sides, and the newest data are being re-analysed in light of evolving dark energy. [10]
+Most nearby measurements come out around 73. [8] In 2025 a large collaboration pooled many methods and got 73.50 ± 0.81. [9] Against the microwave-glow value it used, 67.24 ± 0.35, the gap is 6.26. The combined uncertainty is about 0.88, so that's 7.1 sigma, or a difference of about 9%. [9] This mismatch is called the Hubble tension.
 
-### "The Oh-My-God particle broke the laws of physics"
+The collaboration says it has persisted for a decade, is too large to be a statistical fluke and has "withstood extensive scrutiny of both observational data and analysis techniques". [9] A second early-universe estimate, based on how galaxies are spaced across the sky and not on the glow's patterns, also comes out low, at 68.51 ± 0.58, 5.0 sigma from the nearby value. [9]
 
-It's a measurement of a very high energy, with no known source, and the claim that it exceeded the cutoff depends on how far it travelled. [14] Nothing about the event breaks a law, and the Utah release says no origin has been found. [12]
+Not every nearby team gets the same answer, though. The chart shows several.
 
-### "Amaterasu was the biggest cosmic ray ever"
+![Six values of the expansion rate on one scale. The two early-universe values are near 67 to 69 and the nearby values range from about 70 to 74.](gli-5-h0.svg "Early-universe values sit on the left and most nearby values on the right, with one team in between. The red giant line combines that team's three uncertainties. Plotted from published values.")
 
-It's the second highest. The 1991 event is still the record. [12, 15]
+Wendy Freedman's team in Chicago uses a particular kind of aging red giant star as its distance marker, observed with the Hubble and James Webb space telescopes. It gets 70.39, with uncertainties of 1.22 (statistical) and 1.33 (systematic) plus a smaller one from the supernovae, and says this fits the standard model with no new physics. [6]
 
-### "A simulation predicts these anomalies"
+Dan Scolnic, an astronomer at Duke University, disagrees. He points to a study he co-authored which found that using the Chicago star measurements with a fuller set of supernovae pushes the value back up. [8] Freedman didn't respond to Physics World's request for an interview. [8]
 
-I found no paper that does. Beane and colleagues use g-2 and the cosmic-ray cutoff to bound a lattice spacing, which is a different thing from calling them glitches. [16]
+Others avoid supernovae altogether. A team that reads distances from the grainy texture of far-off galaxies gets 73.8. Another, timing flickers in quasars (very bright galaxy centers) whose light is bent around other galaxies, gets 72.1. [8] Joe Jensen, who leads the first of these, cautioned that the uncertainties still leave room, and that we may soon learn whether ordinary choices about which galaxies to use and how to process the data can explain the disagreement. [8]
 
-## People and story
+One suspect has been checked. In crowded fields, the light of neighboring stars can blend with a distance-marker star and make it look brighter than it is. Sharper James Webb images of more than 330 such stars in two galaxies, of a type called Cepheids, found no sign that this had skewed the earlier Hubble telescope measurements. [7]
 
-Fly's Eye detected the 1991 particle in Utah, and the group reported it in 1994 as well beyond the expected cutoff. [14] The Telescope Array, a field of 507 detector stations outside Delta, Utah, caught the 2021 event. [12] The name Amaterasu comes from the sun goddess in Japanese mythology. [12]
+The other possibility is that the standard model of cosmology is missing something. [8] That model assumes dark energy, the name for whatever is speeding up the expansion, stays constant. In 2025 a survey of more than 14 million galaxies and quasars, called DESI, found hints, when its results are combined with other data, that it changes over time. The strength of the hint ranges from 2.8 to 4.2 sigma depending on what is combined, short of the usual bar. [11]
 
-The Hubble dispute has two named camps in the sources I read. Wendy Freedman's team finds a lower value and Dan Scolnic says their supernova sample is incomplete, while Freedman didn't respond to Physics World's request for an interview. [8] Joe Jensen's team found a high value by a method that uses neither Cepheids nor supernovae. [8]
+Cosmologists Michael Turner and Dragan Huterer showed in 2026 that if you analyze the nearby data while allowing for changing dark energy, the local value can drop by as much as 2.5. Once other data restrict how dark energy may change, the drop is smaller, between about 0.5 and 1.1. [10] That narrows the gap without closing it.
 
-The muon story has an unusual feature. The author of the Physics World piece, Alex Keshavarzi, works on both the Fermilab experiment and the Theory Initiative, so the same person sits on both sides of the comparison. [1] That's from the author's note on the page.
+None of this says the Big Bang is wrong. The open choice is between unknown errors in the measurements and a standard model that needs an addition. [8]
 
-Beane, Davoudi and Savage wrote the simulation paper as lattice-QCD physicists, using the history of their own field's computing as the model. [16]
+## The particle with too much energy
 
-## Existing media
+Space is crossed by fast charged particles called cosmic rays. When one hits the upper atmosphere it sets off a shower of other particles, which spreads out as it falls. Detectors on the ground catch the shower and work backward to the energy and direction of the original particle. [12]
 
-I opened two web pages that count as media, and I haven't watched any film or video for this page.
+In 1991 the Fly's Eye detector in Utah recorded one carrying 320 exa-electronvolts, give or take 90. [14] An exa-electronvolt is a billion billion of the small energy units physicists use. In everyday units it was about 51 joules, packed into a single subatomic particle. [14] It became known as the Oh-My-God particle. [15]
 
-- Becky Ferreira's April 2021 Vice article, headlined "Government Physics Experiment Suggests Something Unknown Is Influencing Reality", covers the first Fermilab muon result. It's the most vivid example I found of the "glitch" register, and the 2025 final result went the other way. [1, 18]
-- Wikipedia's simulation-hypothesis article summarises Beane and colleagues' lattice proposal and the 2017 Campbell and others paper on testing the idea. It names neither the neutron nor the Hubble tension as evidence. [17]
+The surprise comes from that leftover microwave glow. It fills all of space, so a particle crossing the universe keeps running into it. Above a certain energy, each collision is violent enough to create new particles, and the cosmic ray loses energy every time. So after a long journey, protons should rarely arrive above about 50 of those units. This ceiling is called the GZK cutoff, after three physicists (Greisen, Zatsepin and Kuzmin). [12, 14]
 
-Overdone: "the universe has a bug" headlines for any number that two groups disagree on. Not covered in anything I came across: the fact that the one simulation paper to use g-2 and cosmic rays uses them to set a limit, and that the muon case has since closed. [1, 16]
+![A particle crosses space, hits microwave photons and loses energy at each collision.](gli-5-cosmic.svg "A particle starting with very high energy should be worn down below a ceiling over a long enough trip. A simplified diagram, not to scale.")
 
-## What would prove it wrong
-
-### Already tried
-
-- Is the muon gap new physics? The final Fermilab number and the lattice prediction agree. [1, 3]
-- Are Cepheid measurements biased by crowded stars? Webb found no such bias. [7]
-- Do exotic neutron decays explain the neutron gap? Other studies largely excluded them. [4]
-
-### Could still be done
-
-- New neutron-lifetime results from Los Alamos, NIST, J-PARC and PSI. [4]
-- Settle the Hubble constant by methods that share no calibration, such as lensed quasars and the planned Webb samples, and see whether the answer lands on one value. [8, 9]
-- Check whether DESI's evolving dark energy survives other surveys, since it shifts what the local value is compared with. [10, 11]
-- Find the source of the Amaterasu event, or collect more events at that energy and see whether arrival directions show any grid pattern. [13, 16]
-
-### What a real simulation glitch would have to look like
-
-This is my reasoning. A glitch from a finite simulation should be the same in every instrument, tied to something structural such as a direction, a cap or a step size, and should survive better measurements. Beane and colleagues give one version: a lattice would put a preferred set of directions on the sky at the highest energies. [16] None of the four cases has that shape. Two depend on the method, one closed when the method improved, and one is a single event with an error bar. [1, 4, 8, 14]
-
-## Rabbit holes
-
-- Tests for a simulation, including the grid idea. See [the tests page](phy-12-tests.md).
-- What counts as a "glitch" in everyday life. See [the Mandela effect page](gli-1-mandela-effect.md).
-- Why a bigger error bar can do more than a new theory: the muon case shows a prediction can move by a method change alone.
-- Whether any real "lattice cutoff" is detectable in direction data from Auger and Telescope Array. I haven't opened those datasets.
-- For your two hypotheses: none of the four cases touches [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md) or [hypothesis B](../topics/hypothesis-b-thinking-in-words.md). That's my comparison, with no source behind it.
-
-## Content kit
-
-### 60-second script
-
-Four physics puzzles get called glitches in the matrix. Are they?
-
-The muon was the big one. For decades its wobble disagreed with theory. In 2025 the final experiment came in, a better calculation came in, and they agree. [1]
-
-The neutron lifetime depends on how you measure it: 888 seconds one way, 878 the other. That's five sigma, and exotic explanations have been largely ruled out. Better odds it's a systematic error. [4]
-
-The Hubble tension is the same story at cosmic scale. The local universe says about 73, the early universe 67. Teams are still arguing about calibration, and new dark-energy data might move both. [8, 9, 10]
-
-And the Oh-My-God particle? One cosmic ray, 1991, past the expected cutoff, source unknown. [14]
-
-Here's what a real glitch would look like: the same in every instrument, tied to a grid. Nobody has seen that. [16]
-
-### Slide outline
-
-1. Title and the four tracks picture
-2. The muon wobble: 2021 headline versus 2025 result
-3. Neutron beam versus bottle, with the two numbers
-4. Hubble tension: three methods, three answers
-5. The Oh-My-God particle and Amaterasu
-6. What a real glitch looks like
-7. The lattice-cutoff paper, in one slide
-8. Scorecard: closed, open, open, unexplained
-9. Close: what would you check first?
-
-### Short quotes
+The ceiling applies to long trips. The Fly's Eye team wrote that it should hold unless the particle had come less than about 30 megaparsecs, roughly 100 million light years. [14] So the source ought to be fairly close. Yet the known kinds of objects that might be able to fire such particles tend to be more than 160 million light years away. [12] A University of Utah news release put it bluntly. [12]
 
 > "Simply put, the particle should not exist." [12]
 
-> "could reveal itself in the distributions of the highest energy cosmic rays" [16]
+In 2021 it happened again. The Telescope Array, a grid of 507 detector stations in the Utah desert, caught a particle of 244 exa-electronvolts. It was named Amaterasu, after the sun goddess in Japanese mythology. It is the second highest on record, behind the 1991 event. [12, 13]
 
-> "apparently eliminating the discrepancy" [1]
+The uncertainty is wide. Besides a statistical spread of 29 either way, a possible systematic error puts the value anywhere from 168 to 295. [13] Even the low end is far above the ceiling.
 
-> "withstood extensive scrutiny of both observational data and analysis techniques" [9]
+Particles this energetic should be bent only slightly by magnetic fields, so you should be able to point back along their path to where they came from. Amaterasu's path points to the Local Void, a nearly empty region of space. [12, 13] The team lists three possibilities: the magnetic fields bent it a lot after all, there is an unidentified source in our cosmic neighborhood, or our knowledge of particle physics is incomplete. [13]
 
-### Visual ideas
+There is also the question of what these particles are. The Amaterasu particle was probably a proton. [12] The 1991 one is unidentified, and a 2025 study found that fewer than about 70% of very high energy cosmic rays are protons, the others probably being heavier atomic nuclei. [14, 15] Heavier nuclei are bent more by magnetic fields, which would make their arrival direction a poorer guide to the source. [12]
 
-- The four-track picture at the top of this page. Drawn for this project, so free to use.
-- A timeline of the muon story, 2001 to 2025. Needs drawing.
-- A map of the Telescope Array in Utah. Any photo needs a licence check.
-- Plot of H0 values from the sources on one axis. Needs drawing from the numbers on this page.
+These particles are rare but real. The two record events were caught by different detection techniques, and the Telescope Array has seen more than 30 ultra-high-energy cosmic rays, none approaching the 1991 energy. [12] Their origin is unknown. That's a gap in astronomy and perhaps in particle physics, and it doesn't mean any law has been broken. One of the study's authors, John Belz of the University of Utah, mentioned ideas as wild as defects in the structure of spacetime, while adding that he was "just spit-balling crazy ideas that people are coming up with because there's not a conventional explanation". [12]
 
-## Sources and gaps
+## The one serious test of a simulation grid
 
-What I couldn't open or settle:
+Could any of this be used to test the simulation hypothesis? In 2012 the physicists Silas Beane, Zohreh Davoudi and Martin Savage tried something like it. They worked on lattice QCD, the same grid method that the current muon prediction relies on, and they asked a simple question. Suppose our whole universe were computed on a cube-shaped grid like theirs. What would we notice from inside? [16]
 
-- The two arXiv abstracts for the muon papers ([2], [3]) showed only authors and the start of the abstract in my fetch, so I took the numbers (127 ppb, trillion muons, lattice agreement) from Physics World. [1]
-- Physics World's Hubble article is partly behind a free sign-in, so I read the part the page showed. [8]
-- I didn't open the 2026 critiques of the H0DN report or the local-void paper that came up in search, so I don't use them as sources.
-- I didn't open the Science paper on Amaterasu or any Pierre Auger composition paper. The 2025 composition claim comes only from Wikipedia. [15]
-- I read the Beane paper's abstract and the section on the cosmic-ray cutoff, not its full argument or its treatment of the g-2 bound. [16]
-- I found no source in which a named physicist calls the neutron, Hubble or cosmic-ray cases glitches in a simulation. If one exists, I didn't find it.
-- The 2021 Brookhaven and first Fermilab results, and the 2021 significance figures, are known to me only through the Vice article. I didn't verify them against a primary paper.
-- I haven't watched any video or film on these topics.
+To answer it they had to assume how the simulators work, and they chose an early, crude version of their own method. On those assumptions a grid would leave marks. One would be a slight shift in the muon's magnetism, so they took the mismatch that existed then and asked how coarse the grid could be if it were the cause. [16]
+
+The sharpest limit came from cosmic rays. A grid can't carry a particle with unlimited energy: the coarser the spacing, the lower the maximum. Since we see particles with enormous energies, any such grid must be extraordinarily fine. [16]
+
+They also proposed something to look for. If the grid itself is what trims off the highest energies, the arrival directions of those particles shouldn't be even across the sky. They should follow a pattern with the symmetry of a cube. [16] In their words, such a simulation "could reveal itself in the distributions of the highest energy cosmic rays". [16]
+
+![Two sky circles. In the first, arrival points are scattered evenly. In the second, they cluster in a regular pattern.](gli-5-grid.svg "The kind of difference the test looks for. An illustration of the idea, not data.")
+
+This is what the glitch posts lack: a statement, made in advance, of what would look different. It also has limits. If the grid is much finer than that limit, ordinary physics trims the energies first and hides the pattern. [16] A different simulator design might leave other marks or none. So finding the pattern would be a remarkable clue, while not finding it wouldn't rule out a simulation. So far it hasn't been shown to be there.
+
+The authors also note that you could blame other oddities on a simulation, for example by calling a constant of nature a rounding error, but that such ideas can't currently be tested. [16]
+
+## Do the puzzles look like glitches?
+
+The fairest case for the idea goes like this. Physics has places where the books don't balance. A simulation on finite hardware would plausibly have limits and approximations, and working physicists have calculated that one kind of grid would leave traces, partly in the very cosmic rays that puzzle us.
+
+The case against is stronger. Each puzzle has ordinary explanations available that haven't been used up. The muon gap vanished when the prediction was recalculated, though its inputs are still in dispute. [1] The neutron gap sits between two techniques, either of which could hide an error. [4] Teams measuring the expansion rate disagree with one another as well as with the early universe. [6, 8] The cosmic rays come with few examples and wide uncertainties. [13, 14]
+
+Nor did any simulation proposal say ahead of time that the neutron, or the expansion rate, would give two answers, or by how much. You could argue that a world built on approximations would give answers that depend on how you ask. That's possible, but an idea that can absorb any mismatch predicts none, and a possibility isn't evidence. To count, it would need to say which measurements should disagree and by what amount.
+
+The comparison with a video game glitch doesn't help much either, since nothing tells us how a simulator's mistakes would have to behave. What we can ask is whether a particular proposal predicts something that ordinary physics doesn't. The cube-shaped pattern in cosmic rays does. None of the four puzzles, as they stand, does.
+
+## What we know and what's still open
+
+The four cases are in different states. The muon no longer shows a gap with the current official prediction, though the dispute over its inputs could reopen one. [1] The neutron lifetime gap is real and unexplained. [4] So is the Hubble tension, with argument over whether the answer lies in the measurements or in the model of the universe. [8, 9, 10] The record cosmic rays were detected, and nobody knows where they came from. [12, 13]
+
+Real and unexplained is a normal state for a science in progress. It may turn out to mean an instrument error, an unfamiliar object in space or new physics. None of the evidence here favors a computer over those, so for now these puzzles tell us nothing about whether we're in a simulation.
+
+Several things could change the picture. New neutron results are due from laboratories in the US, Japan and Switzerland. [4] Expansion-rate methods that share no calibration could converge on one value or refuse to. [8, 9] DESI's hint about dark energy needs to survive other surveys. [10, 11] More cosmic rays at the highest energies would show whether their directions cluster in any pattern. [13, 16]
+
+For reference, here are the main studies, oldest first. Some rows pool or reanalyse earlier data, as their descriptions say, and none is a straight repeat of another.
+
+| Year | Who | What they did | What they found |
+|---|---|---|---|
+| 1994 | Fly's Eye team [14] | Reported one giant air shower seen in 1991 | A cosmic ray of 320 ± 90 exa-electronvolts |
+| 2012 | Beane, Davoudi and Savage [16] | Calculated what a grid simulation would change | Limits on grid spacing and a pattern to look for |
+| 2021 | UCNtau, Gonzalez and others [5] | Bottle measurement of neutrons | 877.75 seconds |
+| 2023 | Riess and others [7] | Checked distance-marker stars with James Webb | No crowding error found |
+| 2023 | Telescope Array [13] | Reported one air shower seen in 2021 | 244 exa-electronvolts, from the direction of a void |
+| 2024 | Freedman and others [6] | Measured expansion using red giant stars | 70.39; others dispute it |
+| 2025 | Muon g-2 Collaboration [2] | Final muon measurement | Precise to 127 parts per billion |
+| 2025 | Muon g-2 Theory Initiative [3] | Updated the prediction using grid calculations | No tension with experiment |
+| 2025 | H0DN collaboration [9] | Pooled many nearby distance methods | 73.50 ± 0.81 |
+| 2025 | DESI [11] | Mapped galaxy spacing | Hints that dark energy changes |
+| 2026 | Lauss and Ries, meeting report [4] | Summarized the neutron experiments | Beam and bottle still 5 sigma apart |
+| 2026 | Turner and Huterer [10] | Reanalysed nearby expansion data | Changing dark energy can lower the local value |
+
+## Sources
+
+Several of the research papers were read only as summaries or in part. The account of the muon calculation leans on an article by Alex Keshavarzi, who works on both the Fermilab experiment and the Theory Initiative. [1] The percentage of cosmic rays that are protons comes from Wikipedia's summary of a study, not from the study itself.

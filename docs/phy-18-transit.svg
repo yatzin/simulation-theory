@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 384" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes tr-p{0%{transform:translateX(-170px)}45%,75%{transform:none}100%{transform:translateX(170px)}}
+.tr-p{animation:tr-p 10s linear infinite}
+@keyframes tr-c{0%,40%{stroke-dashoffset:1}72%,95%{stroke-dashoffset:0}100%{stroke-dashoffset:1}}
+.tr-c{stroke-dasharray:1;animation:tr-c 10s linear infinite}
+}</style>
+<text x="160" y="30" fill="#fff" font-size="21" text-anchor="middle">1. Planet crosses its star</text>
+<circle cx="150" cy="160" r="95" fill="#ffc62e" stroke="none"/>
+<g class="tr-p"><circle cx="150" cy="160" r="36" fill="none" stroke="#c4bdf3" stroke-width="12" opacity=".75"/>
+<circle cx="150" cy="160" r="30" fill="#231d5c" stroke="none"/>
+</g>
+<text x="150" y="290" fill="#c4bdf3" font-size="18" text-anchor="middle">a little starlight passes</text>
+<text x="150" y="314" fill="#c4bdf3" font-size="18" text-anchor="middle">through the planet's air</text>
+<line x1="262" y1="140" x2="350" y2="140" stroke="#ffc62e" stroke-width="3" stroke-dasharray="10 8"/>
+<line x1="262" y1="160" x2="350" y2="160" stroke="#ffc62e" stroke-width="3" stroke-dasharray="10 8"/>
+<line x1="262" y1="180" x2="350" y2="180" stroke="#ffc62e" stroke-width="3" stroke-dasharray="10 8"/>
+<path d="M366 160 l-16 -9 v18 z" fill="#ffc62e"/>
+<text x="308" y="118" fill="#c4bdf3" font-size="18" text-anchor="middle">light</text>
+<text x="635" y="30" fill="#fff" font-size="21" text-anchor="middle">2. Telescope sorts the light by color</text>
+<rect x="390" y="56" width="480" height="232" rx="8" fill="#2e2870" stroke="none"/>
+<polyline points="410,76 410,262 850,262" fill="none" stroke="#c4bdf3" stroke-width="2"/>
+<text x="630" y="314" fill="#c4bdf3" font-size="18" text-anchor="middle">color of light</text>
+<text x="420" y="90" fill="#c4bdf3" font-size="17" text-anchor="start">light blocked</text>
+<polyline class="tr-c" pathLength="1" points="412,230 455,228 490,224 515,180 535,140 555,182 580,226 630,230 665,222 700,190 720,172 742,196 770,228 848,232" fill="none" stroke="#ffc62e" stroke-width="4"/>
+<text x="535" y="124" fill="#fff" font-size="18" text-anchor="middle">bump</text>
+<text x="720" y="156" fill="#fff" font-size="18" text-anchor="middle">bump</text>
+<text x="450" y="362" fill="#fff" font-size="20" text-anchor="middle">A bump marks a color where the planet's air blocks extra light.</text>
+</svg>

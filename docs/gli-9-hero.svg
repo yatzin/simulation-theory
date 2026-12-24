@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 310" font-family="sans-serif" font-size="21">
+<text x="30" y="34" fill="#fff" font-weight="bold">US nerve pain trials</text>
+<text x="30" y="60" fill="#c4bdf3">Drug’s lead over dummy pill</text>
+<line x1="40" y1="270" x2="340" y2="270" stroke="#c4bdf3" stroke-width="2"/>
+<rect x="80" y="108" width="80" height="162" rx="4" fill="#c4bdf3" class="a-fade" style="--d:0.3s"/>
+<rect x="220" y="216" width="80" height="54" rx="4" fill="#ffc62e" class="a-fade" style="--d:0.7s"/>
+<text x="120" y="98" fill="#c4bdf3" text-anchor="middle" class="a-fade" style="--d:0.5s">27%</text>
+<text x="260" y="206" fill="#ffc62e" text-anchor="middle" class="a-fade" style="--d:0.9s">9%</text>
+<text x="120" y="298" fill="#c4bdf3" text-anchor="middle">1996</text>
+<text x="260" y="298" fill="#c4bdf3" text-anchor="middle">2013</text>
+<line x1="400" y1="30" x2="400" y2="290" stroke="#6f63cf" stroke-width="2" stroke-dasharray="3 8"/>
+<text x="440" y="34" fill="#fff" font-weight="bold">A walk at Versailles</text>
+<path d="M466 82 V262" stroke="#6f63cf" stroke-width="4" fill="none" pathLength="1" class="a-draw" style="--d:1s"/>
+<g class="a-fade" style="--d:1.2s"><circle cx="466" cy="82" r="10" fill="#ffc62e"/><text x="496" y="82" fill="#ffc62e" font-weight="bold">August 1901</text><text x="496" y="108" fill="#c4bdf3">the walk</text></g>
+<g class="a-fade" style="--d:1.6s"><circle cx="466" cy="172" r="10" fill="#c4bdf3"/><text x="496" y="172" fill="#c4bdf3" font-weight="bold">About 3 months later</text><text x="496" y="198" fill="#c4bdf3">first written accounts</text></g>
+<g class="a-fade" style="--d:2.0s"><circle cx="466" cy="262" r="10" fill="#c4bdf3"/><text x="496" y="262" fill="#c4bdf3" font-weight="bold">1911</text><text x="496" y="288" fill="#c4bdf3">the book appears</text></g>
+</svg>

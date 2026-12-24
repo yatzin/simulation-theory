@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" font-family="sans-serif" font-size="21">
+<rect x="30" y="30" width="240" height="240" rx="8" fill="none" stroke="#c4bdf3" stroke-width="2"/>
+<rect x="330" y="30" width="240" height="240" rx="8" fill="none" stroke="#c4bdf3" stroke-width="2"/>
+<rect x="630" y="30" width="240" height="240" rx="8" fill="none" stroke="#c4bdf3" stroke-width="2"/>
+<rect x="52" y="100" width="60" height="80" rx="8" fill="none" stroke="#c4bdf3" stroke-width="2"/>
+<circle class="one" cx="66" cy="150" r="9"/>
+<rect x="120" y="100" width="60" height="80" rx="8" fill="none" stroke="#c4bdf3" stroke-width="2"/>
+<circle class="one" cx="144" cy="140" r="9"/>
+<rect x="188" y="100" width="60" height="80" rx="8" fill="none" stroke="#c4bdf3" stroke-width="2"/>
+<circle class="one" cx="222" cy="130" r="9"/>
+<path d="M450 95 C420 80 385 80 365 92 V200 C385 188 420 188 450 203 C480 188 515 188 535 200 V92 C515 80 480 80 450 95 V203" fill="none" stroke="#c4bdf3" stroke-width="2.5"/>
+<line x1="382" y1="115" x2="432" y2="115" stroke="#c4bdf3" stroke-width="2"/>
+<line x1="468" y1="115" x2="518" y2="115" stroke="#c4bdf3" stroke-width="2"/>
+<line x1="382" y1="135" x2="432" y2="135" stroke="#c4bdf3" stroke-width="2"/>
+<line x1="468" y1="135" x2="518" y2="135" stroke="#c4bdf3" stroke-width="2"/>
+<line x1="382" y1="155" x2="432" y2="155" stroke="#c4bdf3" stroke-width="2"/>
+<line x1="468" y1="155" x2="518" y2="155" stroke="#c4bdf3" stroke-width="2"/>
+<line x1="382" y1="175" x2="432" y2="175" stroke="#c4bdf3" stroke-width="2"/>
+<line x1="468" y1="175" x2="518" y2="175" stroke="#c4bdf3" stroke-width="2"/>
+<rect x="665" y="75" width="170" height="40" rx="8" fill="none" stroke="#c4bdf3" stroke-width="2"/>
+<rect x="665" y="130" width="170" height="40" rx="8" fill="none" stroke="#ffc62e" stroke-width="2"/>
+<rect x="665" y="185" width="170" height="40" rx="8" fill="none" stroke="#c4bdf3" stroke-width="2"/>
+<circle class="one" cx="750" cy="150" r="9"/>
+<text x="150" y="305" fill="#c4bdf3" font-size="21" text-anchor="middle">A world made anew</text>
+<text x="150" y="332" fill="#c4bdf3" font-size="21" text-anchor="middle">at every moment</text>
+<text x="450" y="305" fill="#c4bdf3" font-size="21" text-anchor="middle">A record of</text>
+<text x="450" y="332" fill="#c4bdf3" font-size="21" text-anchor="middle">what people do</text>
+<text x="750" y="305" fill="#c4bdf3" font-size="21" text-anchor="middle">A world between</text>
+<text x="750" y="332" fill="#c4bdf3" font-size="21" text-anchor="middle">spirit and body</text>
+</svg>

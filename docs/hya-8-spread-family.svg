@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes sf-0{0%,30%{opacity:0}36%,92%{opacity:1}100%{opacity:0}}
+.sf-0{animation:sf-0 9s linear infinite}
+@keyframes sf-anc{0%,5%{opacity:0}11%,92%{opacity:1}100%{opacity:0}}
+.sf-anc{animation:sf-anc 9s linear infinite}
+}</style>
+<text x="450" y="30" text-anchor="middle" fill="#fff" font-weight="bold">If the tale is handed down the family</text>
+<line x1="450" y1="190" x2="150" y2="120" stroke="#fff" stroke-width="2" />
+<line x1="450" y1="190" x2="520" y2="135" stroke="#fff" stroke-width="2" />
+<line x1="450" y1="190" x2="390" y2="250" stroke="#fff" stroke-width="2" />
+<line x1="450" y1="190" x2="760" y2="255" stroke="#fff" stroke-width="2" />
+<circle cx="150" cy="120" r="30" fill="#231d5c" stroke="#fff" stroke-width="4" />
+<circle cx="330" cy="95" r="30" fill="#231d5c" stroke="#c4bdf3" stroke-width="4" stroke-dasharray="7 6"/>
+<circle cx="520" cy="135" r="30" fill="#231d5c" stroke="#fff" stroke-width="4" />
+<circle cx="730" cy="105" r="30" fill="#231d5c" stroke="#c4bdf3" stroke-width="4" stroke-dasharray="7 6"/>
+<circle cx="190" cy="270" r="30" fill="#231d5c" stroke="#c4bdf3" stroke-width="4" stroke-dasharray="7 6"/>
+<circle cx="390" cy="250" r="30" fill="#231d5c" stroke="#fff" stroke-width="4" />
+<circle cx="580" cy="290" r="30" fill="#231d5c" stroke="#c4bdf3" stroke-width="4" stroke-dasharray="7 6"/>
+<circle cx="760" cy="255" r="30" fill="#231d5c" stroke="#fff" stroke-width="4" />
+<circle cx="450" cy="190" r="30" fill="#231d5c" stroke="#fff" stroke-width="4"/><text x="450" y="348" text-anchor="middle" fill="#c4bdf3" >Center circle: the shared ancestors, long ago</text>
+<g class="sf-anc"><polygon points="450.0,171.0 455.0,183.1 468.1,184.1 458.1,192.6 461.2,205.4 450.0,198.6 438.8,205.4 441.9,192.6 431.9,184.1 445.0,183.1" style="fill:var(--accent)" />
+</g>
+<g class="sf-0"><polygon points="150.0,101.0 155.0,113.1 168.1,114.1 158.1,122.6 161.2,135.4 150.0,128.6 138.8,135.4 141.9,122.6 131.9,114.1 145.0,113.1" style="fill:var(--accent)" />
+<polygon points="520.0,116.0 525.0,128.1 538.1,129.1 528.1,137.6 531.2,150.4 520.0,143.6 508.8,150.4 511.9,137.6 501.9,129.1 515.0,128.1" style="fill:var(--accent)" />
+<polygon points="390.0,231.0 395.0,243.1 408.1,244.1 398.1,252.6 401.2,265.4 390.0,258.6 378.8,265.4 381.9,252.6 371.9,244.1 385.0,243.1" style="fill:var(--accent)" />
+<polygon points="760.0,236.0 765.0,248.1 778.1,249.1 768.1,257.6 771.2,270.4 760.0,263.6 748.8,270.4 751.9,257.6 741.9,249.1 755.0,248.1" style="fill:var(--accent)" />
+</g>
+<circle cx="90" cy="390" r="13" fill="none" stroke="#fff" stroke-width="3"/><text x="112" y="397" text-anchor="start" fill="#c4bdf3" >Family 1: share ancestors</text>
+<circle cx="430" cy="390" r="13" fill="none" stroke="#c4bdf3" stroke-width="3" stroke-dasharray="5 4"/><text x="452" y="397" text-anchor="start" fill="#c4bdf3" >Other peoples</text>
+<polygon points="665.0,375.0 669.0,384.5 679.3,385.4 671.4,392.1 673.8,402.1 665.0,396.8 656.2,402.1 658.6,392.1 650.7,385.4 661.0,384.5" style="fill:var(--accent)" />
+<text x="690" y="397" text-anchor="start" fill="#c4bdf3" >Knows the tale</text>
+
+</svg>

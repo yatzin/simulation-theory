@@ -1,11 +1,11 @@
 ---
 id: mnd-8
-title: Do near-death experiences show the mind can leave the body, or that the player unplugs?
+title: What do near-death experiences show about the mind, and could they hint at a simulation?
 covers: [mnd-8, gli-11]
-updated: 2026-12-22
+updated: 2026-12-23
 phenomenon: {rating: Contested, reason: "People really do report vivid experiences around cardiac arrest, and brain activity can surge as the brain dies. What the experiences are, and when they happen, is still argued. Terminal lucidity is reported often enough to take seriously, with thin medical data."}
-link: {rating: None, reason: "Nothing here favours a simulation. A dying brain that surges, then fails, fits ordinary biology. The 'player unplugs' reading has no test that has come out in its favour, and Bostrom's own argument treats minds as running inside the simulation."}
-art: {file: mnd-8.svg, alt: "A violet line trace that wobbles gently, then bursts into fast, tall oscillations inside a yellow band, then fades and goes flat.", caption: "The shape of the dying-brain results: calm activity, a short burst of fast gamma waves, then a flat line. Drawn to show the idea, not measured."}
+link: {rating: None, reason: "Nothing here favors a simulation. A dying brain that surges, then fails, fits ordinary biology. The reading in which death is a player leaving a simulation has no test that has come out in its favor, and Bostrom's own argument treats minds as running inside the simulation."}
+art: {file: mnd-8-hero.svg, alt: "A patient lies in a hospital bed beside a flat heart-monitor line. High above the bed, a dashed outline of an eye looks down along dashed sight lines.", caption: "Some people revived after cardiac arrest describe watching their own body from above. The question is what produces that experience, and when. A simplified drawing."}
 sources:
   1: {title: "Patients Recall Death Experiences After Cardiac Arrest (NYU Langone press release)", who: NYU Langone News, year: 2023, url: "https://nyulangone.org/news/patients-recall-death-experiences-after-cardiac-arrest", read: full}
   2: {title: "AWAreness during REsuscitation - II: A multi-center study of consciousness and awareness in cardiac arrest (abstract via Europe PMC)", who: "Sam Parnia and others", year: 2023, url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:37423492%20AND%20SRC:MED&format=json&resultType=core", read: abstract}
@@ -31,255 +31,186 @@ sources:
 ---
 ## Hook
 
-Neither, as far as the evidence goes. Some people who are revived after cardiac arrest describe a vivid, clear experience of death, and some of them describe it as leaving the body. The biggest study so far (AWARE II, 2023) found that nobody identified the hidden picture meant to test it. Dying brains do surge with fast activity before they fail, so the quiet-brain, loud-experience puzzle is smaller than it sounds. [2, 5, 6]
+A person's heart stops, a medical team brings them back, and later they say they watched it happen from somewhere above the bed.
 
-## Verdict
+Accounts like this are real, in the sense that people do give them. Some survivors describe a clear, ordered experience of dying, and that's hard to square with a brain that has lost its blood supply. To some, it looks like a mind that can leave its body, or like a player taking off a headset and stepping out of a game.
 
-The experiences are real as reports. In AWARE II, 11 of the 28 survivors who were interviewed described memories that suggested consciousness, and 6 of them (21.4%) described a transcendent "recalled experience of death". [2] What's unsettled is what these experiences are and when they happen. A 2024 scoping review found incidence from 6.3% to 39.3% across studies, and said reported content "tended to reflect the language of the questionnaires used". [11] The results fit a surge in a failing brain, memory laid down during recovery, or something stranger. Nobody has separated them. I rate the phenomenon Contested.
+Researchers have tried to test this, including by placing pictures where someone looking down might see them. They've also recorded what a brain does as it dies.
 
-Terminal lucidity, where a person with severe dementia or mental illness becomes clear shortly before death, is documented in case collections and now in a first prospective study. [14, 16] The numbers are caregiver reports with no mechanism behind them. [17, 18]
+## What people report after their heart stops
 
-On the simulation link I say None. "The player unplugs" is a story of my own making, and nothing here tests it. If anything it runs against Bostrom, whose argument says simulated minds are computations inside the simulation. [21] (My reasoning.)
+In cardiac arrest the heart stops pumping, so blood stops carrying oxygen to the brain. The person collapses and stops responding. Cardiopulmonary resuscitation (CPR), with its chest compressions and electric shocks, can sometimes start the heart again.
 
-## The theory
+Doctors have long thought that the brain suffers permanent damage about 10 minutes after the heart stops supplying it with oxygen. [1] You wouldn't expect clear thinking from an organ in that state.
 
-Supporters start with a puzzle. During cardiac arrest the heart stops and blood stops reaching the brain. Doctors have long thought the brain can't support clear thought for more than about 10 minutes of that. [1] Yet some survivors describe clarity, seeing their own body from outside, a review of their life, and a sense of being more real than real. [1, 6]
+Yet some people who are revived describe exactly that. They report heightened awareness, a sense of being separated from the body, watching events without pain or distress, and looking back over their actions and relationships. [1] Some describe it as feeling "realer than real". [6]
 
-Parnia's group argues these are a distinct category. Their 2023 paper reports normal EEG patterns as long as 35 to 60 minutes into CPR, and they suggest the dying brain loses its "braking" systems, which they call disinhibition, and that this opens "new dimensions of reality". [1, 2]
+The popular name for this is a near-death experience. The psychiatrist Raymond Moody popularized the term in 1975, using it for a family of things that included leaving the body, a review of one's life, a light and a tunnel. [4] Guidelines published in 2022 suggested a tighter term, "recalled experience of death", for an experience during a loss of consciousness in a life-threatening episode such as cardiac arrest. [4]
 
-The simulation reading goes one step further, and it is a reading and not a finding. If you are a player using an avatar, then the avatar's brain is the headset. Take the headset off, and the player still sees. A brain that is failing, or an avatar that is shutting down, would be the moment of disconnect. Terminal lucidity fits the same picture: a damaged "interface" briefly lets the stored person through. Nahm and colleagues themselves suggest that in these cases "memory and cognitive abilities may function by neurologic processes different from those of the normal brain". [14]
+Sam Parnia, a critical care doctor at NYU who has led the largest studies, argues that these experiences are different from hallucinations, delusions, dreams and the partial waking that CPR itself can cause. [1] His team's proposed explanation is that the dying brain loses the "braking" systems that normally hold much of its activity back, and that this may open access to "new dimensions of reality". [1] That is the team's hypothesis, not a finding.
 
-The topic notes in this project tie the second case to hypothesis A, a persona kept apart from the hardware that runs it. I treat that as a link in the story, not as evidence.
+## What counts as a near-death experience
 
-## In plain words
+Before anyone can study these experiences, someone has to decide which stories count. Bruce Greyson, a psychiatrist at the University of Virginia [13], built a tool for this in 1983. He started with 80 reported features, tried a longer questionnaire on people describing 74 experiences, and kept the 16 questions that held together best. [9]
 
-Think of a VR headset. A player wears it, and the game world is what the headset shows. Lift the headset and the player sees the living room. If a near-death experience were like that, a person floating above the bed should be able to read what's in the living room: a number on a shelf, a nurse's remark at the right second.
+The result, the Greyson scale, gives each experience a score, and it could tell people with a clear claim from people with a doubtful one. [9] A 2026 study of 705 people who said they'd had a near-death experience found that the pattern behind the scale had stayed stable over two decades, and recommended counting a score of 7 or more out of 32. [10]
 
-The comparison breaks in three places.
+A score tells you that a story has a familiar shape. It doesn't tell you what caused it, or even that the person's life was in danger. The scale has no requirement that there was a real threat to life, so used loosely it can label the wrong events: someone recalling a peaceful vacation and reflecting on their life could meet several of its points. [4]
 
-First, the headset story predicts verified information from the real room, and so far the tests haven't produced it. AWARE I put pictures on ceiling-facing shelves, and no one who reported seeing events was in a room with shelves. [3, 4] In AWARE II, "Nobody identified the visual image". [2]
+Daniel Kondziella, a neurologist at the University of Copenhagen, told Scientific American that international surveys suggest only about half of what people call near-death experiences happen in life-threatening situations. The others happen during things like meditation or frightening moments that don't harm the brain. "From the experience itself you cannot say if someone has had a cardiac arrest", Kondziella said, or a brief faint or a near-miss in traffic. [7]
 
-Second, a failing brain doesn't act like a removed headset. It surges with fast gamma activity in rats and in the human cases measured, so the brain is doing something at the moment you'd expect the player to leave. [5, 6, 8]
+This also makes it hard to say how common they are. A 2024 review of 11 studies of cardiac arrest found rates from 6.3% to 39.3%, and noted that the reported content "tended to reflect the language of the questionnaires used" more than people's own words. [11] Another review puts the rate after in-hospital cardiac arrest at 10 to 20%. [12]
 
-Third, the headset story fits any mind-body split. It doesn't favour a simulation, and it didn't need one when the idea was first proposed. [My reasoning.]
+## Testing whether someone saw from above
 
-## Evidence for
+Most of these accounts can't be checked. A patient who describes doctors and equipment may have seen them before passing out, heard talk while half awake, or pieced the scene together afterward.
 
-This panel holds the strongest case that something real happens in the experience, and the case for the "mind apart from brain" reading.
+So you need something the person could only know by looking from an unusual place. In the study called AWARE (AWAreness during REsuscitation), launched in 2008, Parnia's team put up shelves in rooms where cardiac arrests were likely. Each shelf held a picture that faced the ceiling, so hospital staff couldn't see it. [4] A patient who really floated near the ceiling and looked down might be able to say what was on it.
 
-### The reports are consistent and widespread
+![A hospital room from the side. A shelf near the ceiling holds a picture facing upward. A patient lies in the bed below. A dashed eye above the shelf shows the only viewpoint from which the picture can be seen.](mnd-8-test-shelf.svg "The AWARE shelf test: a picture that can only be seen from above. A simplified drawing, not the study's actual layout.")
 
-Greyson built a 16-item scale in 1983 from 80 candidate features, tested on 74 NDEs, and found it separated people who clearly had one from those with questionable claims. [9] A 2026 study of 705 self-identified experiencers found the scale's item order stable over two decades and a cut-off of 7 out of 32 works. [10] Those numbers show people describe a recognisable pattern. They don't show what the pattern is.
+The study was large. It covered 2,060 cardiac arrests at 15 hospitals in the UK, Austria and the US, and its results were published in 2014. [3, 4] Most patients didn't survive, or couldn't be interviewed. In the end 101 survivors completed the detailed interviews. [3, 4]
 
-### The brain isn't expected to be working
+Among them, 46% had memories of some kind, many of them unrelated to the classic picture, with themes such as fear, animals or family. About 9% had a near-death experience, and 2% (two people) described seeing and hearing real events from their resuscitation. [3, 4]
 
-AWARE II followed 567 in-hospital cardiac arrests. Of 53 survivors, 28 were interviewed, and 11 had memories suggesting consciousness. Despite "marked cerebral ischemia", normal EEG activity for delta, theta and alpha emerged "as long as 35-60 minutes into CPR". [2] That challenges the old view that the cortex goes dark within minutes, and the press release says nearly 40 percent had brain activity that returned to normal or near-normal at points up to an hour into CPR. [1]
+Those two are the people the shelves were meant for. But neither of their cardiac arrests happened in a room that had one. [4]
 
-### One verified account
+![The same hospital room with no shelf. The patient lies in the bed, and a dashed eye above has nothing hidden to read.](mnd-8-test-noshelf.svg "What happened in AWARE: the two patients who described seeing and hearing events had their arrests in areas without shelves, so the picture test couldn't be applied. A simplified drawing.")
 
-In AWARE I (2,060 cardiac arrests, 140 survivors interviewed in the first stage) one patient had a verifiable period of conscious awareness at a time when the brain wasn't expected to support it. [3] A review summary says the accuracy of that account could be checked, and that awareness happened some minutes after the heart stopped. [4]
+One of the two was too sick for the account to be checked. The other account could be checked: the researchers reported that what the patient described seeing and hearing fit real events, and that the awareness occurred some minutes after the heart stopped, when the brain isn't expected to be working. [3, 4]
 
-### The experiences don't look like ordinary hallucinations
+This is the strongest single case on the side of something unusual. It is also one case, and it was checked against events in the room, not against anything hidden. It suggests that awareness can happen later into an arrest than doctors assumed. It doesn't show where the person was looking from.
 
-The AWARE II authors say the death experiences differ from hallucinations, delusions, dreams and CPR-induced consciousness. [1] A 2026 fMRI study of 15 people who recalled such an experience found that reliving it engaged memory and self-related networks, and "were not consistent with those typically reported for primary sensory hallucinations". [19] That's a small observational study and not a test of whether anything left the body.
+## What the larger follow-up found
 
-### Terminal lucidity
+The second study, AWARE II, was published in 2023. It enrolled 567 people who had a cardiac arrest while already in hospital, between 2017 and 2020, at 25 sites, mostly in the US and Britain. [1, 2]
 
-Nahm and Greyson reviewed 49 cases and found 84% within a week of death and 43% on the last day. [13] The case reports include brain abscess, tumour, stroke, meningitis, dementia, schizophrenia and mood disorders. [14] Mashour's group argued in 2019 that if it were confirmed, paradoxical lucidity "challenges current assumptions" about severe dementia. [15]
+The numbers shrink quickly, and they matter for reading the headlines. Only 53 of the 567 survived to leave hospital (under 10%), and 28 of those completed interviews. [2]
 
-### The strongest case for a simulation link
+![A narrowing series of bars: 567 cardiac arrests, 53 survivors, 28 interviewed. Two further bars show that 11 of the 28 had memories suggesting consciousness and 6 of the 28 described a transcendent recalled experience of death.](mnd-8-funnel.svg "AWARE II, step by step. The last two bars are both counted out of the 28 people interviewed. [2]")
 
-This is my construction. If a mind were separable from a body, the clearest moment to see it would be when the body is failing and the experience is vivid. A simulation with a player behind the avatar would predict exactly that, plus bursts of clarity in a broken interface. Nothing else in current science predicts both. [My reasoning.]
+Of the 28, 11 reported memories or perceptions that suggested they had been conscious. [2] The university's announcement said that 4 in 10 survivors recalled some awareness. [1] That figure matches the 11 out of 28. The other 25 survivors weren't interviewed, so nobody knows what they remembered.
 
-## Evidence against
+The memories weren't all of one kind. The researchers sorted them into groups: waking up partway during CPR (2 people), waking in the period after resuscitation (2), dream-like experiences (3), and the transcendent "recalled experience of death" (6, or 21.4% of those interviewed). [2] These four counts add up to 13 rather than 11, and the published summary doesn't explain the difference. [2]
 
-This panel holds the plain explanation, and why the headset story isn't earned.
+For the hidden-target part, the team used a computer that showed a picture and headphones that played sounds during resuscitation. "Nobody identified the visual image", and 1 of the 28 identified the sound. [2]
 
-### The dying brain isn't quiet
+![The same hospital room. A computer screen shows a picture and headphones on the patient play a sound. Labels give the results: nobody identified the image, 1 of 28 identified the sound.](mnd-8-test-tablet.svg "AWARE II's test and its result. [2] The positions of the equipment are illustrative.")
 
-In 2013, Borjigin's group recorded EEG in rats during cardiac arrest and found a transient surge of synchronous gamma oscillations in the first 30 seconds, before the EEG went flat. High-frequency activity "exceeded levels found during the conscious waking state". [5] In 2022, Vicente and colleagues caught an EEG in one 87-year-old patient who died unexpectedly, and saw more relative gamma power, with coupling continuing after blood flow stopped. [8] In 2023, Xu and colleagues recorded four comatose patients after ventilators were removed, and two showed gamma surges, with "the dying brain can still be active" as their summary. [6] These results make the "flat brain, vivid experience" puzzle smaller.
+That is a failed test so far, and a weak one. The published summary doesn't say how many of the 28 had the equipment running during their arrest, or whether any of them described looking around the room. [2] A test that few suitable people took can't rule much out. It does mean the study produced no case of someone seeing what they shouldn't have been able to see.
 
-The same studies limit the claim. All four of Xu's patients died, so nobody could report an experience. [7] The authors say the mechanism is unknown. [6] Gamma waves "are correlated with conscious experience, but don't necessarily prove that someone is conscious". [7]
+A 2026 paper points the other way. It reports a trial at 13 hospitals in which sounds linked to a quantum computer were played during cardiac arrest, and it concludes that consciousness may persist through clinical death in a "quantum bound" form. [20] The claim is extraordinary, no independent replication has turned up, and it shouldn't carry any weight until one does.
 
-### No hidden target has been seen
+## What a dying brain does
 
-AWARE I couldn't test its shelf images because the two patients who described seeing and hearing weren't in shelf rooms. [4] AWARE II tested awareness with a computer and headphones, and "Nobody identified the visual image". One of 28 identified the sound. [2] If a mind left the body and looked around, this is where it would show.
+If the brain simply went quiet when the heart stopped, a vivid experience would be very hard to explain. So the next question is what it actually does.
 
-### The memory could be made later
+You can listen in with an EEG (electroencephalogram), which uses electrodes to pick up the brain's tiny electrical signals. [1] Those signals rise and fall in rhythms, often called brain waves, and they're sorted by speed. The fastest are gamma waves, which tend to show up with conscious experience, though their presence doesn't prove anyone is conscious. [7]
 
-AWARE II's own categories include emergence from coma during CPR, and recall in the period after resuscitation. [2] A memory built while waking up isn't evidence of what happened while the heart was stopped. [My reasoning.] I haven't found a study that fixes the timing of an experience to the minute of a flat EEG.
+In 2013, Jimo Borjigin's group at the University of Michigan recorded the brains of rats while stopping their hearts. Instead of fading straight out, the brains showed a brief burst of fast, coordinated gamma waves within the first 30 seconds, and only then did the trace go flat. Some of this fast activity was stronger than in the awake animals. [5]
 
-### What counts as a near-death experience is loose
+![A brain-wave trace for a rat. It shows a slower rhythm, then a short burst of much faster waves in a shaded band starting when the heart stops, then a flat line.](mnd-8-gamma.svg "What Borjigin's group saw in rats in 2013: a short surge of fast gamma waves within the first 30 seconds after the heart stopped, then a flat trace. The shape is drawn to show the idea, not measured data.")
 
-Kondziella, a neurologist quoted by Scientific American, says international surveys suggest only about half of what people call near-death experiences happen in life-threatening situations, and that "from the experience itself you cannot say if someone has had a cardiac arrest". [7] Wikipedia notes that Greyson's scale lacks a criterion tying the experience to a real life-threatening event, and that it can give false positives. [4] The 2022 guidelines coined "recalled experience of death" to tighten the definition. [4]
+That was rats. In 2022, Raul Vicente and colleagues reported a recording of this kind from a dying person: an 87-year-old patient with bleeding around the brain who was being monitored when the heart stopped unexpectedly. [7, 8] After the stop, the brain's signals weakened overall, but gamma waves made up a larger share of what was left. The fast waves also kept rising and falling in step with slower ones after blood flow had ceased. [8] It's one patient with an injured brain. [8]
 
-### Results are small, selective and press-release sized
+In 2023, Gang Xu, Borjigin and colleagues looked back at four dying patients in intensive care, all in a coma, whose brains had been monitored as their breathing support was withdrawn. In two of the four, gamma activity surged as oxygen ran short, and parts of the brain thought to matter for conscious experience became more closely linked. [6]
 
-AWARE II enrolled 567 patients and monitored only 85 with EEG. [1] Low survival limited the learning tests. [2] The reported content in the review "tended to reflect the language of the questionnaires used". [11] The Michigan human study is four patients. [6] The press release's own authors conclude that research to date has "neither proved nor disproved" the reality or meaning of the experiences. [1]
+The authors' summary is that "the dying brain can still be active". [6] All four patients died, so none could say whether they experienced anything. [6, 7] Both of the patients with the surge also had a history of seizures. The team found no seizure activity in the patients' final hours, but said it couldn't completely rule it out, or rule out that the surge was a sign of damage unrelated to any experience. [6] Why the surge happens isn't known. [6]
 
-### Terminal lucidity is under-measured
+Kondziella, who wasn't involved, argued that it's no great surprise: brain cells take minutes to die after the heart stops, so you should expect odd electrical activity in those minutes. [7]
 
-The 2012 Nahm paper is a review and case collection. [14] The 2026 Roe study took 68 survey responses from caregivers and healthcare providers and kept 35 as terminal lucidity. [17] The 2018 Dongguk study counted six cases among 151 deaths. [18] Paradoxical lucidity isn't restricted to the time before death, which sits awkwardly with an "unplugging at death" reading. [18] Triggers in the 2025 dementia study included music, anniversaries, emotional distress and medication changes. [16] There's no agreed definition. [18]
+### During CPR
 
-### The strongest case against a simulation link
+AWARE II also recorded brain waves, this time in people being resuscitated. Only 85 of the 567 were monitored this way. [1] Although oxygen readings from the brain were very low, some showed normal-looking rhythms of the slower kinds as late as 35 to 60 minutes into CPR. [2]
 
-Nothing in these findings would look different in an ordinary world. Dying brains surge and then fail, memories form on waking, and some people with damaged brains have clear spells for reasons not yet found. The step to "a player left the avatar" adds a claim with no test passed. Bostrom's argument is also built on the assumption that a mind is a computation running in the simulation. It has no place for a player outside. [21] (My reasoning.)
+That challenges the idea that the thinking part of the brain goes dark within minutes and stays dark. It doesn't connect to any particular memory. The published summary doesn't say that anyone whose rhythms returned was among those who later reported an experience. [2]
 
-## Existing studies
+Put together, these recordings shrink the puzzle of a vivid experience in a silent brain, because the brain isn't always silent. They don't close it. None of these studies matched a recorded surge to a person's account of what they experienced. [6, 8]
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Greyson [9] | 1983 | Questionnaire built from 80 features, scored by people with NDEs | 74 NDEs | 16-item scale, reliable and separated clear from doubtful claims | Scale still used in 2026 [10] |
-| Parnia and others (AWARE I) [3] | 2014 | Interviews after cardiac arrest, plus tests of visual and auditory awareness | 2,060 arrests, 140 first interviews, 101 second | 46% had memories, 9% NDEs, 2% described full awareness, 1 verified | Followed by AWARE II [2] |
-| Borjigin and others [5] | 2013 | EEG during induced cardiac arrest in animals | Rats; number not checked | Gamma surge in the first 30 seconds | Human data since, not the same test |
-| Vicente and others [8] | 2022 | Continuous EEG in one dying patient | 1 patient | More relative gamma power, coupling after blood flow stopped | One case |
-| Xu and others [6] | 2023 | EEG before and after ventilator removal | 4 patients | Gamma surge in 2 | Small; no outside replication found |
-| Parnia and others (AWARE II) [2] | 2023 | In-hospital arrests with EEG, blood oxygen, audio-visual tests, interviews | 567 arrests, 53 survivors, 28 interviewed | 11 had memories, 6 transcendent; nobody identified the image; normal EEG up to 35 to 60 min | No outside replication found |
-| Nahm and Greyson [13] | 2009 | Collected case reports | 49 cases | 84% within a week of death | Not a prospective study |
-| Dongguk University [18] | 2018 | Observation of dying patients | 151 deaths | 6 had terminal lucidity | Per Wikipedia; original not opened |
-| Tollock and others [16] | 2025 | Caregiver logs for dementia patients | 151 enrolled | 61.6% reported lucid events | Conference abstract; self-selected and caregiver-reported |
-| Roe and others [17] | 2026 | Online survey of care staff and caregivers | 68 responses, 35 kept | No single medical cause found | Self-selected survey |
-| Kovoor and others [11] | 2024 | Scoping review of prospective NDE studies | 11 studies, 28 to 344 each | Incidence 6.3% to 39.3% | A review, not a test |
-| Ruiz and others [19] | 2026 | fMRI while reliving memories | 15 people | Memory and self networks active | New, single study |
-| Pehlivanova and others [10] | 2026 | Scale comparison | 705 | Greyson scale item order stable | Within-paper |
+## When was the memory made?
 
-Most of these are small, observational or self-reported. Counts marked "not checked" come from abstract-level reads.
+Suppose a survivor's account is sincere and detailed. You still have to ask which minutes it comes from.
 
-## What people get wrong
+The interview happens after recovery. Between the last normal moment and that interview lie the collapse, the stopped heart, the CPR, the restarting of the heart and a long, confused waking up. The experience could belong to any of these stretches.
 
-### "Flatline brains showed consciousness"
+![A timeline with five stages: before arrest, heart stopped, CPR, waking up, interview. A bracket with a question mark spans the first four, showing that the remembered experience could come from any of them. The report is given at the interview, at the end.](mnd-8-timing.svg "A report is collected afterward, so it doesn't show on its own when the experience happened. A diagram, not to scale.")
 
-AWARE II found normal EEG patterns up to 35 to 60 minutes into CPR, while chest compressions were being done. [2] That isn't a flat brain, and an EEG pattern isn't proof of an experience. The press release's own authors say research hasn't proved or disproved it. [1]
+AWARE II's own groups show that this matters, since some memories came from waking during CPR and others from the period after resuscitation. [2] A memory formed while waking up wouldn't tell you what the brain could do while the heart was stopped. Your brain also [rearranges the timing of events](mnd-11-brain-edits-time.md) in ordinary life, and [memories can be rebuilt](gli-1-mandela-effect.md) as they're retold, so a confident sense of "when" isn't reliable on its own.
 
-### "Four in ten survivors recalled dying"
+One small study looked at the memory itself. In 2026, researchers scanned 15 people with a functional MRI (which tracks changes in blood flow as a stand-in for brain activity) while they relived their experience. Areas involved in personal memory and reflection on oneself were active, and the pattern didn't match what's usually seen with simple sensory hallucinations. [19] This describes how people remember. It can't show what happened during the original event, or whether anything left the body.
 
-The press release says 4 in 10 survivors recalled some awareness. [1] The paper's abstract says 53 survived, 28 were interviewed, and 11 of those 28 (39.3%) had memories suggesting consciousness. [2] Only 6 of 28 had the transcendent death experience. [2] The headline rate leaves out the 25 survivors who weren't interviewed.
+## Clarity just before death
 
-### "Doctors saw out-of-body perception verified"
+A second kind of report is often told alongside near-death experiences, although nothing has stopped or restarted. A person who has been confused or unreachable for a long time suddenly becomes clear, shortly before dying.
 
-AWARE I had one verified account of auditory awareness, from a patient who wasn't in a shelf room. [3, 4] No one has identified a hidden image in either study. [2, 4]
+Jesse Bering, writing in Scientific American, described the night before Bering's mother died of cancer. She had been in what the hospice nurses called an irreversible coma. Around 3 a.m. Bering woke to find her reaching out, seeming very much aware, too weak to talk. They held hands for about five minutes before she closed her eyes for the last time. [13]
 
-### "The Michigan study showed dying people see their lives flash"
+This is called terminal lucidity, a name the biologist Michael Nahm introduced in 2009. [13] Nahm and Greyson collected 49 reported cases that year, and found that 84% occurred within a week of death and 43% on the last day. [13] A later review by Nahm and others gathered case reports in people with brain abscesses, tumors, strokes, meningitis, dementia, schizophrenia and mood disorders. [14]
 
-Xu and colleagues recorded EEG from four comatose patients, and none could report. [6, 7] A gamma surge "could hint at" an experience, and the press piece says it's impossible to know. [7]
+Collected cases show that it happens, but not how often. Newer studies have begun to count. A 2018 study at Dongguk University in South Korea observed 151 deaths and recorded terminal lucidity in six. [18]
 
-### "Terminal lucidity proves the mind isn't in the brain"
+A 2025 study followed people with moderate or severe dementia, and caregivers noted any moments of apparent clarity. Of 151 enrolled, 93 (61.6%) were reported to have had at least one. [16] These were moments of clarity at any stage, not only just before death. Caregivers named possible triggers such as music, anniversaries, emotional distress and changes in medication. [16] Only 151 of 1,405 eligible patients were enrolled (about one in nine), the reports are the caregivers' own judgments, and so far only a conference summary has been published. [16]
 
-It shows an unexpected return of clarity in some patients. The Nahm review says memory and cognition "may function by neurologic processes different from those of the normal brain". [14] That's the authors' suggestion. Mashour's group calls for systematic confirmation first. [15] No mechanism is agreed. [18]
+A 2026 survey collected 68 accounts from caregivers and health workers, of which 35 met the researchers' definition of terminal lucidity. Those 35 involved many different illnesses, and no medical factor the team looked at fully explained them. [17] The people answering chose to respond, so the accounts aren't a fair sample. [17]
 
-### "A 2026 trial proved consciousness survives clinical death"
+There's no agreed definition and no agreed mechanism. [18] Nahm, Greyson and colleagues suggest that in some cases memory and thinking "may function by neurologic processes different from those of the normal brain". [14] Note the word neurologic: that is still a suggestion about the nervous system. George Mashour, who studies anesthesia and consciousness [6, 12], argued with colleagues in 2019 that sudden clarity in severe dementia, if systematically confirmed, would challenge current assumptions, and that it may reflect brain networks starting to work together again. [15]
 
-A 2026 paper claims a double-blind trial across 13 hospitals using entangled sound stimuli delivered during cardiac arrest, and says its findings "compel a radical rethinking of clinical death". [20] I read only the abstract. It's a single, extraordinary claim with no replication I could find, and I wouldn't use it as evidence. [20, my judgement.]
+## Could any of this hint at a simulation?
 
-## People and story
+The [simulation hypothesis](phl-1-bostrom-multiverse.md) is the idea that our world, including us, is a computer simulation run by someone else. One popular version adds a player: you exist outside the simulation, and your body inside it is an avatar, like a character you control through a headset. Death, or a brush with it, is the headset coming off. Terminal lucidity would be a damaged connection briefly letting the player through again.
 
-Bruce Greyson, a psychiatrist at the University of Virginia, published the NDE scale in 1983 and has been the field's measuring stick since. [9, 10] The scale is still defended in 2026, and also criticised for false positives. [4, 10]
+The picture is easy to grasp, and this is the best case for it. If a mind can exist apart from a body, a failing body is where you might expect to catch a glimpse of that. Vivid experiences at such moments, and sudden clarity from damaged brains, are things that story can absorb.
 
-Sam Parnia ran AWARE I (launched 2008, published 2014) and AWARE II (2023), and now leads a prospective study of lucidity in dementia. [1, 3, 4, 16] His group introduced the phrase "recalled experience of death" in 2022 guidelines. [4]
+"Can absorb" is the trouble. A story about a player could be told just as easily if dying brains went silent, or surged, or did neither. To count as evidence, it has to predict something that ordinary biology says won't happen.
 
-Jimo Borjigin's lab at Michigan did the rat work in 2013 and the four-patient human study in 2023. [5, 6] The 2023 paper says only that the dying brain "can still be active", and the press coverage says it's impossible to know whether those patients had any experience. [6, 7]
+The obvious prediction is information from outside the body's reach. If a player steps out and looks around the room, the player should sometimes come back knowing what was on the hidden picture. So far no study has produced that. [2, 4]
 
-Michael Nahm coined "terminal lucidity" in 2009. [13] Jesse Bering opened his 2014 piece with the story of his mother's last hours, which he says he can't talk about without getting emotional. [13] The related term "paradoxical lucidity" came from Mashour's group, who work on consciousness and anaesthesia. [12, 15]
+A failing brain also doesn't behave much like a headset being lifted off. In rats, and in some dying people, it becomes busy for a short time. [5, 6] That activity could be what produces an experience, or it could have nothing to do with one, but either way it is something happening inside the body.
 
-## Existing media
+The player story also leaves basic questions open. How would something seen from outside get into the brain's memory, so the survivor can describe it later with that brain? What makes the connection drop, a stopped heart, a frightening moment, meditation? None of the versions says.
 
-I haven't watched or read any of these. What I know about them comes from the pages I opened, which are not evidence.
+Even a hidden picture correctly named wouldn't settle it. It would be astonishing evidence that perception can happen without the eyes, but a world with souls, or unknown physics, would explain it as well as a simulation would. Showing a simulation would take something further.
 
-The NYU press release carries a video of Parnia describing AWARE II. [1] Wikipedia's account of the NDE field starts from Raymond Moody's original description of the experience. [4] Bering's 2014 Scientific American piece is a personal essay on terminal lucidity. [13]
+Nor does the best-known argument for simulation help here. Nick Bostrom's 2003 simulation argument concerns minds that are produced by the computer's own workings. [21] It doesn't involve a player sitting outside. Whether such simulated minds [could feel anything](mnd-2-simulated-minds.md) is a separate question.
 
-Overdone: "flatline brains proved consciousness", and the idea that the Michigan surge shows people seeing their lives. What I couldn't find is any piece that sets the failed hidden-image tests next to the gamma surge and the questionnaire problem, or that tells the terminal lucidity story with the 2025 and 2026 caregiver studies. I haven't searched video sites.
+## The tests that could change the answer
 
-## What would prove it wrong
+The hidden-target idea is sound, and it mostly hasn't had enough chances. A study would need pictures in the rooms where arrests actually happen, many more survivors, and a rule fixed in advance for what counts as a hit. A correct report, checked by people who don't know the right answer, would force a rethink of how perception works.
 
-### Already tried
+Timing needs its own test. Sounds or images that change at known moments during CPR could show whether a memory comes from the minutes of arrest or from waking up.
 
-- Hide images where only a floating observer could see them. AWARE I couldn't use its shelves because the people who described seeing weren't in those rooms. AWARE II had screens, and nobody identified the image. [2, 4]
-- Look for brain activity during the arrest. EEG patterns come back during CPR, and gamma surges appear in animals and in two of four dying patients. [2, 5, 6]
-- Check whether the experience is a sensory hallucination. A small fMRI study says the pattern differs. [19]
+The dying-brain recordings need the missing link: people whose brain waves were recorded through an arrest, who survived and then described what they experienced. And terminal lucidity needs a fixed definition, larger studies that don't depend on volunteers' recollections, and brain measurements where they can be done safely.
 
-### Not yet run
+None of these designs is a result; they show what would count. A test for a player specifically would need something more, a result that only an outside player could produce, and nobody has proposed one that does that.
 
-- A study with far more hidden-target trials in the exact rooms where arrests happen, with a pre-registered rule for what counts as a hit. [My suggestion; AWARE II's own low survival limited it. [2]]
-- Fix when an experience happens. For example, timed audio cues during arrest, tested against whether the survivor reports them, to separate "during" from "memory built on waking". [My suggestion.]
-- A prospective study that records brain activity in patients who then survive and describe an experience, so a surge can be matched to a report. None of the dying-brain studies cover that. [6, 7]
-- A larger, pre-registered terminal lucidity study with a fixed definition, and brain imaging where it is safe. The first prospective dementia study is a conference abstract. [16]
-- A simulation-specific test: something about a near-death experience that requires an outside player, such as correct information the person couldn't have got any other way, scored blind. [My suggestion. No such result exists.]
+## The studies at a glance
 
-## Rabbit holes
+| Who and year | What they did | What they found | Status |
+|---|---|---|---|
+| Greyson, 1983 [9] | Questionnaire from people describing 74 experiences | A 16-item scale that separated clear from doubtful claims | Original; scale rechecked in 2026 |
+| Nahm and Greyson, 2009 [13] | Collected 49 case reports of terminal lucidity | 84% within a week of death | Case collection |
+| Borjigin and others, 2013 [5] | Recorded rats' brains through cardiac arrest | Gamma surge in the first 30 seconds | Original animal study |
+| AWARE, 2014 [3] | Interviews and picture tests across 2,060 arrests | 2% recalled seeing and hearing events; one account checked | Original |
+| Dongguk University, 2018 [18] | Observed 151 deaths | Six had terminal lucidity | Original |
+| Vicente and others, 2022 [8] | EEG of one dying patient | Larger share of gamma waves after the heart stopped | One case |
+| AWARE II, 2023 [2] | Interviews, picture and sound tests, EEG; 567 arrests | 11 of 28 had memories; nobody identified the image | Follow-up by the same lead researcher |
+| Xu and others, 2023 [6] | EEG of four dying patients | Gamma surge in two | Small; same lab as the rat study |
+| Kovoor and others, 2024 [11] | Reviewed 11 cardiac arrest studies | Rates from 6.3% to 39.3% | Review, not a new experiment |
+| Tollock and others, 2025 [16] | Caregiver logs in dementia | 93 of 151 reported lucid moments | Conference summary |
+| Roe and others, 2026 [17] | Online survey about terminal lucidity | 35 accounts met the definition | Self-selected responses |
+| Pehlivanova and others, 2026 [10] | Compared two scales, 705 people | Greyson scale's pattern held | Check of an earlier tool |
+| Ruiz and others, 2026 [19] | Brain scans while 15 people relived memories | Memory and self-related areas active | Single small study |
 
-- If the brain surges at death in rats, is the human NDE a product of that surge? The studies can't say, because no one with a measured surge lived to talk. [6, 7]
-- Why are only about 10 to 20% of cardiac arrest survivors reporting NDEs, when every brain presumably fails in a similar way? Reviews give 10 to 20%, and the 2024 scoping review gives 6.3 to 39.3% depending on the study. [11, 12]
-- The 2025 dementia study lists medication changes among triggers. If drugs can trigger lucid spells, that points at an ordinary chemical route. [16] Is the same true of NDEs? Nobody has asked this in the studies I read.
-- Compare with [MND-2](mnd-2-simulated-minds.md) on whether a simulated mind could really have experiences, and [MND-11](mnd-11-brain-edits-time.md) on how the brain patches its own timeline, which matters for any claim about when an experience happened.
-- Hypothesis A, a persona with memory running on a model: terminal lucidity is the case people reach for. See [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md). The Mashour proposal of a "network-level return of cognitive function" is a brain-side story, and works without any persona. [15] The link is my speculation.
-- [GLI-1](gli-1-mandela-effect.md) covers shared false memories, which matters here because near-death memories are formed and retold after the event.
+## What we can and can't say
 
-## Content kit
+People do report vivid, structured experiences around cardiac arrest, and the reports share a recognizable pattern. Dying brains don't always go straight to silence: rats show a surge of fast activity, and a few human recordings show something similar. Some very ill people do have unexpected spells of clarity.
 
-### 60-second script
+What's disputed is what the experiences are and when they happen. They could come from a failing brain, from a recovering one, from memory assembled afterward, from some mix of these, or from something not yet understood. The studies haven't separated them. That's why the phenomenon is rated Contested.
 
-Some people say they died and watched from above. What does the best evidence say?
+What hasn't been shown is a mind perceiving from outside its body. One account was checked against real events, no hidden picture has been identified, and the people whose brain surges were recorded never woke to report anything.
 
-In 2023 a study followed 567 cardiac arrests in 25 hospitals. [1, 2] Researchers hid pictures where only a floating observer could see them. Nobody identified one. [2]
+The link to simulation is rated None. Nothing here favors a player over ordinary biology, and the player story doesn't yet predict a result that would tell them apart. Parnia's own team, which takes the experiences more seriously than many, concluded in 2023 that research has "neither proved nor disproved" their reality or meaning. [1]
 
-But the brain isn't quiet when it dies. In rats and in two of four dying patients, fast gamma waves surge for seconds before the end. [5, 6]
+## Sources
 
-Some survivors do describe a clear, structured experience of death. 11 of 28 interviewed reported memories suggesting awareness. [2]
-
-And some people with severe dementia become clear shortly before death. It's documented, but with no mechanism. [14, 16, 18]
-
-Is it the player unplugging from an avatar? That's a story, not a result. The data fits a dying brain doing something odd.
-
-### Slide outline
-
-1. Title over a brain-wave trace
-2. The puzzle: clear experience, a heart that has stopped
-3. AWARE I: 2,060 arrests, one verified [3]
-4. AWARE II: 567 arrests, 28 interviewed, 11 with memories [2]
-5. The hidden image: nobody identified it [2]
-6. The dying brain surges: rats, one patient, four patients [5, 8, 6]
-7. What "four in ten" really means [1, 2]
-8. The scale and the definition problem [9, 4]
-9. Terminal lucidity: 49 cases, 84% within a week [13]
-10. The first prospective dementia study [16]
-11. The headset story, and where it breaks
-12. Rating: Contested, simulation link None
-
-### Short quotes
-
-Each is matched against its source by the page checker.
-
-> "Nobody identified the visual image" [2]
-
-> "neither proved nor disproved" [1]
-
-> "the dying brain can still be active" [6]
-
-> "heightened conscious processing at near-death" [5]
-
-> "tended to reflect the language of the questionnaires used" [11]
-
-> "from the experience itself you cannot say if someone has had a cardiac arrest" [7]
-
-> "memory and cognitive abilities may function by neurologic processes different from those of the normal brain" [14]
-
-### Visual ideas
-
-- The brain-wave picture at the top. Drawn for this project, so it's free to use.
-- A timeline of the first 2 minutes after cardiac arrest, marking the 30-second gamma surge. Needs drawing.
-- A funnel: 567 arrests, 53 survivors, 28 interviewed, 11 memories, 6 transcendent. Needs drawing; uses [2].
-- A VR headset on a head, with the shelf image above it. Needs drawing.
-- Journal figures belong to their publishers. Ask before reusing.
-
-## Sources and gaps
-
-What I couldn't open or settle:
-
-- Most primary papers were read as abstracts through Europe PMC's search tool: AWARE I, AWARE II, Borjigin 2013, Vicente 2022, Greyson 1983, Pehlivanova 2026, Kovoor 2024, Mashour 2019 and 2024, Nahm 2012, and the 2026 imaging and "quantum" papers. The Xu 2023 paper and the 2026 Roe paper were read through the full-text feed, in part.
-- I didn't open the full AWARE I or AWARE II papers. AWARE I's shelf details come from a Wikipedia summary, and the AWARE II figures about EEG-monitored patients (85) come from the press release, not the abstract.
-- The 2009 Nahm and Greyson 49-case paper wasn't opened. Its figures come from Bering's Scientific American piece, which is secondary. The 2018 Dongguk study is cited from Wikipedia, and I didn't open it.
-- Sample size for the rat study, and any comment on whether Vicente's patient had seizures, weren't checked. Vicente's case is one patient.
-- The Mashour 2024 page didn't open in full, so only the abstract is used.
-- I opened no book, film or video. The Greyson, Parnia and Borjigin groups' own views come from papers and press pieces, not interviews.
-- I found no peer-reviewed replication of AWARE II's EEG findings, and no AWARE III result. I also found no direct test of whether a gamma surge in a dying human matches a reported experience.
-- A 2025 letter by Engmann on pitfalls in NDE research turned up in searches, but its text had no abstract in the feed. I didn't cite it.
+Most of the research papers behind this article could be read only as published summaries (abstracts), including both AWARE studies, the rat study and the one-patient recording. The details of the shelf test come from Wikipedia's account of the study, and the 49-case figures from Bering's article rather than the original paper.

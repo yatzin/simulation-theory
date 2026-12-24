@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 310" font-family="sans-serif" font-size="22">
+
+<text x="20" y="28" text-anchor="start" fill="#fff" font-weight="bold">One event, two equal results</text>
+<text x="200" y="75" text-anchor="middle" fill="#fff">Collapse</text>
+<path d="M40,185H140" fill="none" stroke="#c4bdf3" style="stroke:#c4bdf3" stroke-width="8" stroke-opacity="1"/>
+<circle cx="140" cy="185" r="9" fill="#c4bdf3"/>
+<text x="40" y="160" text-anchor="start" fill="#c4bdf3">photon</text>
+<text x="600" y="75" text-anchor="middle" fill="#fff">Many-worlds</text>
+<path d="M440,185H540" fill="none" stroke="#c4bdf3" style="stroke:#c4bdf3" stroke-width="8" stroke-opacity="1"/>
+<circle cx="540" cy="185" r="9" fill="#c4bdf3"/>
+<text x="440" y="160" text-anchor="start" fill="#c4bdf3">photon</text>
+<path d="M140,185L220,125H360" fill="none" stroke="#c4bdf3" style="stroke:#c4bdf3" stroke-width="8" stroke-opacity="1"/>
+<path d="M140,185L220,245H360" fill="none" stroke="#c4bdf3" style="stroke:#c4bdf3" stroke-width="3" stroke-opacity="0.45" stroke-dasharray="8 8"/>
+<text x="360" y="110" text-anchor="end" fill="#c4bdf3">Result A happens</text>
+<text x="360" y="280" text-anchor="end" fill="#c4bdf3">Result B never does</text>
+<path d="M540,185L620,125H760" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="4" stroke-opacity="1"/>
+<path d="M540,185L620,245H760" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="4" stroke-opacity="1"/>
+<text x="760" y="110" text-anchor="end" fill="#c4bdf3">A: half the weight</text>
+<text x="760" y="280" text-anchor="end" fill="#c4bdf3">B: half the weight</text>
+<path d="M400,60V300" fill="none" stroke="#c4bdf3" style="stroke:#c4bdf3" stroke-width="2" stroke-opacity="0.35"/>
+</svg>

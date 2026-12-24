@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes agn-5-h-d0{0%,4%{opacity:0}7%,96%{opacity:1}100%{opacity:0}}
+.agn-5-h-d0{animation:agn-5-h-d0 10s linear infinite}
+@keyframes agn-5-h-d1{0%,15%{opacity:0}18%,96%{opacity:1}100%{opacity:0}}
+.agn-5-h-d1{animation:agn-5-h-d1 10s linear infinite}
+@keyframes agn-5-h-d2{0%,26%{opacity:0}29%,96%{opacity:1}100%{opacity:0}}
+.agn-5-h-d2{animation:agn-5-h-d2 10s linear infinite}
+@keyframes agn-5-h-d3{0%,37%{opacity:0}40%,96%{opacity:1}100%{opacity:0}}
+.agn-5-h-d3{animation:agn-5-h-d3 10s linear infinite}
+@keyframes agn-5-h-stop{0%,44%{opacity:0}47%,96%{opacity:1}100%{opacity:0}}
+.agn-5-h-stop{animation:agn-5-h-stop 10s linear infinite}
+@keyframes agn-5-h-u0{0%,4%{opacity:0}7%,96%{opacity:1}100%{opacity:0}}
+.agn-5-h-u0{animation:agn-5-h-u0 10s linear infinite}
+@keyframes agn-5-h-u1{0%,17%{opacity:0}20%,96%{opacity:1}100%{opacity:0}}
+.agn-5-h-u1{animation:agn-5-h-u1 10s linear infinite}
+@keyframes agn-5-h-u2{0%,30%{opacity:0}33%,96%{opacity:1}100%{opacity:0}}
+.agn-5-h-u2{animation:agn-5-h-u2 10s linear infinite}
+@keyframes agn-5-h-u3{0%,43%{opacity:0}46%,96%{opacity:1}100%{opacity:0}}
+.agn-5-h-u3{animation:agn-5-h-u3 10s linear infinite}
+@keyframes agn-5-h-u4{0%,56%{opacity:0}59%,96%{opacity:1}100%{opacity:0}}
+.agn-5-h-u4{animation:agn-5-h-u4 10s linear infinite}
+@keyframes agn-5-h-on{0%,68%{opacity:0}71%,96%{opacity:1}100%{opacity:0}}
+.agn-5-h-on{animation:agn-5-h-on 10s linear infinite}
+}</style>
+<text x="225" y="38" fill="#ffffff" text-anchor="middle">Count down from 3</text>
+<text x="675" y="38" fill="#ffffff" text-anchor="middle">Count up until below 0</text>
+<line x1="450.0" y1="20.0" x2="450.0" y2="300.0" stroke="#6f63cf" stroke-width="1"/>
+<g class="agn-5-h-d0"><rect x="75" y="110" width="58" height="58" rx="8" fill="none" stroke="#c4bdf3" stroke-width="2"/><text x="104" y="149" fill="#c4bdf3" text-anchor="middle" font-size="26">3</text></g>
+<g class="agn-5-h-d1"><rect x="153" y="110" width="58" height="58" rx="8" fill="none" stroke="#c4bdf3" stroke-width="2"/><text x="182" y="149" fill="#c4bdf3" text-anchor="middle" font-size="26">2</text></g>
+<g class="agn-5-h-d2"><rect x="231" y="110" width="58" height="58" rx="8" fill="none" stroke="#c4bdf3" stroke-width="2"/><text x="260" y="149" fill="#c4bdf3" text-anchor="middle" font-size="26">1</text></g>
+<g class="agn-5-h-d3"><rect x="309" y="110" width="58" height="58" rx="8" fill="none" stroke="#ffc62e" stroke-width="2"/><text x="338" y="149" fill="#ffc62e" text-anchor="middle" font-size="26">0</text></g>
+<text x="225" y="240" fill="#ffc62e" text-anchor="middle" font-size="28" class="agn-5-h-stop">Stops.</text>
+<g class="agn-5-h-u0"><rect x="480" y="110" width="58" height="58" rx="8" fill="none" stroke="#c4bdf3" stroke-width="2"/><text x="509" y="149" fill="#c4bdf3" text-anchor="middle" font-size="26">1</text></g>
+<g class="agn-5-h-u1"><rect x="550" y="110" width="58" height="58" rx="8" fill="none" stroke="#c4bdf3" stroke-width="2"/><text x="579" y="149" fill="#c4bdf3" text-anchor="middle" font-size="26">2</text></g>
+<g class="agn-5-h-u2"><rect x="620" y="110" width="58" height="58" rx="8" fill="none" stroke="#c4bdf3" stroke-width="2"/><text x="649" y="149" fill="#c4bdf3" text-anchor="middle" font-size="26">3</text></g>
+<g class="agn-5-h-u3"><rect x="690" y="110" width="58" height="58" rx="8" fill="none" stroke="#c4bdf3" stroke-width="2"/><text x="719" y="149" fill="#c4bdf3" text-anchor="middle" font-size="26">4</text></g>
+<g class="agn-5-h-u4"><rect x="760" y="110" width="58" height="58" rx="8" fill="none" stroke="#c4bdf3" stroke-width="2"/><text x="789" y="149" fill="#c4bdf3" text-anchor="middle" font-size="26">5</text></g>
+<text x="850" y="148" fill="#c4bdf3" text-anchor="middle" font-size="30" class="agn-5-h-on">…</text>
+<text x="675" y="240" fill="#ffc62e" text-anchor="middle" font-size="28" class="agn-5-h-on">Never stops.</text>
+</svg>

@@ -2,10 +2,10 @@
 id: phy-10
 title: Is the universe made of information or mathematics?
 covers: [phy-10, phy-15]
-updated: 2026-12-22
-phenomenon: {rating: Speculation, reason: "Simple rules do produce rich behaviour, but no version of 'the universe is information' or 'the universe is mathematics' has made a new prediction that was then confirmed."}
-link: {rating: None, reason: "Most of these ideas have no outside computer at all, and the one that does (Fredkin's) gives no evidence for it. The mathematics version makes the question of who runs it empty."}
-art: {file: phy-10.svg, alt: "A triangle of black and white squares made by a simple rule, with a smooth curve running across it.", caption: "Rule 110, one of the simplest cellular automata, run from a single black cell. Drawn for this page. The curve stands for the smooth equations physics uses today."}
+updated: 2026-12-23
+phenomenon: {rating: Speculation, reason: "Simple rules do produce rich behavior, but no version of 'the universe is information' or 'the universe is mathematics' has made a new prediction that was then confirmed."}
+link: {rating: None, reason: "Most of these ideas have no outside computer at all, and the one that does (Fredkin's) gives no evidence for it. The mathematics version argues that running the universe on a computer would make no difference to its existence."}
+art: {file: phy-10-hero.svg, alt: "Three panels. A smooth wavy curve labeled the world we see. The same shape built from small square cells, labeled made of bits. The formula y = sin x, labeled made of mathematics.", caption: "The world looks smooth. One idea says that underneath it is built from tiny on-or-off cells, and another says it is the mathematics itself. A simplified diagram."}
 sources:
   1: {title: "Zuse's Thesis - Digital Physics, Rechnender Raum", who: Jürgen Schmidhuber, url: "https://people.idsia.ch/~juergen/digitalphysics.html", read: full}
   2: {title: "A New Cosmogony", who: Edward Fredkin, year: 1992, url: "https://people.duke.edu/~ng46/meteorites/nc-meteorites/Ed%20Fredkin%20-%20A%20New%20Cosmogony.pdf", read: part}
@@ -36,294 +36,184 @@ sources:
 ---
 ## Hook
 
-Two old ideas keep coming back. One says the universe is a computation, built from bits and simple rules. The other says it's not described by mathematics but is mathematics. Neither has predicted anything new that was then confirmed, and neither needs a computer outside the universe. Mostly they're answers to "what is stuff made of?", not to "who's running it?".
+Some serious scientists have proposed that if you could look at the world closely enough, you'd find something like a computer program: tiny pieces that are on or off, changing step by step according to a simple rule. Others have gone further and said that the universe is mathematics, with nothing else underneath.
 
-## Verdict
+Both ideas sound as if they lead straight to the question of who's running the program. Mostly they don't. They're attempts to say what the world is made of, and the first thing to see is why anyone would think a few simple rules could make a world at all.
 
-Simple rules really can produce rich, lifelike behaviour. That part is solid, and nobody disputes it. The leap from there to "our universe works that way" is where the evidence stops. A 2026 Wikipedia summary says it plainly: "No version of it has yielded a confirmed novel prediction". [22]
+## A complicated world from a very simple rule
 
-Stephen Wolfram's 2020 Physics Project is the busiest version. He and Jonathan Gorard have derived discrete versions of relativity and a quantum-like branching structure from graph-rewriting rules. They haven't found the rule that gives our universe, and physicists outside the project say what's been recovered is already known physics, built in on purpose. [6, 7, 9]
+Picture a single row of squares. Each square is either on or off. You're going to make a new row underneath, and each new square is decided by three squares in the row above: the one directly over it and that one's two neighbors.
 
-Max Tegmark's mathematical universe is a claim about what exists, and it's hard to see what observation could say no. Critics ask the same question about it. [17, 20]
+A rule is a list that says what to do in every case. Three squares that are each on or off can be arranged in only eight ways, so the whole rule fits in one small picture. This one is called Rule 110, because its eight answers, read as a number in base two (01101110), make 110.
 
-My read: these are serious attempts to say what a final theory might look like, from people who worked in physics and computing. They are not results. On simulation, I'd put the link at None, and I explain why in the next section.
+![Eight groups of three squares, each with one square below showing whether it turns on or off.](phy-10-step-rule.svg "The complete Rule 110. Each of the eight possible groups of three squares says whether the square below is on or off.")
 
-## The theory
+Now start with one square switched on, apply the rule to get the next row, then apply it to that row, and so on. Each row is one tick of a clock.
 
-All the versions share one move: at the bottom, there's no smooth, continuous stuff. There are discrete steps, or bits, or structure. They differ on what that bottom layer is, and on whether anything lies outside it.
+![A grid filling in row by row from a single square, forming a growing triangle with an irregular pattern inside.](phy-10-step-rows.svg "Rule 110 run from a single square. Each row is worked out only from the row above it, and an irregular pattern grows.")
 
-### Zuse and Fredkin: a cellular automaton
+A grid of simple cells that all update by looking at their neighbors is called a cellular automaton. What surprises people is how much such a thing can do. Rule 110 is known to be what mathematicians call Turing complete: given a suitably chosen starting row, and enough space and time, it can carry out any calculation that a computer can. The same is true of Conway's Game of Life, a well-known automaton on a flat grid. [20]
 
-A cellular automaton is a grid of cells, each holding a simple value. Every tick, each cell updates by looking at its neighbours. Konrad Zuse, who built some of the first programmable computers, proposed in 1967 that the universe might be computed on one. He called it *Rechnender Raum*, "Calculating Space". A 1969 book followed. [1]
+Even critics of the boldest claims in this area grant that "it is genuinely interesting" that simple rules lead to such complex behavior, though they add that the idea is old. [9] It shows that complicated things don't need complicated rules. It doesn't show that our universe works this way.
 
-Zuse wrote carefully. He said we have no full digital model of physics, and asked what would follow from making every natural law discrete. [1] He also noted that if the cosmos is a computer "not influenced by the outside", the information in it can't grow. [1]
+## Could space itself work like this?
 
-Edward Fredkin took it further. Wikipedia credits him with the term "digital physics" in 1978. [22] His assumption, Finite Nature, is that "ultimately every quantity of physics, including space and time, will turn out to be discrete and finite". [2] Particles, in his picture, are stable patterns in the cells. [2]
+Physics today mostly treats space and time as continuous: between any two points there's always another point, with no smallest step. A grid of cells is the opposite. It's discrete, meaning it comes in separate steps.
 
-Fredkin is the one author here who adds an outside. In his 1992 essay the process runs on an "Ultimate Computer", and the engine that runs it is "in an other place", which he calls Other. [2] He admits that "nearly every scientist in the world" thinks the evidence doesn't yet settle Finite Nature. [2]
+Konrad Zuse, who built some of the first programmable computers, proposed in 1967 that the universe might be computed on something like a cellular automaton. He called the idea *Rechnender Raum*, "Calculating Space", and followed it with a book in 1969. [1] His was a proposal to explore. He wrote that we didn't yet have full digital models of physics, and asked what would follow if every natural law were made discrete. [1] For decades many physicists ignored it. [1]
 
-### Wheeler: it from bit
+Edward Fredkin, who coined the term "digital physics" in 1978 and taught a graduate course under that name at MIT, took it further. [22] He started from an assumption he called Finite Nature: that "ultimately every quantity of physics, including space and time, will turn out to be discrete and finite". [2] In his picture, a particle is a stable pattern moving through the cells, rather than a separate object placed on them. [2]
 
-John Wheeler's 1989 essay is the source of the slogan. His claim: "every physical quantity, every it, derives its ultimate significance from bits, binary yes-or-no indications". [3] He calls the bit-making act "observer-participancy". [3]
+Fredkin also asked where the computer is. His answer was that it can't be inside the universe, so it must be in another place, which he called "Other". [2] That makes his version the one here that looks like a simulation. He was open about its standing. He wrote that "nearly every scientist in the world" thought there wasn't enough experimental evidence to decide in favor of Finite Nature, though he had convinced himself the odds were strongly in its favor. [2] His computer elsewhere follows from the assumption, not from any measurement.
 
-This isn't a computer model. Wheeler lists "No continuum" and "No laws" among his four "no's", and treats the universe as something observers take part in making. [3] There's no machine and no program in it. His version is about what a physical fact is, and the "bits" are answers to questions put to nature.
+How small would the cells be? Fredkin guessed somewhere around the Planck length, about 1.6 × 10<sup>-33</sup> centimeters, a scale vastly smaller than an atom. He said the question could only be settled by measuring it. [2]
 
-Related and sometimes mixed in: Seth Lloyd counted what the universe could have done as a physical system. He puts it at no more than about 10<sup>120</sup> elementary operations on 10<sup>90</sup> bits since the start. [4] That's a calculation about physical limits, not a claim that the universe is a program.
+## "It from bit": information without a computer
 
-### 't Hooft: quantum mechanics as a tool on top of a classical automaton
+A bit is the smallest piece of information, the answer to one yes-or-no question. In 1989 the physicist John Wheeler argued that bits are where physical things come from: "every physical quantity, every it, derives its ultimate significance from bits, binary yes-or-no indications". [3] He summed it up as "it from bit".
 
-Gerard 't Hooft, a Nobel laureate in physics, looks upon quantum mechanics as "a tool, not as a theory". Underneath, he argues, there could be a classical system, and the Standard Model of particle physics might be "a quantum mechanical approach to analyse" it. [16] To square this with Bell's theorem, an experimental result that rules out most simple hidden-variable theories, he leans on superdeterminism: the settings experimenters choose are correlated with the hidden state. He says the usual objections can be overcome "at least in principle". [16]
+That slogan is easy to misread as "the world is made of stored ones and zeros". Wheeler meant something else. One of his examples is a light detector. You ask, in effect, "did the counter click?", and the answer is one bit. [3] He called this act of putting a question to nature with a device "observer-participancy", and he thought that what we call reality arises in the end from such questions and the answers the equipment registers. [3]
 
-### Wolfram: a graph that rewrites itself
+So there's no program and no memory bank in his version. In fact he rejected the idea that the world is "a giant machine" ruled by laws fixed in advance, and listed "no laws" and "no continuum" among his guiding principles. [3] It's a claim about what a physical fact is.
 
-In April 2020 Wolfram announced a "path to the fundamental theory of physics". [6] The 400-plus-page paper appeared in *Complex Systems*. [5] Space, in this picture, is a network of points and links (a hypergraph). A rule says: wherever you see this small pattern, replace it with that one. It's applied again and again. Time is the sequence of updates; matter and energy come out as features of the network. [6]
+A different kind of information talk comes from Seth Lloyd, who asked how much computing the universe could have done, treating it as a physical system. Any system's energy limits how fast it can change from one state to another, and its entropy (a measure of how many ways its parts can be arranged) limits how many bits it can hold. Lloyd's answer was that the universe can have performed no more than about 10<sup>120</sup> basic operations on 10<sup>90</sup> bits since it began, or about 10<sup>120</sup> bits if gravity is counted too. [4]
 
-The project's claims are specific. If the result doesn't depend on the order of updates (causal invariance), Gorard proves it matches a discrete form of general covariance, and from that a discrete Lorentz covariance and a discrete form of Einstein's equations. [7] If you track every possible update order at once (a "multiway" system), the branching resembles a quantum superposition, and observers who merge branches resemble measurement. [8]
+Those same numbers, he noted, are the least a quantum computer would need to simulate the universe. [4] That puts figures on the size of the job. It doesn't show that anyone is doing it.
 
-Wolfram has since widened the idea. The "ruliad" is "the unique object that emerges as the entangled limit of all possible computations", and any observer, he says, is a structure inside it. [26] That goes beyond physics, and I haven't weighed it here.
+## Wolfram's network that rewrites itself
 
-### Tegmark: the mathematical universe
+The busiest modern version comes from Stephen Wolfram, who earned a physics doctorate from Caltech at 20 and won a MacArthur "genius" grant at 21 before founding a software company. [9] In 2002 he published his own book, *A New Kind of Science*, arguing that nature runs on very simple rules. It sold well and won few scientists over. [9] In April 2020 he announced a "path to the fundamental theory of physics". [6]
 
-Tegmark's 2008 paper starts from an assumption: there's an external physical reality, independent of us. [17] To describe it fully, he argues, you'd need a description with no human "baggage", words that only we understand. What's left is mathematical structure. So the Mathematical Universe Hypothesis (MUH) says: "our physical world is an abstract mathematical structure". [17]
+This time there's no fixed grid. Space itself is a network: points joined by links, with nothing in between or around them. A rule says that wherever a certain small pattern of links appears, you replace it with a different one. [6] The new links can create new points, so space grows.
 
-Two consequences. First, every mathematical structure exists, which gives his "Level IV multiverse". [17] Second, a computer simulation is just a special case: "even the most sophisticated computer simulation is merely a special case of a mathematical structure". [17] To keep the whole thing from becoming too big to handle, he adds a Computable Universe Hypothesis, that only structures a computer could in principle compute exist. [17] He says the MUH has one testable prediction: more mathematical regularities will be found in nature. [17]
+![Three stages of a small network: the start, two links picked out, and those two replaced by four new links with one new point.](phy-10-step-network.svg "One step of one of Wolfram's example rules. Two links that start at the same point are swapped for four links, which adds a new point. Repeating this many times builds a large network.")
 
-### Why none of this needs a simulator
+Wolfram's full version allows links that join three or more points at once, called a hypergraph. Time is the succession of updates, and matter and energy are meant to show up as features of the network's structure. [6]
 
-A simulation has a computer, and a world where the computer sits. Look at who has one. Zuse's cosmos isn't "influenced by the outside". [1] Wheeler's has observers inside it taking part. [3] Wolfram's ruliad contains all rules and has no outside. Tegmark makes "simulated" and "mathematical" the same thing. [17] Only Fredkin names a machine elsewhere, and he gives it no evidence. [2]
+There's an immediate problem. A rule often matches in several places, so which one do you update first? Here's a simple case using letters instead of networks. The rules are that any A may become BBB, and any BB may become A.
 
-My distinction: "the universe is computational" says what reality is made of. "We're simulated" says who made it and why. You can hold the first without the second. Wikipedia's page makes the same split, between reality as "the output of a computer program" and reality as "itself a computational process". [22] For the simulation argument itself, see [Are we living in a simulation?](phl-1-bostrom-multiverse.md).
+![The letter A becomes BBB, which can become AB or BA, and both of those can then become BBBB.](phy-10-step-branches.svg "Two different choices of what to update first, which lead back to the same result one step later.")
 
-## In plain words
+The history splits into two branches and then they join again. With this rule every split rejoins. Wolfram calls this kind of behavior causal invariance: in the end it doesn't matter which order you chose, because the web of which event caused which comes out the same. [6, 7]
 
-Think of a pixel on a screen. A photo is a smooth scene to you and a table of numbers to the computer. Digital physics says the universe is like the table, and the smooth world we see is what it looks like from far enough away. Tegmark says the table is all there is, and it needs no screen.
+The order you update in is a choice made by whoever does the bookkeeping, and Einstein's relativity is also about choices that mustn't change the physics. Its laws don't depend on how you label points in space and time, and look the same to observers moving at different steady speeds. Jonathan Gorard, working with Wolfram, published proofs that causal invariance amounts to a step-by-step version of the first property, and that a step-by-step version of the second (called Lorentz symmetry) follows from it. [7]
 
-The analogy breaks in a useful place. A photo is a table that someone built from a scene. Nothing in these ideas says anyone built ours, or that there was an original to copy. A cellular automaton can also run with nobody pressing "go", as a mathematical object. That's close to Tegmark's position.
+He also derived a discrete form of Einstein's equations of gravity. That proof needs an extra assumption: that as the network grows, it keeps a settled number of dimensions. [7] The assumption is stated openly, but it's put in rather than shown to follow from the rules.
 
-## Evidence for
+For quantum mechanics, the idea is to keep all the branches at once. A quantum system can be in a combination of several possibilities, and the branching histories behave in a similar way. An observer who treats different branches as one resembles a measurement. [8] Gorard also reports that the shape of the branching network approaches, when it's very large, the mathematical space that quantum theory uses. [8]
 
-### Simple rules do make rich worlds
+Wolfram calls the general approach "proof by compilation": take a problem from relativity or quantum mechanics, translate it into the network's terms, run it, and get the same answer as standard physics. [12] A December 2025 preprint by authors at the Wolfram Institute continued the work, building basic quantum operations out of rewriting rules applied to strings of letters. [14]
 
-This is the firmest ground. Cellular automata with tiny rule sets can do anything a computer can: Conway's Game of Life and Rule 110 are both known to be Turing complete, meaning they can run any program. [20] Even Wolfram's critics grant that "it is genuinely interesting" that simple rules lead to such complex behaviour, though they add that the idea predates him. [9] Rule 110 is the picture at the top of this page.
+Wolfram has since widened the idea to what he calls the "ruliad", the single object you'd get by following all possible computations at once, with every observer a structure somewhere inside it. [26]
 
-It makes the idea respectable. It doesn't make it true of our universe.
+## Why matching known physics isn't enough
 
-### Information has physical limits
+Getting relativity and quantum theory out of a simple network would be remarkable if nobody had been aiming for them. But they were the target.
 
-Lloyd showed that a physical system can register a limited number of bits and perform a limited number of operations, both set by its energy and entropy. For the whole observable universe he gets about 10<sup>90</sup> bits and 10<sup>120</sup> operations since the start. [4] Here "universe as information" has numbers attached. It stays a measurement of capacity, not a claim that anything is running.
+Imagine someone shows you a new theory of the planets that reproduces their known positions, after adjusting it until it did. You'd want to hear what it says about something nobody has measured yet. Wolfram's models haven't reached that point. In 2020, Scientific American reported that he and Gorard hadn't found the rule or rules that produce our universe, and so couldn't make definite new predictions. [9] Gorard said as much: "We're just kind of fitting things", in order to then search systematically for the right rules. [9]
 
-### Derivations of known physics from a few assumptions
+Physicists outside the project were blunt. Daniel Harlow of MIT pointed out that quantum theory and relativity have been confirmed to many decimal places, in some cases to one part in 10 billion, and said of Wolfram's claims that "The successes he claims are, at best, qualitative." [9] In other words, they match the general shape and not the numbers. Scott Aaronson, a quantum computer scientist, called the approach "infinitely flexible", since whatever physicists said was true, something like it could be grafted onto the model. [9]
 
-Gorard's relativity paper claims "rigorous mathematical derivations": causal invariance is equivalent to a discrete form of general covariance, and it gives a discrete Lorentz covariance and a discrete form of Einstein's equations. [7] His quantum paper maps multiway branching onto superposition, and says the geometry of the multiway graph converges to complex projective Hilbert space in the continuum limit. [8] Wolfram calls this "proof by compilation": questions in general relativity and quantum mechanics are compiled into the models and give the same answers. [12]
+Wolfram disagrees. He says the model reproduces special relativity, general relativity and the core of quantum mechanics, the very theories behind a century of precise predictions. [9] In his announcement he wrote that he was "certain" the basic framework was telling us how physics works. [6] His own paper's title is more careful, speaking of models "with the potential to represent fundamental physics". [5]
 
-These are real mathematics, written down for others to check. What they show is described in the next column.
+How the work was announced added to the doubt. It arrived as a preprint of 448 pages, and Wolfram told the reporter he doesn't "really believe in anonymous peer review", the usual check in which unnamed experts examine a paper. [9] The long paper appeared in the journal *Complex Systems*, and the project runs its own open review page. [5, 13] The physicist Sean Carroll said it would be better to write short papers on specific problems than to claim a breakthrough without much vetting. [9] He also wished the project good luck, as one of many approaches worth trying, while saying he found his own more promising. [11]
 
-### A Nobel laureate takes the quantum link seriously
+By April 2021 Wolfram wrote that the project was "on a path to being able to make direct experimental predictions". [12] He suggested places to look. The number of dimensions of space might have fluctuated just after the Big Bang and left a mark on the faint afterglow radiation from that time, or light passing through leftover fluctuations might be distorted, though he said the details weren't worked out. [12] His own rough estimate for the size of the network's smallest step, which he called somewhat unreliable, is about 10<sup>-90</sup> meters, nearly 70 orders of magnitude below anything experiments can probe. [12]
 
-'t Hooft's book-length case treats quantum mechanics as a statistical tool on top of a classical system. He says it would "eradicate the collapse problem and the measurement problem". [16] That's the strongest reason digital physics isn't only a hobby of computer scientists: the person who proposed it is a leading theorist of the Standard Model.
+Grainy space also has a general difficulty. A grid has special directions, the way a chessboard does, but the laws of physics seem to have none. Existing discrete models are in tension with several such symmetries, including being the same in every direction, Lorentz symmetry, and one called gauge invariance that particle physics relies on. [22] Not every kind of grain has to break them, and [experiments that look for the breakage](phy-12-tests.md) limit particular designs rather than the whole idea.
 
-### Mathematics works too well for physics to be an accident
+## The quantum obstacle
 
-Tegmark leans on Eugene Wigner's remark that the usefulness of mathematics in physics is "something bordering on the mysterious". The MUH, he says, "provides this missing explanation": if the world is a mathematical structure, of course mathematics describes it. [17] He puts it as "mathematics approximating mathematics", and predicts more regularities will be found. [17]
+Any version built from ordinary on-or-off cells runs into one result in particular. Some pairs of particles can be prepared together, sent far apart and measured, and their results are linked more strongly than would be possible if each particle carried its own hidden instructions and nothing done at one end could affect the other. The limit comes from a result called Bell's theorem, and [experiments have broken the limit](phy-3-bell-tests.md), just as quantum mechanics predicts.
 
-### Work continues
+A cellular automaton is exactly the sort of thing that has hidden instructions (the state of its cells) and local effects (each cell hears only from its neighbors). Deterministic classical versions of digital physics therefore fall among the theories that Bell experiments constrain. [22] Calling quantum mechanics a proof against every digital universe would be too strong, though. It rules out a particular combination of features, and people have tried giving up one or another of them.
 
-A December 2025 preprint from Wolfram Institute authors builds finite-dimensional quantum operators and a discrete path integral from rewriting systems on strings. [14] It shows the programme is active, and I read only the abstract and start. It isn't independent confirmation.
+Gerard ’t Hooft, who shared the 1999 Nobel Prize in physics [1], treats quantum mechanics "as a tool, not as a theory": a useful way of calculating what a deeper, classical system will do. [16] His escape from Bell is called superdeterminism. The experimenters' choices of what to measure aren't independent of the particles' hidden state, because everything was fixed together from the start. That can sound like a conspiracy arranged in advance. ’t Hooft argues that the usual objections to the idea can be overcome "at least in principle". [16]
 
-## Evidence against
+In his book he says the approach would also remove the long-standing puzzle of what happens during a measurement. [16] Zuse's defenders have likewise argued that quantum physics offers no evidence against his idea. [1] These are arguments by supporters, and no experiment has yet shown a hidden automaton.
 
-### No confirmed new prediction
+Wolfram's side takes another route. Gorard reports a proof that the branching model is compatible with Bell's theorem and with experiments breaking the limit. [8] Aaronson had argued in 2002 that an earlier proposal in Wolfram's book, with hidden threads joining entangled particles, couldn't fit both Einstein's special relativity and the Bell results. [10] That criticism was of the earlier proposal, not of the 2020 model.
 
-For digital physics, the 2026 summary is blunt: "No version of it has yielded a confirmed novel prediction". [22] Wolfram's own 2020 paper calls the models ones "with the potential to represent fundamental physics". [5] By April 2021 he wrote only that "we're on a path to being able to make direct experimental predictions". [12] The ones he floated are space whose dimension fluctuates in the early universe, with a possible imprint on the cosmic microwave background, and a discreteness scale. [12] I found no report of anyone testing them.
+The classical approaches don't simply back each other up, either. A 2021 paper by José Manuel Rodríguez Caballero, himself affiliated with the Wolfram project, argued that the complexity an observer sees would grow at different rates in Wolfram's model and in ’t Hooft's, so under his assumptions the two "cannot describe the same physical system". [15]
 
-For the MUH, Tegmark's one prediction is that more mathematical regularities will turn up. [17] Cristi Stoica argues it reduces to something close to nothing: the universe has to be Turing complete, "complex enough to simulate intelligences like us", which Rule 110 also is. [20]
+## What if the universe is mathematics?
 
-### The recovered physics was already known
+Max Tegmark, a physicist at MIT, starts somewhere else, with no cells and no steps. His first assumption is that there's a real world out there, which doesn't depend on us. [17]
 
-Daniel Harlow of MIT: the experimental predictions of quantum theory and relativity are confirmed to many decimal places, and "The successes he claims are, at best, qualitative." [9] Scott Aaronson calls the approach "infinitely flexible", since whatever physics says, the model can be told to include it. [9] Gorard himself says: "We're just kind of fitting things", to enable a search for the specific rules. [9] They haven't found the rules. [9]
+A complete description of that world, he argues, shouldn't depend on us either. Words such as "particle" or "observation" carry human meanings, and an alien or a future computer might not share them. He calls this human "baggage". Strip it all out, and what remains are abstract items and the relations between them, which is what mathematicians call a mathematical structure. [17]
 
-My reading: this is the central problem. Matching known physics counts for much less when the match was a design goal.
+So far that's a description. The next step turns it into the world itself. Suppose a structure matched the universe perfectly, piece for piece and relation for relation, with nothing left over on either side. Tegmark says there's then no meaningful sense in which they're two different things. [18] His Mathematical Universe Hypothesis says that "our physical world is an abstract mathematical structure". [17]
 
-### Rules that depend on a built-in assumption
+If that's right, why should only one structure be real? Tegmark concludes that all mathematical structures exist in the same way ours does, each a universe of its own. He calls this the Level IV multiverse. [17]
 
-Gorard's proof of Einstein's equations relies on "the assumption that the updating rules preserve the dimensionality of the causal graph in limiting cases". [7] It's a fair assumption to make, and it is also assumed rather than derived. The Lorentz result is a "discrete analog" of Lorentz covariance. [7] Physicists have long worried that grains in space clash with Lorentz symmetry. Wikipedia lists rotational symmetry, Lorentz symmetry and gauge invariance as tensions for existing discrete models. [22] Other research argues grains need not break it, which I covered in [Could we test whether we're in a simulation?](phy-12-tests.md).
+He offers two ways to test the idea. One is that physics will keep uncovering more mathematical patterns in nature. The other is that, among all the universes that contain observers like us, ours should be a fairly typical one, though working out what's typical requires solving a hard problem of how to count. [17]
 
-### Quantum entanglement is hard for a classical machine
+He also sees the idea as an explanation. The physicist Eugene Wigner once called the usefulness of mathematics in science "something bordering on the mysterious". If the world is a mathematical structure, Tegmark says, the mystery goes away. [17] There's more on that puzzle in [why math describes the universe so well](opn-1-why-math-works.md).
 
-Wikipedia notes that deterministic classical versions fall in the class of local hidden-variable theories constrained by Bell's theorem and its experiments. [22] 't Hooft's way out is superdeterminism, and he says the objections can be overcome "at least in principle". [16] I didn't find a source for how many physicists reject it, so I won't give a number. Aaronson argued in 2002 that Wolfram's earlier proposal couldn't be compatible with both special relativity and Bell inequality violations. [10] That was the 2002 book, not the 2020 model.
+Tegmark's 2014 book *Our Mathematical Universe* was praised for its account of established physics, while reviewers often criticized the new hypothesis as too speculative. The cosmologist Andrew Liddle, who called it a valuable book, wrote that in proposing the mathematical multiverse Tegmark takes readers "well beyond accepted viewpoints". [25]
 
-The two classical-quantum proposals don't agree either. A 2021 paper by an affiliate of the Wolfram project shows the descriptive complexity of 't Hooft's and Wolfram's models grows differently, so they "cannot describe the same physical system". [15]
+## What the critics say about a mathematical universe
 
-### The MUH may be unfalsifiable, and may clash with Gödel
+The first objection is testing. Universes that have no contact with ours can't be checked, and the cosmologist George Ellis has called such an endless collection "completely untestable". [23]
 
-Wikipedia reports George Ellis arguing that an infinite ensemble of disconnected universes is untestable. I didn't open Ellis's own text. [23] Piet Hut and Mark Alford suggest the idea is incompatible with Gödel's first incompleteness theorem: a sufficiently powerful system has true statements it can't prove. Tegmark replies that only computable structures exist. [18, 23] Wikipedia lists objections to that reply too, including that "virtually all historically successful theories of physics violate" it. [23] Tegmark's own paper admits the structure behind our world might not be one Gödel undecidability applies to, since we haven't found it yet. [18]
+What about Tegmark's typical-universe test? Cristi Stoica argues that it can't deliver much. Intelligent observers could exist in any world able to run any computation, including something as simple as Rule 110. So the hypothesis only really predicts that our universe is at least complex enough to simulate intelligences like us. [20] We knew that already, since we're here.
 
-### Mathematics may be partly a human invention
+The second objection comes from Kurt Gödel's 1931 work, which showed that in any consistent system of rules rich enough for ordinary arithmetic, there are true statements the rules can't prove. In a three-way debate with Tegmark, the physicist Mark Alford argued that this is a problem: if mathematics "out there" includes truths that no formal system of rules can reach, it can't be the same thing as the formal systems. [18]
 
-Hut, in the same dialogue, argues mathematics has changed over time and been shaped by physics, so "ultimate mathematics" isn't a coherent target. [18] Gil Jannes argues that mathematics is "at least in part" a human construction. [19] Joseph Natal says Wolfram and Tegmark both confuse the potential of mathematical truths with their actual existence. [21] That paper has a strange side: it also endorses Wolfram's physics as "probable", and says the proof of the MUH is "gematria", so I'd treat it as one philosopher's view, not a ruling. [21]
+Tegmark's reply was to propose that only structures with no such undecidable statements physically exist. [18] In 2008 he added a related idea, that only structures whose relations a computer can work out exist. [17] The price is high, and he says so himself: "virtually all historically successful theories of physics" break that condition, mainly because they use continuous numbers. [17] He also notes that the structure behind our world might not be an undecidable one after all, since we haven't found it yet. [18] So Gödel hasn't disproved the idea, and it hasn't been cleanly dealt with either.
 
-### An argument that no algorithm can be everything
+The third objection is that mathematics may be partly something we make. Alford argued that it has changed radically over history and been shaped by physics, so there's no settled "ultimate mathematics" for the universe to be. [18] Gil Jannes has argued that mathematics is "at least in part" a human construction. [19] Joseph Natal objects that Tegmark and Wolfram both confuse what mathematics makes possible with what actually exists: that one plus one is two doesn't put two rocks on a table. [21] Natal's paper is one philosopher's view, and it also says Wolfram's physics will probably find experimental support. [21]
 
-A 2025 paper by Mir Faizal, Lawrence Krauss and colleagues argues that a wholly algorithmic theory of everything is impossible, because of Gödel's and Chaitin's results. They conclude "the universe cannot be a simulation". [24] The same logic hits digital physics, since a computational universe would be algorithmic. I didn't check its mathematics, and it's one paper, not a consensus. It's also covered in [Could we test whether we're in a simulation?](phy-12-tests.md).
+## Made of information isn't the same as run by someone
 
-## Existing studies
+The [simulation hypothesis](phl-1-bostrom-multiverse.md) is the idea that our world, including us, is a computer simulation run by someone else. "The universe is computational" is a different claim. One says what reality is made of, and the other says there's somebody outside doing the computing. [22] You can hold the first without the second.
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Zuse [1] | 1967 | Paper and book proposing a cellular-automaton universe | Simplified toy models only | No full digital model of physics | Not applicable |
-| Wheeler [3] | 1989 | Essay | None | The "it from bit" framing and four "no's" | Not applicable |
-| Fredkin [2] | 1992 | Essay assuming Finite Nature | None | Cell size probably near the Planck length, unmeasured | Fredkin says it's untested |
-| Lloyd [4] | 2001 | Calculation from physical limits | The observable universe | Up to about 10<sup>120</sup> operations on 10<sup>90</sup> bits | Not checked |
-| Aaronson [10] | 2002 | Book review | One book | Physics claims vague, one model clashes with relativity plus Bell | The 2020 model is different |
-| Wolfram [5, 6] | 2020 | Rule-based models, computer exploration | 400-plus pages | No rule for our universe found | Self-published review page only [13] |
-| Gorard [7, 8] | 2020 | Mathematical proofs | Two long papers | Discrete relativity and a quantum-like structure, with assumptions | No independent check found |
-| Becker [9] | 2020 | Interviews with physicists | Several | "At best, qualitative" | Not applicable |
-| 't Hooft [16] | 2015 | Theoretical framework | One book | Reconciles with Bell only "in principle" | No test found |
-| Caballero [15] | 2021 | Complexity argument | One short paper | 't Hooft's and Wolfram's models differ | Author is a project affiliate |
-| Tegmark [17] | 2008 | Philosophical argument | One paper | Testable only as "more regularities" | Not applicable |
-| Hut, Alford, Tegmark [18] | 2006 | Three-way dialogue | Three physicists | Gödel objection and a reply | Not applicable |
-| Stoica [20] | 2015 | Essay | One essay | The MUH's prediction is just Turing completeness | Not applicable |
-| Dündar and others [14] | 2025 | Mathematics on string rewriting | One paper | Quantum operators built from rewriting rules | Same institute as the founder |
-| Faizal and others [24] | 2025 | Logic argument | One paper | No algorithmic theory of everything, so no simulation | Not checked |
+![Fredkin's version has a computer in another place running our universe. The versions of Zuse, Wheeler, Wolfram and Tegmark have no outside computer.](phy-10-step-outside.svg "Where is the computer? Only Fredkin's version puts one outside our universe.")
 
-Almost none of this is experimental. It's argument, derivation and review. That's the honest summary of the field's evidence.
+Zuse's picture, as he wrote about it, was of the cosmos as a big computer that nothing outside influences, in which case the amount of information in it couldn't grow. [1] Wheeler rejected the machine altogether. [3] Wolfram's ruliad already contains every possible computation and the observers too, which leaves no obvious role for a programmer. Fredkin is the exception. [2]
 
-## What people get wrong
+Tegmark is often assumed to be on the simulation side, but he separates the two: in his view the universe is a mathematical structure, "as opposed to a computation according to the simulation hypothesis". [17] A computer simulation would be just one more structure, "merely a special case". [17] He even argues that running it wouldn't matter. A computer would only need to specify the universe, and it would be odd if the existence of a memory stick holding that description made the universe any more real. [17]
 
-### "The universe is a computer, so somebody must be running it"
+Coming from the other direction, a 2025 paper by Mir Faizal, Lawrence Krauss and colleagues argues from Gödel's theorem and related results that no set of step-by-step rules can capture all of physics, and concludes that "the universe cannot be a simulation". [24] If that held, it would also sink the idea of a computed universe. It's one disputed argument, and [whether it works](agn-4-godel-proof.md) depends on a step that's easy to question: a computer running a set of rules doesn't have to prove every truth about them.
 
-Most versions say the opposite. Zuse's cosmos is "not influenced by the outside". [1] Wheeler's bits come from observers inside. [3] For Tegmark, a simulation is just another mathematical structure, no more fundamental than ours. [17] Fredkin is the exception, and he reasons from the assumption to a computer elsewhere, not from any measurement. [2]
+So what would a digital bottom layer tell you about simulators? By itself, very little. Finding that space comes in steps would tell you how nature behaves at small scales. It wouldn't say whether the steps are simply how things are or how someone built them, and either story fits the same measurement.
 
-### "Wolfram has a theory of everything"
+## What would settle it
 
-He calls it a "path to" one. [6] The paper's own title says "the potential". [5] Scientific American reports that he and Gorard haven't found the rules. [9] Wolfram says he is "certain" the framework tells us "fundamentally how physics works". [6] Physicists consulted by Scientific American don't agree. [9] The honest label is a research programme.
+None of the broad ideas can be ruled out as stated, but particular versions can be tested, and here is what each would have to deliver.
 
-### "'It from bit' means the world is made of ones and zeros"
+Wolfram's program needs a rule, or a short family of rules, that yields the particles and measured constants of our world, followed by a prediction that standard physics doesn't make. [9] ’t Hooft's approach would become testable if his hidden system implied some measurement that differs from ordinary quantum mechanics. Without that, the two are different pictures of the same results. The mathematical universe would need an observation that could count against it, and "we'll keep finding mathematical patterns" is very hard to fail. For Fredkin's outside computer, you'd need something that behaves differently because a computer is there, and his argument doesn't name anything.
 
-Wheeler's bits are yes-or-no answers from "the elementary act of observer-participancy". [3] They aren't stored anywhere. Using his slogan for a computer-simulation claim is a stretch.
+## The main work, by year
 
-### "Quantum mechanics has ruled out a digital universe"
+None of these is an experiment. They're proposals, calculations, proofs and arguments, so there are no replications to report.
 
-Not quite. Bell's theorem and its experiments constrain deterministic, local, classical models. [22] 't Hooft argues superdeterminism gets round it. [16] Schmidhuber argues, in Zuse's defence, that quantum physics gives no evidence against a cellular-automaton universe. [1] Both are defences by supporters. What's safe to say is that the quantum link is the hardest part of every version.
+| Year | Who | Kind of work | What they argued or found |
+|---|---|---|---|
+| 1967 | Zuse [1] | Proposal, then a book | The universe might be a cellular automaton; no full digital physics yet |
+| 1989 | Wheeler [3] | Essay | Physical things get their meaning from yes-or-no answers |
+| 1992 | Fredkin [2] | Essay from an assumption | If nature is discrete, its computer is elsewhere |
+| 2001 | Lloyd [4] | Calculation | A limit on the computing the universe could have done |
+| 2002 | Aaronson [10] | Book review | An early Wolfram quantum proposal can't fit relativity and Bell results |
+| 2006 | Hut, Alford, Tegmark [18] | Debate | A Gödel objection and a reply |
+| 2008 | Tegmark [17] | Theoretical argument | The universe is a mathematical structure |
+| 2015 | ’t Hooft [16] | Theoretical framework | Quantum mechanics could sit on top of a classical system |
+| 2015 | Stoica [20] | Essay | Tegmark's observer test predicts very little |
+| 2020 | Wolfram [5, 6] | Models explored by computer | Possible path to fundamental physics; no rule for our universe yet |
+| 2020 | Gorard [7, 8] | Mathematical proofs, from within the project | Discrete relativity and quantum-like behavior, with assumptions |
+| 2020 | Becker [9] | Interviews with physicists | Critics find the successes qualitative |
+| 2021 | Caballero [15] | Complexity argument, by a project affiliate | Wolfram's and ’t Hooft's models can't match |
+| 2025 | Faizal and others [24] | Logical argument | No fully algorithmic theory of everything |
+| 2025 | Dündar and others [14] | Mathematics, at the Wolfram Institute | Quantum operations built from rewriting rules |
 
-### "Tegmark says we live in a simulation"
+## Where this leaves the question
 
-He doesn't. His 2008 paper has a section on the simulation argument, and concludes that a computer simulation is "merely a special case of a mathematical structure". [17] Whether anyone built it doesn't change what exists.
+What's solid is narrower than the big slogans. Very simple rules can produce complicated behavior, and some can compute anything a computer can. The universe can only hold and process a limited amount of information, on Lloyd's calculation. And mathematics is extraordinarily good at describing what we see.
 
-### "Gödel disproves it" and "Gödel is dealt with"
+What isn't shown is that any of this is what the world is made of. A summary from 2026 says of digital physics that "No version of it has yielded a confirmed novel prediction". [22] The mathematical version hasn't produced one either. Wolfram's program is active, and parts of it are real mathematics that others can check, but recovering physics you set out to recover is weak evidence. Whether quantum mechanics can sit on a classical base remains argued, and so does whether "exists" and "is mathematical" can mean the same thing.
 
-Neither side's slogan holds. Hut and Alford raised Gödel's theorem against the MUH. [18, 23] Tegmark's reply is to exclude non-computable structures, which critics say rules out most successful physics. [17, 23] The 2025 Faizal paper reopens it from the other side. [24] It's an open argument.
+As for simulation, the link is essentially nil. Most of these ideas have no one outside at all. The one that does gets there by assumption. A universe made of bits would be a remarkable discovery, and you'd still have no answer to who, if anyone, set it going.
 
-## People and story
+## Sources
 
-Konrad Zuse built some of the first programmable computers between 1935 and 1941, and proposed in 1967 that the whole universe might be one. [1] Schmidhuber's page says that for decades physicists mostly ignored him. [1]
-
-Edward Fredkin gave digital physics its name in 1978 and worked with Tommaso Toffoli and Norman Margolus in MIT's Information Mechanics group. [22] His Finite Nature hypothesis puts him in the minority, and he said so. [2]
-
-John Wheeler's 1989 essay asks three questions, and the first is "How come existence?" [3]
-
-Stephen Wolfram earned a physics PhD at Caltech at 20 and a MacArthur grant at 21. [9] In 2002 he self-published *A New Kind of Science*, which sold well and won few scientists over. [9] The 2020 project came with a 448-page preprint and a stream of press coverage. [9] Freeman Dyson, quoted by Newsweek in 2002, said that "There's a tradition of scientists approaching senility to come up with grand, improbable theories." [9] Wolfram told Scientific American he doesn't "really believe in anonymous peer review". [9] The project runs its own post-publication review page. [13] Sean Carroll called the vetting a problem and said it'd be better to "write short papers addressing specific problems". [9] On his podcast he said of the project, "good luck to them". [11]
-
-Max Tegmark's 2014 book *Our Mathematical Universe* got praise as a tour of physics and mixed responses to its hypothesis. A *Nature* review by Andrew Liddle, quoted on Wikipedia, said it takes us "well beyond accepted viewpoints". [25]
-
-## Existing media
-
-I haven't watched or listened to any video or audio. I read the Mindscape transcript and the essays.
-
-- Sean Carroll's *Mindscape* episode 155 with Wolfram. A friendly interviewer who asks real questions, and Wolfram's own words on hypergraphs. [11]
-- Adam Becker's *Scientific American* article, the best single summary of the physicists' objections. [9]
-- Wolfram's 2020 announcement post and one-year update, written for general readers. Long, and promotional. [6, 12]
-- Tegmark's *Our Mathematical Universe* (2014), the book-length case. [25]
-- Wheeler's essay is readable in places and short on specifics. [3]
-
-Overdone: "we're in the Matrix" with a code-rain picture. Not covered in anything I came across: Fredkin's "Other" argument, which is the only place digital physics meets simulation; and a plain side-by-side of what each person recovered versus predicted.
-
-## What would prove it wrong
-
-### Already tried
-
-Nothing has directly refuted a version. What exists are constraints. Bell tests rule out simple local deterministic models, leaving superdeterminism. [22, 16] Searches for a grid or for Lorentz violation have found nothing, and I covered those in [Could we test whether we're in a simulation?](phy-12-tests.md). They constrain particular guesses about the grid, not the idea.
-
-### Could still be done
-
-- For Wolfram's models: find a rule, or a short family of rules, that gives the Standard Model's particles and constants. Until then there's no prediction to test. [9]
-- Look for the effects Wolfram suggests: a fluctuating dimension of space left over from the early universe, or optical oddities from it. He says the details aren't worked out. [12]
-- For the MUH: state a result that would count against it. I found none beyond "more regularities". [17, 20]
-- For 't Hooft's version: show that superdeterministic correlations differ observably from ordinary quantum mechanics. I found no such proposal in what I read.
-- A proof that a complete theory needs non-computable elements would hurt every computational version. Faizal and colleagues argue this. [24]
-
-## Rabbit holes
-
-- Computational irreducibility: Wolfram's idea that for many systems the only way to know the result is to run every step. It would mean even a perfect rule gives no shortcut to predictions. [11]
-- Zuse and Fredkin both thought about information in a closed system. Zuse said it can't grow. [1] Fredkin said the computational capacity of space "dwarfs" what we need to explain known physics. [2] What's it all for?
-- Where a real discrete model would show: see [Could we test whether we're in a simulation?](phy-12-tests.md) and [Are we living in a simulation?](phl-1-bostrom-multiverse.md).
-- Tegmark's MUH ties to the fine-tuning question, since he argues every structure exists and we find ourselves in one that allows observers. [17] See [fine-tuning](phy-8-fine-tuning.md).
-- Wolfram's observer theory says what we call physical law comes from the limits of observers like us. [26] Natal says it leaves no clear idea of truth. [21]
-- Does the universe have to be computable? Tegmark says yes, and gets a smaller list of possible worlds. [17] Whether that's justified is the Gödel argument above.
-
-## Content kit
-
-### 60-second script
-
-Is the universe made of bits? Or of maths?
-
-In 1967 an engineer who built early computers, Konrad Zuse, asked what if space is a giant grid of cells following simple rules. [1]
-
-Physicist John Wheeler said: every thing comes from yes-or-no answers. "It from bit." [3]
-
-In 2020 Stephen Wolfram said a rewriting network can reproduce relativity and quantum physics. Physicists said it recovers what was built in, and no rule for our universe has been found. [6, 9]
-
-Max Tegmark goes furthest: the universe isn't described by maths. It is maths. [17]
-
-Does this mean we're simulated? No. Almost none of them have a computer outside. Tegmark says a simulation is just more maths. [17]
-
-Does anyone have a prediction? Not yet.
-
-Which would you bet on, bits or maths?
-
-### Slide outline
-
-1. Title over the Rule 110 picture
-2. Two claims: made of bits, made of maths
-3. Zuse's grid, 1967
-4. Wheeler's "it from bit"
-5. Fredkin's outside computer, the odd one out
-6. Wolfram's rewriting network
-7. What physicists said
-8. Tegmark's mathematical universe
-9. The critics: Gödel, untestable, human maths
-10. Why none of it needs a simulator
-11. Close: which would you bet on?
-
-### Short quotes
-
-> "every physical quantity, every it, derives its ultimate significance from bits" [3]
-
-> "The successes he claims are, at best, qualitative." [9]
-
-> "We're just kind of fitting things" [9]
-
-> "our physical world is an abstract mathematical structure" [17]
-
-> "No version of it has yielded a confirmed novel prediction" [22]
-
-### Visual ideas
-
-- The Rule 110 picture on this page, drawn for it. Free to reuse.
-- A side-by-side table: "what was recovered" and "what was predicted", with the second column empty. Needs drawing.
-- A pixelated photo zooming out into a smooth one, for the analogy. Needs drawing.
-- Portraits of Zuse, Fredkin, Wheeler, Wolfram, Tegmark: check each image's licence before use. I didn't look at any.
-
-## Sources and gaps
-
-What I couldn't find, open or settle:
-
-- Wolfram's 448-page paper wouldn't open as a PDF (a stream error), so I read the arXiv abstract page, his announcement post, one-year update and Gorard's two papers. I haven't read it in full.
-- Zuse's 1967 paper and the MIT translation of his book: the scan link returned 404. I used Schmidhuber's page, which quotes them. The page is a supporter's account.
-- I read Wheeler's essay in an OCR copy, in part. Fredkin's "Digital Mechanics" paper and "Finite Nature" wouldn't be found; I used "A New Cosmogony".
-- 't Hooft's book is about 100 pages and I read the abstract, contents and selected passages.
-- I found no independent physicist's review of Gorard's two papers. The project's own review page lists papers and doesn't show reviews. [13] A search for 2023-2025 critiques found only philosophical ones. That's a short search.
-- George Ellis's own words on the MUH are as reported by Wikipedia. [23] I didn't open his paper.
-- Natal's paper is a single-author philosophical preprint of mixed quality. [21]
-- The Faizal paper is a 2025 preprint. I didn't check its argument. [24]
-- I found no 2025 or 2026 paper from Tegmark on the MUH, and no new experimental result for any version. The newest item I read is the December 2025 quantum-gates preprint. [14]
+Several of the longer works, including ’t Hooft's book and Tegmark's and Gorard's papers, were read in part, and Wolfram's long 2020 paper only through its summary page. Zuse's ideas come from a supporter's account that quotes him, not from the original paper.

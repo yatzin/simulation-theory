@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" font-family="sans-serif" font-size="22">
+<rect class="a-fade" style="--d:1.2s" x="260" y="16" width="280" height="56" rx="8" fill="none" stroke="#c4bdf3" stroke-width="3" stroke-dasharray="9 7"/><text x="400" y="52" text-anchor="middle" fill="#c4bdf3" class="a-fade" style="--d:1.4s">One hidden source?</text>
+<line class="a-fade" style="--d:1.2s" x1="330" y1="72" x2="180" y2="132" stroke="#c4bdf3" stroke-width="3" stroke-dasharray="9 7"/>
+<line class="a-fade" style="--d:1.2s" x1="470" y1="72" x2="620" y2="132" stroke="#c4bdf3" stroke-width="3" stroke-dasharray="9 7"/>
+<g class="a-fade" style="--d:.1s"><circle cx="180" cy="160" r="22" style="fill:#6f63cf"/><path d="M142 240Q142 188 180 188Q218 188 218 240Z" style="fill:#6f63cf"/>
+</g><g class="a-fade" style="--d:.7s"><polygon points="260.0,135.0 267.9,154.1 288.5,155.7 272.8,169.2 277.6,189.3 260.0,178.5 242.4,189.3 247.2,169.2 231.5,155.7 252.1,154.1" style="fill:var(--accent)" />
+</g><text x="180" y="275" text-anchor="middle" fill="#c4bdf3" class="a-fade" style="--d:.3s">One person</text>
+<g class="a-fade" style="--d:.1s"><circle cx="620" cy="160" r="22" style="fill:#6f63cf"/><path d="M582 240Q582 188 620 188Q658 188 658 240Z" style="fill:#6f63cf"/>
+</g><g class="a-fade" style="--d:.7s"><polygon points="700.0,135.0 707.9,154.1 728.5,155.7 712.8,169.2 717.6,189.3 700.0,178.5 682.4,189.3 687.2,169.2 671.5,155.7 692.1,154.1" style="fill:var(--accent)" />
+</g><text x="620" y="275" text-anchor="middle" fill="#c4bdf3" class="a-fade" style="--d:.3s">Another person</text>
+<text x="400" y="188" text-anchor="middle" fill="var(--accent)" class="a-fade" style="--d:.9s">the same idea</text>
+<text x="400" y="306" text-anchor="middle" fill="#fff" class="a-fade" style="--d:1.8s">Or ordinary causes they have in common?</text>
+
+</svg>

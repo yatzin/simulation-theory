@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes mnd-11-sc-a{0%,4%{opacity:0}7%,93%{opacity:1}100%{opacity:0}}
+.mnd-11-sc-a{animation:mnd-11-sc-a 10s linear infinite}
+@keyframes mnd-11-sc-b{0%,14%{opacity:0}17%,93%{opacity:1}100%{opacity:0}}
+.mnd-11-sc-b{animation:mnd-11-sc-b 10s linear infinite}
+@keyframes mnd-11-sc-c{0%,26%{opacity:0}29%,93%{opacity:1}100%{opacity:0}}
+.mnd-11-sc-c{animation:mnd-11-sc-c 10s linear infinite}
+@keyframes mnd-11-sc-t{0%,68%{opacity:0}71%,93%{opacity:1}100%{opacity:0}}
+.mnd-11-sc-t{animation:mnd-11-sc-t 10s linear infinite}
+@keyframes mnd-11-sc-st{0%,40%{transform:scaleX(0)}65%,93%{transform:scaleX(1)}100%{transform:scaleX(1);opacity:0}}
+.mnd-11-sc-st{transform-origin:800px 0;animation:mnd-11-sc-st 10s ease-in-out infinite}
+}</style>
+<text x="20" y="30" text-anchor="start" fill="#fff" font-weight="bold">What the eyes did (the bigger jump)</text><g class="mnd-11-sc-a"><rect x="100" y="90" width="33" height="50" fill="#2e2870" stroke="#6f63cf" stroke-width="2"/><text x="100" y="70" text-anchor="start" fill="#c4bdf3">0.05 s before</text></g><g class="mnd-11-sc-b"><rect x="135" y="90" width="95" height="50" fill="#6f63cf"/><text x="183.5" y="122" text-anchor="middle" fill="#fff">jump</text><text x="183.5" y="168" text-anchor="middle" fill="#c4bdf3">0.14 s</text></g><g class="mnd-11-sc-c"><rect x="232" y="90" width="568" height="50" fill="#c4bdf3"/><text x="516.0" y="122" text-anchor="middle" fill="#1b1650" font-weight="bold">eyes on the number</text><text x="516.0" y="168" text-anchor="middle" fill="#c4bdf3">0.81 s</text></g><text x="20" y="230" text-anchor="start" fill="#fff" font-weight="bold">What the person felt</text><rect class="mnd-11-sc-st" x="100" y="250" width="700" height="50" fill="#ffc62e"/><g class="mnd-11-sc-t"><text x="450" y="282" text-anchor="middle" fill="#1b1650" font-weight="bold">one second of seeing the number</text><text x="450" y="332" text-anchor="middle" fill="#c4bdf3">stretched back to just before the jump</text></g><path d="M100 140V200M800 140V200" stroke="#fff" stroke-width="2" stroke-dasharray="4 5" opacity=".6"/>
+</svg>

@@ -26,12 +26,26 @@ def split(text):
     return yaml.safe_load(front[1]), [(h, b.strip()) for h, b in zip(parts[1::2], parts[2::2])]
 
 
+def base_dir(path):
+    """Folder that relative links and art resolve against: docs/ for drafts in drafts/."""
+    path = Path(path)
+    return path.parent.parent / "docs" if path.parent.name == "drafts" else path.parent
+
+
+FIG = re.compile(r'(?m)^!\[([^\]]*)\]\(([\w.-]+\.svg) "([^"]*)"\)[ \t]*$')
+
+
 def load(path):
     path = Path(path)
     meta, sections = split(path.read_text(encoding="utf-8"))
     if meta.get("art"):
-        meta["art"]["svg"] = (path.parent / meta["art"]["file"]).read_text(encoding="utf-8")
-    return meta, sections
+        meta["art"]["svg"] = (base_dir(path) / meta["art"]["file"]).read_text(encoding="utf-8")
+    figures = meta.setdefault("figures", [])
+
+    def inline(m):
+        figures.append({"alt": m[1], "caption": m[3], "svg": (base_dir(path) / m[2]).read_text(encoding="utf-8")})
+        return f"FIGURE-{len(figures) - 1}"
+    return meta, [(h, FIG.sub(inline, b)) for h, b in sections]
 
 
 def md(text):
@@ -59,13 +73,13 @@ def source_list(sources):
     return '<ol class="src">' + "".join(items) + "</ol>"
 
 
-def figure(art):
+def figure(art, cls="hero-art"):
     if not art:
         return ""
     svg = art["svg"]
     if "aria-label" not in svg:
         svg = svg.replace("<svg", f'<svg role="img" aria-label="{html.escape(art["alt"])}"', 1)
-    return f'<figure class="hero-art">{svg}<figcaption>{html.escape(art.get("caption", ""))}</figcaption></figure>'
+    return f'<figure class="{cls}">{svg}<figcaption>{html.escape(art.get("caption", ""))}</figcaption></figure>'
 
 
 def render(meta, sections, template):
@@ -77,8 +91,8 @@ def render(meta, sections, template):
     for heading, body in sections:
         if heading in ("Hook", "Verdict"):
             continue
-        inner = md(body)
-        if heading == "Sources and gaps":
+        inner = re.sub(r"<p>FIGURE-(\d+)</p>", lambda m: figure(meta["figures"][int(m[1])], "fig"), md(body))
+        if heading in ("Sources and gaps", "Sources"):
             inner = source_list(meta.get("sources") or {}) + inner
         main[heading] = f'<section id="{slug(heading)}"><h2>{html.escape(heading)}</h2><div class="b">{inner}</div></section>'
     if "Evidence for" in main and "Evidence against" in main:

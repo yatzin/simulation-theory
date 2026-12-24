@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="sans-serif" font-size="22">
+
+<text x="20" y="28" text-anchor="start" fill="#fff" font-weight="bold">How awareness might end</text>
+<text x="210" y="75" text-anchor="middle" fill="#fff">The thought experiment</text>
+<path d="M50,95V250H370" fill="none" stroke="#c4bdf3" style="stroke:#c4bdf3" stroke-width="2" stroke-opacity="0.6"/>
+<text x="370" y="282" text-anchor="end" fill="#c4bdf3">time</text>
+<text x="30" y="175" text-anchor="middle" fill="#c4bdf3" transform="rotate(-90 30 175)">awareness</text>
+<text x="610" y="75" text-anchor="middle" fill="#fff">Most real deaths</text>
+<path d="M450,95V250H770" fill="none" stroke="#c4bdf3" style="stroke:#c4bdf3" stroke-width="2" stroke-opacity="0.6"/>
+<text x="770" y="282" text-anchor="end" fill="#c4bdf3">time</text>
+<text x="430" y="175" text-anchor="middle" fill="#c4bdf3" transform="rotate(-90 430 175)">awareness</text>
+<path d="M50,120H220V250H370" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="6" stroke-opacity="1"/>
+<path d="M450,120H560C640,125 660,240 770,246" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="6" stroke-opacity="1"/>
+<text x="230" y="150" text-anchor="start" fill="#c4bdf3">a switch</text>
+<text x="670" y="160" text-anchor="start" fill="#c4bdf3">a fade</text>
+</svg>

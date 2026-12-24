@@ -2,10 +2,10 @@
 id: mnd-5
 title: Can sleepers and DMT users reach other "worlds", and what do the studies show?
 covers: [mnd-5, mnd-6, mnd-7]
-updated: 2026-12-22
-phenomenon: {rating: Contested, reason: "Two-way contact with lucid dreamers is replicated but works in under 1 in 5 tries. DMT entity encounters are common and well documented as reports. That they are shared, or that a laser reveals a 'code of reality', has no controlled test behind it."}
-link: {rating: None, reason: "A dreamer answering a question is a neat picture of a mind in a generated world, but the picture is mine, not a finding. Every result here is explained by a brain building a world, and the laser claim has a plain optical explanation."}
-art: {file: mnd-5.svg, alt: "Two traces on a dark background. The top violet trace is flat, a dashed vertical line marks a question, then it breaks into four steady eye-signal swings. The lower yellow trace swells into a large, fast oscillation with no marker before it.", caption: "The two kinds of contact in this page. A lucid dreamer answers an outside question with eye swings. A DMT user reports a world, but nothing from outside comes in to check. Drawn to show the idea, not measured."}
+updated: 2026-12-23
+phenomenon: {rating: Contested, reason: "Four labs got correct answers from lucid dreamers, but under 1 in 5 tries worked and one dreamer gave most of them. DMT entity encounters are well documented as reports. That they are shared, or that a laser reveals a 'code of reality', has no controlled test behind it."}
+link: {rating: None, reason: "None of these results predicts anything that differs between a simulated world and a brain building its own experience, and the laser claim has a plausible optical explanation."}
+art: {file: mnd-5-hero.svg, alt: "Two panels. On the left, a question goes in to a lucid dreamer and an answer comes back out. On the right, a story comes out of someone who has inhaled DMT, afterwards, and nothing goes in to check it.", caption: "With a lucid dreamer, a question can go in and an answer can be checked. A DMT report only comes out."}
 sources:
   1: {title: "Real-time dialogue between experimenters and dreamers during REM sleep", who: "Karen Konkoly, Kristoffer Appel, Emma Chabani, Anastasia Mangiaruga and others, Current Biology", year: 2021, url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8162929/", read: part}
   2: {title: "Scientists Talked To People In Their Dreams. They Answered", who: "Samantha Balaban, Ed McNulty and James Doubek, NPR", year: 2021, url: "https://www.npr.org/2021/02/27/971958260/scientists-talked-to-people-in-their-dreams-they-answered", read: full}
@@ -24,243 +24,192 @@ sources:
 ---
 ## Hook
 
-Yes to the first half, with a catch, and no to the second. In 2021 four labs asked sleeping lucid dreamers simple questions and got correct answers back through eye movements and face twitches. It worked on about 18% of tries. [1] People who inhale DMT very often meet "beings" in "another world", and those reports are consistent in broad shape. [6, 7, 8] But no study has shown two people bringing back the same hidden fact from either state. The viral claim that a red laser plus DMT shows the "source code of reality" has no controlled test and has a plain optical explanation. [13]
+Scientists have asked sleeping people simple questions in the middle of a dream, and sometimes received the right answer while the person was still asleep. People who inhale the psychedelic drug DMT often come back describing another world with other beings in it.
 
-## Verdict
+Both are sometimes offered as hints that reality has more layers than the one you're in, and that it might even be a computer simulation (a world run on someone else's computer, with us inside it, an idea called the simulation hypothesis). One man goes further and says a red laser and DMT let you see its code.
 
-The sleeper channel is real. In the Konkoly study, 36 people were tested in REM sleep across four labs, and 29 questions were answered correctly, from 6 of them. Out of 158 attempts during verified lucid dreams, 18.4% got a correct answer and about 60% got no answer. [1] The authors say their procedure does "not always produce interactive dreaming". [1] I rate the phenomenon Contested because the page covers three claims of very different strength.
+The dream result holds up, within limits. What the DMT reports point to is a much harder question, because of what can and can't be checked.
 
-The DMT part is real as reports and thin as anything more. Thousands of people describe entity encounters, and the descriptions are broadly alike. [6, 7] Nothing shows the entities or places exist outside the user's head, and the laser "code" has no independent test. [13, 14]
+## A dream you know is a dream
 
-On the simulation link I say None. A dreamer who answers from inside a generated world is a good picture of what contact with a simulation might look like. It is a picture, and I drew it. (My reasoning.)
+While you dream you usually accept whatever happens. The scene can be impossible, and you still take it for real. Once in a while a dreamer realizes, without waking, that this is a dream. That's called a lucid dream. [1]
 
-## The theory
+Dreaming is most vivid in a stage of sleep called REM, short for rapid eye movement. In REM your muscles are almost completely paralyzed, but your eyes can still move and your face can still twitch. [2]
 
-Supporters of the simulation reading start from an analogy that is easy to feel. A dream is a world your brain renders so well that you take it for real, until something odd tips you off and you become lucid. In the Konkoly study the sleeper hears a spoken question from outside, answers it with a prearranged eye signal, and the experimenters read the answer off the electrodes. [1, 2] That is a message going in and a reply coming out, between a mind inside a rendered world and people outside it.
+That opening lets a dreamer send a message out. A lucid dreamer can look hard left and right in the dream, the real eyes move the same way, and electrodes near the eyes record it. Researchers have known since the 1980s that lucid dreamers can signal this way. [2]
 
-The DMT reading extends the picture. Inhaled DMT gives a short, intense experience of about ten minutes. [7] Large surveys find recurring features: seemingly autonomous beings, a sense of a different "dimension", rooms, tunnels, and beings that teach or guide. [6, 7] Supporters say strangers describing the same places suggests a common destination, as if the drug opens a door to a shared layer. The fringe version says the layer shows up in a laser-lit wall as a matrix of tiny shapes and moving characters, a "code". [13, 14]
+Karen Konkoly, then a PhD student at Northwestern University, described the next question: "can we also communicate in?" [2] In other words, can a sleeper hear a question, work out the answer inside the dream and send it back?
 
-I treat all three as a spectrum from tested to untested. The dream channel has data. The entity reports have data about what people say, not about what exists. The laser claim has a story and a plausible rival.
+## How you ask a sleeper a question
 
-## In plain words
+In 2021, Konkoly and colleagues reported experiments by four separate teams in the United States, France, Germany and the Netherlands, with 36 people in all. [1, 2] The teams didn't all start out together. The Northwestern and European groups at first didn't know they were working on the same subject. [3]
 
-Think of someone tapping on the wall of a dark room and getting a tap back. The tap-back is evidence that someone or something on the other side is hearing you. That is the sleeper study: a question goes in, a signal comes out.
+The volunteers were a mix. Some had rarely had a lucid dream and were trained to have one, some had them often, and one had narcolepsy, a sleep disorder that in this person came with frequent lucid dreams. [1] Most practiced how to answer before going to sleep. They didn't know which questions they would get. [1]
 
-The analogy breaks in two places. First, the "other side" in the dream case is the sleeper's own sleeping brain, which keeps hearing and can still move the eyes, so the contact is with the person and not with a place. [2] Second, in the DMT case nobody taps back from outside. The user reports what they saw afterwards, and nobody checks it against anything.
+Each person then slept with sensors recording brain waves, eye movements and muscle tone, the standard way to confirm REM sleep. [1, 3] The first step was for the dreamer to report becoming lucid with a set pattern of left-right eye movements. [1]
 
-For the laser claim, the closest everyday case is a flashlight in a dark room. If you stare at one bright dot long enough, your visual system starts adding shapes. The question is whether the shapes were in the room or in you.
+![A sleeper on the right and researchers on the left. A yellow trace with three left-right swings runs from the sleeper to the researchers.](mnd-5-step-lucid.svg "Step 1. A set pattern of eye movements tells the researchers that the dreamer knows it's a dream. A simplified diagram, not a real recording.")
 
-## Evidence for
+Then a question went in. Depending on the team, it might be spoken aloud, coded into beeps or flashing lights, or tapped on the body. [1]
 
-This panel holds the strongest case that sleepers and psychedelic users reach something worth calling another world, and that it connects to simulation talk.
+![Sound waves travel from the researchers to the sleeper, carrying the question "What is 8 minus 6?"](mnd-5-step-question.svg "Step 2. The question is put to the sleeper from the room. This one was spoken; other teams also used lights, tones and touch. A simplified diagram.")
 
-### The dream channel replicates across labs
+The answer came out through the eyes or the face. In one case a 19-year-old American was asked "8 minus 6" during a daytime nap, and within 3 seconds moved his eyes left-right twice, meaning 2. Asked again, he gave the same correct answer. [1] A French participant answered yes-or-no questions by tensing a cheek muscle for yes and a brow muscle for no. [1]
 
-Konkoly and colleagues ran the same idea in four independent labs in the US, France, Germany and the Netherlands, with 36 people. [1, 2] The team confirmed REM sleep with polysomnography, which records brain waves, eye movements and muscle tone, and asked questions like "what is eight minus two?". [1, 3] They report "correctly answered questions on 29 occasions across 6 of the individuals tested". [1]
+![A yellow trace with two left-right swings runs from the sleeper to the researchers, meaning the answer 2.](mnd-5-step-answer.svg "Step 3. The dreamer replies. Two left-right eye movements mean the number 2. A simplified diagram, not a real recording.")
 
-> "correctly answered questions on 29 occasions across 6 of the individuals tested" [1]
+After waking, people often remembered the questions arriving inside the dream, sometimes from outside the scene and sometimes as part of it, such as through a radio. [1] A French participant recalled: "I heard your voice as if you were a God." [1] Memories didn't always match the recordings, though. Some people recalled a different sum or a different answer from the one captured at the time. [1]
 
-### Chance looks too low to explain it
+## How often it worked
 
-The authors checked random responding. Outside of verified lucid dreams, correct signals were rare (1 out of 379), and inside a lucid dream one participant produced 0 out of 28. For the maths questions, a random answer would be right less than one time in four, so incorrect answers should have outnumbered correct ones by more than three to one, and they didn't. [1]
+Most attempts to reach a lucid dream didn't get there. The teams ran 57 sleep sessions with questions, and the dreamer signaled lucidity in 26% of them. [1]
 
-### The channel has already been used for more
+During those confirmed lucid dreams, the teams asked 158 questions. The dreamers got 29 right, which is 18.4%. They got 5 wrong. In 28 cases the people judging the recordings couldn't agree on what the signal was. Most of the time, about 6 in 10, nothing came back. [1]
 
-Konkoly's group has since used real-time signals from lucid dreamers for new experiments. In 2026, 13 people signalled whether visual content was present using sniff patterns, and eye closure in the dream was linked to fading visuals only about half the time. [4] A second 2026 study played sounds during REM sleep and found that sound cues reliably increased dreaming about the puzzles they were tied to. [5] Those are follow-ups by the same group, not outside replications of the answer-a-question result. (My note.)
+![A grid of 158 dots: 29 yellow for correct, 5 red for wrong, 28 pale for unclear and 96 empty for no response.](mnd-5-outcomes.svg "Each dot is one question asked during a confirmed lucid dream. A correct answer was the exception, and silence was the usual result.")
 
-### DMT entity reports are many and consistent in outline
+The 29 correct answers came from 6 of the 36 people. [1] They also weren't spread evenly across the teams. [1]
 
-A Johns Hopkins survey of 2,561 people about their most memorable DMT entity encounter found the most common labels were being, guide, spirit, alien and helper. Most said the entity was conscious, intelligent and benevolent, and that it "existed in some real but different dimension of reality". [6] A preprint analysing 3,778 Reddit-posted experiences found entity encounters in 45.5%, and descriptions of alternate or higher dimensions in 25.2%. [7] A naturalistic field study at Greenwich interviewed 36 experienced users right after inhaling about 54.5 mg: all 36 entered another world and 34 (94%) met beings. [8]
+| Team | Dreamers | Questions in confirmed lucid dreams | Correct answers [1] |
+|---|---|---|---|
+| United States | 22 | 31 | 6 |
+| Germany | 10 | 54 | 1 |
+| France | 1 | 65 | 21 |
+| Netherlands | 3 | 8 | 1 |
 
-> "existed in some real but different dimension of reality" [6]
+One person, the French participant with narcolepsy, gave 21 of the 29 correct answers. [1] Leave that person out and the rate for everyone else is 8 correct in 93 questions, or about 9%, going by the study's own table. [1]
 
-### The brain does something specific
+So all four teams got at least one correct answer, but the headline rate leans heavily on one unusually able dreamer. The authors say their methods "do not always produce interactive dreaming": the sleeping brain may block the question or garble it, and the question or the effort of answering may wake the person. [1]
 
-At Imperial College, intravenous DMT in 13 healthy volunteers sharply lowered alpha and beta wave power and raised signal diversity compared with placebo, and changes tracked the subjective experience. [9] The same group reported that DMT raised near-death-experience scale scores against placebo, with overlap with real near-death accounts. [10] A 2026 study put 23 people on 20 mg intravenous DMT inside a scanner and interviewed them afterwards, and found that perceived presences arise after multisensory integration and 3D space have developed. [12] That says the experience is structured. It doesn't say what the structure points at.
+## Could the right answers be luck?
 
-### The strongest case for a simulation link
+Eyes move around during REM sleep anyway, so a few twitches could look like an answer by accident. The team checked this in three ways.
 
-This is my construction. If we were in a simulation, two things would be expected from the inside: a way to receive signals while inside a rendered world, and states where the rendering shows through. The sleeper channel shows the first on a small scale. DMT reports of a world with recurring architecture could be read as the second. Nothing else in this evidence predicts both. (My reasoning.)
+First, they asked questions 379 times when there was no sign the sleeper was lucid. They saw 1 correct response, 1 wrong one, 11 unclear ones and silence the rest of the time. [1]
 
-## Evidence against
+Second, they marked 28 moments inside a lucid dream when no question had been asked, and had raters score the recordings without knowing which were which. No facial signals turned up. This check used only the one French dreamer. [1]
 
-This panel holds the plain explanation and the limits of each claim.
+Third, they compared right and wrong answers. The math questions had four or more possible answers, so random signals should have been wrong more than three times as often as right. Across all questions the result was the reverse, 29 right and 5 wrong. [1]
 
-### Four in five dream attempts failed
+Luck is a poor explanation, then. A few of those 29 could still be stray signals, but not the pattern as a whole.
 
-Of 158 tries in verified lucid dreams, 18.4% got a correct answer, 17.7% got an ambiguous response the raters didn't agree on, 3.2% a wrong answer and most of the rest nothing. [1] Six of 36 participants produced any correct answer. [1] The authors name sensory gating, arousal from sleep and waking up while signalling as common problems. [1] This is a narrow, hard-won channel and not a conversation.
+## What a dreamer's answer tells you
 
-### The dream channel runs through the sleeper's own senses
+The words reached the dream because the sleeping brain was still hearing, seeing and feeling what happened in the room. The replies left through eye and face muscles that still work in REM. [1, 2] Contact was with a sleeping person, through that person's senses. The authors put it in their own image: it's like talking with an astronaut on another world, except that this world is built entirely from memories stored in the brain. [1]
 
-The words got into the dream because the sleeping brain was still hearing them, and the replies came out through eye and face muscles that still work in REM sleep. [1, 2] That tells us about REM cognition. It tells us nothing about whether the dream world is a place anyone else can reach. The sleeper was also asked to signal lucidity in advance, and trained for the experiment. [2] (My reading of the design.)
+That makes it a strong finding about sleep. A dreaming person can take in something new, hold it in mind, work on it and choose a reply. [1] It doesn't show that the dream is a place anyone else could visit.
 
-### DMT reports are uncontrolled and the data is the posts
+Researchers have started using this kind of access. In a 2026 study, 13 frequent lucid dreamers reported what they were experiencing by sniffing in set patterns. When they closed their eyes within the dream, the dream scenery faded only about half the time. [4]
 
-The Reddit analysis says its design "limits the ability to provide true incidence rates", and the sample is "likely nonrepresentative of DMT-users at large". [7] The Johns Hopkins study was an online survey asking people to recall one memorable encounter. [6] Reports have a culture to draw on, and the lead author of the field study says elves don't dominate the DMT world. [8]
+A second 2026 study, also with Konkoly, played sounds during REM sleep that were linked to puzzles the sleepers had failed to solve. The sounds reliably made people dream more about those puzzles. [5] Neither study is an independent repeat of the question-and-answer result.
 
-### The famous "machine elves" are not the main finding
+## What people report on DMT
 
-In the Reddit data, mythological beings were 8.0% of entity encounters, and "machine elves" specifically were 50 of 1,719 encounters (2.9%). The most common types were feminine beings (24.2%), aliens (16.3%) and deities (13.8%). [7] The popular picture of everyone meeting the same elves is a stronger claim than the data holds.
+DMT (N,N-dimethyltryptamine) is a psychedelic drug that occurs naturally in some plants. Inhaled, it produces an intense experience that is over quickly, typically in about 10 minutes. [7] People under it can't be quizzed the way the dreamers were, so most of what's known comes from what they say afterwards.
 
-### Strangers' descriptions are similar in outline, not in content
+In a Johns Hopkins University study published in 2020, Alan Davis, Roland Griffiths and colleagues surveyed 2,561 people online about their single most memorable encounter with an "entity" on DMT, meaning a being that seemed to have a mind of its own. The most common words for it were being, guide, spirit, alien and helper. [6]
 
-"Similar in outline" means beings, guidance, a different dimension, rooms, tunnels. [7] I opened no study in which people were given a hidden target and reported it, or in which two users described the same specific fact. Without that, the evidence can't tell shared space from shared brain hardware and shared culture. A model published in 2026 argues DMT lowers the predictability of sensory input, nudging the brain to read perceptions as coming from other agents. [11]
+Most of these people said the entity was conscious, intelligent and benevolent, and that it "existed in some real but different dimension of reality". [6] About 69% said they had received a message. [6] The survey tells you what people concluded. Everyone in it had an encounter to report, so it can't tell you how often encounters happen.
 
-### The laser "code" has a simpler explanation
+A preprint (a study posted before formal peer review) from 2022 looked at 3,778 experiences that people had described on a DMT forum on Reddit between 2009 and 2018. Beings turned up in 45.5% of them, and talk of other or higher dimensions in 25.2%. [7] Rooms (15.4%) and tunnels (10.3%) also recurred. [7] Its authors, David Lawrence, Robin Carhart-Harris, Roland Griffiths and Christopher Timmermann, warn that Reddit users are "likely nonrepresentative of DMT-users at large". [7]
 
-When laser light bounces off a rough wall it produces speckle, a pattern of dark and light spots that stays sharp even when your eyes are defocused or crossed. Gallimore says "this creates the illusion that the speckle pattern is independent of the surface". [13] He gives a test of the "real object" idea: a real object should look sharper under shorter-wavelength blue light, and he says the reverse is what people report, with red giving both the clearest code and the strongest speckle. [13] He also reports an observer who saw more characters on a rough part of a wall and few on a smooth part. That is one anecdote, but it fits speckle. [13]
+A field study from the University of Greenwich, led by Pascal Michael, caught people sooner. Researchers interviewed 36 experienced users in detail right after they had inhaled DMT. All 36 described entering another world, and 34 described meeting other beings. [8] Because everyone had used DMT before, they may share a subculture and its expectations, as Michael points out. [8]
+
+## Does a shared description mean a shared place?
+
+Strangers describing beings, guides and other dimensions is striking, and the argument built on it is simple: if so many people describe the same place, maybe the drug takes them to it.
+
+The similarity is real at the level of outline. It gets weaker in the details. You may have heard that people on DMT meet "machine elves". In the Reddit reports, the most common kind of being was feminine, followed by aliens and deities. Machine elves appeared in 50 of the 1,719 encounters, or 2.9%. [7]
+
+![A bar chart. Feminine beings 24.2%, aliens 16.3%, deities 13.8%, creatures 9.2%, mythological beings 8.0% including machine elves at 2.9%, jesters 6.5%.](mnd-5-elves.svg "What kind of being people described, as a share of the 1,719 encounters in the Reddit preprint. Machine elves, the famous ones, are a small slice.")
+
+Similar stories also have ordinary sources. Everyone who takes DMT has a human brain, and many have read each other's accounts. The Reddit authors note that earlier posts may shape what later users experience and how they describe it, including the use of the phrase "machine elves" itself. [7] Michael says the close similarities between some participants could come from the cultural influences their group shares. [8]
+
+The brain also does something measurable. At Imperial College London, Timmermann and colleagues gave DMT into a vein to 13 healthy volunteers while recording their brain waves, and compared it with a placebo (an inactive substance). DMT sharply weakened two of the brain's usual rhythms, called alpha and beta, and made the signal more varied. The changes tracked what people said they experienced. [9]
+
+A 2026 study scanned 23 people on DMT and interviewed them afterwards in close detail. The experience tended to build in order: bodily effects first, then sights and sounds, and a sense of someone's presence only after a three-dimensional space had formed. [12] It looks like something being constructed step by step, though that alone can't say by what.
+
+There are proposals about how. A 2026 model suggests that DMT makes your own perceptions harder to predict, and that a brain which can't predict something is inclined to treat it as coming from someone else. [11] That is a theory, not a tested result. It fits with a wider idea that everything you experience is your brain's [best guess about the world](mnd-3-controlled-hallucination.md).
+
+A related claim says the body releases DMT at death [8], so these beings are a glimpse of an afterlife. One Imperial study found that DMT raised volunteers' scores on a questionnaire about near-death experiences, with large overlap with accounts from people who had [been near death](mnd-8-near-death.md). [10] The Greenwich team found the two only slightly comparable, and closer to stories of alien encounters. [8] Either way, resemblance can't show that DMT is released when someone dies.
+
+None of the studies here ran the test that would separate the two explanations: give someone a fact they couldn't know, somewhere only the "other world" could supply it, and see whether they bring it back. Shared brains and shared culture predict similar outlines. A shared place should also let people return with matching specifics.
+
+## The laser and the "code of reality"
+
+By early 2025 a new claim had drawn a wide audience. [14] Danny Goler says that if you take DMT and stare at a red laser spot on a wall, you see a "code": a fixed grid of tiny shapes with fast-moving characters that look like Japanese katakana (one of the Japanese writing systems). [13] Goler has announced that this is proof we live in a simulation. [14]
+
+The claim is that the code is a real object out there, lit up by the laser as any object would be. [13] Before accepting that, you need to know what a laser on a wall looks like with no drug at all.
+
+Light is a wave, and waves that overlap can add or cancel. Where two crests arrive together you get a stronger wave, and where a crest meets a trough they cancel. This is interference, the same effect behind the stripes in the [double-slit experiment](phy-1-double-slit.md).
+
+A laser's light is unusually orderly: its waves stay in step with one another. A wall that looks smooth is rough on a tiny scale, so each little bump scatters the light back with a slightly different delay. The scattered waves overlap on the way to your eye, adding in some places and canceling in others. [13]
+
+![Red laser light hits a rough wall. Rings of waves spread from several bumps and overlap, and a strip at the eye shows irregular bright and dark spots.](mnd-5-speckle.svg "Waves scattered from different bumps on a wall overlap, giving irregular bright and dark spots at your eye. A simplified diagram, not to scale.")
+
+The result is a grainy shimmer of bright and dark dots called laser speckle. It stays sharp even if you cross or defocus your eyes, and it can seem to float behind the wall with depth of its own, all without any drug. In the words of Andrew Gallimore, a neurobiologist who writes about DMT [14]:
 
 > "This creates the illusion that the speckle pattern is independent of the surface" [13]
 
-### Even sympathetic voices don't say it's shown
+Gallimore leans toward the view that DMT may give access to some kind of intelligent agent, but doubts this claim. The working hypothesis Gallimore offers is that speckle gives the drugged brain a stable scaffold of bright points, on which it builds shapes and characters. [13, 14] Characters and letters are common in DMT experiences and in some other kinds of hallucination. [13]
 
-Gallimore, who leans toward the idea that DMT gives access to some kind of intelligent agent, says Goler's account didn't make sense to him, and that he has seen no proof everyone sees exactly the same code. [13] Goler is "not claiming that the evidence currently confirms" his view and wants it tested. [13] A neuroscientist quoted by VICE tried it four times on DMT and "didn't see anything". [14] David Luke called his own attempt "tantalizing, but strenuous, and massively front loaded with expectation". [14]
+The two ideas predict different things, at least on Gallimore's argument. A real object should look sharper under blue light, which has a shorter wavelength and can resolve finer detail. Speckle predicts that red should work better, and Gallimore says that seems to be what happens. [13]
+
+Speckle also depends on the surface, so smoother walls should show less. Gallimore quotes one person who saw many characters on a rough part of a wall and hardly any on a smooth part. [13] That's a single story, and no controlled test of either prediction has turned up.
+
+Does everyone see the same code? Gallimore has seen no convincing evidence that people see the same characters in the same order. One acquaintance saw the effect but said the characters resembled no script at all, and another saw the same writing that the artist Allyson Grey paints, first seen by Grey on an LSD trip. [13] Gallimore also notes that the katakana look matches the falling green "code" in the film The Matrix, and that expectation plays a part in how people read what they see. A program running a world wouldn't need to show up on its walls, any more than you see a game's code by zooming in on the screen. [13]
+
+Goler, for the record, doesn't claim the evidence confirms the theory yet, and wants it tested. [13] The conviction itself is firm: VICE quotes Goler saying "I know whatever it is that we're looking at is real". [14] By Goler's own account, more than 7,000 DMT experiences since 2010 lie behind it, and more than 300 followers have seen the code. Goler also sells laser kits. [14]
+
+Others report mixed results. Zeus Tipado, a neuroscience PhD candidate, tried four times on DMT and "didn't see anything". [14] The psychologist David Luke, a co-author of the Greenwich study, saw a hint of something code-like and called the attempt:
 
 > "tantalizing, but strenuous, and massively front loaded with expectation" [14]
 
-### The strongest case against a simulation link
+The attempts have also hurt some people, going by VICE's reporting. A podcaster described two months or more of nihilism afterwards, though the same person later called the realizations reassuring, and Goler disputes that the laser caused it. Another person, before Goler became widely known, reported a psychotic break after seeing "secret codes" this way. [14] These are individual accounts, and they don't show how common harm is.
 
-Nothing here would look different in an ordinary world. Brains build dreams, can be reached while asleep, and produce odd worlds under DMT. The step to "a simulation" adds a claim with no test passed. The laser claim also borrows its look from fiction: Gallimore notes the "code" looks like the falling-characters imagery of a famous sci-fi film, and that expectation shapes what people see. [13] (My reasoning on the link.)
+## Does any of this point to a simulation?
 
-## Existing studies
+The tempting argument goes like this. A simulated world could be sent messages from outside, and it might have states where its workings show through. Dreamers receive messages from outside, and DMT users see another layer.
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Konkoly and 3 other labs [1] | 2021 | Questions played to lucid dreamers in verified REM sleep; answers by eye or face signals | 36 people, 158 trials in verified lucid dreams | 29 correct (18.4%) from 6 people; 5 wrong; 28 ambiguous; most no response | Same four-lab design; no outside repeat of the answer test found |
-| Konkoly and others [4] | 2026 | Lucid dreamers signal by sniffing, with EEG | 13 people, 150 signals from 11 | Alpha rise not found on dream-eye closure; visuals faded about half the time | Uses the real-time channel, a different question |
-| Konkoly, Morris and others [5] | 2026 | Sound cues in REM for unsolved puzzles | Size not checked (abstract only) | Cues increased dreaming about the puzzle; post-hoc link to solving | Single study |
-| Davis, Griffiths and others [6] | 2020 | Online survey about most memorable DMT entity encounter | 2,561 | Entities seen as conscious, benevolent, in a real other dimension; 69% got a message | Survey; recall-based |
-| Lawrence, Carhart-Harris, Griffiths, Timmermann [7] | 2022 | Text analysis of Reddit posts, 2009 to 2018 | 3,778 experiences | Entities in 45.5%; machine elves 2.9% of encounters; higher dimensions in 25.2% | Preprint; self-selected posts |
-| Michael and others [8] | 2022 | Interviews right after inhaled DMT at home | 36 | 100% other worlds; 94% beings; elves not dominant | Per press report; paper not opened |
-| Timmermann and others [9] | 2019 | Intravenous DMT vs placebo, EEG | 13 | Alpha and beta power fell; signal diversity rose | Single lab |
-| Timmermann and others [10] | 2018 | DMT vs placebo, near-death scale | 13 | Scores rose; overlap with real accounts | Single lab |
-| Sanders, Milliere and others [12] | 2026 | 20 mg intravenous DMT in fMRI-EEG, then interviews | 23 | 125 categories; presences emerge after 3D space | Single study |
-| Goler claims [14] | 2025 | Self-reported stares at a DMT-lit laser dot | 300+ followers by his count | Reports of a "code" | No controlled test found; a "pilot paper" mentioned, not opened |
+The first half doesn't carry over. The "outside" in the dream study is a laboratory in the same world as the sleeper, and the dream is produced by the sleeper's own brain. Ordinary neuroscience expects that a brain can build a world and still pick up sounds from the room.
 
-Most rows are single studies, with small samples or self-selected reports. "Not checked" means only the abstract was read.
+The second half depends on the DMT world being more than the brain's work, and that hasn't been shown. Nothing about the [simulation hypothesis](phl-1-bostrom-multiverse.md) says a drug should open a window in it. If a brain in an ordinary world and a brain in a simulated one would give the same reports, the reports can't tell you which you're in.
 
-## What people get wrong
+The idea itself isn't ruled out. A simulation could in principle allow everything described here. But a possibility isn't evidence, and evidence would have to be something the plain account can't produce, such as information that reached a person by no known route.
 
-### "Scientists can talk to dreams"
+## Tests that could change the answer
 
-The study reached sleepers who were lucid, trained and in REM, and 60% of attempts got no response. [1] What came back was an eye signal or a face twitch. The dream itself wasn't opened up as a place.
+That kind of result can be looked for. One design would pick a card at random, keep it hidden, ask a volunteer in a supervised DMT study to describe what they experience, and have a judge who doesn't know the card match the description against four options. The rule for success would be fixed in advance.
 
-### "Everyone sees the same machine elves"
+![Three panels: a card picked at random and hidden, a volunteer describing what they see, and a judge who doesn't know the card matching the description against four cards.](mnd-5-target.svg "A suggested test. Guessing alone would match 1 time in 4, so a shared source of information would have to do far better than that.")
 
-In the 3,778 Reddit experiences, machine elves are 2.9% of entity encounters. [7] The lead author of the Greenwich field study says it dispels the legend of elves dominating the DMT population. [8]
+A version for dreams would ask a lucid dreamer to report something known only to someone outside, without it ever being spoken or signaled into the room. A pass in either test would be a serious problem for the brain-only account. It still wouldn't say that the cause was a simulation. No study like this is known to have been run.
 
-### "Shared imagery proves a shared world"
+Two other tests are more modest. Outside labs could repeat the sleeper questions with the success rule fixed beforehand, ideally with enough good lucid dreamers that no single person dominates. For the laser, people could copy the characters they see under red and blue light, on rough and smooth surfaces, while independent raters check whether the copies match.
 
-The similarities are in outline: beings, guides, rooms, tunnels, a different dimension. [6, 7] I found no test where users reported the same hidden detail. Shared brain hardware and shared culture both predict the outline. [11] (My reasoning.)
+## What the evidence adds up to
 
-### "DMT is released at death, so the entities are the afterlife"
+A sleeping person in a lucid dream can sometimes hear a question and answer it. Four teams saw it, and chance explains it poorly. It is unreliable, one dreamer supplied most of the successes, and no repeat by an outside group has turned up.
 
-The Imperial study found DMT raised scores on a near-death scale. [10] The Greenwich field study found DMT experiences "only minorly comparable" to near-death experiences, and closer to alien-encounter accounts. [8] Compare with [MND-8](mnd-8-near-death.md).
+People on DMT report beings and other worlds often, and the reports share an outline. Brain activity changes sharply while they do. What remains open is why the experience takes this particular form, with minds in it that seem separate from your own.
 
-### "Everyone who tries the laser sees the same code"
+That the places or beings exist outside the person's head hasn't been shown, and neither has a code on the wall, for which speckle offers a plausible starting explanation that still needs testing. As a clue about the simulation hypothesis, these results currently count for nothing: they are what you would expect from brains that build experiences, whatever the world they're in is made of.
 
-Gallimore asks whether people see the same sequences of the same characters, and says he hasn't seen compelling evidence. [13] He also reports someone who saw the code but denied the characters looked like katakana, and someone who saw a different script.  [13] VICE reports followers' counts as Goler's own claim, and also people who saw nothing. [14] Goler's own counts aren't a trial.
+For looking things up, here are the studies and claims in order.
 
-### "The laser proves we live in a simulation"
+| Year | Who | What they did | What they found | Kind of evidence |
+|---|---|---|---|---|
+| 2018 | Timmermann and others [10] | DMT and placebo, 13 people, near-death questionnaire | Higher scores on DMT | One experiment |
+| 2019 | Timmermann and others [9] | DMT and placebo, 13 people, brain waves | Alpha and beta rhythms fell, signal more varied | One experiment |
+| 2020 | Davis, Griffiths and others [6] | Online survey of 2,561 people who met an "entity" | Most judged it conscious and real | Self-selected memories |
+| 2021 | Konkoly and others [1] | Questions to sleepers, 36 people, four teams | 29 correct answers in 158 tries | Original experiment run at four labs |
+| 2022 | Lawrence and others [7] | Analysis of 3,778 Reddit experiences | Beings in 45.5% | Self-selected posts, preprint |
+| 2022 | Michael and others [8] | Interviews with 36 experienced users | 36 entered another world, 34 met beings | One field study |
+| 2025 | Goler, as reported by VICE [14] | People stare at a laser on DMT | Reports of a "code", others see nothing | Claim, no controlled test |
+| 2026 | Konkoly and others [4] | Lucid dreamers signal by sniffing, 13 people | Scenery faded with closed eyes about half the time | New question, not a repeat |
+| 2026 | Konkoly, Morris and others [5] | Puzzle sounds played during REM | More dreams about those puzzles | New question, not a repeat |
+| 2026 | Sanders, Milliere and others [12] | Scans and interviews, 23 people on DMT | Presences appear late in the build-up | One experiment |
 
-Even if people saw characters, that wouldn't point to a simulation. Gallimore says the code resembles the digital-rain look of a well-known film, and a code running a world wouldn't be expected to appear on walls. [13] The step from "I see characters" to "reality has source code" is Goler's conviction, which VICE describes as an epiphany at a restaurant in Boulder. [14]
+## Sources
 
-## People and story
-
-Karen Konkoly, then a PhD student at Northwestern, is first author of the 2021 study. Her question, quoted by NPR, was whether we can "communicate in" as well as out, since lucid dreamers had been signalling out since the 1980s. [2] Emma Chabani, a study author at the Paris Brain Institute, wanted to know whether awareness in a lucid dream could extend to the outside world. [3] The Northwestern and European teams didn't initially know they were working on the same subject, and later began partnering. [3]
-
-Alan Davis and Roland Griffiths at Johns Hopkins ran the large entity-encounter survey. [6] Christopher Timmermann at Imperial ran the intravenous DMT work, and is a co-author of the Reddit preprint with Robin Carhart-Harris. [7, 9] Pascal Michael at Greenwich ran the interview-based field study. [8]
-
-Andrew Gallimore, a neurobiologist who writes about DMT, says Danny Goler first messaged him in October 2021 with the line "I have found a way to see the source code reliably, 100% of the time while on the molecule", and met him in Tokyo later. [13] Goler, per VICE, says he has used DMT more than 7,000 times since 2010, had an epiphany in August 2020, and sells laser kits. [14] The tone of Gallimore's piece is respectful and sceptical. He is helping design a magnet-based test he doesn't expect to work. [13]
-
-VICE also reports harms, none verified here: one podcaster described two months of nihilism after the exercise, and another person reported a psychotic break after seeing "secret codes". [14] I don't give those as typical, only as a reason for caution.
-
-## Existing media
-
-I read these as articles. I didn't listen to or watch any audio or video, and none of them is evidence.
-
-NPR's piece on the 2021 study is a short radio segment with a transcript; I read the transcript page. [2] NOVA Next's article walks through one participant's session and quotes one of the authors, Emma Chabani. [3] PsyPost's article covers the Greenwich interview study, with quotes from the lead author. [8] VICE's January 2025 profile of Goler is the main mainstream account of the laser claim, and quotes sceptics along with Goler. [14] Gallimore's Substack is the most careful long critique I opened. [13]
-
-Overdone: "scientists can talk to your dreams" and "DMT proves we're in a simulation". What I couldn't find is a piece that puts the 18% reply rate beside the DMT entity data and the laser's speckle explanation. I haven't searched video sites.
-
-## What would prove it wrong
-
-### Already tried
-
-- Is the dream channel just chance? The authors checked and found random answers would produce more wrong answers than correct. [1]
-- Is the laser "code" an object in the room? Gallimore reasons that it should sharpen with blue light and be unaffected by wall roughness, and says reports go the other way. [13] These are arguments and anecdotes, not controlled trials.
-
-### Not yet run
-
-- A hidden-target test for DMT: one person shown a random card or number, a second person on DMT asked to describe it, scored blind with a preset rule. (My suggestion. I found no such study.)
-- Blind comparison of laser, LED and printed noise on matte and smooth surfaces, with people on DMT asked to copy characters, and independent raters judging whether copies match. (My suggestion, following Gallimore's remark that smoother surfaces should produce less of the effect. [13])
-- A larger, pre-registered repeat of the sleeper question test outside the original groups, with the reply rate fixed in advance. (My suggestion. The 2021 paper's own rate was 18.4%. [1])
-- A test of a dreamer reporting a fact only an outsider knew, scored blind. (My suggestion. Nothing like it exists in what I read.)
-
-## Rabbit holes
-
-- Could the 18% rate go up with training or drugs? The paper mentions the possibility of pharmaceutical ways to stabilise REM sleep as work by others, not tested here. [1]
-- If entity encounters come from the brain inferring agents when sensory input gets unpredictable, as a 2026 model proposes, why do the beings seem to carry messages? Davis's survey found 69% reported getting one. [6, 11]
-- Immersion under DMT appears to build in steps, with bodily effects first, then sight and sound, then 3D space, and only after that presences. [12] Does that order hold in dreams?
-- Compare with [MND-3](mnd-3-controlled-hallucination.md) on the brain building its world, [MND-8](mnd-8-near-death.md) on near-death accounts and DMT, and [MND-2](mnd-2-simulated-minds.md) on whether a simulated mind could have experiences.
-- Gallimore suggests the geometric part of the "code" fits the old form constants seen with mescaline, which are patterns that visual cortex wiring produces. [13] That's his hypothesis, and it is testable.
-- Hypothesis A, a persona running on a model, would predict an outside channel into the persona. See [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md). The sleeper study fits the analogy and doesn't test it. (My speculation.)
-
-## Content kit
-
-### 60-second script
-
-Can you talk to someone inside their dream? In 2021 four labs said yes. They asked sleeping lucid dreamers simple questions and got answers back by eye movements. [1, 2]
-
-It worked on 18% of tries. Six of 36 people got a question right. [1]
-
-DMT is the other famous door. Thousands report meeting beings in another world. [6, 7] But machine elves are 2.9% of what people report, and no study has shown two users bringing back the same hidden fact. [7]
-
-Then there's the viral claim that a red laser and DMT show the source code of reality. Gallimore's answer: laser speckle on a wall, plus a DMT-primed brain. [13]
-
-Is this proof of a simulation? It's a good picture of one. It isn't a result.
-
-### Slide outline
-
-1. Title over two traces: a dream channel and a DMT blank
-2. The idea: an outside question, an inside answer
-3. Four labs, 36 people, 158 tries [1]
-4. 18.4% correct, about 60% no reply [1]
-5. Chance check: 1 in 379, 0 in 28 [1]
-6. The DMT survey: 2,561 people, "a different dimension" [6]
-7. The Reddit data: 45.5% met entities, elves 2.9% [7]
-8. Field study: 36 interviews, 94% met beings [8]
-9. The brain on DMT [9, 12]
-10. The laser claim and speckle [13, 14]
-11. The test nobody has run: a hidden target
-12. Rating: Contested, simulation link None
-
-### Short quotes
-
-Each is matched against its source by the page checker.
-
-> "do not always produce interactive dreaming" [1]
-
-> "likely nonrepresentative of DMT-users at large" [7]
-
-> "100% of our 36 interviews involved the former, and 94% (34) demonstrated the latter" [8]
-
-### Visual ideas
-
-- The two-trace picture at the top. Drawn for this project, so it's free to use.
-- A funnel: 36 people, 158 tries, 29 correct, 6 people. Needs drawing, uses [1].
-- A bar of entity types from the Reddit data (feminine 24.2%, aliens 16.3%, deities 13.8%, machine elves 2.9%). Needs drawing, uses [7].
-- A laser dot on a rough wall, with a speckle close-up. Needs drawing.
-- Journal figures belong to their publishers. Ask before reusing.
-
-## Sources and gaps
-
-What I couldn't open or settle:
-
-- Most primary papers were read as abstracts through Europe PMC's search tool: the 2020 Johns Hopkins survey, both Imperial studies, and the 2026 Konkoly, Mago and Sanders papers. Sample sizes for the 2026 puzzle study were not in the abstract.
-- The Konkoly 2021 paper was read in part: summary, results table, chance analysis and limitations. I didn't read every method section.
-- The Michael and colleagues Frontiers paper itself wasn't opened; its figures come from PsyPost's article. The Lawrence paper is a preprint, read in part, and I didn't check whether a final version differs.
-- I found no outside replication of the answer-a-question result beyond the original four labs and Konkoly's follow-ups, and no controlled study of the laser effect. VICE mentions a Goler "pilot paper"; I couldn't find it in Europe PMC and didn't read it.
-- Your brief mentioned "Alex Gibson"; the claim's source is Danny Goler, and Gallimore is the main critic. I found nobody by the first name.
-- No book, film, video or podcast was opened. I didn't open the Goler documentary or podcasts that VICE mentions.
-- I found no hidden-target test for either dreams or DMT.
+Several papers were read only as their summaries (abstracts), including the Johns Hopkins survey, both Imperial College studies and the 2026 studies. The Greenwich results come from a news article about the paper, and the Reddit study is a preprint that may differ from any later published version.

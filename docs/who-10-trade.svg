@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 435" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes tr-k0{0%,8%{opacity:0}16%,95%{opacity:1}100%{opacity:0}}
+.tr-s0{animation:tr-k0 11s linear infinite}
+@keyframes tr-k1{0%,8%{opacity:0}16%,95%{opacity:1}100%{opacity:0}}
+.tr-s1{animation:tr-k1 11s linear infinite}
+@keyframes tr-k2{0%,32%{opacity:0}40%,95%{opacity:1}100%{opacity:0}}
+.tr-s2{animation:tr-k2 11s linear infinite}
+@keyframes tr-k3{0%,32%{opacity:0}40%,95%{opacity:1}100%{opacity:0}}
+.tr-s3{animation:tr-k3 11s linear infinite}
+@keyframes tr-k4{0%,56%{opacity:0}64%,95%{opacity:1}100%{opacity:0}}
+.tr-s4{animation:tr-k4 11s linear infinite}
+@keyframes tr-k5{0%,56%{opacity:0}64%,95%{opacity:1}100%{opacity:0}}
+.tr-s5{animation:tr-k5 11s linear infinite}
+}</style>
+<text x="20" y="30" fill="#fff" font-weight="bold">A deal with no message sent</text><rect x="20" y="55" width="400" height="330" rx="10" fill="none" stroke="#6f63cf" stroke-width="2"/><text x="220" y="90" fill="#fff" font-size="23" text-anchor="middle" font-weight="bold">You</text><rect x="115" y="265" width="210" height="90" rx="10" fill="none" stroke="#c4bdf3" stroke-width="2"/><text x="220" y="302" fill="#c4bdf3" font-size="19" text-anchor="middle">Computer model</text><text x="220" y="330" fill="#c4bdf3" font-size="19" text-anchor="middle">of them</text><rect x="480" y="55" width="400" height="330" rx="10" fill="none" stroke="#6f63cf" stroke-width="2"/><text x="680" y="90" fill="#fff" font-size="23" text-anchor="middle" font-weight="bold">The other player</text><rect x="575" y="265" width="210" height="90" rx="10" fill="none" stroke="#c4bdf3" stroke-width="2"/><text x="680" y="302" fill="#c4bdf3" font-size="19" text-anchor="middle">Computer model</text><text x="680" y="330" fill="#c4bdf3" font-size="19" text-anchor="middle">of you</text><line x1="450" y1="55" x2="450" y2="385" stroke="#c4bdf3" stroke-width="3" stroke-dasharray="8 8"/><text x="450" y="415" fill="#c4bdf3" font-size="19" text-anchor="middle">Nothing crosses between the rooms</text><text x="220" y="135" fill="#fff" font-size="21" text-anchor="middle" class="tr-s0">“I’ll cooperate if you will”</text><text x="680" y="135" fill="#fff" font-size="21" text-anchor="middle" class="tr-s1">“I’ll cooperate if you will”</text><text x="220" y="185" fill="#fff" font-size="21" text-anchor="middle" class="tr-s2">My model of them agrees</text><text x="680" y="185" fill="#fff" font-size="21" text-anchor="middle" class="tr-s3">My model of you agrees</text><text x="220" y="235" fill="var(--accent,#e8c547)" font-size="21" text-anchor="middle" font-weight="bold" class="tr-s4">So I cooperate</text><text x="680" y="235" fill="var(--accent,#e8c547)" font-size="21" text-anchor="middle" font-weight="bold" class="tr-s5">So I cooperate</text>
+</svg>

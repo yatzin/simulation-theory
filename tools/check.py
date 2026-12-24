@@ -10,6 +10,8 @@ ORDER = ["Hook", "Verdict", "The theory", "In plain words", "Evidence for", "Evi
          "Existing studies", "What people get wrong", "People and story", "Existing media",
          "What would prove it wrong", "Rabbit holes", "Content kit", "Sources and gaps"]
 REQUIRED = ["Verdict", "Evidence for", "Evidence against", "Sources and gaps"]
+# Article layout (see EDITORIAL_BRIEF.md): free headings between Hook and Sources.
+EDITORIAL_ONLY = ["Verdict", "In plain words", "Existing media", "Rabbit holes", "Content kit", "Sources and gaps"]
 ALLOWED = {"phenomenon": build.IDEA, "link": build.LINK}
 
 
@@ -56,11 +58,18 @@ def check(path, log_path, get_text=source_text):
     names = [h for h, _ in sections]
     body = "\n".join(b for _, b in sections)
 
-    problems += [f"missing section: {r}" for r in REQUIRED if r not in names]
-    problems += [f"unknown section: {n}" for n in names if n not in ORDER]
-    known = [ORDER.index(n) for n in names if n in ORDER]
-    if known != sorted(set(known)):
-        problems.append("sections out of order or repeated")
+    if names and names[-1] == "Sources":
+        if names[0] != "Hook":
+            problems.append("article must start with Hook")
+        if len(set(names)) != len(names):
+            problems.append("repeated section")
+        problems += [f"section belongs in the notes file: {n}" for n in names if n in EDITORIAL_ONLY]
+    else:
+        problems += [f"missing section: {r}" for r in REQUIRED if r not in names]
+        problems += [f"unknown section: {n}" for n in names if n not in ORDER]
+        known = [ORDER.index(n) for n in names if n in ORDER]
+        if known != sorted(set(known)):
+            problems.append("sections out of order or repeated")
 
     for key, allowed in ALLOWED.items():
         value = (meta.get(key) or {}).get("rating", "")
@@ -98,17 +107,18 @@ def check(path, log_path, get_text=source_text):
         elif not any(found(quote, t) for t in have):
             problems.append(f"quote not found in its source: {label}")
 
+    base = build.base_dir(path)
     slugs = {build.slug(n) for n in names} | {f"s{n}" for n in sources}
     for link in re.findall(r"\]\((?!https?:|mailto:)([^)\s]+)\)", body):
         target, _, anchor = link.partition("#")
         if not target:
             ok = anchor in slugs
         else:
-            file = path.parent / target
+            file = base / target
             ok = file.exists() and (not anchor or file.suffix != ".md" or anchor in anchors(file))
         if not ok:
             problems.append(f"broken link: {link}")
-    if meta.get("art") and not (path.parent / meta["art"]["file"]).exists():
+    if meta.get("art") and not (base / meta["art"]["file"]).exists():
         problems.append(f"broken link: {meta['art']['file']}")
     return problems
 

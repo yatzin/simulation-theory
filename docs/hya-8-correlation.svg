@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 465" font-family="sans-serif" font-size="21">
+<text x="235" y="30" text-anchor="middle" fill="var(--accent)" font-weight="bold">Correlation 0.86</text>
+<line x1="70" y1="50" x2="70" y2="380" stroke="#6f63cf" stroke-width="3" />
+<line x1="70" y1="380" x2="400" y2="380" stroke="#6f63cf" stroke-width="3" />
+<line x1="70" y1="380" x2="400" y2="50" stroke="#c4bdf3" stroke-width="2" stroke-dasharray="6 8"/>
+<circle cx="239" cy="245" r="6" style="fill:var(--accent)"/>
+<circle cx="262" cy="197" r="6" style="fill:var(--accent)"/>
+<circle cx="210" cy="262" r="6" style="fill:var(--accent)"/>
+<circle cx="256" cy="218" r="6" style="fill:var(--accent)"/>
+<circle cx="288" cy="161" r="6" style="fill:var(--accent)"/>
+<circle cx="259" cy="176" r="6" style="fill:var(--accent)"/>
+<circle cx="324" cy="143" r="6" style="fill:var(--accent)"/>
+<circle cx="186" cy="263" r="6" style="fill:var(--accent)"/>
+<circle cx="240" cy="173" r="6" style="fill:var(--accent)"/>
+<circle cx="197" cy="235" r="6" style="fill:var(--accent)"/>
+<circle cx="192" cy="258" r="6" style="fill:var(--accent)"/>
+<circle cx="226" cy="188" r="6" style="fill:var(--accent)"/>
+<circle cx="249" cy="233" r="6" style="fill:var(--accent)"/>
+<circle cx="260" cy="192" r="6" style="fill:var(--accent)"/>
+<circle cx="265" cy="174" r="6" style="fill:var(--accent)"/>
+<circle cx="362" cy="117" r="6" style="fill:var(--accent)"/>
+<circle cx="285" cy="195" r="6" style="fill:var(--accent)"/>
+<circle cx="147" cy="276" r="6" style="fill:var(--accent)"/>
+<circle cx="248" cy="223" r="6" style="fill:var(--accent)"/>
+<circle cx="201" cy="261" r="6" style="fill:var(--accent)"/>
+<circle cx="207" cy="269" r="6" style="fill:var(--accent)"/>
+<circle cx="310" cy="119" r="6" style="fill:var(--accent)"/>
+<circle cx="224" cy="242" r="6" style="fill:var(--accent)"/>
+<circle cx="126" cy="268" r="6" style="fill:var(--accent)"/>
+<circle cx="254" cy="191" r="6" style="fill:var(--accent)"/>
+<circle cx="220" cy="236" r="6" style="fill:var(--accent)"/>
+<circle cx="170" cy="248" r="6" style="fill:var(--accent)"/>
+<circle cx="184" cy="249" r="6" style="fill:var(--accent)"/>
+<circle cx="201" cy="240" r="6" style="fill:var(--accent)"/>
+<circle cx="235" cy="258" r="6" style="fill:var(--accent)"/>
+<circle cx="212" cy="233" r="6" style="fill:var(--accent)"/>
+<circle cx="240" cy="186" r="6" style="fill:var(--accent)"/>
+<circle cx="340" cy="120" r="6" style="fill:var(--accent)"/>
+<circle cx="191" cy="222" r="6" style="fill:var(--accent)"/>
+<circle cx="191" cy="208" r="6" style="fill:var(--accent)"/>
+<circle cx="222" cy="215" r="6" style="fill:var(--accent)"/>
+<circle cx="298" cy="109" r="6" style="fill:var(--accent)"/>
+<circle cx="197" cy="292" r="6" style="fill:var(--accent)"/>
+<circle cx="317" cy="159" r="6" style="fill:var(--accent)"/>
+<circle cx="163" cy="349" r="6" style="fill:var(--accent)"/>
+<text x="235" y="410" text-anchor="middle" fill="#c4bdf3" >First person's score</text>
+<text x="0" y="0" text-anchor="middle" fill="#c4bdf3" transform="translate(50,215) rotate(-90)">Second person's score</text>
+<text x="685" y="30" text-anchor="middle" fill="var(--accent)" font-weight="bold">Correlation 0.47</text>
+<line x1="520" y1="50" x2="520" y2="380" stroke="#6f63cf" stroke-width="3" />
+<line x1="520" y1="380" x2="850" y2="380" stroke="#6f63cf" stroke-width="3" />
+<line x1="520" y1="380" x2="850" y2="50" stroke="#c4bdf3" stroke-width="2" stroke-dasharray="6 8"/>
+<circle cx="633" cy="184" r="6" style="fill:var(--accent)"/>
+<circle cx="697" cy="197" r="6" style="fill:var(--accent)"/>
+<circle cx="757" cy="162" r="6" style="fill:var(--accent)"/>
+<circle cx="770" cy="187" r="6" style="fill:var(--accent)"/>
+<circle cx="751" cy="201" r="6" style="fill:var(--accent)"/>
+<circle cx="688" cy="221" r="6" style="fill:var(--accent)"/>
+<circle cx="703" cy="284" r="6" style="fill:var(--accent)"/>
+<circle cx="672" cy="259" r="6" style="fill:var(--accent)"/>
+<circle cx="613" cy="236" r="6" style="fill:var(--accent)"/>
+<circle cx="659" cy="214" r="6" style="fill:var(--accent)"/>
+<circle cx="737" cy="140" r="6" style="fill:var(--accent)"/>
+<circle cx="699" cy="176" r="6" style="fill:var(--accent)"/>
+<circle cx="668" cy="197" r="6" style="fill:var(--accent)"/>
+<circle cx="627" cy="230" r="6" style="fill:var(--accent)"/>
+<circle cx="680" cy="310" r="6" style="fill:var(--accent)"/>
+<circle cx="653" cy="220" r="6" style="fill:var(--accent)"/>
+<circle cx="687" cy="247" r="6" style="fill:var(--accent)"/>
+<circle cx="712" cy="177" r="6" style="fill:var(--accent)"/>
+<circle cx="559" cy="272" r="6" style="fill:var(--accent)"/>
+<circle cx="680" cy="226" r="6" style="fill:var(--accent)"/>
+<circle cx="604" cy="265" r="6" style="fill:var(--accent)"/>
+<circle cx="634" cy="243" r="6" style="fill:var(--accent)"/>
+<circle cx="617" cy="323" r="6" style="fill:var(--accent)"/>
+<circle cx="746" cy="255" r="6" style="fill:var(--accent)"/>
+<circle cx="722" cy="141" r="6" style="fill:var(--accent)"/>
+<circle cx="713" cy="179" r="6" style="fill:var(--accent)"/>
+<circle cx="644" cy="245" r="6" style="fill:var(--accent)"/>
+<circle cx="606" cy="256" r="6" style="fill:var(--accent)"/>
+<circle cx="664" cy="234" r="6" style="fill:var(--accent)"/>
+<circle cx="696" cy="62" r="6" style="fill:var(--accent)"/>
+<circle cx="681" cy="188" r="6" style="fill:var(--accent)"/>
+<circle cx="723" cy="194" r="6" style="fill:var(--accent)"/>
+<circle cx="665" cy="247" r="6" style="fill:var(--accent)"/>
+<circle cx="784" cy="273" r="6" style="fill:var(--accent)"/>
+<circle cx="721" cy="189" r="6" style="fill:var(--accent)"/>
+<circle cx="795" cy="104" r="6" style="fill:var(--accent)"/>
+<circle cx="699" cy="163" r="6" style="fill:var(--accent)"/>
+<circle cx="672" cy="203" r="6" style="fill:var(--accent)"/>
+<circle cx="638" cy="255" r="6" style="fill:var(--accent)"/>
+<circle cx="730" cy="243" r="6" style="fill:var(--accent)"/>
+<text x="685" y="410" text-anchor="middle" fill="#c4bdf3" >First person's score</text>
+<text x="0" y="0" text-anchor="middle" fill="#c4bdf3" transform="translate(500,215) rotate(-90)">Second person's score</text>
+<text x="450" y="450" text-anchor="middle" fill="#fff" >Each dot is one pair. On the dashed line, both scored the same.</text>
+
+</svg>

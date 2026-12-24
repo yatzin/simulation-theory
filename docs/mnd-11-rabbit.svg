@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes mnd-11-rb-w{0%,5%{opacity:0}7%,93%{opacity:1}100%{opacity:0}}
+.mnd-11-rb-w{animation:mnd-11-rb-w 10s linear infinite}
+@keyframes mnd-11-rb-e{0%,37%{opacity:0}39%,93%{opacity:1}100%{opacity:0}}
+.mnd-11-rb-e{animation:mnd-11-rb-e 10s linear infinite}
+@keyframes mnd-11-rb-n0{0%,5%{opacity:0}7%,93%{opacity:1}100%{opacity:0}}
+.mnd-11-rb-n0{animation:mnd-11-rb-n0 10s linear infinite}
+@keyframes mnd-11-rb-n1{0%,13%{opacity:0}15%,93%{opacity:1}100%{opacity:0}}
+.mnd-11-rb-n1{animation:mnd-11-rb-n1 10s linear infinite}
+@keyframes mnd-11-rb-n2{0%,21%{opacity:0}23%,93%{opacity:1}100%{opacity:0}}
+.mnd-11-rb-n2{animation:mnd-11-rb-n2 10s linear infinite}
+@keyframes mnd-11-rb-n3{0%,37%{opacity:0}39%,93%{opacity:1}100%{opacity:0}}
+.mnd-11-rb-n3{animation:mnd-11-rb-n3 10s linear infinite}
+@keyframes mnd-11-rb-n4{0%,45%{opacity:0}47%,93%{opacity:1}100%{opacity:0}}
+.mnd-11-rb-n4{animation:mnd-11-rb-n4 10s linear infinite}
+@keyframes mnd-11-rb-f0{0%,55%{opacity:0}57%,93%{opacity:1}100%{opacity:0}}
+.mnd-11-rb-f0{animation:mnd-11-rb-f0 10s linear infinite}
+@keyframes mnd-11-rb-f1{0%,60%{opacity:0}62%,93%{opacity:1}100%{opacity:0}}
+.mnd-11-rb-f1{animation:mnd-11-rb-f1 10s linear infinite}
+@keyframes mnd-11-rb-f2{0%,65%{opacity:0}67%,93%{opacity:1}100%{opacity:0}}
+.mnd-11-rb-f2{animation:mnd-11-rb-f2 10s linear infinite}
+@keyframes mnd-11-rb-f3{0%,70%{opacity:0}72%,93%{opacity:1}100%{opacity:0}}
+.mnd-11-rb-f3{animation:mnd-11-rb-f3 10s linear infinite}
+@keyframes mnd-11-rb-f4{0%,75%{opacity:0}77%,93%{opacity:1}100%{opacity:0}}
+.mnd-11-rb-f4{animation:mnd-11-rb-f4 10s linear infinite}
+}</style>
+<text x="20" y="30" text-anchor="start" fill="#fff" font-weight="bold">Where the taps land</text><rect x="120" y="50" width="660" height="70" rx="35" fill="#2e2870" stroke="#6f63cf" stroke-width="2"/><text x="108" y="92" text-anchor="end" fill="#c4bdf3">wrist</text><text x="792" y="92" text-anchor="start" fill="#c4bdf3">elbow</text><circle cx="220" cy="85" r="24" fill="#ffc62e" class="mnd-11-rb-w"/><circle cx="680" cy="85" r="24" fill="#ffc62e" class="mnd-11-rb-e"/><text x="190" y="150" text-anchor="middle" fill="#fff" class="mnd-11-rb-n0">1</text><text x="220" y="150" text-anchor="middle" fill="#fff" class="mnd-11-rb-n1">2</text><text x="250" y="150" text-anchor="middle" fill="#fff" class="mnd-11-rb-n2">3</text><text x="665" y="150" text-anchor="middle" fill="#fff" class="mnd-11-rb-n3">4</text><text x="695" y="150" text-anchor="middle" fill="#fff" class="mnd-11-rb-n4">5</text><text x="450" y="150" text-anchor="middle" fill="#c4bdf3">nothing touches the middle</text><text x="20" y="215" text-anchor="start" fill="#fff" font-weight="bold">What the person feels</text><rect x="120" y="235" width="660" height="70" rx="35" fill="#2e2870" stroke="#6f63cf" stroke-width="2"/><text x="108" y="277" text-anchor="end" fill="#c4bdf3">wrist</text><text x="792" y="277" text-anchor="start" fill="#c4bdf3">elbow</text><g class="mnd-11-rb-f0"><circle cx="220" cy="270" r="24" fill="#ffc62e"/><text x="220" y="277" text-anchor="middle" fill="#1b1650" font-weight="bold">1</text></g><g class="mnd-11-rb-f1"><circle cx="335" cy="270" r="24" fill="#c4bdf3"/><text x="335" y="277" text-anchor="middle" fill="#1b1650" font-weight="bold">2</text></g><g class="mnd-11-rb-f2"><circle cx="450" cy="270" r="24" fill="#c4bdf3"/><text x="450" y="277" text-anchor="middle" fill="#1b1650" font-weight="bold">3</text></g><g class="mnd-11-rb-f3"><circle cx="565" cy="270" r="24" fill="#c4bdf3"/><text x="565" y="277" text-anchor="middle" fill="#1b1650" font-weight="bold">4</text></g><g class="mnd-11-rb-f4"><circle cx="680" cy="270" r="24" fill="#ffc62e"/><text x="680" y="277" text-anchor="middle" fill="#1b1650" font-weight="bold">5</text></g><text x="450" y="340" text-anchor="middle" fill="#c4bdf3">taps 2, 3 and 4 are felt where nothing touched</text>
+</svg>

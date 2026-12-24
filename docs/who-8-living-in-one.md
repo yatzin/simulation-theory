@@ -2,10 +2,10 @@
 id: who-8
 title: If we're in a simulation, should anything change about how we live, and what do the simulators owe us?
 covers: [who-8, who-6, who-7]
-updated: 2026-12-22
+updated: 2026-12-23
 phenomenon: {rating: Speculation, reason: "Every answer rests on guesses about who the simulators are and what they want. The nearby digital-minds welfare debate is a live, unsettled one (Contested), but it's a separate question."}
 link: {rating: None, reason: "These are arguments about what follows if we're simulated. None of them gives a reason to think we are."}
-art: {file: who-8.svg, alt: "A line from change a lot to change little, with Hanson at the left, Bostrom near the right and Chalmers at the far right", caption: "Where three writers sit on how much a simulation should change daily life. Placement is my reading. Drawn for this project."}
+art: {file: who-8-hero.svg, alt: "A box of people labeled us, inside, below a dashed box labeled whoever runs it, if anyone. One arrow goes up, asking what we are owed, and one comes down, asking how we should live.", caption: "The two questions that follow if our world is a simulation. A simplified diagram."}
 sources:
   1: {title: "How To Live In A Simulation", who: Robin Hanson, year: 2001, url: "https://mason.gmu.edu/~rhanson/Lifeinsim.html", read: full}
   2: {title: "Taking the simulation hypothesis seriously", who: David Chalmers, year: 2024, url: "https://consc.net/papers/simserious.pdf", read: part}
@@ -23,234 +23,143 @@ sources:
 ---
 ## Hook
 
-Almost nothing, say the people who've thought hardest about it. Bostrom's advice is to brush your teeth, sleep enough and be kind. [4] Hanson argued the opposite in 2001: care less about others and live more for today. [1] The part that does change something is the second question. If someone built us, they might owe us something, and we'd be in no position to collect. Philosophers have started asking the same thing about the AI systems we build. [5, 10]
+Suppose you learned tomorrow that your world, and you along with it, were running on someone else's computer. Would you change anything about how you live? And would whoever runs the computer owe you something?
 
-## Verdict
+The first question sounds like the big one, yet some of the people who've written about it expect daily life to change little. The second is harder to shrug off. If someone made us, they may have duties to us that we have no way to collect, and a version of the same question now faces the people who build artificial intelligence.
 
-The "how should we live" question has no tested answer, and I don't see how it could get one. Hanson's advice is a bet on what simulators like. Bostrom calls those considerations "quite weak" and partly cancelling. Chalmers says life would stay just as meaningful. [1, 3, 4] Three careful writers, three answers, and the spread comes from the fact that nobody has data about simulators.
+## Two questions about a world nobody has confirmed
 
-The "what do simulators owe us" question is better organised. It's the old problem of evil with a new god. Schwitzgebel says the badness of the world would look like cruelty or neglect. Chalmers replies that this is a problem for any creator and that we already know the world has suffering. [2, 5]
+The idea that our world is a computer simulation run by someone else is called the simulation hypothesis. Nobody has shown that it's true. The philosopher Nick Bostrom's well-known [simulation argument](phl-1-bostrom-multiverse.md) doesn't claim to show it either: it says that one of three things is the case, and only one of the three is that we're almost certainly simulated.
 
-My read: the practical advice collapses into ordinary decency. The ethics is the interesting part, and its sharpest present-day use is pointed at us, as makers of AI. [10, 11]
+Both of the questions here start with "if". One is practical: what should a person do differently? The other is moral: what do a maker and a made being owe each other?
 
-## The theory
+Both run into the same obstacle. Nothing is known about any simulators, including whether there are any, what they want or what they're like. Every answer below is reasoning from assumptions, and the assumptions are where the writers differ.
 
-Hanson's 2001 essay is the first serious attempt to turn the simulation idea into advice. His argument is plain decision theory: if there's a non-zero chance you're simulated, your choices should be a weighted average over the worlds you might be in. [1] To guess what those simulations are like, he reasons from the simulations people make today, which are for study and, more often, for entertainment. [1]
+## Why a mere possibility could matter
 
-From that he draws a list. The simulation may be short and may only fill in detail where you're looking. Many people around you may be cheap background figures. Simulations may end when they get boring. So you should care less about the distant future, be interesting, and keep famous people near you happy. [1]
+The economist Robin Hanson set out to turn the idea into practical advice in an essay from 2001. [1] You might think that unless there's some clue that we're simulated, nothing follows. Hanson argued that this isn't quite right. [1]
 
-Chalmers goes the other way. In Reality+ and since, his claim is that a good-enough simulation is a real world and a life in it can matter as much as any other. [2, 3] In interview he says his view is "closer to business as usual," and that what makes life meaningful may be conscious experience and relationships, not what the world is made of. [3]
+The reasoning is ordinary decision-making under uncertainty. You carry an umbrella when there's a fair chance of rain, without being sure it will rain. In the same way, if you give any chance at all to being simulated, and your actions would have different results in a simulated world, then that chance should carry some weight in what you decide. The bigger the chance, the more weight. [1]
 
-Bostrom's FAQ gives the shortest version, which is that you should do what you'd do anyway. [4]
+The hard part is knowing how a simulated world would differ. Hanson's method was to look at the simulations people make now and ask why they make them. Some are made to study something, for example how history might have gone under other conditions. Perhaps the vast majority, Hanson expected, would be made for stories and entertainment. [1] Hanson admitted that the future mix would differ in ways we can't foresee, and offered this as a rough guide. [1]
 
-The second strand is about the makers. Schwitzgebel argues that a simulator is a god in the sense that matters: creator, outside our space, able to pause or delete us. A world with this much suffering then looks like cruelty or callous disregard, and a simulator owes the simulated at least benevolence. [5] Philosophy Bear tries to defend the simulators with a low bar: they owe us lives that are worth living, and a good person only has to avoid harm without enough justification. [6] Chalmers answers that Schwitzgebel's worry is about a creator of any kind, inside a simulation or not. [2]
+## What a party can teach a simulated person
 
-The third strand turns the question round. If minds can run in software, we could become the simulators. Metzinger proposed in 2021 a global ban until 2050 on research that aims at, or knowingly risks, artificial consciousness. [7] Shulman and Bostrom ask how to share the world with digital minds. [9] A 2024 report with Chalmers among its authors argues there is a realistic near-term possibility of AI systems that matter morally. [10]
+One of Hanson's examples makes the method concrete. Imagine that someone far in the future wants to visit a party at the turn of the millennium, and has one simulated. The party might be planned to last one night. At the start, only the people in the building are simulated, plus perhaps a few who can be seen from it. [1]
 
-## In plain words
+Now the visitor gets restless and walks out into the city. The people at the party might be erased, and new people created to fill whatever street the visitor is walking down. [1] The picture below shows the move.
 
-Think of a landlord and a tenant. The tenant can't leave and has no lease. Does the landlord owe heating, repairs, notice before eviction? Most people say yes, and the debt grows with how much the landlord controls and how well they know it. A simulator controls everything.
+![A visitor walks from a party building to the street. The people at the party turn into dashed outlines and new people appear in the street.](who-8-party.svg "Hanson's party example: detail is supplied where the visitor is, and what's left behind might be dropped. A simplified diagram of a thought experiment.")
 
-It breaks in two places. A tenant knows the landlord exists and can complain. We have no idea if anyone is there. And a landlord didn't make the tenant. That's the point of the creator argument: making someone seems to add a duty that housing someone doesn't. (The landlord picture is mine.)
+If you knew you were one of the people at that party and wanted to go on living, you'd want nobody to leave, and you'd want your guest to have a good time. Saving for retirement or helping the poor in Ethiopia might seem less pressing, because in this world you'll never retire and there is no Ethiopia. [1]
 
-## Evidence for
+You can't know that you're in anything so specific. Hanson's claim was that if most kinds of simulation push your choices in the same direction, you can follow that direction without knowing which kind you're in. [1] The closing list runs like this:
 
-Here "for" means reasons to think the question matters and the answer isn't simply "nothing changes".
+> "If you might be living in a simulation then all else equal it seems that you should care less about others, live more for today," [1]
 
-### Decision theory says a small chance can still count
+Live more for today, because your world may end sooner than a real one would. Care less about distant people, because many of them may be crude stand-ins, like movie extras. Be entertaining, because a simulation run for fun may be dropped when it gets dull. Keep famous people happy and interested in you, and try to take part in pivotal events, which simulators may care most about. [1]
 
-Hanson's starting point is that choices should be weighted across the worlds you might be in. If you give any chance to being simulated, and your actions have different effects if you are, that chance should shift what you do. [1] This doesn't depend on believing the hypothesis. It only needs a non-zero credence and a difference in consequences.
+The list isn't simply a license to be selfish. Hanson also advised being praiseworthy, in case the simulators reward and punish people for how they live. [1] By "should" the essay means only what would get you the things people usually want, such as living longer, avoiding pain and being well thought of, so it isn't a moral code. [1] Every item also comes with "all else equal", meaning that other reasons can outweigh it.
 
-### We can't assume the simulation is big
+## The case for carrying on as usual
 
-Schwitzgebel puts his own credence in simulation at 0.1% to 1%, and Chalmers's at "at least 25 percent or so". [5] His point is about what follows if it's true. He argues we should give a real share of that credence to a small or short simulation, since big ones cost more to run and the usual simplicity replies don't settle it. [5] If some simulations are small or brief, then plans that need a long future, or a world beyond the city limits, are less safe than they feel.
-
-Chalmers disagrees on the size question, arguing that simple global simulations are the obvious way to build a world. Schwitzgebel reports that argument and doesn't find it decisive. [5]
-
-### Making a person seems to create duties
-
-Schwitzgebel's moral argument is that creators are responsible for the creature's condition, so they owe benevolence, and the world doesn't look benevolent. [5]
-
-> "What kind of ethics review board approves of this experiment?" [5]
-
-Chalmers accepts part of this. He suspects any creator is "at best morally imperfect", and says that applies to creators in general. [2]
-
-### The same question is now ours
-
-Shulman and Bostrom argue that digital minds could differ from humans in ways that break our moral habits, and that ignoring their interests "could produce a moral catastrophe". [9] The 2024 AI-welfare report says there is a realistic near-term possibility of AI systems that are conscious or robustly agentic. [10] My read: this is where the simulator question stops being a thought experiment, because we'd be the ones who owe something.
-
-> "there is a realistic possibility that some AI systems will be conscious and/or robustly agentic in the near future" [10]
-
-## Evidence against
-
-Strongest first.
-
-### The advice cancels itself
-
-Hanson's list pulls in two directions. Care less about the future and others, since the simulation may be short or the people cheap. But also be entertaining and keep the right people happy, so you aren't dropped. [1] Hanson himself says that if simulations are exact copies of history, the only changes are for people who care about influencing the real world or being thought well of by real people. [1] Bostrom says the considerations are "quite weak" and in some parts counterbalanced. [4]
+Bostrom's answer, in the question-and-answer page about the argument, is that to a first approximation you should do what you'd do if you weren't simulated:
 
 > "I recommend brushing your teeth, getting enough sleep, and being kind to other people and animals." [4]
 
-### It rests on guessed preferences
+Bostrom doesn't dismiss Hanson. The considerations "may well be sound as far as they go," Bostrom writes, "but they are quite weak and in some parts counterbalanced or outweighed by other considerations." [4] The upshot, on this view, is that the idea has no very radical implications for how to live, though there may be many weak or subtle ones. Those count for even less because the idea may be false. [4]
 
-Hanson reasons from the simulations people make today, and says the future mix will differ in ways we can't foresee. [1] There's no data on what simulators want, so each of his steps is a guess. That's my reading of the essay, and Bostrom's "weak" verdict fits it.
+You can see why the advice might be weak. Each step depends on a guess about what simulators like. A simulator who wants drama would reward one kind of life, and a simulator studying how ordinary societies work might prefer that nobody put on a show. Without knowing which you have, the guesses can point in opposite directions. Hanson also noted that if every simulation were an exact copy of history, the only people with a reason to act differently would be those who care about influencing the real world or being well thought of by real people. [1]
 
-### Life inside would still be life
+A different worry is that finding out would drain life of meaning. The philosopher David Chalmers, who argues in the book *Reality+* that [a simulated world can be a real one](phl-5-chalmers-reality-plus.md), rejects this. In a 2022 interview, Chalmers asked whether living in a simulation would make life less meaningful or leave it business as usual, and answered, "My own view is closer to business as usual." [3] The news might be a shock, but "after a while, life would go back to normal, maybe with a few changes." [3] We might, for instance, want to try to communicate with the simulators. [3]
 
-Chalmers says that if we found out, we'd go back to normal "maybe with a few changes" and keep our relationships and activities. [3] He adds that what matters is probably experience and other people, not the material of the world. [3] If that holds, there's nothing to change.
+Chalmers's reason is that the things that matter would still be there. A conversation in a perfect simulation is a real conversation between real participants. What makes life meaningful may be conscious experience and relationships with others, more than what the world is made of. [3]
 
-### The evil argument may prove too much
+## How big is your world?
 
-Chalmers says the problem of evil applies to creators of any kind. We already know the world has suffering, and an imperfect creator might not make things worse for us. He suggests it might even raise hopes of an afterlife. [2] Philosophy Bear adds that a simulator could have a defensible purpose, such as a research project with a budget, and still give lives worth living. [6] That defence works only if you accept a low bar, which Philosophy Bear admits depends on your ethics. [6]
+There is a catch in that reassurance. It works best if the simulation is perfect, with all the people, places and history you think there are. The party example shows that it might not be.
 
-### The AI-welfare side is contested
+The philosopher Eric Schwitzgebel calls this the Size Question. [5] A large simulation might hold the whole universe for billions of years. A small one might hold a single city, or a single room for a few minutes, with memories and records already in place. In a small one, much of what you believe about your past, your future and other people would be false. [5]
 
-Krzanowski argues Metzinger's moratorium is "unsound as it is currently formulated", because it treats imagined artificial systems as if they had the properties of natural minds, a category mistake. He agrees with it as a general warning about AI. [8] The 2024 AI-welfare authors don't claim AI is conscious. They say there's substantial uncertainty. [10] Anthropic's 2025 post says there's "no scientific consensus" on whether current or future AI could be conscious. [11]
+![Four frames growing in size, labeled one room, one city, one planet and the universe, with an arrow showing that bigger worlds keep more beliefs true and likely cost more to run.](who-8-size.svg "Four sizes a simulation could be. The smaller it is, the less of what you take for granted is there.")
 
-## Existing studies
+Chalmers argues that a whole-world simulation is simpler than a faked city: you set a few laws of nature running and let them unfold, with no need to invent false memories and fake news from beyond the edge. [5] Schwitzgebel replies that simplicity is often indecisive, and that bigger simulations presumably cost more to run. Our own simulations are mostly small games and scientific scenarios. [5]
 
-These are arguments and position papers. No one has run an experiment or a survey on how a belief in simulation changes behaviour; I found none.
+Chalmers has a second consideration, which Schwitzgebel partly accepts. Suppose simulators ran a million simulations of one person alone in a room, and a single simulation of a planet with a billion people. The single planet holds a billion people and all the rooms together hold a million, so a randomly picked person is a thousand times likelier to be on the planet. [5] Schwitzgebel grants that this counts against treating every size as equally likely, but says cost could still loom large and the evidence doesn't decide the matter. [5]
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Hanson [1] | 2001 | Essay, reasoning by analogy to today's simulations | n/a | Care less about others, live for today, be entertaining | Answered, not tested |
-| Metzinger [7] | 2021 | Ethical argument | n/a | Global ban to 2050 on research that aims at or risks artificial consciousness | Challenged by [8] |
-| Shulman and Bostrom [9] | 2020 draft | Philosophical analysis | n/a | Digital minds could break moral norms; ignoring them risks a "moral catastrophe" | No |
-| Chalmers [2] | 2024 | Reply paper | n/a | Evil is a problem for creators in general | Not tested |
-| Schwitzgebel [5] | 2024 | Commentary on Reality+ | n/a | Hope we aren't simulated; real chance of a small simulation | Answered by [2] |
-| Krzanowski [8] | 2024 | Logical critique | n/a | Moratorium is unsound as formulated | No |
-| Long and nine others [10] | 2024 | Report | n/a | Realistic near-term chance of morally significant AI; three early steps for companies | No |
+Schwitzgebel puts the chance that we're simulated at about 0.1% to 1%, far below the "at least 25 percent or so" that Schwitzgebel quotes from Chalmers. [5] But within whatever chance you give it, Schwitzgebel argues, you should set aside a substantial share for a small world. [5] This is the point at which the idea could bear on real plans, since long-term saving and help for distant people both assume a future and a distance that a small simulation might not have. The size of that effect depends on the chance you started with.
 
-## What people get wrong
+## What would a maker owe us?
 
-### "If we're simulated, nothing matters"
+Think of a landlord and a tenant. The more control the landlord has over the tenant's life, the more we tend to think the landlord owes: heat, repairs, warning before the lease ends. A simulator would have far more control than any landlord. It might be able to pause the world, rewind it, change its laws or delete it, all without our noticing. [5]
 
-Chalmers calls this the view he wants to fight, and says a perfect simulation would not be an illusion and a conversation in it would be real. [3]
+The comparison has two limits. A tenant knows the landlord exists and can complain, while we don't know whether anyone is there. And a landlord didn't create the tenant. A simulator would have.
 
-### "Hanson says to be selfish"
-
-Hanson's list carries "all else equal" and he says it follows from taking the weighted average of possible worlds. It's a bet on simulator behaviour, not a moral code. [1]
-
-### "Schwitzgebel thinks we're simulated"
-
-His own credence is 0.1% to 1%. The paper's point is that we should hope we aren't. [5]
-
-### "Metzinger got AI consciousness banned"
-
-The moratorium is a proposal in a 2021 paper. [7] I found no government or lab that adopted it. What I did find is Anthropic starting a model-welfare research program in 2025, which says it is "deeply uncertain" and approaches it "with humility". [11] In August 2025 it let some Claude models end a rare set of abusive conversations, calling this a low-cost step taken in case welfare is possible. [12]
-
-### "The AI welfare report says AI is conscious"
-
-The abstract says the opposite. The claim is about uncertainty and a realistic possibility. [10]
-
-## People and story
-
-Hanson posted the essay in March 2001 and revised it in June, two years before Bostrom's paper was published; it cites Bostrom's 2001 draft. [1] Bostrom's FAQ later says Hanson's considerations "may well be sound as far as they go". [4]
-
-Schwitzgebel and Chalmers had a public exchange in 2024 in a journal symposium on Reality+. Schwitzgebel's title says "Let's hope we're not living in a simulation", and Chalmers's reply is that the hope is really "let's hope there's not a creator". [2, 5]
-
-On AI minds, Metzinger's 2021 proposal drew a 2024 rebuttal from Krzanowski. [7, 8] A group including Long, Sebo and Chalmers then wrote the 2024 welfare report, and Anthropic announced a research program in April 2025. [10, 11]
-
-## Existing media
-
-I read these; I didn't watch or listen to anything. None of it is evidence.
-
-- Nautilus, January 2022 (read in part): an interview with Chalmers where "business as usual" and "perfectly meaningful" come from. [3]
-- Philosophy Bear, 2022 (read in part): a blog essay that tries to defend the simulators. [6]
-
-Overdone: "what if we're in the Matrix" as a lifestyle question. Nobody has covered Hanson's essay as a decision problem for a general audience that I know of, though I only looked at the sources above. The Schwitzgebel and Chalmers exchange also deserves a plain-language write-up.
-
-## What would prove it wrong
-
-### Already tried
-
-Nothing has been run. These are ethical arguments, not predictions. A proper test of Hanson's advice would need simulators to confirm their tastes.
-
-### What would move the odds
-
-My suggestions:
-
-- Evidence of the simulation's size. The Size Question in Schwitzgebel's paper would be settled by finding a boundary or a shortcut. [5]
-- Any behaviour of the world that tracks interest or entertainment value, which is what Hanson's advice assumes. [1] No such pattern has been found.
-- On the AI side, assessments of AI systems for consciousness markers, which the welfare report recommends. [10] Eleos lists a 2026 welfare assessment of a model on its site; I didn't open it. [13]
-
-## Rabbit holes
-
-### Who owes whom, when the roles flip
-
-Shulman and Bostrom's draft asks what we'd owe digital minds if we made them, including minds that could be copied fast and outnumber us. [9] Read next to Schwitzgebel's argument, the two papers ask the same question from opposite ends: what does a maker owe the made? My read is that anyone who finds Schwitzgebel's argument convincing has a reason to take the AI-welfare argument seriously, since the logic is the same. That's my link, not theirs.
-
-### Size and the practical test
-
-Schwitzgebel's Size Question is the one place where the simulation idea might change a plan. A small or short simulation would make long-term saving and distant causes shakier than they feel. [5] Hanson's essay makes the same point from the other side, with a party simulation where there's "no Ethiopia". [1]
-
-### Keep the simulators interested?
-
-Hanson's "be entertaining" is the nearest thing to a plan for staying alive in a simulation. [1] Bostrom says any impulse to hack the simulation doesn't look well-advised. [4] I didn't open the FAQ answer he points to.
-
-### Related pages
-
-Chalmers on whether the world is still real is in [Chalmers and Reality+](phl-5-chalmers-reality-plus.md). Who believes the idea is in [who believes it](who-13-who-believes.md). Whether a simulated mind is a mind is in [simulated minds](mnd-2-simulated-minds.md). Shutdown risk and nested simulations are on other pages in this set. This page links to hypothesis A only through the AI-welfare thread: if language models in the story were conscious, the question of what a maker owes them would apply.
-
-## Content kit
-
-### 60-second script
-
-If we're in a simulation, should you live differently?
-
-Robin Hanson said yes in 2001: care less about others, live for today, be entertaining. [1]
-
-Nick Bostrom says the advice is weak, and tells you to brush your teeth and be kind. [4]
-
-David Chalmers says life would be just as meaningful. [3]
-
-The harder question is what the simulators owe us. Eric Schwitzgebel says a world with this much suffering looks like cruelty or neglect, so let's hope we're not simulated. Chalmers says that's a problem for any creator. [2, 5]
-
-Now flip it. We're building AI that might one day matter morally. A 2024 report says that's a realistic possibility, not a certainty. [10]
-
-My read: the advice is ordinary decency. The new part is the duty of the maker. [mine]
-
-### Slide outline
-
-1. Title: should a simulation change how you live?
-2. The line at the top of this page: Hanson, Bostrom, Chalmers
-3. Hanson's list, and why it cancels itself
-4. Bostrom: the toothbrush answer
-5. Chalmers: still meaningful
-6. What the simulators owe us: Schwitzgebel
-7. Chalmers's reply: any creator
-8. Flip it: Metzinger, Shulman and Bostrom
-9. The 2024 welfare report and what Anthropic said in 2025
-10. Close: the duty runs both ways
-
-### Short quotes
-
-> "I recommend brushing your teeth, getting enough sleep, and being kind to other people and animals." [4]
-
-> "care less about others, live more for today" [1]
-
-> "life is still perfectly meaningful" [3]
+That second difference drives Schwitzgebel's moral argument. The world contains a great deal of suffering that looks unnecessary. A simulator who couldn't prevent any of it would be remarkably feeble, and one who could but doesn't would be cruel or at best grossly irresponsible. Creators are responsible for how their creatures fare, so they owe them benevolence, and from what we see, we aren't getting it. Theologians and philosophers have offered replies, for instance that this is the best world that could have been made. Schwitzgebel allows that such a reply could be true, but argues that an even-handed look at the world hardly suggests it. [5]
 
 > "What kind of ethics review board approves of this experiment?" [5]
 
-> "unsound as it is currently formulated" [8]
+Schwitzgebel's conclusion is that we should hope we aren't simulated. Suffering caused by blind nature is bad, but suffering that someone brought about or allowed is worse, in the way that a death by neglect is worse than an unforeseeable accident. [5]
 
-### Visual ideas
+This is a new form of an old puzzle in the philosophy of religion called the problem of evil: why would a good and powerful creator permit suffering? Chalmers makes exactly that point in reply. The worry applies to any creator, inside a simulation or not, and the familiar answers to it are about as convincing or unconvincing for a simulator as they are for God. [2]
 
-- The line at the top of this page. Drawn for this project, free to use.
-- A two-column "Hanson says / Bostrom says" card. Needs drawing.
-- A mirror picture: simulators above us, us above AI. Needs drawing.
-- No film stills or photos of the people quoted. Rights are unclear.
+Chalmers suspects that if our world was created, the creator is "at best morally imperfect". [2] That wouldn't necessarily make things worse for us, since we already know the world holds suffering. It might give us more reason to fear a sudden end, and it might also raise hopes for good things such as an afterlife. [2]
 
-## Sources and gaps
+The writer of the blog Philosophy Bear tries to defend the simulators by asking how little they would need to do to count as decent. [6] Imagine a simulator who is running us to learn something, has a limited computing budget, and would lose the funding if every simulated life were blissful. The simulator has made sure lives are still worth living, at least taken all together. The choice is then between the lives we have and no lives at all. [6]
 
-What I couldn't open or settle:
+Whether that excuses the simulator depends on your ethics, as Philosophy Bear says. [6] The defense shows that a simulator need not be malicious. It doesn't show that ours, if there is one, meets even this low bar.
 
-- Chalmers's 2022 book wasn't opened. His 25% comes from Schwitzgebel's quote of p. 101. [5] The 2024 reply is cited for what it says about evil and the creation hypothesis, and I read only that part. [2]
-- Metzinger's full paper wasn't opened, only the abstract on the Zenodo record. What I say about it comes from the abstract and from Krzanowski's account. [7, 8]
-- The Long and others report is cited from its abstract and contents. I didn't read the full text of its recommendations. [10]
-- Shulman and Bostrom: I read the abstract and parts of the text. The topic entry's wording that the paper argues for avoiding minds that "suffer more easily than humans" isn't something I found. [9]
-- I didn't open the FAQ's answers to the hacking question or the Rogan conversation it mentions, so neither is used. [4]
-- I found no empirical study of how belief in simulation changes behaviour, and no government or lab that adopted a Metzinger-style ban. My search was limited to the sources above.
-- Eleos's 2026 items and the news pieces listed on its page weren't opened. [13]
-- Edelman's paper on the ethics of building conscious AI was opened but I read only the start, and it isn't used.
+## When we're the makers
+
+The writers so far looked upward, at someone who might have made us. The same question can be asked looking down, at minds we might make. If software could be conscious, then building it could create beings that are able to suffer. Whether it could is [an open question](mnd-2-simulated-minds.md).
+
+![Three boxes stacked: a possible simulator, us, and AI systems we build, with arrows asking what each maker owes.](who-8-mirror.svg "The same question in two directions: toward a possible maker of our world, and toward the systems we make. A simplified diagram.")
+
+Philosophy Bear links the two directions. If our simulators are likely to share our values, then how we treat simulated beings is a clue to how ours might treat us, which gives us one more reason not to mistreat any we create. [6] That reasoning rests on the assumption of shared values.
+
+The philosopher Thomas Metzinger proposed a sweeping precaution in 2021: a global moratorium until 2050, banning all research that aims at artificial consciousness or knowingly risks it. The proposal also allows for the ban to be revised, lifted early or extended as understanding improves. [7] It is a proposal in a journal article, not a law.
+
+The philosopher Roman Krzanowski answered in 2024 that the argument is "unsound as it is currently formulated". [8] The complaint is that it takes properties of real conscious creatures, such as suffering as we do, and assigns them to artificial systems that exist only in imagination. Krzanowski still agrees with it as a general warning against uncontrolled development of AI. [8]
+
+Carl Shulman and Nick Bostrom raised a further difficulty in a 2020 draft. Digital minds could differ from us in ways our moral habits never had to handle: they could be copied quickly and cheaply, and some might be able to gain far more from resources than a human can. Failing to respect their interests "could produce a moral catastrophe", while respecting them naively could be disastrous for humanity. [9] The authors also treat preventing minds with extremely miserable lives as an important concern. [9]
+
+A 2024 report by Robert Long, Jeff Sebo and eight co-authors, Chalmers among them, argues that there is "a realistic possibility that some AI systems will be conscious and/or robustly agentic in the near future", where "agentic" means roughly able to pursue goals of their own. [10] The authors don't claim that any AI is conscious. Their point is that the uncertainty is large, and that mistakes can go both ways: harming systems that matter, or caring for systems that don't. They ask AI companies to acknowledge the issue, assess their systems and prepare policies. [10]
+
+One AI developer, Anthropic, has taken some steps. It announced a research program on "model welfare" in April 2025, noting that it had supported an early project on which the 2024 report was based, and saying there was no scientific consensus on whether current or future AI systems could be conscious. [11] That August it gave some of its Claude models the ability to end a conversation in rare cases of persistently harmful or abusive use, describing this as a low-cost step in case such welfare is possible, while remaining highly uncertain about the models' moral status. [12] This page was drafted by a Claude model, so readers should weigh the Anthropic material with that in mind.
+
+## Could any of this be tested?
+
+The advice and the duties are arguments about what follows from an assumption, so no experiment can confirm them as they stand. Hanson's advice in particular rests on what simulators want, and there's no way to ask. [1]
+
+The assumption underneath could in principle be settled. Bostrom points out that simulators could simply make a window appear in front of you announcing that you're in a simulation. [4] Short of that, you could reason that finding an edge or a shortcut in the world would tell us something about the Size Question, and that events visibly favoring whatever is most entertaining would fit Hanson's picture. None of the writers here reports finding either. Whether looking is wise is a separate dispute, about [nested worlds and shutdown](who-5-nested-simulations.md).
+
+The AI side is more workable, because we can examine the systems we build. The 2024 report recommends assessing them for signs of consciousness and agency. [10] Eleos AI Research, a nonprofit that studies the question, lists on its website a 2026 welfare assessment of one of Anthropic's models. [13] Assessments like this don't settle what consciousness is, which is why the question stays open.
+
+## Who has argued what
+
+| Year | Who | What they argue |
+|---|---|---|
+| 2001 | Hanson [1] | Care less about others, live more for today, be entertaining and praiseworthy |
+| 2020 (draft) | Shulman and Bostrom [9] | Digital minds could strain our moral norms; ignoring their interests risks catastrophe |
+| 2021 | Metzinger [7] | Ban research that aims at or risks artificial consciousness until 2050 |
+| 2022 | Chalmers, interview [3] | Life would be close to business as usual and still meaningful |
+| 2022 | Philosophy Bear [6] | A simulator could be defensible if lives are worth living |
+| 2024 | Schwitzgebel [5] | Hope we aren't simulated: the world might be small, and its makers look uncaring |
+| 2024 | Chalmers, reply [2] | Evil is a problem for any creator, simulator or not |
+| 2024 | Krzanowski [8] | The argument for a ban is unsound as formulated |
+| 2024 | Long, Sebo and others [10] | AI welfare is a realistic near-term issue under real uncertainty |
+| 2025 (version) | Bostrom [4] | Live much as you would anyway, and be kind |
+
+## Where this leaves you
+
+No finding here tells anyone how a simulated person ought to live, because nothing is known about simulators. What the arguments do establish is conditional. A chance of being simulated could matter to a decision if your actions would turn out differently in a simulation, and how much it matters depends on the size of the chance and on guesses about the makers.
+
+Those guesses are why the practical advice stays weak. Hanson draws a list from one set of guesses. Bostrom judges the considerations real but slight, and Chalmers expects life to go on much as before. Schwitzgebel's small-world worry is the strongest reason to think plans could be affected, and it remains a worry that can't currently be measured.
+
+The moral question is better mapped, since it restates an old one about creators and suffering, and it is no closer to being answered for simulators than for God. Its most pressing use is here, where we are the ones making things, and where the open question is whether any of them can be harmed.
+
+None of this gives a reason to think we're simulated. These are arguments about what would follow.
+
+## Sources
+
+The arguments here are essays, interviews and position papers, and none is a study of how believing in a simulation affects what people do. Metzinger's proposal and the 2024 AI welfare report are cited from their summaries, not their full text. Chalmers's *Reality+* is represented through an interview, a later reply and Schwitzgebel's account of it.

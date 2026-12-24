@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 355" font-family="sans-serif" font-size="21">
+<line x1="80" y1="300" x2="720" y2="300" stroke="#6f63cf" style="stroke:#6f63cf" stroke-width="2"/>
+<rect x="170" y="50" width="110" height="250" rx="6" fill="#6f63cf"/>
+<text x="225" y="335" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">Computing needed</text>
+<text x="575" y="335" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">Most the host can do</text>
+<rect x="520" y="90" width="110" height="210" rx="6" fill="none" stroke="#c4bdf3" style="stroke:#c4bdf3" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="575" y="215" fill="var(--accent)" style="fill:var(--accent)" text-anchor="middle" font-size="80">?</text>
+<text x="575" y="75" fill="var(--accent)" style="fill:var(--accent)" text-anchor="middle">no limit to draw</text>
+<text x="400" y="30" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">Host with unknown physics: can’t tell</text>
+</svg>

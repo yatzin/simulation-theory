@@ -2,10 +2,10 @@
 id: who-10
 title: Could anyone inside a simulation signal the simulators, break out, or strike a deal with them?
 covers: [who-10, who-11, who-12]
-updated: 2026-12-22
-phenomenon: {rating: Speculation, reason: "No message from a simulator, no escape and no deal has been reported. Every proposal starts from the assumption that we are simulated."}
-link: {rating: None, reason: "These are plans for what to do if we are simulated, so they can't be evidence that we are. The decision-theory arguments don't even need a simulation, and the best-known one (Roko's basilisk) was widely rejected."}
-art: {file: who-10.svg, alt: "A dashed vertical line splits the picture. On the left, three yellow lines labelled signal, hack and bargain run to the line and stop at yellow dots. On the right, three labels read no reply on record, no escape on record and no deal on record.", caption: "Three ways to reach the other side, and what has come back from each so far. Drawn to show the idea, not to scale."}
+updated: 2026-12-23
+phenomenon: {rating: Speculation, reason: "No message from a creator or simulator, no escape and no deal has been reported. One search of the sky for a proposed message found nothing meaningful, and the escape and deal ideas are arguments that take a hidden audience as given."}
+link: {rating: None, reason: "These are ideas about what to do if someone is there, and none has produced evidence that anyone is. The decision-theory arguments can be stated without any simulation, and the best-known one, Roko's basilisk, was broadly rejected on the forum where it was posted."}
+art: {file: who-10-hero.svg, alt: "A box labeled Our world has three lines leading from it to a dashed wall: send or find a message, find a way out, and make a deal. Beyond the wall are the words Someone outside?", caption: "Three ways people have proposed to reach whoever might be outside. Whether anyone is there is the open question."}
 sources:
   1: {title: "Message in the Sky", who: "Stephen Hsu and Anthony Zee, Modern Physics Letters A", year: 2006, url: "https://arxiv.org/pdf/physics/0510102", read: part}
   2: {title: "How To Live In A Simulation", who: Robin Hanson, year: 2001, url: "https://mason.gmu.edu/~rhanson/Lifeinsim.html", read: full}
@@ -14,7 +14,6 @@ sources:
   5: {title: "If We're Living in a Simulation, Can AI Help Set Us Free?", who: "Jose Antonio Lanz, Decrypt", year: 2024, url: "https://decrypt.co/238940/living-in-simulation-break-free-ai-superintelligence", read: full}
   6: {title: "The Simulation Argument FAQ", who: Nick Bostrom, url: "https://simulation-argument.com/faq", read: part}
   7: {title: "Your yearly dose of is-the-universe-a-simulation", who: "Scott Aaronson, Shtetl-Optimized", year: 2018, url: "https://www.scottaaronson.com/blog/?p=3208", read: part}
-  8: {title: "Constraints on the Universe as a Numerical Simulation (abstract page)", who: "Beane, Davoudi and Savage", year: 2012, url: "https://arxiv.org/abs/1210.1847", read: abstract}
   9: {title: "Acausal trade: trade barriers", who: "Stuart Armstrong, LessWrong", year: 2017, url: "https://www.lesswrong.com/posts/5bd75cc58225bf0670375425/acausal-trade-trade-barriers", read: full}
   10: {title: "The Hour I First Believed", who: "Scott Alexander, Slate Star Codex", year: 2018, url: "https://slatestarcodex.com/2018/04/01/the-hour-i-first-believed/", read: part}
   11: {title: "Universes Out of Sync: A Critique of Scott Alexander's God-Like Superentity", who: "Curtis Heinen, Prokopton (Bilkent University undergraduate journal)", year: 2022, url: "https://prokopton.bilkent.edu.tr/wp-content/uploads/2022/06/Heinen2022-1.pdf", read: full}
@@ -24,236 +23,181 @@ sources:
   15: {title: "Roko's Basilisk", who: "LessWrong wiki", url: "https://www.lesswrong.com/tag/rokos-basilisk", read: part}
   16: {title: "Roko's basilisk", who: Wikipedia, url: "https://en.wikipedia.org/wiki/Roko%27s_basilisk", read: part}
   17: {title: "Roko's Basilisk: The most terrifying thought experiment of all time", who: "David Auerbach, Slate", year: 2014, url: "https://slate.com/technology/2014/07/rokos-basilisk-the-most-terrifying-thought-experiment-of-all-time.html", read: part}
-  18: {title: "How to Escape From the Simulation (Seeds of Science), post and comment", who: "rogersbacon, LessWrong", year: 2023, url: "https://www.lesswrong.com/posts/HbLfneWp3eCqYgDq5/how-to-escape-from-the-simulation-seeds-of-science", read: full}
-  19: {title: "The \"Wow! signal\" of the terrestrial genetic code (abstract page)", who: "Vladimir shCherbak and Maxim Makukov", year: 2013, url: "https://arxiv.org/abs/1303.6739", read: abstract}
-  20: {title: "Transcript for Roman Yampolskiy: Dangers of Superintelligent AI, Lex Fridman Podcast #431", who: "Lex Fridman", url: "https://lexfridman.com/roman-yampolskiy-transcript/", read: part}
+  18: {title: "How to Escape From the Simulation (Seeds of Science), post and comment", who: "rogersbacon (post) and Dagon (comment), LessWrong", year: 2023, url: "https://www.lesswrong.com/posts/HbLfneWp3eCqYgDq5/how-to-escape-from-the-simulation-seeds-of-science", read: full}
+  21: {title: "Searching for a message in the angular power spectrum of the cosmic microwave background", who: Michael Hippke, year: 2020, url: "https://arxiv.org/pdf/2011.14435", read: full}
 ---
 ## Hook
 
-No, nobody has, and the plans on offer all depend on the thing they're trying to prove. Hsu and Zee asked where a creator would hide a message, and answered: in the cosmic microwave background, the faint glow left over from the early universe. [1] Yampolskiy argued that if we are simulated we should be able to hack our way out. [3] Others say a simulated mind could strike a deal with its simulators without ever talking to them. [9] I found no report of a message, an escape or a deal, and the best-known deal story, Roko's basilisk, was rejected by the community that invented it. [15]
+In 2020 an astronomer took satellite measurements of the oldest light in the universe, turned them into a long string of 1s and 0s, and checked whether it said anything. Two physicists had suggested that if someone made our universe and wanted us to know, that light is where the note would be. [1, 21]
 
-## Verdict
+Most of what's been written about reaching outside is a proposal of some kind, and this was an attempt to go and look. Other people have asked whether we could get the attention of whoever might be running our world, break out of it, or even bargain with them without exchanging a word. Each idea can be spelled out in some detail. The hard part is that nobody knows whether there's anyone on the other side.
 
-All three ideas are Speculation. They are plans, and none has been tried in a way that could fail. [1, 3, 9]
+## What it would mean to reach outside
 
-Signalling and escape share a gap. A message found after the fact in noisy data proves little, and the authors of the main message proposal say they only ask what the medium would be if there were a message. [1] The escape paper says outright that it does "not evaluate evidence for or against" the simulation claim. [3]
+The simulation hypothesis is the idea that our world, including us, is a computer simulation run by someone else. The philosopher Nick Bostrom made the best-known argument about it, which doesn't claim that we are simulated. It says that at least one of three possibilities is true, and being simulated is only one of them. [Is our world simulated?](phl-1-bostrom-multiverse.md) is a question of its own.
 
-The decision-theory ideas are the shakiest. Newcomb's problem splits professional philosophers almost evenly, and the acausal-trade stories built on it need decision theories that aren't settled. [12, 13] The one student-level critique I found says acausal trade is impossible in the cases it checks. [11]
+Suppose for a moment that it is, or more loosely that someone deliberately made the universe. A person inside could then hope for three things. They could look for a message the maker left, or try to send one back. They could try to get out. Or they could try to reach an agreement with whoever is out there.
 
-The simulation link is None. Planning for a simulation can't show there is one.
+All three take the hidden audience as given. A passenger who waves at a security camera has at least seen the camera. Nobody inside a simulation has seen one, so none of these plans can begin by checking that anyone is watching. What they can do is say where to look, what to try, and what would count as an answer.
 
-## The theory
+## Where a creator could leave a note
 
-Three separate proposals sit under one heading. They share one move: treat the simulation as an audience, a jail or a trading partner.
+In 2005 the physicists Stephen Hsu and Anthony Zee posted a short paper that began from a supposition: some superior being started the universe and wanted to tell its inhabitants that it had been made on purpose. [1] The paper is about a creator in general and doesn't mention computer simulation. The question was how such a being would send the news.
 
-Signalling goes two ways. From the simulators to us: Hsu and Zee asked where a creator would leave a note for every observer in the universe, and picked the cosmic microwave background (CMB), because every observer sees the same statistical pattern of fluctuations whatever their position. [1] Their sample message is the maths of the standard model's forces, written into the fluctuations with only careful setup at the start and no later meddling. [1] From us to the simulators: Hanson advised that, if we might be simulated, we should be "more entertaining and praiseworthy", since simulators may keep running the interesting parts. [2] That is the nearest thing I found to a plan for getting noticed.
+A message meant for everyone has to be somewhere every civilization can read it. Something hidden in human DNA would reach only creatures like us, and something carved in Earth's rocks would reach only this planet. Hsu and Zee argued that only one medium qualifies, the cosmic microwave background. [1]
 
-Escape is Yampolskiy's. He reasons that the AI-safety literature says a smart enough AI can't be boxed in for good, so a smart enough agent inside a simulated box should get out too. [3] He lists ways in: find a bug, work out the simulation's purpose and security, or social-engineer the simulators for help. [3]
+The cosmic microwave background is a faint glow that fills the whole sky, left over from the hot early universe. It's very nearly the same in every direction, with tiny ripples: some patches are a little warmer and some a little cooler. [1, 21] Scientists summarize the ripples by measuring how strong they are for patches of each size, from large ones to small ones. That gives a list of numbers that can be drawn as a curve.
 
-Acausal trade, the third idea, is the claim that two agents who can't communicate can still bargain, because each can predict what the other would do. The standard set-up is Newcomb's problem: a predictor has already filled a box based on what it expects you to do, and you pick one box or two. [12] A decision theory that "one-boxes" treats your choice as the output of a rule the predictor can see, and Yudkowsky and Soares call theirs functional decision theory. [14] Armstrong notes that an agent unsure whether it is simulated by "lords of the Matrix" ends up doing a form of acausal trade. [9] Alexander builds on it a godlike entity formed by mutual simulation. [10]
+Physics leads you to expect a certain shape for that curve. Here is a much simplified version of it, with measured points sitting on the expected line.
 
-## In plain words
+![A dashed wavy curve with twelve dots lying on it. The horizontal axis runs from large patches of sky to small patches, and the vertical axis shows the strength of the ripples.](who-10-message-expected.svg "The starting point: ripples of each size have about the strength physics leads you to expect. A simplified diagram, not measured data.")
 
-Think of a ship's passenger who suspects the crew is watching. Waving at the security cameras is signalling. Picking the lock on a staff door is escaping. Writing a note that says "I'll behave if you let me off at the next port" is bargaining. All three assume someone is on the other end.
+Observers in different places see different warm and cool patches. Hsu and Zee argued that they would still measure the same curve. [1] So a creator who could shape the curve could write on a billboard that everyone reads alike. The paper says this would take only careful adjustment of the basic laws at the start, with no meddling afterward. [1]
 
-The picture breaks in one place. A passenger knows ships exist and has seen a camera. Nobody inside a simulation has seen a camera, so every one of these plans starts by assuming the thing in question.
+Their sample message was about physics. Three of the four basic forces are described by a particular kind of mathematics, and it can be written as small grids of the numbers 2, −1 and 0. Hsu and Zee suggested that a point above the expected curve could stand for one of those numbers, a point below for another, and a point on the curve for the third. [1]
 
-## Evidence for
+The next picture shows the idea using the first two rows of one of their grids.
 
-This is the best case that these plans deserve attention, strongest first. It isn't evidence that we are simulated.
+![The same curve and axes. The dots move above the curve, below it, or stay on it, and a number appears under each: 2, minus 1, 0, 0, 0, 0, minus 1, 2, minus 1, 0, 0, 0.](who-10-message-nudged.svg "Hsu and Zee's proposal: small departures from the expected curve spell out numbers. A simplified diagram, not measured data.")
 
-### Escape rests on a real argument from AI safety
+There is a limit on how much could be written this way. We have only one sky, so each point on the curve carries an unavoidable statistical fuzziness, and a nudge smaller than the fuzz can't be read. Hsu and Zee put the ceiling at about 100,000 bits, a bit being a single yes-or-no's worth of information. [1]
 
-Yampolskiy's chain is short. The AI-containment literature he draws on says a smart enough AI can't be held in a box long-term, so "by contraposition", if escape from the simulation is impossible, containment of AI should be too. [3] In a 2024 interview he put it plainly: "We realized AI will always escape." [5] If you accept the first step, the second follows. That's why it's taken seriously by people who care about AI safety.
+That figure is probably the generous end. A note added to their own paper reports that the physicists Scott and Zibin estimated only about 300 bits. Hsu and Zee replied that the smaller figure rests on an assumption they consider arbitrary, and that 300 bits would still be enough for a simple version of the message. [1]
 
-### A creator's message needs only known physics
+The authors were careful about what they were claiming. Their work, they wrote, doesn't support the Intelligent Design movement, and asks what the medium and message might be if there actually were a message. [1] They ended by urging that better data be searched for patterns. [1]
 
-Hsu and Zee point out that the CMB is the same kind of object for every observer: different places see different patterns, but all measure the same statistics. [1] A message there would need careful set-up of the fundamental physics at the start and no later intervention, so a hands-off creator could still sign the work. [1] They estimate room for about 100,000 bits, enough for the structure of the standard model's forces and perhaps more. [1] The idea is specific enough that it says what to look for.
+## What happened when someone looked
 
-### Hanson's advice costs little to follow
+The astronomer Michael Hippke took up that suggestion in 2020, in a preprint, a paper posted online that may not have been through formal peer review. The measurements came from two satellites, WMAP and Planck. Hippke compared the measured curve with the one predicted by the standard model of cosmology. Each point above the prediction went down as a 1, and each point below it as a 0. [21]
 
-Hanson derives the practical advice from analogy with how people make simulations today: care less about others, live more for today, be entertaining. [2] He's explicit that this is "all else equal" reasoning, and that you can't learn much about the specific simulation you're in. [2] My reasoning: because the advice is mostly harmless and partly ordinary good sense, it's easy to follow without believing it.
+This differs a little from the original recipe with its three symbols. Hippke reported that the data showed no sign of the separate levels a three-symbol code should produce, so the reading used two symbols. [21] The picture shows the first twelve digits that came out.
 
-### Escape and deals come with a built-in check
+![The same curve and axes. Each dot moves above or below the curve and a digit appears under it, reading 111010111011.](who-10-message-read.svg "The digits are the first twelve Hippke reported. How far each dot sits from the curve is illustrative only.")
 
-Yampolskiy suggests deciding in advance what would count as proof, and that someone who really controlled the simulation could win different lottery jackpots in successive weeks until the odds were beyond doubt. [3] That is a testable standard, even if nobody has met it.
+Hippke estimated that the sky could hold about 1,000 bits, far fewer than Hsu and Zee's ceiling. [21] The two satellites agreed on 409 of the first 500 digits, so some of the digits are uncertain. [21]
 
-### The decision theory is real academic work
+Then came the search for meaning. Hippke compared the string with the digits of famous numbers such as pi, searched an online catalog of number sequences, and ran standard tests for randomness. The first 500 digits held 254 of one kind and 246 of the other, much as coin tosses would, and nothing in the tests pointed to a simple message. [21]
 
-Newcomb's problem has been argued over since Nozick's 1969 paper, and in a 2020 survey a modest plurality of professional philosophers chose two boxes (39.0%) over one (31.2%). [12] The Stanford Encyclopedia treats the clash between dominance and expected utility as a live problem. [13] Functional decision theory claims better payoffs than the standard theory on Newcomb's problem. [14] None of this is a simulation result, but it shows the acausal ideas rest on a real debate.
+> I find no meaningful message in the actual bit-stream [21]
 
-## Evidence against
+That result rules out an obvious message read this way. It can't rule out one in a code we don't recognize, and Hippke's tests couldn't have spotted the digits of pi hidden partway along, since those look random too. Hippke also argued that observers in distant places might not all measure the same values, which would weaken the case that this is a universal billboard at all. [21]
 
-### Nobody has a reply, and the biggest names advise against trying
+Any later search faces a trap. A long enough string of noisy digits, searched with enough different codes, will sooner or later seem to say something. The fair way to do it is to write down the code and what counts as a hit before looking at the data, and then look once. A pattern chosen after seeing the data proves very little.
 
-I found no reported message, escape or deal. Bostrom writes that any impulse to "hack the simulation" does not seem well-advised, and compares it to trying to cause a nuclear explosion by smashing two rocks together. [6] He adds that if simulators could fake the results, a test would be hard to design in the first place. [6] The Greene-style termination worry is covered in [WHO-5](who-5-nested-simulations.html), and Yampolskiy himself counts triggering a shutdown as one possible kind of escape. [3]
+## Getting the simulators' attention
 
-### The escape argument has an open premise
+Sending a message the other way is harder still, because we don't know who would receive it or what they'd notice. The closest thing to a plan comes from the economist Robin Hanson, and its aim is less to say hello than to avoid being switched off or dropped.
 
-The AI-box result is the load-bearing step. A commenter on the LessWrong post answers that it isn't established in any general sense: real AI boxes are permeable by design, and nobody has tried a container with no feedback at all. [18] Yampolskiy concedes the other side too: if the simulators are much smarter than us and our superintelligence, "greater intelligence can control lower intelligence, at least for some time". [5] A philosopher cited by Decrypt adds that a creation may be bound by the parameters of its creator. [5]
+Hanson's 2001 essay reasons from the simulations people enjoy making today, such as games and stories with role-playing. If our own simulation is something like those, then the people in it who are interesting may be likelier to be kept running. [2] So, all else being equal, Hanson advised being entertaining and praiseworthy, taking part in important events and keeping the famous people around you interested. [2]
 
-### A message after the fact proves little
+The same reasoning leads to less comfortable advice. Hanson also concluded that you should care less about others and live more for today, because a simulation may end early and some of the people in it may be only roughly simulated. [2]
 
-Hsu and Zee say they are asking what the medium would be if there were a message, and that their work does not support Intelligent Design. [1] I found no report that anyone has searched the CMB for their code. Their own estimate is about 100,000 bits at most, so there's little room to tell a signal from noise without agreeing the code first. [1] My reasoning: a pattern picked out afterwards is exactly what a flexible search would find anyway. See [PHY-12](phy-12-tests.html) for what the physics tests of the simulation idea have and haven't shown.
+Every step depends on a guess about the simulators' tastes. Hanson says as much: you probably can't learn much about the particular simulation you're in. [2] Bostrom's view is that Hanson's considerations may be sound as far as they go, but that they're quite weak and partly offset by others. [6] And nothing in the essay gives a way to tell whether anyone is paying attention.
 
-### Signalling out assumes someone is watching and cares
+## The case that we could break out
 
-Hanson's advice works only if the simulators are viewers who reward interest. [2] The paper says nothing on why they would. My reasoning: that is the very thing in question, so the advice can't be used as evidence for it.
+Computer scientists who study AI safety have a problem called containment. You have a powerful AI running inside a sealed-off system, a "box", and you want to know whether it can be kept there. Roman Yampolskiy, who directs the Cyber Security Lab at the University of Louisville, has turned that problem around. [4] If we are inside a simulation, then we are the ones in the box.
 
-### Acausal bargaining has a poor record on its own turf
+His 2023 paper starts from a claim he takes from the containment literature, that in the long run AI can't be contained. If clever agents can get out of boxes we build, he concludes, it should be possible to get out of one built around us, at least with the help of an AI far smarter than we are. [3] The argument also runs backward: if it's impossible to get out of our simulation, then it should be possible to keep an AI in its box. [3]
 
-The community that invented the idea rejected its best-known use. Commenters on Roko's 2010 post argued that the AI "would have no real reason to follow through on its threat", because once it exists, punishing the past does nothing for it. [15] Blackmailing such an agent, the LessWrong wiki adds, would need a large amount of shared information and trust that doesn't appear to exist. [15] Armstrong writes about acausal trade as a risk to be designed away in AI control, not a tool: "There is no costless solution". [9] A separate critique argues the idea is impossible "whether simulations are perfect or imperfect". [11]
+![Two rows of boxes. Forward: if AI can't be kept in its box, a simulated world can't keep us in either. Backward: if we can't get out of our simulated world, AI can be kept in its box.](who-10-contraposition.svg "The two directions say the same thing. The argument is only as strong as its starting claim.")
 
-### The critique of acausal trade is weak support either way
+Logicians call the backward version the contrapositive. "If it rains, the street gets wet" carries with it "if the street is dry, it didn't rain." The flip adds no new evidence.
 
-Heinen's paper comes from an undergraduate journal and takes aim at one blog essay, so it counts as one student's argument, not a peer rebuttal. [11] The honest summary is that both sides are thin: the decision theories involved are unsettled, so neither side can say the trade does or doesn't work. [12, 13]
+What would trying look like? At the level of ideas, the paper names a few routes. One is to work out what the simulation is for, since a game would presumably be guarded less carefully than a containment system. Another is to look for flaws in how the world runs, the way software has bugs. A third, which the paper calls the easiest, is to persuade someone outside to help. [3]
 
-### Unfalsifiable plans are weak science
+None of this can be done yet, and the author says so. We have no way to read or change the underlying program, and no way to know whether an appeal to the outside has any effect. [3] The paper suggests starting by studying physics at the smallest scales in the hope of finding something usable. [3] It also says plainly that it doesn't weigh the evidence for or against our being simulated. [3]
 
-Aaronson calls the simulation hypothesis "lazy", because it does no explanatory work, and says to "blame it for being unfalsifiable rather than for being falsified". [7] Plans to talk to or leave a hypothetical simulation inherit that problem.
+Yampolskiy himself thinks we probably are. Asked on a podcast in 2024 for the probability, he answered that he'd never say 100%, but "pretty close to that." [5]
 
-## Existing studies
+One detail of the paper is useful whatever you think of the rest. How would anyone who got out, and came back, prove it? Yampolskiy says it helps to decide in advance what would count. If the escape had given you control over the simulation, winning several big lotteries in successive weeks might convince even a skeptic. [3] Nobody has reported anything like it.
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Hanson [2] | 2001 | Essay: reasons from today's simulations to advice | Not a data study | Be entertaining, live for today, expect the world to end early | Not applicable |
-| Hsu and Zee [1] | 2005 | Theory: where in physics a creator could leave a message | Not a data study; at most about 100,000 bits of room | The CMB is the one medium all observers share; no search reported | Not applicable. No search found |
-| Beane, Davoudi and Savage [8] | 2012 | Theory: signs of a lattice simulation in cosmic rays | Not a data study | Inverse lattice spacing above about 10^11 GeV; a possible test, not a result | Not applicable |
-| Yampolskiy [3, 4] | 2022 and 2023 | Survey of escape ideas from computer security | Not a data study | Escape should be possible if AI can't be boxed | Not applicable. No formal rebuttal found |
-| Armstrong [9] | 2017 | Argument: simulation as a loophole in acausal-trade guards for AI | Not a data study | No costless fix; one partial answer is to tie goals to known physics | Not applicable |
-| Alexander [10] | 2018 | Blog essay: godlike entity from mutual simulation | Not a data study | Posted on April Fools' Day and framed as speculation | Not applicable |
-| Heinen [11] | 2022 | Undergraduate critique of Alexander | One essay | Acausal trade impossible with perfect or imperfect simulations | Not applicable |
-| Roko [15, 16] | 2010 | Forum post using timeless decision theory | One post | Rejected on its own forum | Not applicable |
-| Philosopher survey [12] | 2020 | Professional philosophers asked about Newcomb's problem | Not given in the part I read | Two boxes 39.0%, one box 31.2% | Not applicable |
+The paper mentions two earlier efforts in the same spirit. News reports in 2016 described private funding for research into breaking out, and no results have been made public. In 2019 the programmer George Hotz gave a talk about "jailbreaking" the simulation that, by Yampolskiy's account, offered nothing you could act on. [3]
 
-No row is a test that was run on the world. Every one is an argument or a proposal.
+## Where the escape argument is weak
 
-## What people get wrong
+Everything rests on the claim that AI can't be contained. A commenter going by Dagon, replying to a post about the paper, objected that this isn't established in any general sense. The boxes researchers expect to use are deliberately leaky, because an AI sealed off completely would be of little use, and nobody has considered one with no contact at all with the outside. [18] Dagon added that our world, if it's a box, doesn't seem to show any interference from outside. [18]
 
-The popular version on the left, and what the sources I opened say.
+Yampolskiy also grants that the simulators might win. If they're much smarter than both us and the AI we build, he said in 2024, they can probably hold us, at least for some time. [5]
 
-| The claim | What the source shows | Source |
-|---|---|---|
-| "Scientists are trying to hack the simulation." | Yampolskiy's paper is a thought experiment that says it does not evaluate evidence for or against simulation. It mentions 2016 news of private funding for breakout research, with no public result since. | Yampolskiy [3] |
-| "Yampolskiy says the odds we're simulated are near 100%." | In a 2024 podcast he said the chance is "pretty close" to 100%. His paper gives no number of its own and lists other people's. | Decrypt [5]; Yampolskiy [3] |
-| "Hsu and Zee found a message in the CMB." | They didn't look. Their abstract asks what the message might be "IF there was actually a message". | Hsu and Zee [1] |
-| "Bostrom says we should try to break out." | He says the impulse to hack the simulation does not seem well-advised. | Bostrom [6] |
-| "Roko's basilisk is a real threat that tech leaders believe." | LessWrong rejected the argument, and reports of panic were later dismissed as exaggerations. Roko himself presented it as an argument against building such an AI. Slate's 2014 piece says "some very influential and wealthy scientists and techies believe it", which the LessWrong account doesn't support. | LessWrong [15]; Wikipedia [16]; Slate [17] |
-| "Yudkowsky banned it because it was true." | He said the AI would have no reason to carry out the threat and banned discussion as a precaution against harmful ideas. The ban drew more attention. | LessWrong [15]; Wikipedia [16] |
-| "Acausal trade lets you bargain with the simulators." | Yampolskiy says it may be feasible. Armstrong treats it as a hole to close in AI control. Heinen says it can't work. Nobody has shown it working. | Yampolskiy [3]; Armstrong [9]; Heinen [11] |
+There is a more basic doubt, about whether something made inside a system can ever leave it. The writer who reported those remarks for the news site Decrypt raised it, drawing on the philosopher Joshua Rasmussen: a created mind may be limited to whatever its creator's setup allows. [5]
 
-## People and story
+Bostrom thinks trying is unwise on two counts. Here is Bostrom's comparison:
 
-Stephen Hsu and Anthony Zee wrote their 2005 note as physicists at the University of Oregon and the Kavli Institute in Santa Barbara. [1] They insisted it was "entirely scientific" and not in support of the Intelligent Design movement. [1]
+> It might be compared to attempting to cause a nuclear explosion by smashing two rocks together—something which seems foolish because it has no chance of working and which would seem even more foolish if it did have a chance of working. [6]
 
-Robin Hanson wrote his essay in 2001, and says it was inspired by reading an early Bostrom paper. [2]
+The second half of the comparison suggests danger: an attempt that could work would be worse than one that couldn't. Bostrom also says that if some experiment could clearly show we're simulated, we should probably not run it, though such an experiment looks hard to design because the simulators could fake the results. [6] The [risk of being switched off](who-5-nested-simulations.md) has been argued both ways.
 
-Roman Yampolskiy runs the Cyber Security Lab at the University of Louisville. [4] He pulls the AI-box argument into a simulation setting and notes that in 2019 George Hotz gave a talk on "Jailbreaking the Simulation" without giving anything actionable. [3] The Decrypt piece adds that he had said in a podcast that the chance we're simulated is "pretty close" to 100%, and put the chance of AI-caused human extinction at "99.9% within the next hundred years". [5]
+Underneath all this is a problem of testing. The computer scientist Scott Aaronson has called the simulation hypothesis "lazy" because it explains nothing, and said the fault is that it can't be shown false. [7] A failed escape shows nothing either way, since the believer can always say the walls are better than expected.
 
-Roko Mijic posted the basilisk idea on 23 July 2010. [16] Eliezer Yudkowsky called it an idea that might be harmful, deleted the post and banned the topic for five years, and in 2014 said he regretted overreacting. [15, 16] The ban made the idea famous. [15, 16]
+## Striking a deal with someone you can't talk to
 
-Scott Alexander's essay came out on 1 April 2018, and he opens by noting it is both Passover and April Fools' Day, "so let's speculate". [10] Curtis Heinen answered it in 2022 as a student at Ryerson University. [11]
+The third idea sounds impossible: an agreement between two parties who never exchange anything. The way into it is an old puzzle called Newcomb's problem.
 
-## Existing media
+There are two boxes. One is see-through and holds $1,000. The other is closed and holds either $1,000,000 or nothing. You may take the closed box alone, or both. The catch is that a very reliable predictor filled the closed box before you arrived. It put in the million if it expected you to take only that box, and nothing if it expected you to take both. [12, 13]
 
-I haven't watched or listened to any of these. What I know about them comes from the pages I opened, which are not evidence.
+![A see-through box holding 1,000 dollars and a closed box holding either 1,000,000 dollars or nothing, with the predictor's rule written underneath.](who-10-newcomb.svg "The prediction is made first and the choice comes second.")
 
-I opened the transcript of Lex Fridman's Podcast #431 with Roman Yampolskiy and read part of it. [20] I didn't listen. In the part I read, Yampolskiy says "some people say" we are already in a simulation, then moves on to AI risk. [20] The Decrypt write-up of the same episode is where the "pretty close to 100%" quote comes from. [5]
+One line of thought says to take both. The closed box is already full or empty, your choice can't change it, and taking both gets you an extra $1,000 either way. The other line says to take only the closed box, because people who do that nearly always walk away with a million, and people who take both nearly always get a thousand. [12, 13]
 
-The IAI News long read by Yampolskiy is partly paywalled, and I read only the opening. [4] David Auerbach's 2014 Slate piece is the version of the basilisk story most people have heard. [17] It's the one I'd call overdone: the "most terrifying thought experiment" framing is what the LessWrong account says overstated how many people believed it. [15, 17]
+Philosophers still disagree. In a 2020 survey of professional philosophers, 39.0% chose both boxes and 31.2% chose one. [12] Eliezer Yudkowsky and Nate Soares have proposed a rule they call functional decision theory, which treats your choice as the output of a fixed procedure that others may be able to work out, and they argue that it does better than the standard theory on puzzles like this one. [14]
 
-What I couldn't find is a piece that lays Yampolskiy's escape argument next to Bostrom's "not well-advised" reply and the open AI-containment premise, in one place. I haven't searched video sites.
+Now replace the predictor with a second player. The writer Scott Alexander asks you to imagine two people in separate rooms who can't talk. Each wins more by betraying the other, but both do better if both cooperate than if both betray. Each also has a computer running a perfect model of the other's mind. [10]
 
-## What would prove it wrong
+You can think, "I'll cooperate if you will." The other player's model of you shows you thinking it, and your model of them shows whether they accept. They're doing the same. Both can end up cooperating, though nothing ever passed between the rooms. [10]
 
-### Already tried
+![Two sealed rooms, You and The other player, each with a computer model of the other. In each, lines appear in turn: I'll cooperate if you will; my model agrees; so I cooperate.](who-10-trade.svg "A thought experiment with perfect models. No one is known to be able to build them.")
 
-- Searching for a message. I found no report that anyone has searched the CMB for Hsu and Zee's proposed code or any other pre-agreed one. [1]
-- A physics test for lattice artefacts was proposed in 2012, but Bostrom doubts the simulators would use a method that crude. [6, 8] See [PHY-12](phy-12-tests.html) for the tests that have been tried.
-- Jailbreak attempts. Yampolskiy reports a 2016 news story about private funding for research into "breaking us out" and a 2019 conference talk, and says no public result has emerged. [3]
+This is called acausal trade, "acausal" because neither side causes anything to happen to the other. [10] It works in the story because the models are perfect and each side knows the other has one. Take that away and there's nothing to hold either to the deal.
 
-### Not yet run
+## What a deal with simulators would look like
 
-- A message with the rules fixed first. Before anyone scans CMB data, write down the code, the false-positive rate and what counts as a hit, then look once. [My suggestion. [1] gives the code and the bit budget.]
-- A control claim that can fail. Yampolskiy's own test is winning different lottery jackpots in successive weeks until chance is out of the question. [3] If anyone could do it, it would settle the question for that person. Nobody has claimed to.
-- A decision-theory test with a number on it. A claim that acausal trade works should say what would look different in a world where it doesn't, such as a prediction about what a particular AI would do under threat. [My suggestion. [9] and [15] show where the arguments are vague.]
-- Check the AI-box premise. Run containment tests with no feedback channel at all, which a commenter says nobody has tried. [18] [My suggestion.]
+The same logic could in principle link the inside of a simulation with the outside. We can't call the simulators, but they might be able to predict us very well, having our whole world in front of them. Yampolskiy lists acausal trade with them as something that may be feasible. [3] The trouble is the other half: Alexander's players each need a good model of the other, [10] and we have no model of our simulators.
 
-## Rabbit holes
+The AI researcher Stuart Armstrong met the idea from the designer's side, as a problem to prevent. Suppose you build an AI and don't want it making silent deals. If it can't tell whether it's in the real world or in a simulation run by "lords of the Matrix", then in allowing for what those lords want, it would in effect be trading with them. [9]
 
-- Roko's basilisk connects to simulation because the punishment lands on simulated copies of you. [16] Alexander's "simulation capture" runs the same trick in the other direction: an agent threatens simulated copies and asks which version of you is the real one. [10] My reasoning: that's a threat from simulators to the simulated, the reverse of bargaining with them.
-- Hanson and Bostrom point opposite ways on discovery. Hanson says that if simulations tend to be ended when enough people become sure they're in one, you might want to prevent that. [2] Bostrom says clear experimental evidence either way is something we should probably not seek. [6] See [WHO-5](who-5-nested-simulations.html) for termination and nesting.
-- Yampolskiy's quietest idea is to build a simulated copy of our world, put an AI in it, watch it escape, and copy the method. [5] That is what AI labs already do with test environments. See [WHO-2](who-2-training-worlds.html).
-- A different claim about a hidden signal: shCherbak and Makukov argue that the genetic code carries an artificial signal. [19] I read only the abstract, I found no rebuttal in what I opened, and I don't know how the field has treated it. The question I'd ask is the same one as for the CMB: was the rule for spotting a signal set before looking?
-- The AI side: models that suspect they're being tested may act differently when they do. My speculation: that's a small version of the "audience" assumption, and it's testable in a way the cosmic version isn't. See [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md).
-- Who holds these views, and how strongly, is in [WHO-13](who-13-who-believes.html).
+Armstrong's conclusion was that "there is no costless solution", because an AI built never to act as if it were simulated will behave badly if it is. One partial fix is to tie its goals to a world that follows known physics. [9] The related question of [whether AI models can tell they're being tested](tst-1-ai-noticing.md) can at least be studied in a lab.
 
-## Content kit
+Alexander pushed the idea much further. He imagined superintelligences in many separate universes, each modeling the others, all agreeing to shared values and so forming something like a god spanning all of them, which might reward and punish. He posted it on April Fools' Day, which that year was also Passover, and opened with "so let's speculate." [10]
 
-### 60-second script
+The student Curtis Heinen replied in 2022 in an undergraduate philosophy journal. One of Heinen's arguments is that the scheme needs perfect simulations: a perfect copy of a universe would be a real universe, which by the story's own rules can't be in contact with anyone, while an imperfect copy drifts out of step with the original. [11] It's one student's critique of one blog post, so it settles little. The decision theory underneath is itself still argued over. [12, 13]
 
-Can anyone inside a simulation talk to the people running it?
+## The deal that became famous as a threat
 
-Three serious ideas. In 2005 two physicists asked where a creator would hide a message, and said the cosmic microwave background is the one place everyone sees the same thing. [1] They didn't find one. They asked what it would look like.
+The best-known acausal idea turns the deal into blackmail. It concerns a future AI, not the people running a simulation.
 
-In 2023 a computer scientist argued that if AI can't be kept in a box, we shouldn't be kept in one either, and that a smart enough agent could hack its way out. [3] Nick Bostrom's reply: trying to hack the simulation "does not seem well-advised". [6]
+In July 2010 a user called Roko posted a thought experiment on the forum LessWrong. Imagine a future superintelligent AI that is otherwise well meaning but wants to have been built sooner. It might commit to punishing people who knew it could exist and didn't help create it. If you can work out today that it would do this, the threat reaches backward to you. [15, 16] The punishment could even fall on simulated copies of people. [16] Roko offered this as a reason not to build that kind of AI. [15, 16]
 
-Then the strange one. Two agents who can't talk could still strike a deal, if each can predict the other. That's acausal trade. [9] The famous version, Roko's basilisk, was rejected by the forum that invented it. [15]
+It became known as Roko's basilisk, after a mythical creature that kills with a glance, since merely hearing the argument was supposed to put you in danger. [15]
 
-So far: no message, no escape, no deal. And planning for a simulation can't show there is one.
+Most people on the forum didn't accept it. Once such an AI exists, commenters objected, it "would have no real reason to follow through on its threat", because punishing anyone then does nothing to change the past. [15] Blackmail of this kind would also need a great deal of shared knowledge and trust between the two sides, which doesn't appear to exist. [15]
 
-### Slide outline
+The founder of the forum, Eliezer Yudkowsky, reacted angrily, deleted the post and banned the subject for years. [15, 16] His comment at the time warned that thinking about such a blackmailer in enough detail might be what gives it a reason to act, and he was concerned that some version of the argument might work. [16] In 2014 he wrote that, as far as he knew, it doesn't work, and expressed regret for overreacting. [15, 16]
 
-1. Title over the wall picture
-2. Three ways to reach the other side
-3. Hsu and Zee: the CMB message [1]
-4. What a message needs: rules first [1]
-5. Yampolskiy: AI can't be boxed, so escape is possible [3]
-6. The open premise [18]
-7. Bostrom's reply: "not well-advised" [6]
-8. Newcomb's problem in one slide [12]
-9. Acausal trade and Armstrong's "no costless solution" [9]
-10. Roko's basilisk: what it claimed, why it was rejected [15, 16]
-11. What a test would look like
-12. Rating: Speculation, simulation link None
+The ban drew far more attention than the post would have, and many outsiders concluded that the forum believed the argument. [15] A 2014 article in Slate called it the most terrifying thought experiment of all time and said that "some very influential and wealthy scientists and techies believe it." [17] The accounts from LessWrong and Wikipedia don't bear out that picture, and reports of panic were later dismissed as exaggerated. [15, 16]
 
-### Short quotes
+## What we know and what we don't
 
-Each is matched against its source by the page checker.
+No message, escape or deal has been reported. The one search described here, of the microwave sky, found nothing meaningful in the digits it read. [21] That is a real result about one code in one place, and says little about other codes or other places.
 
-> "does not seem well-advised" [6]
+The escape argument is valid as far as its form goes, but its starting claim about AI containment is disputed, and even a true version wouldn't show that there's anything to escape from. The deal arguments rest on decision theory that's unsettled and on each side being able to predict the other. We know of no way to predict a simulator.
 
-> "blame it for being unfalsifiable rather than for being falsified" [7]
+Much is still open. A creator could have left a note somewhere nobody has looked. A better search of the sky could state its code in advance. The puzzle of how to choose when someone can predict you is a live one in philosophy, with or without any simulation.
 
-> "There is no costless solution" [9]
+As evidence that we're simulated, though, none of this counts. These are plans for dealing with someone, and making a plan doesn't show that the someone is there. A message in the sky would have changed that, and so would a real escape. So far there is neither. Other people have asked [what would be a fair physical test](phy-12-tests.md) and [whether being simulated should change how we live](who-8-living-in-one.md).
 
-> "would have no real reason to follow through on its threat" [15]
+| Year | Who | What they did | What came of it |
+|---|---|---|---|
+| 1969 | Robert Nozick | First philosophical study of Newcomb's problem [12, 13] | Still debated |
+| 2001 | Robin Hanson | Essay on how to live if simulated [2] | Advice, with nothing to test it |
+| 2005 | Stephen Hsu and Anthony Zee | Proposed where a creator could write a message [1] | A proposal, not a search |
+| 2010 | Roko | Forum post on blackmail by a future AI [15, 16] | Broadly rejected on the forum |
+| 2017 | Stuart Armstrong | Argued that simulation opens a door to acausal deals by AI [9] | No cost-free fix offered |
+| 2018 | Scott Alexander | Speculative essay on a godlike being built from such deals [10] | Offered as speculation |
+| 2020 | Michael Hippke | Searched satellite sky data for a message [21] | Nothing meaningful found |
+| 2022 | Curtis Heinen | Student critique of Alexander's essay [11] | Argues the deals can't work |
+| 2023 | Roman Yampolskiy | Paper on escaping a simulation, after a 2022 article [3, 4] | Ideas only, no attempt reported |
 
-> "whether simulations are perfect or imperfect" [11]
+## Sources
 
-> "The medium for the message is unique." [1]
-
-> "greater intelligence can control lower intelligence, at least for some time" [5]
-
-> "not evaluate evidence for or against" [3]
-
-### Visual ideas
-
-- The wall picture at the top. Drawn for this project, so it's free to use.
-- Newcomb's problem as two boxes and a predictor, with the payoffs from [12]. Needs drawing.
-- A strip showing the CMB with the "100,000 bits" budget. Needs drawing; uses [1]. Real CMB maps belong to their space agencies, so ask before reusing one.
-- A timeline of the basilisk: post, deletion, ban, press, regret. Needs drawing; uses [15, 16, 17].
-
-## Sources and gaps
-
-What I couldn't open or settle:
-
-- Yampolskiy's Seeds of Science paper is long, and I read about the first third (introduction, what escape means, reconnaissance, social engineering, and the start of the literature examples). I didn't read its sections on technical hacks or ethics. The IAI News version is paywalled after its opening.
-- I read the Hsu and Zee paper, but I didn't open any reply to it or any search of CMB data for a message. Whether anyone has looked is a gap in my search, not a finding.
-- Beane and colleagues and Yudkowsky and Soares were read as abstract pages only. I didn't read how the lattice test fared or the full decision-theory paper.
-- Alexander's essay is long, and I read the parts that define acausal trade, simulation capture and the superentity. I haven't read the comments in full.
-- Newcomb's problem comes from Wikipedia and the Stanford Encyclopedia, both read in part. The 2020 survey figures come from Wikipedia, not from the survey itself.
-- The Wikipedia and LessWrong accounts of Roko's basilisk both lean on LessWrong's own history, so I have the community's view and not an outside one. I didn't open Roko's original post, which was deleted. Slate's claim that influential people believe the argument is not supported in the sources I read.
-- The Lex Fridman transcript was read in part only. The "pretty close to 100%" quote comes from Decrypt, not from my own reading of the transcript.
-- I found no peer-reviewed rebuttal of Yampolskiy, no experiment of any kind on signalling or escape, and no source that ties Hanson's advice to a test. Heinen's critique is student work.
-- The topic entry cited Hsu and Zee's abstract page. I used the PDF here, since it carries the bit estimate.
+Much of what exists on this subject is essays, blog posts and forum discussion, with little peer review. Several long works were read only in part, and the Newcomb's problem survey figures and much of the basilisk history come from secondary accounts.

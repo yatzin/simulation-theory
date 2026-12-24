@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" font-family="sans-serif" font-size="22">
+
+<polyline class="a-draw" pathLength="1" style="--d:0s" points="40,160 260,160" fill="none" stroke="#c4bdf3" stroke-width="5"/>
+<polyline class="a-draw a-pulse" pathLength="1" style="--d:0.6s;stroke:var(--accent)" points="260,160 380,90 640,90" fill="none" stroke-width="5"/>
+<polyline class="a-fade" style="--d:1s" points="260,160 380,235 640,235" fill="none" stroke="#c4bdf3" stroke-width="4" stroke-opacity=".5" stroke-dasharray="10 9"/>
+<circle cx="260" cy="160" r="9" fill="#c4bdf3"/>
+<g class="a-fade" style="--d:1.4s"><g fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="4"><circle cx="690" cy="74" r="11"/><path d="M672,112q18,-52 36,0"/></g></g>
+<text x="40" y="135" text-anchor="start" fill="#c4bdf3" class="a-fade" style="--d:.2s">A chance event</text>
+<text x="760" y="40" text-anchor="end" fill="#c4bdf3" class="a-fade" style="--d:1.6s">Someone is there to notice</text>
+<text x="760" y="285" text-anchor="end" fill="#c4bdf3" class="a-fade" style="--d:1.8s">No one there to notice</text>
+</svg>

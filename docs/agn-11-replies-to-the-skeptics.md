@@ -1,11 +1,11 @@
 ---
 id: agn-11
-title: If the simulators' physics could be anything, can the idea be tested, and does Occam's razor favour it?
+title: If the simulators' physics could be anything, can the idea be tested, and does Occam's razor favor it?
 covers: [agn-11, agn-12, agn-14]
-updated: 2026-12-22
+updated: 2026-12-23
 phenomenon: {rating: Speculation, reason: "These are arguments about the argument, not observations. Each reply is logically open, and none has data behind it."}
-link: {rating: None, reason: "Each reply protects the idea from objections without giving a reason to think it is true, and the simplicity test I found leans against it."}
-art: {file: agn-11.svg, alt: "Two bars. The left one, labelled Our physics, has a solid top marked limit we can compute. The right one, labelled Their physics: unknown, is dashed with a question mark and no marked limit.", caption: "Why the unknown-physics reply is slippery. Limits worked out from our physics have a height. The host's limits have none, so they can't be used for or against."}
+link: {rating: None, reason: "Each reply protects the idea from objections without giving a reason to think it is true."}
+art: {file: agn-11-hero.svg, alt: "A box labeled our world, with rules we can study, sits inside a larger dashed box labeled the host world, where the computer runs, with a question mark for its rules.", caption: "The idea in one picture: our world runs on a computer in some other world. Everything we can measure is inside the small box. A simplified diagram."}
 sources:
   1: {title: "Astrophysical constraints on the simulation hypothesis for this Universe: why it is (nearly) impossible that we live in a simulation", who: Franco Vazza, Frontiers in Physics, year: 2025, url: "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2025.1561873/pdf", read: part}
   2: {title: "Are You Living in a Computer Simulation?", who: "Nick Bostrom, Philosophical Quarterly", year: 2003, url: "https://simulation-argument.com/simulation.pdf", read: part}
@@ -19,214 +19,149 @@ sources:
 ---
 ## Hook
 
-Not as a whole, and the razor doesn't help it much. If the simulators' physics could be anything, then no limit from our physics rules them out. That's also why nothing from our physics can count for them. Kipping's Occam's razor argument puts the odds at no better than 50-50. [1, 4]
+Suppose someone tells you that our universe is a program running on a computer, and you answer that no computer could be big enough. They reply that the computer sits outside our universe, where the laws of physics might be completely different.
 
-## Verdict
+That reply is hard to beat, and it has a price. It also leads to two more questions: whether we could ever trust evidence gathered from inside a simulation, and whether the simplest explanation is that there's no simulation at all.
 
-Three replies get used to defend the idea: the host's physics may be different, our evidence may be faked so we can't argue either way, and simplicity doesn't count against it. Each one works as a defence and none works as evidence.
+## What is being defended
 
-The unknown-physics reply is the strongest of the three. It blocks the energy argument in Vazza's 2025 paper, and Bostrom himself says the host's physics "may or may not resemble" ours. [1, 2] It also removes whatever else would let you predict what the host does. The self-undermining reply is a standoff that cuts both ways. [3, 7] The Occam reply is a judgement call, and the one calculation I found puts "we are simulated" at under 50%. [4]
+The simulation hypothesis is the idea that our world, including us, is a computer simulation run by someone else. The someone else is usually called the host, or the simulator, and the world where their computer sits is the host world.
 
-My read: the idea is safe from being refuted and, for the same reason, safe from being tested. That's a bad trade for a claim about the world. Bostrom's three-way choice still stands, since it doesn't need our physics to be the host's. [3]
+The best-known case for taking it seriously is the philosopher Nick Bostrom's simulation argument, published in 2003. Imagine that our descendants one day own enormous computers and use them to run detailed simulations of their ancestors, with conscious people inside. They could run a great many, so most beings with experiences like ours would be simulated ones, and you'd have no inside way of telling which kind you are. [2]
 
-## The theory
+Bostrom doesn't conclude from this that we're simulated. He concludes that at least one of three things is true. Almost no civilization like ours survives to become that advanced, or almost none that do are interested in running many such simulations, or we are almost certainly living in one. [2, 3]
 
-The case against has three strands, and each one has a reply.
+He says he would give the third a "substantial probability", but he avoids naming a number, partly because a number could suggest more precision than there is. [3] The full argument has [its own page](phl-1-bostrom-multiverse.md). Three challenges put it under pressure: that the computer is impossible, that our evidence may be fake, and that the story is needlessly complicated.
 
-### Unknown host physics
+## The objection from energy
 
-Franco Vazza worked out the energy needed to simulate the universe, or just Earth, using known physics. His abstract says the amounts are "entirely incompatible with physics or (literally) astronomically large", and that "only universes with very different physical properties can produce some version of this Universe as a simulation". [1] The reply is that this is exactly what a simulation fan expects. Bostrom wrote in 2003 that the physics where the computer sits "may or may not resemble the physics of the world that we observe". [2] Chalmers goes further, with creators "outside physical space-time". [6]
+Computing isn't free. Storing and processing information takes matter and energy, and physics sets limits on how much work a given amount of them can do. So you can ask what it would cost to simulate the world we see.
 
-### Self-undermining doubt
+In 2025 Franco Vazza, an astrophysicist at the University of Bologna, did that sum. He looked at three jobs: simulating the whole visible universe, simulating only Earth, and simulating Earth in much coarser detail, just fine enough to agree with what particle detectors have recorded. [1]
 
-If we're simulated, the instruments and equations we use to argue about simulation could be fake. Vazza concedes in a footnote that a simulator could also feed us fake data to keep astrophysicists busy, at modest extra cost. [1] That leaves two questions. Can anyone argue from physics to a simulation, as Bostrom's forecasts of computing power do? And can anyone argue against it, as Vazza's energy sums do? Chalmers replies that being in a simulation is not sceptical in the first place. If you're in the Matrix, "there are still chairs and tables", only with a different fundamental nature. [6]
+All three came out as out of reach. Even for the coarse copy of Earth, he found that running it would need computing power no system could supply under known physics. [1] His summary says the amounts are "entirely incompatible with physics or (literally) astronomically large". [1] His sum is one attempt to settle [whether any computer could simulate the universe](agn-2-can-a-computer-simulate-physics.md).
 
-### Parsimony
+You may see this reported as proof that we can't be in a simulation. His paper's title does say it is "(nearly) impossible". But the same summary adds that "only universes with very different physical properties can produce some version of this Universe as a simulation". [1] The result rules out a host that plays by our rules. It leaves other hosts open.
 
-Occam's razor says to prefer the explanation that postulates less. The objection is that a simulation adds a host, a simulator and a purpose to a world that already exists. David Kipping, an astronomer, gave a Bayesian version in 2020. Because it's unproven that simulations can be built, he argued, the model has to count that doubt, and the chance that we are simulated comes out below 50%, rising towards 50% only as the number of simulations grows. [4] The defence is Bostrom's counting move: if many minds are simulated, "simulated" is the common case and "original" is the odd one. [2, 3] I read that as a parsimony argument of its own, though Bostrom doesn't call it that.
+![Two bars for a host that shares our physics. The bar for computing needed rises far above the line marking the most that physics allows.](agn-11-step-like-ours.svg "A host with our physics: the job needs far more than the limit allows, so this host is ruled out. Heights are not to scale.")
 
-## In plain words
+## Reply one: their physics may be different
 
-You find a locked box on a beach and say its contents can't be anything you've seen before. Nobody can prove you wrong. Nobody can use your claim either. A box that holds anything predicts nothing about what's inside.
+Every limit in Vazza's sum comes from physics measured here, inside what might be the simulation. Nothing forces the host world to share it.
 
-That's the unknown-physics reply in a sentence. It keeps the idea alive by giving up on saying what the idea implies.
+Defenders didn't invent this after the objection appeared. Bostrom wrote in 2003 that the physics where the computer sits "may or may not resemble the physics of the world that we observe". [2] His published list of answers to common questions (the FAQ) adds that the host world's physics "might allow for vastly more powerful computers" than ours. [3] The philosopher David Chalmers, in a 2003 essay, goes further and considers creators who are "outside physical space-time", meaning outside the space and time we know. [6]
 
-The analogy breaks in one place. Unlike a locked box, this one has a trail. Bostrom's argument still says something about the host: that its descendants are similar enough to us to care about ancestors. [3] So the box isn't empty. It's just that the trail leads only as far as that one narrow case.
+Vazza offers a picture of this himself. Imagine conscious creatures living inside the video game Pac-Man. From everything around them, they could never work out how our world functions: they wouldn't guess that gravity exists, or that there is a third dimension. [1] We might stand in the same relation to a host.
 
-## Evidence for
+![The same two bars, but the limit line is gone and the host's capacity is a dashed bar with a question mark.](agn-11-step-unknown.svg "A host with unknown physics: the job may be just as big, but there is no limit to compare it with. The energy objection can't be applied.")
 
-This section is the best case that the replies work and the razor doesn't kill the idea, strongest first. It doesn't show we're simulated.
+Vazza did try to go one step past our own physics. He kept the same laws but let the basic constants, such as the speed of light and the strength of gravity, take very different values. He drew a million imaginary universes, each constant ranging across 20 orders of magnitude, which means factors of ten. Some of them could run the coarse Earth, but their constants had to differ from ours by many factors of ten. [1]
 
-### Our physics may not be their physics
+He argues that this still tells us something about what a host would have to be like. [1] It does, for hosts whose laws have the same form as ours, and it assumes that intelligent beings could arise there, which he calls a very bold assumption. For a host with entirely different laws, he writes that guessing whether the simulation is possible appears impossible. [1]
 
-We have no way to know the host's rules. Bostrom's 2003 paper says posthuman computers might use "novel physical phenomena, not allowed for in current physical theories". [2] His FAQ adds that the basement universe's physics "might allow for vastly more powerful computers" than ours. [3] Vazza himself calls saying anything consistent about other universes "an impossible task". [1]
+There's a second, simpler answer to the energy sum that needs no exotic physics. Bostrom says his argument never required every atom to be computed. A simulator could leave out what nobody is looking at and fill in details when needed, much as a video game draws only what the player can see. On that ground he says critiques like Vazza's miss the point. [3] It's a different shortcut from Vazza's coarse Earth, where the detail was lowered evenly, everywhere at once. [1] Whether nature shows any such shortcuts is [a question of its own](opn-4-level-of-detail.md), and how much computing a shortcut would save for a whole world of observers isn't settled.
 
-### Even a bounded simulator could cheat
+So the energy objection is weaker than the headlines suggest. The trouble is what the first reply gives up in exchange.
 
-The FAQ's answer to Vazza's whole-universe sums is that the argument never needs a full simulation. Simulators could run "vastly more simplified simulations" than fully comprehensive ones, filling in detail only where someone looks. [3] That reply doesn't depend on exotic physics at all.
+## What the reply costs
 
-### The knowledge worry has an answer
+A claim earns support by sticking its neck out. If a theory says some things will happen and others won't, then seeing the right things counts in its favor. If it's compatible with anything you could see, nothing you see can count for it.
 
-The FAQ says we can still know two conditional things from inside: if we are in a simulation, the base reality permits simulations; if not, the evidence about computing limits is true at face value. Either way the three-way choice holds. [3] Chalmers independently says the Matrix idea is "not a skeptical hypothesis". [6]
+A host with unknown physics can have a computer of any size, running for any length of time, for any purpose. No observation is ruled out. The same move that protects the idea from our physics stops our physics from supporting it.
 
-### Occam's razor is slippery
+![A dashed host box with a question mark sends arrows to three different possible worlds, all marked as allowed.](agn-11-step-anything.svg "If the host could work in any way at all, every kind of world fits. Finding our kind of world then tells us nothing about the host.")
 
-The Stanford Encyclopedia says the default razor in philosophy counts kinds of thing, not how many of each. [8] David Lewis, quoted there, recognises "no presumption whatever in favour of quantitative parsimony". [8] My reasoning: by that standard, a simulation adds one more level of the same kind of thing, a computer running a world, and a thousand copies cost little. Bostrom also pushes back on Kipping's even prior, calling the use of indifference "rather shaky". [5]
+It also strains Bostrom's own argument, which counts simulations run by civilizations that grew out of ones like ours. His FAQ says the original paper concentrated on simulations of ancestors because the method is "more solid" for that case, and that it's unclear how to estimate the chance that simulators are similar to us. [3] If the host can be anything at all, nothing says what it would run or how often, and "most observers are simulated" has no number behind it.
 
-## Evidence against
+This doesn't empty the idea completely. Bostrom's three-way choice is still a statement about what follows if civilizations like ours go on to run simulations, and it holds up because it talks about a particular kind of host. The more that host's world resembles ours, the more there is to say about it, and the more squarely objections like Vazza's apply. Bostrom leaves open how alike the two worlds are. [2, 3]
 
-### The reply empties the claim
+## Reply two: the evidence might be fake
 
-My reasoning, partly following Birch's and Kipping's papers: Bostrom's argument counts descendants of civilisations like ours running ancestor simulations. The FAQ says the paper uses that case "because the methodology is more solid", and admits it's "unclear" how to estimate the odds that simulators resemble us. [3] If the host can be anything, nothing says what it would run, how often, or whether we'd be in the count. The statement "most observers are simulated" then has no number behind it.
+Here the challenge runs the other way. If we're simulated, then our telescopes, instruments and measurements are all part of the program, and the host could make them report anything.
 
-### It cuts both ways
+Vazza grants this in passing. A simulator able to run Earth could also spend a little extra computing on fake data to keep astronomers busy. [1] That would undo his own objection. It seems to undo Bostrom's argument too, because the claim that future computers could run many simulations also rests on physics measured here.
 
-Vazza's own paper doesn't treat different physics as a free pass. He lets the constants vary over 20 orders of magnitude in a million random universes. A low-resolution Earth simulation becomes possible, but only if the constants differ from ours by orders of magnitude. [1] He still concludes that even there "we can still robustly constrain" what the host's constants would be. [1] The point stands that the reply relies on laws of the same form, and a truly different host is beyond any calculation.
+Bostrom answers by splitting the question into two cases. If we are in a simulation, then the host world evidently allows simulations. If we aren't, then our measurements mean what they appear to mean, and they suggest advanced civilizations could run enormous numbers of them. Either way, he says, his three-way choice holds. [3]
 
-### Selective scepticism
+![A diagram that splits into two cases, we are simulated or we are not, with both leading to Bostrom's three-way choice. A note on the first branch says Birch disputes the step to your own odds.](agn-11-fork.svg "Bostrom's two-case answer. Birch, writing in 2013 about the original argument, disputes the step from this choice to your own odds.")
 
-Jonathan Birch argues the simulation argument needs a curious split. It trusts our evidence about the physical limits of computing and doubts our evidence about our own make-up. [7] He writes that "there is no good reason to uphold the selective scepticism the Simulation Argument presupposes". [7] That's the self-undermining point used against the argument rather than for it. My view: the FAQ's two-conditional reply handles it for the computing forecasts, but not for the step from "simulations exist" to my own odds. [3, 7]
+The philosopher Jonathan Birch had raised a sharper version of the worry in 2013. To get from "most observers are simulated" to "so I probably am", you have to suppose that nothing you know helps you tell which group you're in. Bostrom compares it to a stretch of DNA with no visible effect: if 60% of people carry it and you know nothing else about yourself, you should put your own chance at 60%. [2, 7]
 
-### The razor, in the one calculation I found, goes against it
+Birch's point is that this asks you to know very little. You would have to treat your evidence that you have two real hands as worthless, while still trusting your evidence about the deepest physical limits of computers. He sees no good reason for that mix, which he calls selective skepticism, and so no good reason to accept the argument's conclusion. [7]
 
-Kipping's paper compares "simulations exist" with "they don't" and finds a Bayes factor "approximately unity", with "a slight preference" for no simulations. [4] It adds that even-odds priors could be "too generous" to the simulation, since it is "an intrinsically far more complex model". [4] He told Scientific American the idea is "such an overly complicated, elaborate model" that Occam's razor "really should" disfavour it. [5] The most generous figure he allows is one half. [4] The Bayes factor itself needs no extra penalty for complexity: MacKay's treatment, as summarised on Wikipedia, says a prior bias towards simpler models "is not required". [9]
+He also questions the left branch of the diagram. If we're simulated, the true limits on computing might be tighter than they look to us. The host might barely manage to simulate us once, and then it wouldn't follow that most beings like us are simulated. [7]
 
-### Both sides can use the doubt
+David Chalmers takes a different line. Picture yourself in the Matrix, the film's computer-generated world, all your life. Chalmers argues that your beliefs wouldn't mostly be false: "there are still chairs and tables", but what they are ultimately made of is different from what you thought. [6] On this view, being simulated is a claim about what underlies reality, and it doesn't wreck everyday knowledge. It also doesn't tell you what the host's physics is, which is the thing Vazza and Bostrom are arguing about.
 
-If the evidence might be faked, then the evidence for a simulation might be too. The result is a standoff and not a finding: whoever wants to use physics in an argument is trusting it, and whoever doubts it has nothing left to argue with. [3, 7]
+Put together, this reply ends in a standoff. Anyone who uses physics to argue against a simulation is trusting that physics, and so is anyone who uses it to argue for one. Doubting it takes the evidence away from both. [3, 7]
 
-## Existing studies
+## Does Occam's razor cut the simulation away?
 
-None of these are experiments on the idea. They're arguments and calculations, listed with what they say about the three replies.
+Occam's razor is a rule of thumb named after William of Ockham, a 14th-century thinker: when two explanations account for the same facts, prefer the one that assumes less. [9] A lawn is wet. Rain explains it, and so does rain plus a neighbor who also secretly watered it. Without a reason to suspect the neighbor, you go with rain.
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Bostrom [2] | 2003 | Philosophical argument, with rough computing estimates | Not a data study | Host physics "may or may not" resemble ours; focus kept on ancestor simulations | Not applicable |
-| Chalmers [6] | 2003 | Philosophical argument | Not a data study | A simulation is a metaphysical hypothesis, not a sceptical one | Not applicable |
-| Birch [7] | 2013 | Philosophical critique | Not a data study | The argument needs selective scepticism, with no good reason for it | Not applicable |
-| Kipping [4] | 2020 | Bayesian model comparison of "simulations exist" against "they don't" | Not a data study | Probability of a simulation under 50%, tending to 50% | Not applicable; Bostrom disputes the priors [5] |
-| Vazza [1] | 2025 | Energy and information sums from known physics, then a Monte Carlo run over constants | 1,000,000 random universes | Only very different physics could host a simulation of Earth | Not found; Bostrom's FAQ answers it [3] |
-| Bostrom [3] | 2025 | FAQ answering objections | Not a data study | Simulators could use cheaper simulations; the knowledge worry fails | Not applicable |
+The simulation story looks like an obvious target. It takes the world we already have and adds a host world, a computer and someone with a motive for running it.
 
-Nobody has run a test of the unknown-physics reply, because nothing about it makes a prediction.
+It's less simple than that, because "assumes less" can mean two things. It can mean fewer kinds of thing or fewer individual things. According to the Stanford Encyclopedia of Philosophy, philosophers usually mean kinds. [8] The philosopher David Lewis wrote that he saw "no presumption whatever in favour of quantitative parsimony", that is, in preferring fewer items of a kind you already accept. [8]
 
-## What people get wrong
+A defender can use this. If the host is just people with computers, running a thousand simulated worlds adds many copies but hardly any new kinds of thing. The trouble is that this host is the one with familiar physics, the one Vazza's sums apply to. A host with unknown physics escapes the sums, but it is plainly something new, and the razor counts that. The two defenses pull against each other.
 
-The popular version on the left, and what the sources I opened say.
+Bostrom's counting offers another answer: if many simulated minds exist, then being simulated is the ordinary case and being original is the odd one. [2, 3] That works once you accept that the simulations exist. The razor's question is whether to accept it.
 
-| The claim | What the source shows | Source |
-|---|---|---|
-| "A physicist proved we can't be in a simulation." | Vazza says it's impossible only if the host shares our physics. His abstract allows very different universes. | Vazza [1] |
-| "If we're simulated, all of physics is worthless." | Chalmers says a simulated world is still real, and Bostrom's FAQ gives a two-case argument that holds either way. | Chalmers [6]; Bostrom [3] |
-| "Kipping showed we're probably not in a simulation." | He showed the chance is under 50% on his priors, tending towards 50% as simulations multiply. Bostrom calls the equal priors "rather shaky". | Kipping [4]; Ananthaswamy [5] |
-| "Occam's razor says the simplest answer wins, so no simulation." | The razor in philosophy counts kinds of thing and is a rule of thumb, not a result. | Stanford Encyclopedia [8] |
-| "Bostrom says there's a 50% chance." | The FAQ declines a number. | Bostrom [3] |
-| "The argument depends on our physics being the host's." | Bostrom says the host's physics may differ, and leaves it open. | Bostrom [2, 3] |
+The razor is also only a guide. It applies when explanations fit the facts equally well, and it can't show that the simpler one is true. [8, 9] So the objection can't be settled by saying "simplest wins". Someone has to weigh the odds.
 
-## People and story
+## Putting odds on it
 
-Franco Vazza is an astrophysicist at the University of Bologna, and his paper is in a physics journal. His title promises to show why it is "(nearly) impossible" that we live in a simulation. [1] The "nearly" is where the replies live.
+David Kipping, an astronomer at Columbia University, tried that in 2020. He started by sorting Bostrom's three options into two possibilities. Either no one ever runs such simulations, whether because they can't or because they won't, or someone does. [4, 5]
 
-David Kipping, at Columbia University, split Bostrom's three options into two for his 2020 paper: simulations exist, or they don't. He used the word "nulliparous" (borrowed from the vocabulary of births) for a world that doesn't produce simulations of its own. [4, 5] Bostrom's reply, quoted in Scientific American, is that the indifference step is shaky because the same step could give each of the original three options a third. [5]
+Nobody knows which, because nobody has shown that such simulations can be built. So Kipping gave each possibility an even start, 50% each. This is called the principle of indifference: with nothing to favor either side, split the difference. [4, 5]
 
-Jonathan Birch published his critique in 2013, ten years after Bostrom's paper. [7] David Chalmers wrote his own take in 2003 for the philosophy section of the official Matrix website. [6]
+In the first half, there are no simulations, so we are certainly in an original world. In the second half there are many simulated worlds, but there is still one original world running them, and we might be in it. Add up both ways of being original and the chance comes to slightly more than half. [4]
 
-## Existing media
+Here is the sum with a number chosen only for illustration. Say the second possibility contains one original world and nine simulated ones. The chance of being original there is 1 in 10, and 1 in 10 of 50% is 5%. Add the 50% from the first half and you get 55% original, which leaves 45% simulated.
 
-I haven't opened any film, video, podcast or magazine feature for this page, and what I know of them is second-hand.
+![A bar split into two equal halves. The right half is then cut into ten slices, one original and nine simulated. The totals are 55 percent original and 45 percent simulated.](agn-11-odds.svg "The sum with nine simulated worlds, a number picked for illustration.")
 
-Vazza's paper points to the 2016 Isaac Asimov Memorial Debate, a panel of physicists on this question. [1] I didn't open it. The Scientific American piece I did read is an article, not media I'd rate as evidence, and it quotes both Kipping and Bostrom on the priors. [5]
+With 999 simulated worlds instead of nine, the result is 50.05% original and 49.95% simulated. However many you add, the chance of being simulated creeps toward one half and never passes it. That is why Kipping calls one half "the most generous probability that can be assigned to the idea that we live inside a simulation". [4]
 
-Overdone, in my view: "a physicist proved we're not a simulation" headlines. What I couldn't find is any piece that puts Vazza's "very different universes" line next to Bostrom's "may or may not resemble" line and asks what's left.
+He also fed in one clue, that we haven't built any such simulations ourselves. On its own it barely favors either side, with a slight tilt toward no simulations, and it doesn't change the broad result. [4]
 
-## What would prove it wrong
+The razor doesn't appear inside this sum. It comes in at the starting line. Kipping writes that an even split could be challenged as "too generous" to the simulation side, because that is a far more complex account. [4] He told Scientific American that such an elaborate model "really should" be disfavored by Occam's razor. [5] If that challenge is right, the chance is lower still, but no one has a number for how much lower.
 
-### Already tried
+There is a counterpoint from statistics. The same kind of calculation, called Bayesian, already marks down a theory that could fit almost any outcome, because it gets less credit for the particular outcome that happens. David MacKay, as summarized on Wikipedia, stresses that an extra prior bias toward simple theories "is not required". [9] In Kipping's sum that automatic penalty is tiny, since both possibilities expect a civilization like ours not to have built a simulation yet, or very nearly so. So the result leans heavily on the starting split.
 
-- A direct calculation that a simulation of our universe is impossible in our physics. Vazza did it. It rules out hosts like ours and says nothing about others. [1]
-- A Bayesian test of "simulations exist" against "they don't". Kipping did it, and the result is a near tie, with a slight lean to no simulations. [4]
+Bostrom agrees that Kipping's answer doesn't conflict with his argument, but he calls the even start "rather shaky". One could just as well give a third to each of his original three options, he says, or divide things another way and "get any result one wishes". [5] Kipping's figure is what follows from his assumptions. It isn't a measurement.
 
-### Not yet run
+## Can the idea be tested?
 
-My suggestions, since none of these exists.
+Kipping's model has one dramatic feature. If we ever build simulations containing conscious beings, the "no one can or will" half is gone, and his odds swing from about even to nearly certain that we are simulated too. [4, 5]
 
-- A bounded version: name a host physics and compute what it would take. Vazza's Monte Carlo is a start. It assumes the same laws with different constants. [1]
-- A list of what any host must have in common with us for Bostrom's counting to work, written before looking at the data. If the list is empty, the argument has no content. If it isn't, each item is something to test.
-- A prediction made in advance. Pick a quantity, such as a limit on computing or a statistic that a cheaper simulation would show, and publish what "simulated" and "not simulated" each predict. See [PHY-12](phy-12-tests.md).
-- A prior for "simulations are feasible" set by people who disagree, as the ten-lab psychic-effects test was ([GLI-3](gli-3-coincidence-and-psi.md)). Kipping's result moves with it. [4]
+So some evidence could move the odds, and Bostrom says the hypothesis is testable in that sense. A window could pop up in front of you announcing that you're in a simulation. Less fancifully, finding that advanced civilizations almost always destroy themselves would make it less likely, and seeing our own approach that stage safely would push the other way. [3]
 
-## Rabbit holes
+A direct experiment is much harder. Kipping doubts the question is testable at all. [5] The computing researcher Houman Owhadi argues that a simulator with unlimited power could never be caught, so any detection has to start from one with limited resources. [5] Bostrom himself says a test looks difficult to design, partly because the simulators could fake the results. [3]
 
-- Can any statement about the host survive "unknown physics"? Bostrom's own answer is that his focus on ancestor simulations is a bet on similarity, and he says the odds of similarity are unclear. [3]
-- If simulated worlds can run simulations of their own, does Kipping's argument change? Bostrom says virtual machines can be stacked, and also that the cost of simulating even one posthuman civilisation may be too high. [2]
-- Does the self-undermining point apply to the rest of this site? Any page that uses physics to argue for or against is trusting it. See [PHL-1](phl-1-bostrom-multiverse.md) for the argument itself and [PHY-12](phy-12-tests.md) for the tests.
-- Hypothesis A, a language model driving each organism: Bostrom's reply that simulators might use "generative AI" to build plausible experience is a cheaper simulation of the same kind. See [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md). The link is my speculation. [3]
+A version of the idea that could be tested would have to say things that the open-ended version leaves blank. What exactly is computed, and in how much detail? What makes the program fill something in? What would an instrument read that ordinary physics says it shouldn't? None of the three replies answers these. Some [proposed tests](phy-12-tests.md) pick particular answers, and such a test can only count against the kind of simulator it assumed.
 
-## Content kit
+## Where this leaves the argument
 
-### 60-second script
+The first reply works as a defense. Limits worked out from our physics can't bind a host that doesn't share it. They do count against a host that does, unless it cuts corners in a way nobody has pinned down. The price is that the unlimited version predicts nothing, so it can't gain support from anything we observe.
 
-Can you prove we're not in a simulation? A physicist tried. In 2025 Franco Vazza worked out the energy it would take. [1]
+The second reply is a standoff. Bostrom's two cases keep his three-way choice alive, and Birch's objection to the further step, from that choice to your own odds, is a serious one. Philosophers disagree, and no observation decides between them.
 
-The answer was an absurd amount, unless the host runs on very different physics. [1]
+The razor is a judgment call. It gives no verdict by counting copies, it counts against new kinds of thing, and Kipping's calculation gets no higher than one half before any extra penalty for complexity, on a starting point that Bostrom rejects.
 
-That's the catch. If their physics can be anything, nothing about our world rules them out. It also means nothing about our world rules them in. [2, 3]
+As evidence that we live in a simulation, these replies add nothing. They show that several objections aren't knockouts, which is a different thing. A possibility that survives every objection by saying less each time is still only a possibility. What would change that is a version that commits to something: a kind of host, a shortcut it takes, and a result we'd see if it did.
 
-Then there's Occam's razor. Astronomer David Kipping ran the numbers and got under 50% for a simulation. [4] Bostrom calls the equal odds he started from "rather shaky". [5]
+| Who | Year | What they did | What they concluded |
+|---|---|---|---|
+| Bostrom [2] | 2003 | Original philosophical argument, with rough computing estimates | One of three options is true; host physics "may or may not" resemble ours |
+| Chalmers [6] | 2003 | Philosophical essay | A simulation would change what reality is made of, not make it unreal |
+| Birch [7] | 2013 | Critique of Bostrom's argument | The step to your own odds needs a doubt that isn't justified |
+| Kipping [4] | 2020 | Original probability calculation | Chance of being simulated is under one half on his assumptions |
+| Vazza [1] | 2025 | Original energy calculation from known physics | A host like our universe couldn't do it; very different constants might |
+| Bostrom [3] | 2025 | FAQ answering objections | Cheaper simulations are enough; being simulated doesn't sink the argument |
 
-So it's safe from being disproved, and for the same reason it can't be tested. That's my read, not a result.
+All of these are arguments or calculations. None is an experiment.
 
-### Slide outline
+## Sources
 
-1. Title over the two-bar picture
-2. Vazza's energy sums [1]
-3. "Very different physics" [1]
-4. Bostrom: "may or may not resemble" [2]
-5. The locked box
-6. Fake data in a footnote [1]
-7. Chalmers: still chairs and tables [6]
-8. Birch: selective scepticism [7]
-9. Kipping's Bayes factor [4]
-10. Occam: kinds against numbers [8]
-11. Bostrom's FAQ replies [3]
-12. Rating: Speculation, simulation link None
-
-### Short quotes
-
-Each is matched against its source by the page checker.
-
-> "may or may not resemble the physics of the world that we observe" [2]
-
-> "Only universes with very different physical properties can produce some version of this Universe as a simulation" [1]
-
-> "the Matrix Hypothesis is not a skeptical hypothesis" [6]
-
-> "There is no good reason to uphold the selective scepticism the Simulation Argument presupposes" [7]
-
-> "The invocation of the principle of indifference here is rather shaky" [5]
-
-> "the most generous probability that can be assigned to the idea that we live inside a simulation is one half" [4]
-
-> "I recognize no presumption whatever in favour of quantitative parsimony" [8]
-
-> "simulators could run vastly more simplified simulations than fully comprehensive ones" [3]
-
-### Visual ideas
-
-- The two-bar picture at the top. Drawn for this project, so it's free to use.
-- A locked box with the label "anything". Needs drawing; no source.
-- A dial of 1,000,000 random universes with the few that work highlighted. Needs drawing; uses [1].
-- A razor over two piles: kinds and copies. Needs drawing; uses [8].
-- Journal figures belong to their publishers. Ask before reusing.
-
-## Sources and gaps
-
-What I couldn't open or settle:
-
-- I read Vazza, Bostrom 2003, Kipping and Birch as text extracted from the PDFs, in part. I didn't read every section. The Vazza pages I used are the abstract, the introduction, footnote 4 and section 4.5. Equations and figures didn't come through.
-- The Vazza text has some words run together in the PDF extraction, so I quoted only the abstract and clean lines.
-- The Scientific American article was read in the page text I fetched, which was around 16,000 characters. I didn't check whether anything was cut.
-- Wikipedia's Occam's razor page carries a warning about original research in one section. I used only its note on the Bayesian basis (MacKay), and haven't opened MacKay's book.
-- I didn't open any published reply to Vazza apart from Bostrom's FAQ, Bostrom's reply to Kipping beyond the Scientific American quote, or Chalmers's book *Reality+*.
-- I opened no film, video, podcast or talk.
-- Whether anyone has combined the three replies into one published argument: I found none, which could be a gap in my search.
+Most of these sources were read only in part. They are arguments and calculations with no experimental data on whether we are simulated.

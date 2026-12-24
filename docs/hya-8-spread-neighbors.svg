@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes sn-0{0%,8%{opacity:0}14%,92%{opacity:1}100%{opacity:0}}
+.sn-0{animation:sn-0 9s linear infinite}
+@keyframes sn-1{0%,28%{opacity:0}34%,92%{opacity:1}100%{opacity:0}}
+.sn-1{animation:sn-1 9s linear infinite}
+@keyframes sn-2{0%,48%{opacity:0}54%,92%{opacity:1}100%{opacity:0}}
+.sn-2{animation:sn-2 9s linear infinite}
+}</style>
+<text x="450" y="30" text-anchor="middle" fill="#fff" font-weight="bold">If the tale is passed between neighbors</text>
+<line x1="190" y1="270" x2="390" y2="250" stroke="var(--accent)" stroke-width="2" />
+<line x1="190" y1="270" x2="150" y2="120" stroke="var(--accent)" stroke-width="2" />
+<line x1="150" y1="120" x2="330" y2="95" stroke="var(--accent)" stroke-width="2" />
+<circle cx="150" cy="120" r="30" fill="#231d5c" stroke="#fff" stroke-width="4" />
+<circle cx="330" cy="95" r="30" fill="#231d5c" stroke="#c4bdf3" stroke-width="4" stroke-dasharray="7 6"/>
+<circle cx="520" cy="135" r="30" fill="#231d5c" stroke="#fff" stroke-width="4" />
+<circle cx="730" cy="105" r="30" fill="#231d5c" stroke="#c4bdf3" stroke-width="4" stroke-dasharray="7 6"/>
+<circle cx="190" cy="270" r="30" fill="#231d5c" stroke="#c4bdf3" stroke-width="4" stroke-dasharray="7 6"/>
+<circle cx="390" cy="250" r="30" fill="#231d5c" stroke="#fff" stroke-width="4" />
+<circle cx="580" cy="290" r="30" fill="#231d5c" stroke="#c4bdf3" stroke-width="4" stroke-dasharray="7 6"/>
+<circle cx="760" cy="255" r="30" fill="#231d5c" stroke="#fff" stroke-width="4" />
+<text x="450" y="348" text-anchor="middle" fill="#c4bdf3" >Gold lines: contact between people who live close</text>
+<g class="sn-0"><polygon points="190.0,251.0 195.0,263.1 208.1,264.1 198.1,272.6 201.2,285.4 190.0,278.6 178.8,285.4 181.9,272.6 171.9,264.1 185.0,263.1" style="fill:var(--accent)" />
+</g>
+<g class="sn-1"><polygon points="390.0,231.0 395.0,243.1 408.1,244.1 398.1,252.6 401.2,265.4 390.0,258.6 378.8,265.4 381.9,252.6 371.9,244.1 385.0,243.1" style="fill:var(--accent)" />
+<polygon points="150.0,101.0 155.0,113.1 168.1,114.1 158.1,122.6 161.2,135.4 150.0,128.6 138.8,135.4 141.9,122.6 131.9,114.1 145.0,113.1" style="fill:var(--accent)" />
+</g>
+<g class="sn-2"><polygon points="330.0,76.0 335.0,88.1 348.1,89.1 338.1,97.6 341.2,110.4 330.0,103.5 318.8,110.4 321.9,97.6 311.9,89.1 325.0,88.1" style="fill:var(--accent)" />
+</g>
+<circle cx="90" cy="390" r="13" fill="none" stroke="#fff" stroke-width="3"/><text x="112" y="397" text-anchor="start" fill="#c4bdf3" >Family 1: share ancestors</text>
+<circle cx="430" cy="390" r="13" fill="none" stroke="#c4bdf3" stroke-width="3" stroke-dasharray="5 4"/><text x="452" y="397" text-anchor="start" fill="#c4bdf3" >Other peoples</text>
+<polygon points="665.0,375.0 669.0,384.5 679.3,385.4 671.4,392.1 673.8,402.1 665.0,396.8 656.2,402.1 658.6,392.1 650.7,385.4 661.0,384.5" style="fill:var(--accent)" />
+<text x="690" y="397" text-anchor="start" fill="#c4bdf3" >Knows the tale</text>
+
+</svg>

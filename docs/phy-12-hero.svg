@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 310" font-family="sans-serif" font-size="22">
+<text class="a-fade" style="--d:0.1s;fill:#8578dd" x="200" y="32" font-size="26" text-anchor="middle" font-weight="bold">Look for a grid</text>
+<path class="a-draw" pathLength="1" style="--d:0.20s" d="M80 55V255" stroke="#8578dd" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+<path class="a-draw" pathLength="1" style="--d:0.25s" d="M110 55V255" stroke="#8578dd" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+<path class="a-draw" pathLength="1" style="--d:0.30s" d="M140 55V255" stroke="#8578dd" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+<path class="a-draw" pathLength="1" style="--d:0.35s" d="M170 55V255" stroke="#8578dd" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+<path class="a-draw" pathLength="1" style="--d:0.40s" d="M200 55V255" stroke="#8578dd" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+<path class="a-draw" pathLength="1" style="--d:0.45s" d="M230 55V255" stroke="#8578dd" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+<path class="a-draw" pathLength="1" style="--d:0.50s" d="M260 55V255" stroke="#8578dd" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+<path class="a-draw" pathLength="1" style="--d:0.55s" d="M290 55V255" stroke="#8578dd" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+<path class="a-draw" pathLength="1" style="--d:0.60s" d="M320 55V255" stroke="#8578dd" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+<path class="a-draw" pathLength="1" style="--d:0.40s" d="M70 65H330" stroke="#8578dd" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+<path class="a-draw" pathLength="1" style="--d:0.45s" d="M70 95H330" stroke="#8578dd" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+<path class="a-draw" pathLength="1" style="--d:0.50s" d="M70 125H330" stroke="#8578dd" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+<path class="a-draw" pathLength="1" style="--d:0.55s" d="M70 155H330" stroke="#8578dd" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+<path class="a-draw" pathLength="1" style="--d:0.60s" d="M70 185H330" stroke="#8578dd" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+<path class="a-draw" pathLength="1" style="--d:0.65s" d="M70 215H330" stroke="#8578dd" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+<path class="a-draw" pathLength="1" style="--d:0.70s" d="M70 245H330" stroke="#8578dd" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+<circle class="a-draw" pathLength="1" style="--d:.9s;fill:none" cx="185" cy="140" r="66" stroke="#ffc62e" stroke-width="6"/>
+<path class="a-draw" pathLength="1" style="--d:1.2s" d="M233 188L300 255" stroke="#ffc62e" stroke-width="12" stroke-linecap="round" fill="none"/>
+<text class="a-fade" style="--d:1.3s;fill:#8578dd" x="200" y="292" font-size="21" text-anchor="middle">Is space made of tiny cells?</text>
+<path class="a-fade" style="--d:.6s" d="M400 20V300" stroke="#8578dd" stroke-opacity=".5" stroke-width="2" fill="none"/>
+<text class="a-fade" style="--d:0.3s;fill:#8578dd" x="600" y="32" font-size="26" text-anchor="middle" font-weight="bold">Look where nobody can</text>
+<rect class="a-fade" style="--d:.6s;fill:#8578dd" x="470" y="105" width="120" height="90" rx="10"/>
+<circle class="a-fade" style="--d:.8s;fill:#ffc62e" cx="530" cy="150" r="24"/>
+<path class="a-draw" pathLength="1" style="--d:.9s" d="M590 150C630 150 630 225 672 225" stroke="#8578dd" stroke-width="6" fill="none"/>
+<path class="a-fade" style="--d:1.3s" d="M672 213h22v24h-22zM694 219h12M694 231h12" stroke="#ffc62e" stroke-width="4" fill="none"/>
+<path class="a-fade" style="--d:1.4s" d="M724 205h30v40h-30zM754 225h26" stroke="#8578dd" stroke-width="5" fill="none"/>
+<text class="a-fade" style="--d:0.8s;fill:#8578dd" x="600" y="85" font-size="21" text-anchor="middle">a detector</text>
+<text class="a-fade" style="--d:1.5s;fill:#8578dd" x="700" y="265" font-size="21" text-anchor="middle">unplugged</text>
+<text class="a-fade" style="--d:1.6s;fill:#8578dd" x="600" y="292" font-size="21" text-anchor="middle">Does an unrecorded result count?</text>
+</svg>

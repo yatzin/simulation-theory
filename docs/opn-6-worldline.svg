@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 575" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes opn-6-now{0%{transform:translate(0px,188.0px)}12.61%{transform:translate(0px,120.3px)}12.71%{transform:translate(0px,119.7px)}20.06%{transform:translate(0px,80.2px)}20.16%{transform:translate(0px,79.7px)}35%{transform:translate(0px,0.0px)}62%{transform:translate(0px,0.0px)}81.1%{transform:translate(0px,-119.7px)}81.2%{transform:translate(0px,-120.3px)}87.48%{transform:translate(0px,-159.7px)}87.58%{transform:translate(0px,-160.3px)}92%{transform:translate(0px,-188.0px)}100%{transform:translate(0px,-188.0px)}}
+.opn-6-now{animation:opn-6-now 12s linear infinite}
+@keyframes opn-6-d0{0%{transform:translate(-70.5px,188.0px);opacity:1}12.61%{transform:translate(-45.1px,120.3px);opacity:1}12.71%{transform:translate(-44.9px,119.7px);opacity:1}20.06%{transform:translate(-30.1px,80.2px);opacity:1}20.16%{transform:translate(-29.9px,79.7px);opacity:1}35%{transform:translate(0.0px,0.0px);opacity:1}62%{transform:translate(0.0px,0.0px);opacity:1}81.1%{transform:translate(44.9px,-119.7px);opacity:1}81.2%{transform:translate(45.0px,-120.0px);opacity:0}87.48%{transform:translate(45.0px,-120.0px);opacity:0}87.58%{transform:translate(45.0px,-120.0px);opacity:0}92%{transform:translate(45.0px,-120.0px);opacity:0}100%{transform:translate(45.0px,-120.0px);opacity:0}}
+.opn-6-d0{animation:opn-6-d0 12s linear infinite}
+@keyframes opn-6-d1{0%{transform:translate(50.0px,120.0px);opacity:0}12.61%{transform:translate(50.0px,120.0px);opacity:0}12.71%{transform:translate(49.9px,119.7px);opacity:1}20.06%{transform:translate(33.4px,80.2px);opacity:1}20.16%{transform:translate(33.2px,79.7px);opacity:1}35%{transform:translate(0.0px,0.0px);opacity:1}62%{transform:translate(0.0px,0.0px);opacity:1}81.1%{transform:translate(-49.9px,-119.7px);opacity:1}81.2%{transform:translate(-50.0px,-120.0px);opacity:0}87.48%{transform:translate(-50.0px,-120.0px);opacity:0}87.58%{transform:translate(-50.0px,-120.0px);opacity:0}92%{transform:translate(-50.0px,-120.0px);opacity:0}100%{transform:translate(-50.0px,-120.0px);opacity:0}}
+.opn-6-d1{animation:opn-6-d1 12s linear infinite}
+@keyframes opn-6-d2{0%{transform:translate(-55.7px,120.0px);opacity:0}12.61%{transform:translate(-55.7px,120.0px);opacity:0}12.71%{transform:translate(-55.6px,119.7px);opacity:1}20.06%{transform:translate(-37.3px,80.2px);opacity:1}20.16%{transform:translate(-37.0px,79.7px);opacity:1}35%{transform:translate(0.0px,0.0px);opacity:1}62%{transform:translate(0.0px,0.0px);opacity:1}81.1%{transform:translate(55.6px,-119.7px);opacity:1}81.2%{transform:translate(55.9px,-120.3px);opacity:1}87.48%{transform:translate(74.1px,-159.7px);opacity:1}87.58%{transform:translate(74.3px,-160.0px);opacity:0}92%{transform:translate(74.3px,-160.0px);opacity:0}100%{transform:translate(74.3px,-160.0px);opacity:0}}
+.opn-6-d2{animation:opn-6-d2 12s linear infinite}
+@keyframes opn-6-d3{0%{transform:translate(33.3px,80.0px);opacity:0}12.61%{transform:translate(33.3px,80.0px);opacity:0}12.71%{transform:translate(33.3px,80.0px);opacity:0}20.06%{transform:translate(33.3px,80.0px);opacity:0}20.16%{transform:translate(33.2px,79.7px);opacity:1}35%{transform:translate(0.0px,0.0px);opacity:1}62%{transform:translate(0.0px,0.0px);opacity:1}81.1%{transform:translate(-49.9px,-119.7px);opacity:1}81.2%{transform:translate(-50.1px,-120.3px);opacity:1}87.48%{transform:translate(-66.5px,-159.7px);opacity:1}87.58%{transform:translate(-66.7px,-160.0px);opacity:0}92%{transform:translate(-66.7px,-160.0px);opacity:0}100%{transform:translate(-66.7px,-160.0px);opacity:0}}
+.opn-6-d3{animation:opn-6-d3 12s linear infinite}
+@keyframes opn-6-d4{0%{transform:translate(-40.0px,80.0px);opacity:0}12.61%{transform:translate(-40.0px,80.0px);opacity:0}12.71%{transform:translate(-40.0px,80.0px);opacity:0}20.06%{transform:translate(-40.0px,80.0px);opacity:0}20.16%{transform:translate(-39.9px,79.7px);opacity:1}35%{transform:translate(0.0px,0.0px);opacity:1}62%{transform:translate(0.0px,0.0px);opacity:1}81.1%{transform:translate(59.8px,-119.7px);opacity:1}81.2%{transform:translate(60.2px,-120.3px);opacity:1}87.48%{transform:translate(79.8px,-159.7px);opacity:1}87.58%{transform:translate(80.2px,-160.3px);opacity:1}92%{transform:translate(94.0px,-188.0px);opacity:1}100%{transform:translate(94.0px,-188.0px);opacity:1}}
+.opn-6-d4{animation:opn-6-d4 12s linear infinite}
+@keyframes opn-6-c0{0%{opacity:1}12.61%{opacity:1}12.71%{opacity:0}20.06%{opacity:0}20.16%{opacity:0}35%{opacity:0}62%{opacity:0}81.1%{opacity:0}81.2%{opacity:0}87.48%{opacity:0}87.58%{opacity:0}92%{opacity:0}100%{opacity:0}}
+.opn-6-c0{animation:opn-6-c0 12s linear infinite}
+@keyframes opn-6-c1{0%{opacity:0}12.61%{opacity:0}12.71%{opacity:1}20.06%{opacity:1}20.16%{opacity:0}35%{opacity:0}62%{opacity:0}81.1%{opacity:0}81.2%{opacity:0}87.48%{opacity:0}87.58%{opacity:0}92%{opacity:0}100%{opacity:0}}
+.opn-6-c1{animation:opn-6-c1 12s linear infinite}
+@keyframes opn-6-c2{0%{opacity:0}12.61%{opacity:0}12.71%{opacity:0}20.06%{opacity:0}20.16%{opacity:1}35%{opacity:1}62%{opacity:1}81.1%{opacity:1}81.2%{opacity:0}87.48%{opacity:0}87.58%{opacity:0}92%{opacity:0}100%{opacity:0}}
+.opn-6-c2{animation:opn-6-c2 12s linear infinite}
+@keyframes opn-6-c3{0%{opacity:0}12.61%{opacity:0}12.71%{opacity:0}20.06%{opacity:0}20.16%{opacity:0}35%{opacity:0}62%{opacity:0}81.1%{opacity:0}81.2%{opacity:1}87.48%{opacity:1}87.58%{opacity:0}92%{opacity:0}100%{opacity:0}}
+.opn-6-c3{animation:opn-6-c3 12s linear infinite}
+@keyframes opn-6-c4{0%{opacity:0}12.61%{opacity:0}12.71%{opacity:0}20.06%{opacity:0}20.16%{opacity:0}35%{opacity:0}62%{opacity:0}81.1%{opacity:0}81.2%{opacity:0}87.48%{opacity:0}87.58%{opacity:1}92%{opacity:1}100%{opacity:1}}
+.opn-6-c4{animation:opn-6-c4 12s linear infinite}
+}</style>
+<text x="20" y="30" font-size="23" fill="#fff" text-anchor="start" font-weight="bold">One line through time, cut at one moment</text>
+<line x1="70" y1="475" x2="70" y2="75" stroke="#6f63cf" stroke-width="2"/><polygon points="70,62 63,80 77,80" fill="#6f63cf"/>
+<text x="50" y="270" font-size="19" fill="#c4bdf3" text-anchor="middle" transform="rotate(-90 50 270)">time</text>
+<line x1="150" y1="470" x2="270" y2="150" stroke="#ffc62e" stroke-width="5"/>
+<line x1="270" y1="150" x2="370" y2="390" stroke="#c4bdf3" stroke-width="5" stroke-dasharray="11 8"/>
+<line x1="370" y1="390" x2="500" y2="110" stroke="#ffc62e" stroke-width="5"/>
+<line x1="500" y1="110" x2="600" y2="350" stroke="#c4bdf3" stroke-width="5" stroke-dasharray="11 8"/>
+<line x1="600" y1="350" x2="740" y2="70" stroke="#ffc62e" stroke-width="5"/>
+<g class="opn-6-now"><line x1="90" y1="270" x2="780" y2="270" stroke="#fff" stroke-width="2"/><text x="790" y="276" font-size="19" fill="#fff" text-anchor="start" >one moment</text></g>
+<circle class="opn-6-d0" cx="225.0" cy="270" r="11" fill="#ffc62e" stroke="#fff" stroke-width="3"/>
+<circle class="opn-6-d1" cx="320.0" cy="270" r="11" fill="#231d5c" stroke="#fff" stroke-width="3"/>
+<circle class="opn-6-d2" cx="425.7" cy="270" r="11" fill="#ffc62e" stroke="#fff" stroke-width="3"/>
+<circle class="opn-6-d3" cx="566.7" cy="270" r="11" fill="#231d5c" stroke="#fff" stroke-width="3"/>
+<circle class="opn-6-d4" cx="640.0" cy="270" r="11" fill="#ffc62e" stroke="#fff" stroke-width="3"/>
+<text x="450" y="515" font-size="23" fill="#fff" text-anchor="middle" class="opn-6-c0" opacity="0">At this moment: 1 electron, 0 positrons</text>
+<text x="450" y="515" font-size="23" fill="#fff" text-anchor="middle" class="opn-6-c1" opacity="0">At this moment: 2 electrons, 1 positron</text>
+<text x="450" y="515" font-size="23" fill="#fff" text-anchor="middle" class="opn-6-c2" opacity="1">At this moment: 3 electrons, 2 positrons</text>
+<text x="450" y="515" font-size="23" fill="#fff" text-anchor="middle" class="opn-6-c3" opacity="0">At this moment: 2 electrons, 1 positron</text>
+<text x="450" y="515" font-size="23" fill="#fff" text-anchor="middle" class="opn-6-c4" opacity="0">At this moment: 1 electron, 0 positrons</text>
+<line x1="60" y1="548" x2="110" y2="548" stroke="#ffc62e" stroke-width="5"/><text x="120" y="555" font-size="19" fill="#c4bdf3" text-anchor="start" >forward in time: seen as an electron</text>
+<line x1="480" y1="548" x2="530" y2="548" stroke="#c4bdf3" stroke-width="5" stroke-dasharray="11 8"/><text x="540" y="555" font-size="19" fill="#c4bdf3" text-anchor="start" >backward: seen as a positron</text>
+</svg>

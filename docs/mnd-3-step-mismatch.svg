@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 385" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes s2-d0{0%,8%{opacity:0;transform:translate(0,0)}9%{opacity:1}22%{opacity:1;transform:translate(62px,0px)}23%,100%{opacity:0;transform:translate(62px,0px)}}
+.s2-d0{animation:s2-d0 8s linear infinite}
+@keyframes s2-d1{0%,16%{opacity:0;transform:translate(0,0)}17%{opacity:1}30%{opacity:1;transform:translate(62px,0px)}31%,100%{opacity:0;transform:translate(62px,0px)}}
+.s2-d1{animation:s2-d1 8s linear infinite}
+@keyframes s2-d2{0%,24%{opacity:0;transform:translate(0,0)}25%{opacity:1}38%{opacity:1;transform:translate(62px,0px)}39%,100%{opacity:0;transform:translate(62px,0px)}}
+.s2-d2{animation:s2-d2 8s linear infinite}
+@keyframes s2-arr{0%,38%{opacity:0}42%,94%{opacity:1}100%{opacity:0}}
+.s2-arr{animation:s2-arr 8s linear infinite}
+@keyframes s2-gap{0%,55%{opacity:0}59%,94%{opacity:1}100%{opacity:0}}
+.s2-gap{animation:s2-gap 8s linear infinite}
+}</style>
+<text x="130" y="40" text-anchor="middle" fill="#fff">Outside</text>
+<text x="590" y="40" text-anchor="middle" fill="#fff">Inside the brain</text>
+<rect x="20" y="250" width="220" height="120" rx="10" style="fill:#2e2870" stroke="#6f63cf" stroke-width="2"/>
+<line x1="45" y1="325" x2="215" y2="325" stroke="#6f63cf" stroke-width="3"/>
+<circle cx="175" cy="325" r="16" style="fill:#fff"/>
+<text x="130" y="280" text-anchor="middle" fill="#c4bdf3" font-size="19">where the ball is</text>
+<rect x="320" y="60" width="540" height="120" rx="10" style="fill:#2e2870" stroke="#6f63cf" stroke-width="2"/>
+<text x="590" y="92" text-anchor="middle" fill="#c4bdf3" font-size="19">Guess: where the ball probably is</text>
+<rect x="320" y="250" width="540" height="120" rx="10" style="fill:#2e2870" stroke="#6f63cf" stroke-width="2"/>
+<text x="590" y="282" text-anchor="middle" fill="#c4bdf3" font-size="19">Compare: expected against arriving</text>
+<line x1="360" y1="135" x2="820" y2="135" stroke="#6f63cf" stroke-width="3"/>
+<line x1="360" y1="325" x2="820" y2="325" stroke="#6f63cf" stroke-width="3"/>
+<line x1="370" y1="184" x2="370" y2="244" stroke="#ffc62e" stroke-width="3"/><polygon points="370,244 376,233 364,233" style="fill:#ffc62e"/>
+<text x="385" y="222" text-anchor="start" fill="#ffc62e" font-size="19">prediction</text>
+<line x1="245" y1="325" x2="314" y2="325" stroke="#fff" stroke-width="3"/><polygon points="314,325 303,319 303,331" style="fill:#fff"/>
+<text x="280" y="305" text-anchor="middle" fill="#fff" font-size="19">signals</text>
+<line x1="810" y1="244" x2="810" y2="186" stroke="#6f63cf" stroke-width="3"/><polygon points="810,186 804,197 816,197" style="fill:#6f63cf"/>
+<text x="795" y="222" text-anchor="end" fill="#6f63cf" font-size="19">error</text>
+<circle cx="430" cy="135" r="19" style="fill:none" stroke="#ffc62e" stroke-width="4" stroke-dasharray="6 5"/>
+<circle cx="430" cy="325" r="19" style="fill:none" stroke="#ffc62e" stroke-width="4" stroke-dasharray="6 5"/>
+<text x="430" y="360" text-anchor="middle" fill="#ffc62e" font-size="18">expected</text>
+<g class="s2-arr"><circle cx="650" cy="325" r="16" style="fill:#fff"/><text x="650" y="360" text-anchor="middle" fill="#fff" font-size="18">arrived</text></g>
+<g class="s2-gap"><line x1="456" y1="325" x2="628" y2="325" stroke="#fff" stroke-width="4"/><polygon points="628,325 617,319 617,331" style="fill:#fff"/><text x="540" y="312" text-anchor="middle" fill="#fff" font-size="19">mismatch</text></g>
+<circle class="s2-d0" cx="250" cy="325" r="7" style="fill:#fff" opacity="0"/>
+<circle class="s2-d1" cx="250" cy="325" r="7" style="fill:#fff" opacity="0"/>
+<circle class="s2-d2" cx="250" cy="325" r="7" style="fill:#fff" opacity="0"/>
+</svg>

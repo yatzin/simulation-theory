@@ -1,11 +1,11 @@
 ---
 id: phy-3
-title: Do Bell tests show the universe isn't "locally real"?
+title: Do Bell tests rule out local realism, and does that point to a simulation?
 covers: [phy-3]
-updated: 2026-12-22
-phenomenon: {rating: Established, reason: "Loophole-free tests since 2015 keep violating Bell inequalities, and the 2022 Nobel Prize went to the people who built the tests. What the violation says about reality is still argued."}
+updated: 2026-12-23
+phenomenon: {rating: Established, reason: "Loophole-free tests since 2015 keep violating Bell inequalities, and the 2022 Nobel Prize went to three pioneers of this line of experiments. What the violation says about reality is still argued."}
 link: {rating: Weak, reason: "A simulator could produce these correlations from one shared state, but so can ordinary quantum theory. The idea makes no prediction that physics doesn't already make."}
-art: {file: phy-3.svg, alt: "A horizontal scale from 2 to 2.83. A marker at 2 is the limit for local realism. Markers at 2.42 and 2.58 are two experiments. A marker at 2.83 is the most quantum theory allows.", caption: "The CHSH score. Any local-realist theory scores 2 or less. Two experiments and the quantum maximum are marked. Drawn by me from numbers in the papers, and 2.83 is 2 times the square root of 2, which is my own arithmetic."}
+art: {file: phy-3-hero.svg, alt: "A source in the middle links two labs far apart. In each lab a box is asked one of two questions and answers yes or no.", caption: "The setup in outline. Two distant labs each ask a particle a question chosen at random and write down the yes or no that comes out. A simplified diagram."}
 sources:
   1: {title: "Bell's Theorem", who: Stanford Encyclopedia of Philosophy (rev. 2024), url: "https://plato.stanford.edu/entries/bell-theorem/", read: part}
   2: {title: "A strong loophole-free test of local realism", who: "Lynden Shalm and others", year: 2015, url: "https://arxiv.org/pdf/1511.03189", read: part}
@@ -30,263 +30,184 @@ sources:
 ---
 ## Hook
 
-Yes, with one big condition. Bell tests show that no theory where every particle carries its answers in advance and nothing travels faster than light can match what we measure. Something in that list has to go. Physics hasn't agreed on which. [1, 2, 4]
+Two labs more than a kilometer apart can each ask a particle a random question, and the answers line up more often than any plan agreed in advance would allow. [3]
 
-Nothing is sent faster than light in these tests, so the popular line that "entangled particles talk to each other instantly" is wrong. Whether the universe could be a computer reading both ends from one shared memory is a fair question, but the tests don't ask it. [1]
+This has been measured, and the work behind it led to a Nobel Prize. [3, 6] It's often summed up as "the universe isn't locally real", and sometimes as proof that distant particles are read from one shared memory, the way two objects in a video game might be.
 
-## Verdict
+To judge either claim you only need to follow one simple guessing game, and then see what the scientists did with it.
 
-The experiments are solid. Since 2015 at least three teams have run Bell tests with the main loopholes shut, and all three saw the violation. One of them puts the odds of local realism producing its data at no more than 3.74 × 10<sup>-31</sup>. [2, 3, 4] The 2022 Nobel Prize in Physics went to Aspect, Clauser and Zeilinger for this line of work. [6]
+## Two particles that act as a pair
 
-What the result means is not settled. In a 2013 poll of 33 people at a conference on the foundations of quantum mechanics, 64% said it shows "local realism is untenable" and 36% picked "some notion of nonlocality". People could tick more than one. [14]
+Start with a single electron. It has a property called spin, and you can measure its spin along whatever direction you choose. Each time, the answer is one of just two values, which we can call "yes" and "no". The direction you choose works like the question you ask.
 
-For the simulation idea, my read is "Weak". A computer with one shared memory can reproduce the correlations. So can ordinary quantum theory, with no extra machinery. The simulation reading predicts nothing new here. [15, 18]
+Quantum theory says that two particles can be prepared so that their states are tied together. This is called entanglement: finding out something about one tells you something about the other. Each side, looked at alone, gets answers that look like coin tosses, but the two lists of coin tosses are linked. [15] By custom the person at one end is called Alice and the person at the other is called Bob.
 
-## The theory
+A measurement here doesn't need a person watching. It's any physical interaction that leaves a record, in this case a detector and a computer logging the answer. The [double-slit experiment](phy-1-double-slit.md) shows why that distinction matters.
 
-### What Bell proved
+So far nothing is strange. Linked random results are easy to arrange with ordinary objects, and that is the first explanation to try.
 
-Two particles are made together and sent far apart. Alice measures one and Bob measures the other. Each picks a setting for their measurement. Quantum theory says their results will be correlated in a way that depends on both settings.
+## The sealed envelope explanation
 
-In the 1960s John Bell asked whether the results could simply be fixed in advance, like two sealed envelopes written at the source. He proved that any such "local realist" story has a ceiling on how strongly the results can line up. Quantum theory predicts a score above that ceiling. [1, 6] The usual score is called CHSH. Local realism caps it at 2. [3]
+Imagine a stranger who writes "yes" on two slips of paper, or "no" on both, seals them in envelopes and mails one to Alice and one to Bob. Each opens a random-looking answer, and the two always agree. Nothing passed between them. The answer was fixed before the envelopes left.
 
-The Stanford entry is careful about what "local realist" bundles together: a local-causality condition plus extra assumptions "usually thought of as mild side-assumptions". [1] Break any one and the proof fails.
+![A source writes the same answer into two envelopes. They travel in opposite directions and are opened, showing matching answers.](phy-3-envelopes.svg "The everyday explanation for matching results: the answers were written before the two sides separated. A simplified diagram.")
 
-### The loopholes, and how they were closed
+Physicists would call this a local explanation with hidden answers. "Local" means that nothing done at one end can affect the other faster than light. The answers are "hidden" because they're extra facts the particles carry that quantum theory doesn't mention. You'll often see the pair of ideas called "local realism", where realism roughly means the answers exist before anyone asks. [1, 4]
 
-An experiment that violates the ceiling can still be argued with. The main escape routes were these.
+When both sides always ask the same question, envelopes explain everything. In the 1960s the physicist John Bell found that they stop working once each side can choose between different questions. [1, 6]
 
-- Detection: if detectors miss most particles, the ones you do catch might be an unrepresentative sample.
-- Locality: if the two sides are close enough, a slow signal could get from Alice to Bob before Bob measures.
-- Freedom of choice: if the settings are not independent of the particles, the ceiling no longer holds.
+## A game that envelopes can't win
 
-In 2015 three groups closed the first two together. Hensen's team in Delft used electron spins 1.3 km apart and ran 245 trials, scoring S = 2.42 ± 0.20. Their probability for local realism producing that was p = 0.039, which is only moderately strong. [3] Shalm and colleagues at NIST used photons and reached p-values as small as 5.9 × 10<sup>-9</sup>. [2] Giustina's team in Vienna reached a p-value of at most 3.74 × 10<sup>-31</sup>, an 11.5 standard deviation effect. [4]
+Here is Bell's idea as a game. It follows the form of the test that John Clauser, Michael Horne, Abner Shimony and Richard Holt worked out in 1969, called CHSH after their initials. [1, 3]
 
-Shalm's abstract ends: "We therefore reject the hypothesis that local realism governs our experiment." [2]
+Each round, Alice is given question 0 or question 1 by a random chooser, and so is Bob, separately. Each answers yes or no without knowing the other's question. They win the round if their answers match, with one exception: when both got question 1, they win only if their answers differ. [3]
 
-### The freedom-of-choice tests
+They may plan together beforehand as much as they like. So each fills an envelope with two answers, one for each question. Suppose both write "yes" for both questions, and then watch the four possible rounds.
 
-The third loophole is the odd one. In the BIG Bell Test of 30 November 2016, about 100,000 people played an online game that produced 97,347,490 binary choices. Those were sent to 12 labs on five continents, where 13 experiments used them to pick measurement settings. All of them saw correlations that "strongly contradict local realism". [5]
+![Alice and Bob both plan to answer yes to every question. The four question pairs are checked one by one. Three are won and the fourth, where both get question 1, is lost.](phy-3-game.svg "One pre-written plan checked against all four question pairs. It wins three and loses one. No choice of plan does better.")
 
-Earlier "cosmic Bell tests" drew the settings from light emitted by distant stars, and later by quasars whose light left billions of years ago. The quasar version reports a violation of 9.3 standard deviations, under stated assumptions. I read only the abstracts of both. [7, 8]
+You can try other plans, but one round will always fail. To win the first three, Alice's answer to 0 must match Bob's answers to 0 and to 1, and Alice's answer to 1 must match Bob's answer to 0. That chain forces all four answers to be the same, so Alice's and Bob's answers to question 1 can't differ, which is what the fourth round needs. Since the four rounds come up equally often, the best possible plan wins 3 times in 4, or 75%.
 
-### What gives way
+Rolling dice doesn't help. A plan chosen by chance is just a mix of fixed plans, and a mix can't beat the best one. Bell and others showed that the limit holds even for local theories in which each particle answers by chance rather than from a written list. [1]
 
-Bell's result is a menu, not a verdict. At least one of these must go.
+Quantum theory says entangled particles can do better. If Alice and Bob each hold one particle of an entangled pair, and each question means "measure along this particular direction", they can win about 85% of rounds. [3] Neither sends the other anything. Each just measures and reports what comes out.
 
-- Locality: some influence links the two ends, though it can't carry a message.
-- Unique outcomes: every outcome happens, in different branches (many worlds).
-- Independence of settings and particles: the settings and the particles share a hidden past (superdeterminism).
-- A different view of what quantum theory is about at all (QBism).
+That gap between 75% and 85% is what an experiment can check.
 
-The Stanford entry says that accepting the violation "requires rejection of the conjunction" of the assumptions behind the proof. [1]
+### The same limit as a score
 
-## In plain words
+Research papers usually report a number called S in place of a win rate. It's the same information on a different scale: S equals eight times the fraction of rounds won, minus four, when all four question pairs come up equally often. [3] A 75% win rate gives S = 2, the limit for any local plan. The quantum best is 2 × √2, about 2.83. [3] A statement that limits a score like this is called a Bell inequality, and going past the limit is called violating it.
 
-Two people each get a sealed envelope from the same stranger, and open it far apart. Whenever they happen to open the same question, the answers agree. That's easy to explain: the stranger wrote matching answers beforehand.
+![A scale of the score S from 2 to 2.83, with matching win rates of 75% to 85%. Marks show the local limit at 2, the 2015 Delft result at 2.42, the 2026 Padua result at 2.58 and the quantum maximum at 2.83.](phy-3-scale.svg "The score in two forms. Local plans stop at 2 (75% of rounds). Quantum theory allows up to about 2.83 (85%). The two marked results used this score.")
 
-Now suppose each person is free to choose which of three questions to ask, and the answers match more often than any pre-written set of envelopes could allow. That's the Bell result. Pre-written answers don't work.
+## What the Delft team built
 
-The picture breaks in two places. Nobody can use the match to send a message, because each side on its own sees only a coin toss. And the envelope story assumes the stranger doesn't know which questions you'll pick. That one assumption is where superdeterminism pushes back.
+In 2015 a team in Delft, in the Netherlands, led by Bas Hensen and Ronald Hanson, played this game with electrons. Each side had a single electron held in a tiny piece of diamond, cooled to about 4 degrees above absolute zero, in labs 1.3 km apart. [3]
 
-## Evidence for
+The two electrons never met. Each one sent out a particle of light (a photon) tied to its own spin, and the two photons traveled to a third station in between. When the detectors there saw a particular combination of clicks, the two distant electrons had become entangled, and a round could count. [3]
 
-The case, as supporters of the shared-state reading would put it, has three parts. The first is about the physics and the other two are about the simulation link.
+![Two labs, A and B, with a middle station C. A photon travels from each lab to the middle. When the two arrive, the electrons in A and B become linked.](phy-3-delft-1-link.svg "Step 1. A photon from each electron travels to the middle station. A successful pair of clicks there signals that the two electrons are entangled. Not to scale.")
 
-### The violation is real and the loopholes are shut
+Next came the questions. At each lab a fast random number generator picked one of two measuring directions, and the electron was read out right away. [3]
 
-Every serious test since 2015 agrees. The three 2015 experiments used different particles (electron spins and photons) in different labs, and each saw a violation. [2, 3, 4] A 2026 test in Padua with time-bin photons reports S = 2.583 ± 0.002, "over 265 standard deviations" above the local-realist bound, with the locality, freedom-of-choice and postselection loopholes closed at a separation of only 49 m. [19] The BIG Bell Test then fed in human choices at scale. [5]
+The timing is the clever part. Light needs about 4.27 millionths of a second to cross from one lab to the other. Each side chose its question and finished recording its answer in less time than that. So even a signal moving at light speed couldn't tell one electron which question the other had been asked before it had to answer. [3]
 
-This supports "the universe isn't locally real". It doesn't touch the simulation question.
+![The same two labs. A circle spreads out from lab A at the speed of light, showing how far news of its question has traveled. Lab B records its answer before the circle reaches it.](phy-3-delft-2-race.svg "Step 2. Each side picks a random question and records an answer before any signal from the other side could arrive. A simplified diagram, shown in slow motion.")
 
-### One shared state would explain the match without strain
+The team collected 245 rounds. A local plan should win about 184 of them at most on average, and they won 196, which is 80%. As a score that is S = 2.42, give or take 0.20. [3]
 
-Campbell and co-authors argue for the simulation reading. Their line is that "notions of locality and distance defined within the simulation do not constrain the action space of the system performing the simulation". [18] A machine updating a spin here and a spin a light-year away does the same work either way.
+![Three bars showing rounds won out of 245: the local limit at about 184, the Delft result at 196 and the quantum maximum at about 209.](phy-3-delft-3-tally.svg "Step 3. The count. Delft won 196 of 245 rounds, above the 75% limit for local plans and below the quantum best of about 85%.")
 
-That's the supporters' strongest framing. Distance is a feature of the picture, and the update rule doesn't care about it. The Stanford entry says Bell's result requires giving up a local-causality condition, or one of its side-assumptions. [1] A shared back end gives up locality in the engine and keeps it on screen. That sentence is my paraphrase, not the paper's.
+Could a lucky local plan have done that? The team calculated that the chance of a local model producing a result at least this strong was at most 0.039, about 1 in 26. [3] That figure is called a p-value, and smaller is stronger. One in 26 is only moderately strong evidence, because 245 rounds is a small sample.
 
-### Faking Bell correlations is cheap
+## Closing the escape routes
 
-Toner and Bacon showed in 2003 that exact simulation of the standard case is possible using "local hidden variables augmented by just one bit of classical communication". [15] A 2023 review says the cost "is finite", because you only need to reproduce the statistics, not the whole state space, and that follow-up work brought non-maximally entangled states close to one bit too. [16] So a simulator wouldn't pay much to fake this.
+A result above 75% can still be challenged if the experiment left the particles a way to cheat. Physicists call these ways loopholes, and two of the main ones had each been closed separately before 2015. [3]
 
-A separate point from the same line of work: the cost of faking Bell correlations by communication is a different quantity from computing time. [17]
+The first is a message. If the two sides are close together or slow to answer, a signal could carry news of one question to the other side. Distance and speed shut it, as in the Delft timing. [2, 3]
 
-## Evidence against
+The second is missed rounds. Detectors for light often miss photons. If a particle could "decline to answer" awkward questions, the rounds that got counted might look better than the full set. Delft avoided this by reading an answer in every round that the middle station had announced ready. [3]
 
-### No message goes through, so nothing "travels"
+Delft closed both at once. [3] Two other teams did so the same year with pairs of photons and very efficient detectors, using a version of Bell's inequality suited to that kind of equipment. [1, 2, 4]
 
-The correlations show up only when Alice's and Bob's records are put side by side. Each side alone sees random results. The Stanford entry notes that de Broglie-Bohm theory breaks one of the Bell conditions "but does not permit superluminal signalling". [1] If nothing moves, there's no hidden speed limit to explain with a back end.
+A team led by Marissa Giustina in Vienna put its two measuring stations about 58 meters apart. It reported that the chance of local realism producing its data was no more than 3.74 × 10<sup>-31</sup>, a number with 30 zeros after the decimal point. [4]
 
-### Bell leaves several exits open, and the simulation is only one
-
-Bohmian mechanics takes the exit through locality. The Stanford entry says Bell "showed that any hidden-variables formulation of quantum mechanics must be nonlocal, as, indeed, Bohmian mechanics is". [11]
-
-Many worlds takes the exit through unique outcomes. The Stanford entry says Bell’s argument "cannot get off the ground in the MWI framework" because the theorem needs a single outcome, though it adds that this is being argued again in a 2026 essay collection. [12]
-
-QBism takes the exit through what physics is about. The Stanford entry says QBists "use their view of measurement-as-experience to reject any such non-local influences". [13]
-
-Superdeterminism takes the exit through the settings. Hossenfelder and Palmer say the cosmic tests, and others like them, can only rule out that the correlations were caused locally by events in the distant past. On the human-choice test they write: "one cannot prove freedom of choice by assuming freedom of choice." [9] That's a point against reading the BIG Bell Test as the last word, and it comes from a believer in superdeterminism.
-
-### A simulation adds nothing the physics lacks
-
-My reasoning, not a sourced claim. Quantum theory already gives the correlations, to the digit, with no hidden machinery. A simulator that reproduces them has done no more than match the theory. The simulation story would count as support only if it predicted something else, such as a limit on how far the correlations reach, and no one has said what that would be.
-
-### The cost argument cuts both ways
-
-A cheap fake is also what you'd get from many other routes, so the low cost of Toner and Bacon's protocol says nothing in favour of a simulator. [15] And the one bit they need is a bit of superluminal signalling, which a simulation would have to allow between the two ends. That is my reading of their setup. [15, 16]
-
-### The skeptic's own warning about the test
-
-The Shimony-Horne-Clauser reply to the superdeterminism worry, quoted in the Stanford entry, is that this kind of skepticism "will essentially dismiss all results of scientific experimentation". [1] That's the standard reason most physicists don't take superdeterminism up. It isn't a proof.
-
-## Existing studies
-
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Hensen and others [3] | 2015 | Electron spins in diamond, 1.3 km apart | 245 trials | S = 2.42 ± 0.20, p = 0.039 | Yes, by [2] and [4] with photons |
-| Shalm and others [2] | 2015 | Entangled photons, fast random settings | Not recorded here | p-values as small as 5.9 × 10<sup>-9</sup> | Yes, by [4] |
-| Giustina and others [4] | 2015 | Entangled photons, superconducting detectors | Not recorded here | p at most 3.74 × 10<sup>-31</sup>, 11.5 standard deviations | Yes, by [2] |
-| Handsteiner and others [7] | 2017 | Settings drawn from Milky Way stars | Abstract only | Violation, with settings chosen far in the past | Followed by [8] |
-| Rauch and others [8] | 2018 | Settings from the wavelength of quasar light | Abstract only | Violation of 9.3 standard deviations, under stated assumptions | Same group as [7] |
-| BIG Bell Test [5] | 2018 | Human-chosen settings sent to 12 labs | About 100,000 people, 97,347,490 choices | Correlations "strongly contradict local realism" | Many labs at once |
-| Vijayadharan and others [19] | 2026 | Time-bin photons in fibre, 49 m apart | One setup | S = 2.583 ± 0.002, three loopholes closed | One group so far |
-| Toner and Bacon [15] | 2003 | Theory: simulate the singlet case | Not an experiment | One bit of communication is enough | Extended by [16] |
-| Schlosshauer and others [14] | 2013 | Poll on foundations of quantum mechanics | 33 people | 64% "local realism is untenable" | Not repeated that I found |
-
-Nothing in the table tests a simulation. It lists the physics a simulation would have to reproduce.
-
-## What people get wrong
-
-### "Entangled particles send signals faster than light"
-
-They don't. The Stanford entry makes the distinction between breaking a locality condition and allowing signalling, and Bohmian mechanics is its example of a theory that does the first and not the second. [1] You can't use the correlation to send a message.
-
-### "Bell proved there are no hidden variables"
-
-The 2022 Nobel press release says Clauser's results mean quantum mechanics "cannot be replaced by a theory that uses hidden variables". [6] That sentence skips a word. Bell ruled out local hidden variables. Bohm's theory is a hidden-variable theory and it survives, at the price of non-locality. [11]
-
-### "Physicists agree the universe is non-local"
-
-The 2013 poll doesn't show that. 64% chose "local realism is untenable", but only 36% chose "some notion of nonlocality", and 12% chose "action-at-a-distance". The poll was 33 people, mostly physicists, and had no superdeterminism option that I saw. [14]
-
-### "Human free will closes the last loophole"
-
-It narrows it. The BIG Bell Test used human choices because physical random number generators could in principle be predicted. [5] Hossenfelder and Palmer reply that no experiment can tell you which assumption in the proof failed. [9]
-
-### "Many worlds means no non-locality, so the case is closed"
-
-The Stanford entry says that claim is again under dispute in a 2026 essay collection. Some authors argue many worlds does have a form of non-locality. Others say local descriptions can't be changed by remote actions. [12]
-
-## People and story
-
-John Bell published his result in 1964. The Nobel press release credits Clauser with turning it into a practical experiment, Aspect with switching the settings after the pair had left the source, and Zeilinger with using entangled states to build the field now called quantum information. [6]
-
-Bell himself left a door open. In a passage quoted in the Stanford entry, he wrote "Of course it might be that these reasonable ideas about physical randomizers are just wrong". [1] That is the opening superdeterminism uses.
-
-Gerard 't Hooft, a Nobel laureate, has argued that a deterministic, classical cellular automaton could underlie quantum mechanics. His book says "the usual objections voiced against the notion of 'superdeterminism' can be overcome, at least in principle". [10] A cellular automaton is a grid of cells updated by rules, which is the closest anyone in the physics literature comes to a simulation picture of this topic. I haven't seen 't Hooft call it a simulation.
-
-Sabine Hossenfelder and Tim Palmer's 2020 paper makes the case for superdeterminism most directly. They say it "is typically discarded swiftly" and that Bell tests can't settle the matter. [9]
-
-Tom Campbell and co-authors added the simulation angle in 2017, in a paper whose main claim is an unrelated proposed test. The Bell section is a short paragraph. [18]
-
-## Existing media
-
-I haven't watched or read any of this. The list is from memory and I haven't checked it against the videos or books.
-
-- John Bell's collected papers, *Speakable and Unspeakable in Quantum Mechanics*, is the primary source for the whole story.
-- Popular books on the history of the Bell result, including Adam Becker's *What Is Real?* and George Musser's *Spooky Action at a Distance*. I believe both cover the Aspect and Clauser experiments, but I haven't checked.
-- The 2022 Nobel announcement and lectures. I read the press release only. [6]
-- Many YouTube explainers on Bell's theorem and "spooky action". I believe most stop at "the particles are connected" and skip the three exits.
-- Sabine Hossenfelder has made videos arguing for superdeterminism. I haven't watched them. I read her 2020 paper with Palmer instead. [9]
-
-Overdone: "Einstein was proved wrong, so the universe is spooky". Not covered in anything I came across: the loophole list and why the freedom-of-choice one is the odd one out. [1, 5]
-
-## What would prove it wrong
-
-The claim "the universe is not locally real" can be shown wrong only by a loophole nobody has shut. The claim "a simulator's shared state explains it" has no test of its own.
-
-### Already tried
-
-- Detection and locality loopholes, closed together in 2015 by three teams. [2, 3, 4]
-- Settings from distant stars and quasars, which rule out a local cause for the correlations in the recent past. [7, 8, 9]
-- Settings from about 100,000 humans, which rule out some hidden links between the experimenter's choice and the particles. [5]
-- A 2026 test that closes the locality, freedom-of-choice and postselection loopholes at 49 m. [19]
-
-### Could still be done
-
-- Hossenfelder and Palmer propose repeating measurements on states prepared as identically as possible, with small, cold devices. If superdeterminism is true, outcomes should show time-correlations instead of following the Born rule. They say the size of the effect can't be predicted without a particular theory. [9]
-- Longer-distance device-independent tests. A December 2025 proposal for atomic states in cavities is a design study, and I read only the abstract. [20]
-- Tests built to need fewer settings. A 2023 paper shows some loophole-free tests can use a random subset of the settings. [17]
-
-### Could any of them say yes?
-
-Not to a simulation. Any result in any of these tests would be explained by quantum theory or one of its rivals, without a simulator. That's my reading. The only way the simulation idea gets a test is if someone writes down what a simulator would do differently, for example a distance beyond which the correlation shrinks. No such proposal turned up. [18]
-
-## Rabbit holes
-
-- Is "one bit of communication" a cost a simulator would pay, or just an accounting trick? Toner and Bacon's protocol needs signalling that physics forbids. [15, 16]
-- 't Hooft's cellular automaton is a deterministic, computer-like model that accepts superdeterminism. Does a simulation in the usual sense have to be superdeterministic? That's my question, and I didn't find a paper that answers it. [10]
-- The many-worlds locality debate, which the Stanford entry says is live again in 2026. [12]
-- Related pages: [Does looking at something change it?](phy-1-double-slit.md) and [Could we test whether we're in a simulation?](phy-12-tests.md).
-- For your hypotheses: a "few main LLMs behind everything" back end would give non-local coordination for free. Physics gives no help in telling that from plain quantum theory. That reading is mine. See [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md).
-
-## Content kit
-
-### 60-second script
-
-Do Bell tests show the universe isn't "locally real"?
-
-Imagine two sealed envelopes with matching answers written at the source. Bell proved that if that's how the world works, there's a ceiling on how well distant measurements can agree. [1]
-
-In 2015 three labs measured past the ceiling with the loopholes shut. One got a probability of 3.74 times ten to the minus 31. [4] In 2018 about 100,000 people picked the settings with a video game. [5]
-
-So something goes. Maybe locality, maybe unique outcomes, maybe the settings were never free. Physicists still disagree. In a 2013 poll of 33, 64% said local realism is untenable. [14]
-
-Does that mean a simulation? It doesn't. Nothing is sent faster than light. And plain quantum theory already makes the same prediction, with no simulator needed.
-
-What would a simulation need to do differently?
-
-### Slide outline
-
-1. Title and the CHSH scale picture
-2. Two sealed envelopes
-3. Bell's ceiling of 2
-4. The three loopholes
-5. 2015: three labs, one result
-6. 2018: 100,000 players choose the settings
-7. 2022 Nobel
-8. Four exits: Bohm, many worlds, superdeterminism, QBism
-9. The simulation link, for and against
-10. What nobody has tested
-
-### Short quotes
+A team led by Lynden Shalm at the US National Institute of Standards and Technology (NIST) got p-values as small as 5.9 × 10<sup>-9</sup>, or 2.3 × 10<sup>-7</sup> after allowing for how predictable its random choices might have been. [2] The paper concludes:
 
 > "We therefore reject the hypothesis that local realism governs our experiment." [2]
 
-> "strongly contradict local realism" [5]
+These experiments are called "loophole-free". The NIST authors are careful about what that means: a few assumptions remain that no experiment could ever remove. [2]
 
-> "one cannot prove freedom of choice by assuming freedom of choice." [9]
+A 2026 test in Padua, not one of the 2015 three, sent photons through optical fiber to stations only 49 meters apart and reported S = 2.583 ± 0.002, more than 265 standard deviations above the limit. A standard deviation is a unit for the size of ordinary random scatter, so 265 of them is an enormous margin. It closed the message loophole and two others, but not the one about missed photons. [19]
 
-> "local hidden variables augmented by just one bit of classical communication" [15]
+## Who picks the questions?
 
-> "notions of locality and distance defined within the simulation do not constrain the action space of the system performing the simulation" [18]
+One escape route is different from the rest. The game assumes the questions have nothing to do with the particles. If whatever prepared the particles also steered the random choosers, the envelopes could be written to suit the questions, and 75% would stop being a limit. [1] This is called the freedom-of-choice loophole.
 
-### Visual ideas
+Experimenters can't shut it completely, but they can push any such arrangement into stranger territory. [2]
 
-- The CHSH scale at the top: 2 for local realism, the experiments, and the quantum maximum. I drew it from numbers in the papers, so there's no licence to check.
-- Two sealed envelopes, drawn. Needs drawing.
-- A menu with four exits (Bohm, many worlds, superdeterminism, QBism), drawn. Needs drawing.
-- Photos and figures from the papers belong to their authors.
+In one approach, people choose. On November 30, 2016 about 100,000 volunteers played an online video game that rewarded unpredictable typing. It produced 97,347,490 choices of 0 or 1, which were sent to 12 labs on five continents running 13 Bell experiments. The team reported that the results "strongly contradict local realism". [5]
 
-## Sources and gaps
+The point was that no random number machine had to be trusted. The team stated the logic with a condition: if human will is free, and nothing travels faster than light, then some events in these experiments are random in a way nothing could have predicted. [5] To rule out hidden signals they relied on running many separate experiments, not on distance, so they add to the 2015 tests rather than repeat them. [5]
 
-What I couldn't find, open or settle:
+In the other approach, the sky chooses. A team used the color of light arriving from stars in our galaxy to set the questions. Any common cause would then have had to act at least about 600 years before the experiment. [7] A later version used quasars, very bright distant galaxy cores, and pushed that back at least 7.8 billion years. It reported a violation of 9.3 standard deviations, assuming among other things that the quasar light hadn't been tampered with on the way. [8]
 
-- The direct PDF of the Rauch quasar paper failed to open (a PDF read error). I used the arXiv abstract page only, so its p-value and details are unchecked. [8]
-- I read only parts of most papers: the abstracts, introductions, and the sections I cite. I didn't check the statistics. In the source list, `part` means exactly that.
-- I didn't read Bell's 1964 paper, the Aspect or Clauser experiments, or the 2022 Nobel scientific background. The Nobel press release is the only source on those. [6]
-- I didn't find a source that draws the "shared state" link in a refereed paper beyond Campbell and co-authors. A paper's main claim there is a different test, and I read only the Bell paragraph. [18]
-- I didn't find a large, recent poll of physicists. The 2013 poll had 33 people and no superdeterminism option that I saw. [14]
-- The 2026 Padua paper and the December 2025 proposal are recent preprints. The first I read in part, the second in abstract only. I didn't check whether either has been peer-reviewed. [19, 20]
-- Newer experimental work from 2024 to 2026 beyond those two, including any test aimed at superdeterminism, I did not find in my searches.
-- The media list is from memory and unwatched.
+## What has to give
+
+The win rate is settled well enough. What it says about the world is not, and the first thing to clear away is the idea that the particles are phoning each other.
+
+Alice can't use her particle to tell Bob anything. Whatever she chooses to measure, Bob's own answers look like fair coin tosses. The pattern appears only when the two records are brought together by ordinary means, which can't go faster than light. [1, 15]
+
+![Alice's and Bob's records each look like random strings of yes and no. When the two are laid side by side, most rounds turn out to be wins.](phy-3-compare.svg "Neither record shows anything on its own. The link appears only when the two are compared. Illustrative data: 8 wins in 10 rounds.")
+
+So "entangled particles send messages instantly" is wrong. Whether there is some influence that can't be used for messages is a separate question, and it's one of the things in dispute. [1]
+
+Bell's proof rests on a short list of assumptions, and the experiments say at least one of them fails. [1] The Stanford Encyclopedia of Philosophy calls the "local realism" way of putting it true but misleading, because it suggests you can keep locality just by giving up pre-written answers. You can't: as long as the proof's side assumptions hold, what fails is the local explanation itself, including versions that run on chance. [1]
+
+![Four ways out of Bell's theorem: allow faster-than-light influence, give up single outcomes, deny that the questions are independent of the particles, or change what quantum theory is taken to describe.](phy-3-exits.svg "Four ways out. Experiments so far don't pick between them.")
+
+The first way out is to drop locality. Bohmian mechanics is a theory in which particles always have definite positions, guided in a way that lets distant events affect each other at once. It gives a hidden-variable account of quantum results, and it has to be nonlocal to do it. [11] Even so, it doesn't let anyone send a faster-than-light message. [1]
+
+This corrects a common sentence, including one in the Nobel announcement, which says the results mean quantum mechanics "cannot be replaced by a theory that uses hidden variables". [6] What Bell ruled out is local hidden variables. Bohm's theory survives. [11]
+
+The second way out is to drop the idea that each measurement has one result. In the many-worlds view every result happens, in separate branches, so Bell's argument can't get started, because it needs a single outcome. [1, 12] Whether this view is fully local is being argued again: some authors in a 2026 essay collection say Bell's argument does apply or that something nonlocal remains, and others disagree. [12]
+
+The third way out concerns what the theory describes. QBism holds that a quantum state describes one person's expectations about what they will experience, not the particle itself. Its supporters use that view to reject any influence between distant places, since no one is ever in both places at once. [13]
+
+The fourth is to deny that the questions were independent of the particles. In superdeterminism, a shared past ties together the particles and the choosers, so local physics with fixed outcomes survives. [1, 9] A related idea, called retrocausality, lets the later choice of question affect the particles back when they were made. [1]
+
+Sabine Hossenfelder and Tim Palmer argue that superdeterminism is usually dismissed too quickly. They say the starlight and quasar tests only rule out that the correlations were caused locally by events in the distant past. About the human-choice test they write that "one cannot prove freedom of choice by assuming freedom of choice." [9] The Nobel-winning physicist Gerard 't Hooft has proposed that beneath quantum theory lies a cellular automaton, a grid of cells updated by fixed rules, and argues that the usual objections to superdeterminism can be overcome, at least in principle. [10]
+
+Many physicists reject superdeterminism outright. [9] A classic reason goes back to 1976, when Shimony, Horne and Clauser wrote that a hidden common cause can be imagined behind any experiment, and that skepticism of that kind "will essentially dismiss all results of scientific experimentation". [1] That is a reason about method, not a proof. Bell himself wrote that "these reasonable ideas about physical randomizers" might be wrong. Bell would listen to such a theory, but would not try to build one. [1]
+
+Physicists haven't agreed. At a 2011 conference on the foundations of quantum mechanics, 33 people answered a poll, most of them physicists, and could tick more than one answer. On what the Bell results show, 64% chose "local realism is untenable", 36% chose "some notion of nonlocality" and 12% chose "action-at-a-distance". None of the listed answers was superdeterminism. It's a small, old sample from one meeting. [14]
+
+## Where the simulation idea comes in
+
+The [simulation hypothesis](phl-1-bostrom-multiverse.md) is the idea that our world, including us, is a computer simulation run by someone else. Bell results invite it for an easy-to-picture reason. In a computer, two objects far apart on the screen can be two entries in the same memory.
+
+Tom Campbell and three co-authors make this case in a paper mainly about other experiments. They write that "notions of locality and distance defined within the simulation do not constrain the action space of the system performing the simulation". In plain words, updating two particles a meter apart or a light-year apart is the same amount of work for the computer. [18]
+
+As a way out of Bell's theorem this is coherent. The simulation would be local on screen and not local underneath, which puts it on the first exit, next to Bohm. [18]
+
+It also wouldn't be expensive for a single pair. In 2003 Ben Toner and Dave Bacon showed that the results for the most fully entangled pair can be copied exactly by hidden answers plus one bit (a single 0 or 1) sent from one side to the other. [15] That bit has to travel faster than light, which is allowed for a simulator's inner workings but not for anyone inside. [16] Less fully entangled pairs of the same kind can also be copied: a slightly longer message always works, one bit is enough for many of them, and computer searches give strong evidence that it's enough for the rest. [16]
+
+Communication isn't the same as computing effort. A computer can reproduce the CHSH game's results without any high cost, so long as it isn't restricted to local rules. [17] For some much more elaborate Bell experiments, though, the resources a classical imitation needs can be made as large as you like by adding more possible questions. [17] Whether a computer could handle a whole universe is a [separate and harder question](agn-2-can-a-computer-simulate-physics.md).
+
+## Why these tests can't tell us if we're simulated
+
+The strongest point for the link is that Bell's theorem leaves room for it. A simulator that keeps one joint record for an entangled pair could produce exactly what the labs see.
+
+The trouble is that ordinary quantum theory already predicts the same numbers, without saying anything about a computer. A simulator that matches the theory has only matched the theory, so the match can't count in its favor. Cheapness doesn't help either. An imitation being easy to build shows that it's possible, not that anyone built it.
+
+To be tested, a version of the idea would need to say what it does differently. It might say what exactly is stored for each pair, what counts as a measurement that forces an update, and where the shared record would run short, so that correlations weakened beyond some distance or number of particles. The simulation case above specifies none of that, and the Bell tests give no hint of any such weakening at the distances tried.
+
+A related test has been proposed, but for superdeterminism, not for simulation. Hossenfelder and Palmer suggest repeating measurements on particles prepared as identically as possible, using small, cold devices. If superdeterminism is right, the results should show patterns over time where quantum theory expects pure chance. The authors say how large the effect would be can't be worked out without a specific theory. [9]
+
+Seeing such patterns would be big news about quantum theory. It still wouldn't show that a computer was behind them. A deterministic grid like 't Hooft's sounds like software, but a world that follows rules needs no one running it. [10]
+
+## What's settled and what isn't
+
+Three things are on firm ground. Entangled particles win the Bell game more often than any local plan can, in loophole-free experiments with electrons and with photons. [2, 3, 4] Quantum theory predicts this. [3] And the effect can't be used to send messages. [1]
+
+What gives way is open, including whether quantum outcomes are [fixed in advance or created when measured](opn-8-contextuality-and-free-will.md). It could be locality, single outcomes, the independence of the questions, or our view of what quantum theory describes. "The universe isn't locally real" is a fair short version only if you read it as "no local explanation of the usual kind works", not as proof that nothing exists until you look. [1]
+
+Experiments continue. A 2023 paper shows that some loophole-free tests can get by with a random sample of the possible questions, though in its example that still leaves too many to be practical. [17] A 2025 study models how a loophole-free test could be run between atoms tens of kilometers apart, though it describes a design, not a completed experiment. [20]
+
+For the simulation hypothesis the link is weak. A simulator with a shared record is one possible story about why the correlations occur, alongside several others, and nothing measured so far favors it. That could change if someone wrote down a simulation that predicts a different result from quantum theory. Proposals that do try to [test the simulation idea](phy-12-tests.md) look elsewhere.
+
+| Year | Who | What they did | What they found | Original or follow-up |
+|---|---|---|---|---|
+| 2003 | Toner and Bacon [15] | Theory: how to copy the quantum results for one kind of entangled pair | One bit of communication is enough | Original theory, extended in later work [16] |
+| 2011 poll, published 2013 | Schlosshauer and others [14] | Asked 33 people at a conference on quantum foundations | 64% chose "local realism is untenable" | A single poll |
+| 2015 | Hensen and others [3] | Electrons in diamond, 1.3 km apart | 196 of 245 rounds won, S = 2.42 ± 0.20 | Original loophole-free test |
+| 2015 | Shalm and others [2] | Photon pairs, fast random choices | Local realism rejected | Separate loophole-free test, same year |
+| 2015 | Giustina and others [4] | Photon pairs, very efficient detectors | Local realism rejected, very strongly | Separate loophole-free test, same year |
+| 2017 | Handsteiner and others [7] | Questions set by starlight | Violation | Original starlight test |
+| 2018 | BIG Bell Test [5] | Questions typed by about 100,000 people, 13 experiments | Results contradict local realism | Original crowd test |
+| 2018 | Rauch and others [8] | Questions set by quasar light | Violation | Follow-up to the starlight test |
+| 2026 | Vijayadharan and others [19] | Photons in fiber, 49 meters apart | S = 2.583 ± 0.002 | New test, detection loophole left open |
+
+## Sources
+
+Most of these papers were read in part, and the starlight, quasar and 2025 design papers only as short summaries. The 2026 Padua paper and the 2025 design study are recent and were read as preprints.

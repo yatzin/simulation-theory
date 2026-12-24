@@ -2,10 +2,10 @@
 id: opn-12
 title: Do universes evolve, and are the odd alignments in the sky signs of design?
 covers: [opn-12, opn-13]
-updated: 2026-12-22
-phenomenon: {rating: Contested, reason: "The eclipse match and the Moon's drift are measured fact, and the CMB alignments are real features of the data at the 0.1% to 2% level, but whether they are more than a fluke is argued. Smolin's evolving universes are Speculation, and newer neutron-star measurements lean against the test he set."}
-link: {rating: None, reason: "Evolving universes are a rival to a designer, the sky alignments fit chance and the eclipse match is temporary, so none of them points to a simulation."}
-art: {file: opn-12.svg, alt: "A large yellow disc for the Sun with a slightly smaller dark disc for the Moon inside it, leaving a thin yellow ring. Text beside it says the Moon covered 94.4 percent of the Sun's width in May 2012 and drifts away 3.8 centimetres a year.", caption: "The 20 May 2012 eclipse left a ring because the Moon covered 94.4% of the Sun's width. The Moon is moving away at 3.8 cm a year, so the near-match has an end date."}
+updated: 2026-12-23
+phenomenon: {rating: Contested, reason: "The eclipse match and the Moon's drift are measured fact, and the alignments in the microwave sky are real features of the data at roughly the 0.1% to 4% level, but whether they are more than a fluke is argued. Smolin's evolving universes are Speculation, and newer neutron-star measurements lean against the test he set."}
+link: {rating: None, reason: "Evolving universes need no designer, the sky alignments haven't been shown to be more than chance, and the eclipse match is temporary, so none of them points to a simulation."}
+art: {file: opn-12-hero.svg, alt: "Three small drawings. A circle with two black dots inside, linked to two smaller circles, asks whether universes have offspring. A disc with colored patches and a dashed line asks whether sky patterns point somewhere. A dark disc inside a slightly larger gold disc asks why the Moon nearly fits the Sun.", caption: "Three puzzles that can each look like a sign of arrangement. A simplified diagram, not measured data."}
 sources:
   1: {title: "The status of cosmological natural selection", who: Lee Smolin, year: 2006, url: "https://arxiv.org/pdf/hep-th/0612185", read: part}
   2: {title: "Cosmological natural selection", who: Wikipedia, url: "https://en.wikipedia.org/wiki/Cosmological_natural_selection", read: full}
@@ -28,246 +28,204 @@ sources:
 ---
 ## Hook
 
-Two ideas sit on this page. One says universes are born inside black holes and evolve like animals, so ours looks tuned because tuned universes had more offspring. The other collects odd alignments in the sky: the Moon that nearly fits the Sun, the biggest patterns in the microwave afterglow lining up with our own Solar System, and ratios near 10<sup>40</sup> that Paul Dirac thought couldn't be accident. The short answer: the eclipse match is real but temporary, the afterglow alignments are real in the data and can't yet be told from a fluke, and the evolving-universe idea made a prediction (no neutron star above about 1.6 solar masses) that later measurements pushed past. [1, 6, 11, 15]
+The Moon is almost exactly the right size in our sky to cover the Sun, and that's only one of several things about the universe that can look as if someone arranged them. The largest patterns in the oldest light we can see seem to line up with the way our planets orbit. And some enormous numbers in physics match each other for no obvious reason.
 
-## Verdict
+One physicist has an even bigger idea: universes have offspring, and ours looks well set up because well set up universes leave more of them. Each of these can be checked against evidence, and they don't all come out the same way.
 
-The phenomenon rating mixes four different things, so here they are one by one. The eclipse geometry and the Moon's drift are Established: the Moon is moving away at 38.30 mm a year, measured by laser ranging. [17] The afterglow alignments are Contested. They show up in WMAP and Planck data at probabilities between 0.1% and 2%, and nobody has settled whether that's a fluke, a leftover from data cleaning, or new physics. [11, 12] Dirac's large-number idea is mostly historical: nobody has found the changing gravity he predicted. [18] Cosmological natural selection is Speculation, and its best test is going badly. [2, 6]
+## The idea that universes have offspring
 
-The simulation link is None. Smolin built his idea to avoid a designer and to avoid the anthropic principle, which is the opposite of a simulation story. [1] The eclipse match is a window of roughly 100 million years that humans happen to be inside. [15] The afterglow alignments are the kind of pattern that appears when you look for patterns in one sky. [9]
+Physics has a set of numbers that it measures but can't yet explain, such as how heavy each basic particle is and how strong each force is. They're called the constants of nature. Many of them seem to sit in a narrow range that allows long-lived stars and complicated chemistry. [1] This is the puzzle of [fine-tuning](phy-8-fine-tuning.md).
 
-My read: the only part with a real chance of mattering to physics is the afterglow alignment, and as a physics question, not a simulation one. If it holds up it would point to something odd about the early universe, which is a long way from anyone's source code.
+One popular answer goes like this. Suppose there are a huge number of universes, or regions, each with its own constants. We could only find ourselves in one where observers can exist, so we shouldn't be surprised by what we see. This reasoning is called the anthropic principle.
 
-## The theory
+Lee Smolin, a theoretical physicist, thinks that answer is too weak. His objection is that nobody can check for the other universes, so it's nearly impossible to see how the principle could ever make a prediction that might turn out false. [1] In 1992 he proposed a rival that he says can be tested. [1, 2]
 
-### Evolving universes
+It starts with black holes. A black hole is what forms when matter is crushed so tightly that nothing, not even light, can get back out. Smolin's proposal is that the matter doesn't just end there. It bounces, and becomes the beginning of a new universe on the "other side". [1, 2]
 
-Lee Smolin, a theoretical physicist, proposed in 1992 that when a black hole forms it starts a new universe on the other side. The new universe has constants (particle masses, force strengths) that differ slightly from its parent's. [2] Each universe makes as many children as it has black holes, so universes that make more black holes come to dominate, the way animals that leave more offspring come to dominate. [1, 2] Smolin's own wording of the headline prediction: almost no small change to the constants we measure would increase the number of black holes. [1] He means local changes only, not that ours is the global best. [1]
+The new universe inherits its parent's constants with small changes. [1, 2] So a universe has as many children as it has black holes.
 
-He presents it as a scientific alternative to the anthropic principle, which says we see these constants because only such universes hold observers. [1, 2] His case is that the anthropic route can't be tested, while his route makes checkable claims. [1] One of them, as he tells it: making massive stars needs carbon chemistry, because carbon monoxide cools the gas clouds where massive stars form. That ties the tuning for stars and chemistry to black-hole counts without mentioning life. [1]
+Now follow this over many generations. A universe whose constants produce many black holes has many children, and they mostly resemble it. A universe that produces few has few. The picture below follows one family for three rounds, with made-up numbers.
 
-Smolin put three predictions in print, all stated as still standing in 2006. Neutron stars should have a top mass of about 1.6 times the Sun's. Inflation should be governed by a single parameter. There should be little early star formation. [1]
+![A family tree of universes. One universe with two black holes has two children, one with one black hole and one with three. Over further rounds the descendants with three black holes multiply until they are six of the eight universes in the last row.](opn-12-tree.svg "Universes with more black holes leave more children, so their kind takes over the family. Made-up numbers to show the logic.")
 
-James Gardner took the idea toward design. The Wikipedia page on him says he proposed that advanced intelligence eventually spawns baby universes built to produce new life. [7] In the simulation framing, the loop of reproduction, mutation and selection is the same one programmers use to tune parameters, so a simulator could be running many universes and keeping the good ones. That second step is the topic's suggestion and my reading of it, and I found no physicist who defends it.
+This is the logic of natural selection in biology, where animals that leave more offspring come to make up more of the population. [1, 2] Smolin calls the idea cosmological natural selection. The comparison has a limit, because universes don't compete for food or space. Only the number of children matters.
 
-### Odd alignments
+After enough generations, almost every universe should have constants that are close to a peak for making black holes. [1] If ours is a typical member of the family, it should be too. That gives Smolin his central claim: almost no small change to the constants we measure would increase the number of black holes. [1] He is talking only about small changes near our own values. He doesn't claim that our universe makes the most black holes possible. [1]
 
-The CMB, or cosmic microwave background, is the faint glow left from the early universe. Its large-scale patterns are described by multipoles, numbered ℓ = 2, 3, 4 and so on, where the low numbers are the biggest patterns. [8] In 2005 Kate Land and João Magueijo reported that the preferred axes of ℓ = 2 to 5 point nearly the same way, towards roughly (b, l) = (60, −100) in galactic coordinates. They called it the "axis of evil". [8, 14] A later analysis found the quadrupole and octopole planes lined up with the Solar System's ecliptic, the direction of our motion through the CMB, and the equinoxes. [10]
+This would also explain the stars and the chemistry without mentioning life. As Smolin tells it, the massive stars that leave black holes behind form in cold gas clouds, carbon monoxide is what mainly cools those clouds, and carbon dust helps shield them. [1] A universe set up to make black holes would therefore be set up to make carbon, which living things happen to use.
 
-The Sun and Moon look about the same size in the sky because the Sun is about 400 times wider and about 400 times farther away. [15, 16]
+No such birth has ever been observed. All of this is a hypothesis, and what makes it interesting is that it sticks its neck out.
 
-Dirac's large numbers are ratios near 10<sup>40</sup>: the size of the universe against the size of an electron, and the electric force against gravity between a proton and an electron. In 1937 Dirac argued they might be linked, which would need gravity to weaken as the universe ages. [18]
+## How heavy can a neutron star get?
 
-A simulation fan would add: exact-looking coincidences read as designed, a preferred direction looks like an engine axis, and a matching Moon is a nice touch from a developer. That's the topic's framing, not a source's.
+When a massive star dies, its core can be squeezed into a neutron star, a ball of the densest matter known. [5] A neutron star can only be so heavy. Past a certain ceiling it can't hold itself up, and it collapses into a black hole.
 
-## In plain words
+That ceiling matters for Smolin. A low ceiling turns more dead cores into black holes, which means more children. He argued that nature has a way to lower it: change the mass of one basic particle, the strange quark, without much disturbing how massive stars form and explode. [1, 2] So if evolution has done its work, the ceiling should already be low.
 
-Picture a pub where every table seats the group's regulars, and the ones with the most regulars get bigger tables built. Over years the pub fills with tables of the kind that attract crowds. Smolin's idea is that, with universes as tables. The picture breaks where it matters most: tables get copied from other tables by people who can see them, and Susskind's objection is that a black hole may not pass any information to a baby universe, so there's no copy step. [3]
+The picture below gives the same five dead cores to two universes that differ only in where the ceiling is.
 
-For coincidences, think of arriving at a station at the exact minute two trains stand side by side. It looks arranged. It's just the one stretch of time you were there. For the eclipse, that stretch is about 100 million years wide and humans are in it. [15] The picture breaks for the afterglow. There the pattern is on a single sky we can't rerun, so we can't count how many other patterns we would have called odd. [9]
+![Two panels with the same five dead star cores. With a high ceiling only the heaviest core becomes a black hole. With a low ceiling four of the five do.](opn-12-ceiling.svg "A lower ceiling means more black holes, and so more new universes. Made-up cores and ceilings.")
 
-## Evidence for
+Smolin therefore predicted that no neutron star should be heavier than about 1.6 times the mass of the Sun. [1] When he reviewed the idea in 2006, the well-measured ones were between 1.3 and 1.45 Suns, with one uncertain case that might have been higher. [1] The prediction was holding.
 
-This is the best case that something real is going on, strongest first. It isn't proof of a designed universe.
+In 2010 radio astronomers timed the pulses from a pulsar, a spinning neutron star that sends out regular radio flashes. They found a mass of 1.97 Suns, give or take 0.04. [5] A 2019 study of another pulsar got 2.14 Suns (plus 0.10, minus 0.09). [6] Wikipedia gives a different figure for that second star, 2.08, give or take 0.07, and reports another at 2.35, give or take 0.17, in 2022. [2]
 
-### The Moon match is exact enough to be real
+All of these are well above 1.6. Wikipedia says, though, that better modeling of neutron star interiors later raised the predicted ceiling to 2.0 Suns, and that a star heavier than that would show our universe isn't tuned to make the most black holes. [2] The chart compares the measurements with both figures.
 
-The Sun's width and distance are each about 400 times the Moon's, so both discs measure about half a degree across. [15, 16] During the May 2012 eclipse the Moon covered 94.4% of the Sun's width, and across a year the match swings by a few percent because both orbits are ellipses. [15] That's a measured fact, and nothing in the physics forces the two ratios to agree. [15]
+![A chart of neutron star masses with error bars against two dashed lines at 1.6 and 2.0 Suns. All four measurements lie far above 1.6. The 1.97 value sits just below 2.0. The other three lie above it, though the lower ends of two of their bars come close to it.](opn-12-masses.svg "Every measurement clears 1.6 by a wide margin. Against 2.0 the case is much closer.")
 
-### The afterglow alignments have survived new data
+Against 1.6 there's little doubt: the 2010 star is higher by 0.37 Suns, about nine times its stated uncertainty. Against 2.0 it's closer. The 2019 result is 0.14 above the line, about one and a half times its downward uncertainty of 0.09. The 2.35 figure is 0.35 above, about twice its uncertainty of 0.17. The 2019 authors also give a wider range that they are 95% confident of, 1.96 to 2.34 Suns, and it still includes 2.0. [6]
 
-The quadrupole and octopole alignment showed up in WMAP and was still there in the Planck 2013 data, and a review says it persisted despite changes in cleaning methods, beams and observing strategy. [11] Its probability of being a fluke is given as about 0.2% to 2%, depending on the map. [11] The alignment with the dipole direction is 0.09% to 0.37%. [11] Planck's 2018 team "confirm" several large-scale anomalies and say the temperature statistics are otherwise consistent with the standard model. [12]
+So the measurements haven't flatly ruled out the revised ceiling, but the trend has run the wrong way for the idea.
 
-### Land and Magueijo tried to explain it away and couldn't
+Smolin listed two other predictions. One concerns inflation, a burst of extremely fast expansion thought to have happened in the universe's first instant: a single setting should control both how long it lasted and how lumpy it left things. The other is that few massive stars should have formed very early, before there was much carbon. He reported in 2006 that both were holding up. [1]
 
-They ran 110 simulated noise maps with known instrument effects, and none showed the features. [8] They also tested galactic dust and radio-emission templates and found nothing that matched the CMB direction. [8] Only 5 of 5,000 simulated skies had axes lined up as tightly as the data, which they read as rejecting isotropy at the 99.9% level. [8]
+## Can a baby universe take after its parent?
 
-### Cosmological natural selection makes checkable claims
+Selection needs inheritance. If children don't resemble their parents, a successful parent passes nothing on, and there is nothing to accumulate.
 
-Smolin lists three predictions that were published before the tests, which is what a scientific idea should do. [1] The single-parameter inflation prediction still fit in 2006, as did the lack of early supernovae. [1] Even a critic like Susskind said it deserved more attention than it got. [2]
+Leonard Susskind, another physicist, attacked exactly this point in a 2004 exchange with Smolin on the website Edge.org. Susskind said the idea had deserved far more attention than it got, and then argued that it fails. [2, 3] His grounds were that research on black holes had shown they don't destroy information, and that nothing about a parent universe could survive the passage into a new one. In Susskind's words, "the baby will have no special resemblance to the mother". [3] Stephen Hawking, who had long held that black holes can destroy information, had just reversed that position. [2, 3]
 
-### Large numbers are real numbers
+Smolin answered that Susskind was wrong. If a black hole bounces into a new region, he wrote, some information could end up there, out of our reach but not destroyed, and the results Susskind relied on were partly unproven conjectures. [3] The exchange ended with neither giving way. [3]
 
-The ratio of the electric to the gravitational force between a proton and an electron really is about 10<sup>40</sup>, and the age of the universe in electron-sized time units really is close to it. [18] That's the fact Dirac was explaining, and later authors added ratios near 10<sup>60</sup> and 10<sup>120</sup>. [18]
+A second challenge came from the cosmologist Alexander Vilenkin in 2006. The cosmological constant measures the energy of empty space. Vilenkin argued that making it larger would raise the rate at which black holes form, and concluded that "This falsifies Smolin's conjecture" that the constants are all set to make as many black holes as possible. [4]
 
-## Evidence against
+The extra black holes in this argument would pop out of empty space, the first one only after a time vastly longer than the universe's present age. [1] Smolin replied that this is a calculation, not an observation. It assumes that today's laws can be stretched that far into the future, and the cosmological constant is the quantity he thought physicists understood least. [1] The disagreement hasn't been settled by either paper. [1, 4]
 
-### The neutron-star test now points against Smolin
+Critics have raised other problems. The astrophysicist Joe Silk estimated that our universe falls short of the best possible black hole count by about four orders of magnitude, roughly a factor of 10,000. [2] The physicist John Polkinghorne argued that the evolution needs a single clock running across all the universes, and that none can be supplied: measured that way, short-lived universes with few children would outrun long-lived ones with many. [2] And the mechanism can only tune constants that strongly affect how many children a universe has, a point Smolin himself makes. [3]
 
-In 2006 Smolin gave a top neutron-star mass of about 1.6 Suns. [1] Wikipedia says modelling later pushed the figure to 2.0 and adds that a heavier star "would show" the constants weren't tuned for maximal black-hole production. [2] A 1.97 Sun pulsar came in 2010. [5] A 2019 measurement gave 2.14 (plus 0.10, minus 0.09), and Wikipedia lists 2.35 (plus or minus 0.17) in 2022. [2, 6] By my arithmetic 2.14 is about 1.5 standard errors above 2.0 and 2.35 about 2. That's not decisive, but the trend is the wrong way for the idea. I couldn't open any reply from Smolin to the post-2010 numbers.
+## A Moon that nearly fits the Sun
 
-### No way for the baby to inherit
+The second kind of puzzle needs no other universes. The Sun is about 400 times wider than the Moon, and it's also about 400 times farther away. [15, 16] The two effects cancel, so both look about half a degree across. [16]
 
-Susskind says physicists' work on black holes shows no information gets through, so a baby universe would have no special resemblance to its parent, and with no inheritance there's nothing for selection to work on. [2, 3] Smolin and Susskind disagree on how many universes each black hole makes and on how eternal inflation would flood the count. [3]
+![Two straight lines from an observer's eye enclose both a small nearby Moon and a large distant Sun.](opn-12-sightlines.svg "A small object nearby and a large one far away can fill the same patch of sky. Not to scale.")
 
-### A cleaner counter-example
+Nothing in physics requires this. [15] It's also not exact. The Earth's distance from the Sun varies by about 3% over a year and the Moon's distance from us by about 10%, so their apparent sizes keep shifting. [15] In the eclipse of 20 May 2012 the Moon looked only 94.4% as wide as the Sun, and left a bright ring around its edge. [15]
 
-Alexander Vilenkin argued that raising the cosmological constant, the energy of empty space, would make black holes form faster, and that "This falsifies Smolin's conjecture" that every constant is tuned for black-hole production. [4] Smolin replied in his 2006 paper that Vilenkin's argument leans on unproven physics at huge scales. [1] The two haven't agreed. [1, 4]
+The match is also temporary. The tides that the Moon raises on Earth slowly push it into a higher orbit. [15, 17] Astronauts and robot landers left mirrors on the Moon, and timing laser pulses bounced off them shows it moving away at 3.8 centimeters a year. [15, 17]
 
-### Three older objections
+![Three pictures of the Moon against the Sun. In the distant past the Moon covered it completely. In May 2012 it looked 94.4 percent as wide. About 50 million years from now it is always too small to cover it.](opn-12-drift.svg "As the Moon drifts away it looks smaller, so total eclipses will eventually stop.")
 
-Joe Silk estimated our universe falls about four orders of magnitude short of the best black-hole count. [2] John Polkinghorne objected that short-lived universes with many quick offspring would beat long-lived ones, so evolution needs a universal clock that may not exist. [2] And the idea explains only tuning for stars and carbon chemistry, not the many other constants. [1]
+Earlier, the Moon was closer and looked bigger. At the present rate, in about 50 million years it will never cover the whole Sun again. [15] The rate hasn't always been the same: averaged over the last 620 million years it was 2.17 centimeters a year, about half of today's. [17]
 
-### The afterglow alignments are after-the-fact
+The astrobiologist Caleb Scharf puts the window in which the two look nearly the same size at around 100 million years. We happen to live in it, and Scharf sees "nothing obviously special, just rather good luck". [15]
 
-De Oliveira-Costa's team said three odd features have a combined chance of 1 in 24,000 if you decide on them in advance, but "the multitude of alternative anomalies one could have looked for dilutes the significance". [9] Land and Magueijo themselves note that some of the results are "fickle" because they change from map to map. [8] They found that the "planar" shape of the multipoles, the first reported oddity, wasn't significant. [8] The WMAP chief scientist said "people want to find unusual things". [14] Schwarz and colleagues add that none of the features reaches the 5-sigma standard of particle physics, even though they find it "extremely hard to believe" they're all chance. [11]
+## Big patterns in the oldest light
 
-### Anisotropic expansion is disfavoured
+The third puzzle is harder. When the universe was young it was hot and glowing, and that light still reaches us from every direction, now faded to faint microwaves. It's called the cosmic microwave background, or CMB. It is almost the same temperature everywhere, with differences of a few hundred-thousandths of a degree once the effect of our own motion is removed. [11]
 
-A 2016 test of every kind of anisotropic expansion against Planck found such models disfavoured by 121,000 to 1. [13] That doesn't test the alignment itself, since a lopsided universe isn't the only possible cause, but it removes one explanation. Planck 2018 also found no unambiguous anomalies in the polarisation maps. [12]
+Cosmologists describe those differences as a stack of patterns, from broad to fine, much as a complicated sound can be split into low and high notes. Each pattern has a number, written ℓ, and a low number means big patches. [8]
 
-### The eclipse match has an end date
+![Three discs with patches of gold and blue, the first with the largest patches and the third with the smallest, added together to give a fourth disc with a mottled pattern.](opn-12-ripples.svg "Broad and fine patterns add up to the mottled sky. A simplified diagram, not measured data.")
 
-The Moon gains 3.8 cm of distance a year and in about 50 million years it will appear too small to cover the Sun. [15] Over the last 620 million years it has drifted at 2.17 cm a year on average, about half the present rate. [17] Earlier the Moon was closer, so eclipses in the distant past would have been total. [15] The same article says there's "nothing obviously special, just rather good luck". [15]
+The pattern with ℓ = 1 is simply one side of the sky slightly warmer than the other, mostly because our Solar System is moving. [11] The two after that, ℓ = 2 and ℓ = 3, are the broadest patterns that tell us about the early universe. Each has a shape with a direction built into it, roughly a flat plane along which its patches are arranged. [11]
 
-### Dirac's changing gravity was never found
+In the standard theory of cosmology these patterns are random and independent of each other. [11] There's no reason for the plane of one to agree with the plane of another, or with anything near us.
 
-Gamow noted that Dirac's assumptions don't force a changing G, and no change has been found. [18] Robert Dicke argued in 1961 that the large numbers are a "necessary coincidence" for beings made of stars' chemistry, because they set how stars burn. [18]
+They nearly do agree. WMAP, a NASA satellite, mapped the whole CMB sky, and analyses found the ℓ = 2 and ℓ = 3 planes surprisingly close together. [9, 10] A 2004 team also found them related to directions that belong to our own neighborhood: the plane in which the planets orbit (the ecliptic), the direction the Solar System is moving, and the equinoxes, the two points where Earth's equator plane meets that orbit. [10]
 
-## Existing studies
+![Two spheres. On the left, the planes of the two patterns cross at a wide angle, as random skies would tend to. On the right they nearly coincide, stand at right angles to the plane of the planets' orbits, and face the direction of our motion.](opn-12-axes.svg "What chance would tend to give, and what the satellite maps showed. A simplified diagram, not measured data.")
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Smolin [1] | 2006 | Review of his own predictions and a reply to critics | Not a data study | Three predictions stated as holding, including a top neutron-star mass near 1.6 Suns | Disputed: see the pulsar rows and Vilenkin |
-| Vilenkin [4] | 2006 | Argument from black holes forming in empty space | Calculation | Raising the cosmological constant would raise black-hole production, which "falsifies" the conjecture | Smolin disputes the physics [1] |
-| Demorest and others [5] | 2010 | Radio timing of pulsar J1614-2230 | One star | 1.97 ± 0.04 Suns | Later stars were heavier [6] |
-| Cromartie and others [6] | 2019 | Radio timing of pulsar J0740+6620 | One star | 2.14 (+0.10, −0.09) Suns | Wikipedia lists 2.35 ± 0.17 in 2022 [2] |
-| de Oliveira-Costa and others [9] | 2003 | Statistics on the WMAP year-one map | WMAP first year | Quadrupole-octopole alignment anomalous at the 1-in-60 level, diluted by the number of anomalies one could have sought | Later maps kept it [11] |
-| Land and Magueijo [8] | 2005 | New statistic for axes of multipoles, run on simulated skies | 5,000 simulated skies, 110 noise maps | Axes ℓ = 2 to 5 aligned, isotropy rejected at 99.9%; planarity not significant; no foreground match | Persisted into Planck [11] |
-| Schwarz, Starkman, Huterer and Copi [10] | 2004 | Alignment of multipole planes with solar-system directions | WMAP | Ecliptic and dipole alignments at 99.8% to 99.97% | Persisted into Planck 2013 at 2% to 4% for the ecliptic [11] |
-| Schwarz, Copi, Huterer and Starkman [11] | 2015 | Review of CMB anomalies | Many studies | P-values 0.1% to 2% for the alignments; none at 5 sigma; no clear explanation | Not applicable |
-| Saadeh and others [13] | 2016 | Fit of every kind of anisotropic expansion to Planck | Planck temperature and polarisation | Anisotropic expansion disfavoured, odds 121,000 to 1 | Not applicable |
-| Planck Collaboration [12] | 2019 | Full isotropy and statistics tests, now with polarisation | Planck 2018 maps | Temperature "consistent with the Gaussian predictions" yet anomalies confirmed; no unambiguous polarisation anomalies | Agrees with its 2013 and 2015 releases |
-| Scharf [15], Wikipedia [17] | 2012, 2026 | Orbit arithmetic and laser ranging | Not applicable | Moon recedes 38.30 ± 0.08 mm a year; eclipse match ends in about 50 million years | Measured since the Apollo mirrors [17] |
+In 2005 Kate Land and João Magueijo of Imperial College London found that the preferred directions of the patterns from ℓ = 2 up to ℓ = 5 all point roughly the same way. They named it the "axis of evil". [8, 14]
 
-Nothing I found tests the simulation reading of any of these. The rows show tests of the physics only.
+To see how unusual that is, they had a computer make 5,000 random skies of the kind the standard theory predicts, including the satellite's noise and blur. Only 5 had directions lined up more tightly than the real sky's. [8] In their terms, that rejects the idea of a sky with no preferred direction at the 99.9% level. [8]
 
-## What people get wrong
+![A grid of 5,000 small dots with five picked out in gold.](opn-12-skies.svg "Each dot stands for one random sky. Only 5 in 5,000 were lined up more tightly than the real one.")
 
-The popular version on the left, and what the sources I opened say.
+The obvious suspects are faulty data. Microwaves from our own galaxy lie in front of the CMB, so Land and Magueijo ran the same test on maps of that galactic glow and found nothing matching. They also checked 110 simulated maps of instrument noise, and none showed the effect. [8]
 
-| The claim | What the source shows | Source |
-|---|---|---|
-| "The Moon fits the Sun exactly, so someone built it." | The match is within a few percent at best, shifts through the year, and the Moon is leaving at 3.8 cm a year. | Scharf [15]; Wikipedia [17] |
-| "Total eclipses have always looked like this." | The Moon was closer in the past, so eclipses would have been total. In about 50 million years none will be. | Scharf [15] |
-| "The axis of evil proves Earth is at the centre of the universe." | The finding is an alignment of the largest CMB patterns, at 0.1% to 2% odds, and nobody has said what causes it. Planck 2018 finds the temperature data otherwise consistent with the standard model. | Schwarz and others [11]; Planck [12] |
-| "The axis of evil was debunked." | It persisted from WMAP into Planck, and the 2015 review says "numerous detailed investigations" haven't explained it. It also hasn't reached 5 sigma. | Schwarz and others [11] |
-| "Smolin predicted the neutron-star limit and was right." | The 1.6 figure was raised to 2.0 after modelling, and stars of 2.14 and 2.35 Suns have since been reported. | Smolin [1]; Wikipedia [2]; Cromartie [6] |
-| "Black holes are known to create universes." | That's the hypothesis, not an observation, and Susskind argues the baby couldn't inherit anything. | Wikipedia [2]; Edge [3] |
-| "Smolin's idea is a simulation theory." | It was built as a rival to the anthropic principle and has no designer in it. The designed-universe version is Gardner's. | Smolin [1]; Wikipedia [7] |
-| "Dirac showed the constants of nature change." | He proposed it, and no change in the gravitational constant has been found. | Wikipedia [18] |
+A second satellite, Planck, then mapped the sky with different instruments and observing methods. [11] A 2015 review by Dominik Schwarz and colleagues reported that the alignment was still there. [11] It gave these figures, each being how often a random sky would do at least as well:
 
-## People and story
+| What lines up | How often by chance |
+|---|---|
+| The ℓ = 2 and ℓ = 3 planes with each other [11] | 0.2% to 2%, depending on the map |
+| Both, at right angles to the ecliptic [11] | 2% to 4% |
+| Both, with the direction of our motion [11] | 0.09% to 0.37% |
 
-Lee Smolin, at the Perimeter Institute in Canada, first proposed cosmological natural selection in 1992 and wrote it up for general readers in The Life of the Cosmos in 1997. [1, 2] In 2004 Edge.org staged a written exchange between him and Leonard Susskind. Susskind said the idea had been overlooked and deserved more than it got, then argued that it fails, because information doesn't survive the trip into a black hole. [2, 3] Susskind tied the dispute to the black-hole information fight with Stephen Hawking, which Hawking later conceded. [3] Alexander Vilenkin's 2006 paper came two years later, and Smolin answered it in the same year. [1, 4]
+Schwarz said that "for a long time, part of the community was hoping that this would go away, but it hasn't". [14]
 
-Kate Land and João Magueijo of Imperial College London named the "axis of evil" in 2005. [8, 14] Charles Bennett, WMAP's chief scientist, said the stir was partly human: "people want to find unusual things". [14] Dominik Schwarz of Bielefeld, who co-wrote the 2004 and 2015 papers, said that for a long time part of the community "was hoping that this would go away, but it hasn't". [10, 11, 14] Lawrence Krauss was quoted as saying the results meant either all of science is wrong or the data are. [14]
+## Why a rare-looking pattern can still be chance
 
-Hermann Weyl noticed the first large-number ratio in 1919 and Arthur Eddington built on it in 1931. [18] Dirac's 1937 reply was that the numbers tie to the age of the universe, and Robert Dicke's 1961 answer was that we could only exist at a time when they hold. [18] Caleb Scharf, an astrobiologist at NASA Ames, wrote the eclipse piece. [15] James Gardner, a lawyer and amateur cosmologist, extended Smolin's idea to universes built by intelligence. [7]
+A figure like 0.1% doesn't mean there's only a 0.1% chance that this is a fluke. It means that if you name this one pattern and then make random skies, 1 in 1,000 will show it that strongly. The catch is that nobody named the pattern beforehand. People looked at the sky first and noticed what stood out.
 
-## Existing media
+Here is why that matters. Suppose you check a random sky for 20 unrelated oddities, each with a 1 in 20 chance of appearing. The chance that none appears is 19/20 multiplied by itself 20 times, about 36%. So about 64% of perfectly random skies would show at least one "1 in 20" surprise.
 
-I haven't watched or read any of these in full. What I know about each comes from the pages I opened, which aren't evidence.
+A 2003 team led by Angelica de Oliveira-Costa made this point about real features of the WMAP sky. They listed three: the ℓ = 2 pattern was unusually weak (1 in 20), the ℓ = 3 pattern unusually flat (1 in 20), and the two unusually well aligned (1 in 60). [9] Multiply them and you get 20 × 20 × 60, or 1 in 24,000, if you had chosen all three in advance. The authors warned that "the multitude of alternative anomalies one could have looked for dilutes the significance of such a posteriori statistics". [9] "A posteriori" means chosen after seeing the data.
 
-The Edge.org exchange between Smolin and Susskind is the best single read for the evolving-universe argument, because both sides get their say. [3] Scharf's Scientific American blog post is a short, clear piece on the eclipse match and its end date. [15] Smolin's book The Life of the Cosmos is cited in the sources I read, but I haven't opened it. [2]
+Land and Magueijo found an example of this themselves. The flatness of the individual patterns, one of the first oddities reported, stopped being surprising once their computer skies were allowed to have any kind of shape, not only flat ones. [8] The shared direction survived that test. [8]
 
-Overdone, in my view: "the Moon is a coincidence, so it was designed" posts, which skip the fact that the match is already drifting. What I couldn't find is a piece that follows the neutron-star test from 1992 to the 2.35-Sun pulsar and asks what Smolin says now, or one that lines up the three coincidences by what chance would predict. I haven't searched video sites.
+With most experiments you could settle the matter by running it again. Here you can't, because there is only one sky to observe. [11] Planck's maps rule out many faults peculiar to WMAP, but both satellites were looking at the same universe.
 
-## What would prove it wrong
+People who study the data still disagree. Schwarz and colleagues note that none of these oddities reaches "5 sigma", the far stricter bar physicists use before announcing a new particle, yet they find it "extremely hard to believe" that all the odd features they list are chance, unless those features share a cause. [11] Those features include more than the alignment. Charles Bennett, WMAP's chief scientist, pointed the other way: "people want to find unusual things". [14]
 
-### Already tried
+There are also technical doubts. Wikipedia's summary reports studies arguing that errors in handling the data, including how the galaxy is blocked out of the maps, can remove the statistical significance of several anomalies, this one among them. [14] And the 2015 review says tests of whether the two aligned patterns are also tied to the ecliptic or our motion, once their tie to each other is taken into account, were inconclusive. [11]
 
-- Measure heavy neutron stars. Stars of 1.97, 2.14 and 2.35 Suns now sit above the 1.6 and 2.0 limits given for the idea. [2, 5, 6]
-- Check whether the afterglow alignment is dust or instrument noise. Land and Magueijo's templates and 110 noise maps showed nothing like it. [8]
-- Repeat the CMB analysis on a new telescope. Planck 2013 and 2018 kept the large-scale anomalies. [11, 12]
-- Test a lopsided universe as the cause. Anisotropic expansion is disfavoured 121,000 to 1. [13]
-- Look for Dirac's weakening gravity. No change in G found. [18]
+The Planck team's 2018 analysis holds both sides. It found the temperature map "consistent with the Gaussian predictions" of the standard theory, meaning the random kind of sky that theory expects, while confirming that several large-scale anomalies are there. [12] It also looked at a second property of the light, its polarization (the direction in which the waves vibrate), and found no unambiguous matching anomalies, though leftover instrument errors limit some of those tests. [12]
 
-### Not yet run
+One possible cause has fared badly. A 2016 study asked whether the universe as a whole expands faster in some directions than others, or rotates, and tested every form of this against Planck data. It found the odds against to be 121,000 to 1. [13] That removes one explanation without explaining the alignment.
 
-- A written, dated neutron-star limit for cosmological natural selection, with its error, followed by a mass measurement tight enough to settle it. [My suggestion; the 1.6 versus 2.0 gap shows why.]
-- Fix the list of CMB statistics before looking at new data, then score the alignments only on those. Planck's polarisation data gave no unambiguous anomalies in the range tested. [My suggestion; [9] explains the difficulty and [12] gives the polarisation result.]
-- Count the near-matches first. List every pair of ratios in the Solar System that agree within a few percent, then see where the Sun-Moon pair ranks. [My suggestion; [15] gives the facts.]
-- A simulation-specific test: a grid or engine axis should be a fixed direction on the sky, not tied to our Solar System's plane. The reported alignment with the ecliptic points the other way. [My suggestion; [10] gives the alignment.]
+The finding also doesn't put Earth at the center of the universe. It is an alignment among the broadest patterns, nobody has established what causes it, and after many investigations there is still no clear explanation. [11]
 
-## Rabbit holes
+## Numbers too big to match by accident?
 
-- Smolin starts from the claim that physical constants look finely tuned. [PHY-8](phy-8-fine-tuning.md) covers how narrow those windows are and how people argue about them, and [PHL-1](phl-1-bostrom-multiverse.md) covers multiverse thinking and Bostrom's argument.
-- Eternal inflation makes a vast supply of universes, and Smolin says his black-hole route and that route could both be true, with the second flooding the count. [1] How a count of universes would be weighed is the heart of the disagreement. [1, 3]
-- Gardner's "Selfish Biocosm" turns the loop around: intelligence is the thing that makes the next universe. [7] I found no test for it.
-- Why would the ecliptic matter to a feature billions of years old? If it's real, that points to something local, such as the Solar System's own light or the cleaning method. If it's a fluke, nothing needs explaining. [10, 11] That's my reading, not a published conclusion.
-- The "1.6 to 2.0" revision is worth tracing to its original source. I only have Wikipedia's wording. [2]
-- [GLI-3](gli-3-coincidence-and-psi.md) covers the same trap on a human scale, where striking coincidences are expected from large numbers. [PHY-12](phy-12-tests.md) covers tests of the simulation idea.
-- Hypothesis A, a language model driving a persona, doesn't touch cosmology directly. See [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md). I found no link.
+The last puzzle is older. Take a proton and an electron, the two particles in a hydrogen atom. The electric pull between them is stronger than their gravity by a factor of about 10<sup>40</sup>, which is a 1 followed by 40 zeros. Now measure the age of the universe using, as your tick, the time light takes to cross a tiny distance that physicists call the radius of the electron. You get a number of roughly the same size. [18]
 
-## Content kit
+Hermann Weyl noticed a large-number match of this kind in 1919, and Arthur Eddington built on it in 1931. [18] In 1937 Paul Dirac argued that the two numbers must be linked. Since one of them includes the age of the universe, which keeps growing, the other must grow too. That would require gravity to get steadily weaker. [18]
 
-### 60-second script
+That's a claim you can test. George Gamow pointed out that Dirac's assumptions don't strictly require it, and in any case no change in the strength of gravity has been found. [18]
 
-What if universes had babies? Physicist Lee Smolin said black holes might spawn new universes with slightly changed constants. Universes with more black holes win. [1, 2]
+In 1961 Robert Dicke offered a different explanation. These numbers control how stars burn, and beings made of the elements stars produce could only be around when the match roughly holds. [18] On this view the coincidence is real, but we were bound to see it. Later writers have added further ratios near 10<sup>60</sup> and 10<sup>120</sup>. [18]
 
-It made a prediction: no neutron star heavier than about 1.6 Suns. [1] Wikipedia says that was later raised to 2.0. [2] A 2019 pulsar came in at 2.14. [6]
+## Does any of this point to a simulation?
 
-Now the sky. The Moon covers 94% of the Sun's width, close enough to look arranged. [15] But the Moon is drifting away 3.8 centimetres a year, and in about 50 million years it won't cover the Sun. [15]
+The [simulation hypothesis](phl-1-bostrom-multiverse.md) is the idea that our world, including us, is a computer simulation run by someone else. None of the research on these puzzles tests it, so the most anyone can do is reason about what each one would show if it held up.
 
-The biggest patterns in the Big Bang's afterglow line up with our Solar System's plane. [8, 10] Odds of a fluke: 0.1% to 2%. [11] But nobody picked those patterns in advance. [9]
+Smolin's idea is no help to it. It was built as a rival to the anthropic principle, and no designer or computer appears in it. [1] James Gardner, a lawyer and amateur cosmologist, did add design: in Gardner's proposal, highly advanced intelligences create baby universes built to give rise to new intelligent life. [7] That is still a physical universe, not a program.
 
-Simulation? Nothing here needs one. A real puzzle, though.
+You could push it further and say that programmers often tune a system by running many versions and keeping the best, so a simulator might be doing that with universes. It's possible to imagine. But no evidence favors it, and it predicts nothing that Smolin's version doesn't.
 
-### Slide outline
+For the sky alignments, the strongest case would be this: a preferred direction is the sort of trace a computing grid might leave. The difficulty is that the reported directions are tied to our planets' orbits and our motion. There's no obvious reason a grid built into space would care which way our planets go around. You could answer that the simulator centers everything on us, but an answer that can absorb any direction at all predicts no particular one.
 
-1. Title over the Sun and Moon picture
-2. Smolin's idea: black holes spawn universes [1, 2]
-3. The fitness landscape: more black holes, more children [1]
-4. Susskind's objection [3]
-5. The neutron-star test: 1.6, 2.0, 2.14 [1, 2, 6]
-6. The Moon and Sun: 400 and 400 [15, 16]
-7. The Moon is leaving: 3.8 cm a year [15, 17]
-8. The axis of evil: 5 in 5,000 [8]
-9. The look-elsewhere problem [9, 11]
-10. Planck 2018 and the 121,000 to 1 test [12, 13]
-11. Dirac's 10<sup>40</sup> and Dicke's reply [18]
-12. Rating: Contested, simulation link None
+The eclipse match and the large numbers look designed mostly because they're striking. A striking match is evidence only if you can say how many other matches would have impressed you just as much, the same difficulty that comes up with [everyday coincidences](gli-3-coincidence-and-psi.md). And both already have ordinary explanations on offer: luck during a passing window, and the conditions needed for anyone to be there to notice.
 
-### Short quotes
+So the [case for testing the simulation idea](phy-12-tests.md) gets nothing here. A version that could be tested would have to say in advance what a simulated sky should show that an unsimulated one shouldn't.
 
-Each is matched against its source by the page checker.
+## What could settle the open questions
 
-> "This falsifies Smolin's conjecture" [4]
+Several checks have already been run. Heavy neutron stars have been weighed, and they exceed 1.6 Suns. [5, 6] Galactic glow and instrument noise were tested as causes of the alignment and didn't reproduce it. [8] A second satellite saw the large-scale anomalies too. [11, 12] A lopsided expansion was tested and strongly disfavored. [13] A change in the strength of gravity was looked for and not found. [18]
 
-> "the baby will have no special resemblance to the mother" [3]
+Other checks would help. The ones below are suggestions drawn from the arguments above, not proposals by any of the researchers. For Smolin, the need is a firm ceiling, stated with its own margin of error, and a star measured precisely enough to fall clearly on one side of it.
 
-> "the multitude of alternative anomalies one could have looked for dilutes the significance of such a posteriori statistics" [9]
+For the sky, the fix is to write down the list of oddities to look for before seeing fresh data, and score only those. Polarization is the natural place, since it's a partly separate view of the early universe.
 
-> "consistent with the Gaussian predictions" [12]
+For the eclipse, you'd count all the pairs of quantities in the Solar System that might have matched within a few percent, then ask how remarkable it is that one did.
 
-> "extremely hard to believe" [11]
+The studies themselves, oldest first:
 
-> "people want to find unusual things" [14]
+| Year | Who | What they did | What they found | Status |
+|---|---|---|---|---|
+| 2003 | de Oliveira-Costa and others [9] | Statistics on WMAP's first year | Alignment of ℓ = 2 and 3 at 1 in 60, weakened by after-the-fact choice | Original analysis |
+| 2004 | Schwarz, Starkman, Huterer and Copi [10] | Compared pattern planes with Solar System directions | Unusual alignments with the ecliptic, our motion and the equinoxes | Original analysis |
+| 2005 | Land and Magueijo [8] | Tested preferred directions against simulated skies | ℓ = 2 to 5 aligned; flatness not significant | New method, same WMAP sky |
+| 2006 | Smolin [1] | Reviewed his predictions and replied to Vilenkin | Judged all three predictions to be holding | Self-assessment |
+| 2006 | Vilenkin [4] | Theoretical argument | Smolin's central claim is false | Disputed by Smolin [1] |
+| 2010 | Demorest and others [5] | Timed one pulsar | 1.97 Suns | Original measurement |
+| 2012 | Scharf [15], with laser ranging [17] | Eclipse geometry and Moon distance | Match is temporary; about 50 million years left | Explanation, not a new study |
+| 2015 | Schwarz, Copi, Huterer and Starkman [11] | Review of CMB anomalies | Alignments persist; none reaches 5 sigma | Review, partly the authors' own work |
+| 2016 | Saadeh and others [13] | Tested lopsided or rotating universes | Strongly disfavored | Original analysis |
+| 2019 | Cromartie and others [6] | Timed another pulsar | 2.14 Suns | Original measurement of a different star |
+| 2019 | Planck Collaboration [12] | Full statistics of Planck's 2018 maps | Anomalies confirmed in temperature; no unambiguous match in polarization | Follows its own 2013 and 2015 releases |
 
-> "nothing obviously special, just rather good luck" [15]
+## Where this leaves things
 
-> "necessary coincidence for intelligent beings" [18]
+The eclipse match and the Moon's retreat are measured facts, and the match is a passing one. The alignments in the microwave sky are really in the maps. Whether they mean anything is open, and with only one sky it may stay open for a long time. If they do turn out to mean something, the lesson would be about the early universe or about how the maps are made.
 
-### Visual ideas
+Smolin's evolving universes remain speculation. The idea has the merit of making claims that could fail, and its best-known one, the neutron star ceiling, has come under strain: clearly so at 1.6 Suns, less clearly at 2.0. The argument over whether a baby universe can inherit anything ended without agreement.
 
-- The Sun and Moon picture at the top. Drawn for this project, so it's free to use.
-- A chart of neutron-star masses from 1.97 to 2.35 against the 1.6 and 2.0 lines. Needs drawing; uses [2, 5, 6].
-- A sky map with the quadrupole and octopole axes marked. Needs drawing from the Planck data. Planck's maps belong to ESA, so ask before reusing.
-- A timeline of the Moon's recession from now to 50 million years. Needs drawing; uses [15, 17].
-- Photos of eclipses belong to their photographers. Ask before reusing.
+Dirac's weakening gravity hasn't turned up.
 
-## Sources and gaps
+As for a simulation, the link is none. Nothing here requires a programmer, and none of the simulation-flavored readings predicts something that ordinary physics and chance don't.
 
-What I couldn't open or settle:
+## Sources
 
-- I read Smolin's 2006 paper in part: its summary, the predictions and the Vilenkin reply. I didn't read every section or any later Smolin paper, so I don't know if he has answered the post-2010 neutron-star results.
-- The "1.6 raised to 2.0" revision and the 2.08 and 2.35 pulsar figures come from Wikipedia, which cites other papers I didn't open. Wikipedia's 2.08 for J0740+6620 differs from the 2.14 in the 2019 abstract, and I haven't resolved which is the latest.
-- Vilenkin, Demorest and Cromartie, de Oliveira-Costa, Schwarz 2004, Planck 2018 and Saadeh were read as abstract pages, not full papers. I haven't read their methods or checked their numbers.
-- The Planck 2018 paper itself did not open as a PDF. Planck 2013 opened but I only skimmed its tables and didn't use it. I didn't read the Planck 2015 isotropy paper, which several claims rest on through the 2015 review.
-- Schwarz and colleagues' 2015 review was read in part. The quoted p-values come from its table and text, and I haven't checked them against the Planck papers.
-- Wikipedia's axis-of-evil page cites Bennett, Schwarz and Krauss from news pieces I didn't open. It also says Planck 2013 found stronger evidence for the anisotropy, which I haven't checked.
-- I didn't find a source computing how surprising the Sun-Moon match is. The "within a few percent" is Scharf's own numbers. [15]
-- Dirac's ratios and Dicke's reply come from Wikipedia only. I didn't open Dirac's 1937 paper or Dicke's.
-- I opened no film, video or book. The Life of the Cosmos is named only because the pages I read cite it.
-- Status for 2026: I found no newer neutron-star or CMB-alignment result than those listed. That could be a gap in my search.
+Several papers were checked only through their summaries (abstracts), and others in part; the list shows which. The revised 2.0 ceiling and the 2.08 and 2.35 masses rest on Wikipedia alone, as does the history of the large numbers. No later response from Smolin to the heavier stars was checked, and his other two predictions were not compared with observations made after 2006.

@@ -24,3 +24,8 @@
 200	https://www.lesswrong.com/posts/ZLAnH5epD8TmotZHj/you-can-in-fact-bamboozle-an-unaligned-ai-into-sparing-your	You can, in fact, bamboozle an unaligned AI into sparing your life — LessWrong	2026-12-22
 200	https://www.lesswrong.com/posts/r2aAGgfFcFfRikEdb/why-models-believe-in-skepticism	Why models believe in skepticism — LessWrong	2026-12-22
 ERR PdfStreamError	https://arxiv.org/pdf/2305.16291v2		2026-12-22
+200	https://arxiv.org/pdf/2304.03442	PDF	2026-12-24
+ERR PdfStreamError	https://arxiv.org/pdf/2305.16291		2026-12-24
+ERR PdfStreamError	https://arxiv.org/pdf/2512.04797		2026-12-24
+200	https://arxiv.org/html/2305.16291v2	Voyager: An Open-Ended Embodied Agentwith Large Language Models	2026-12-24
+200	https://arxiv.org/html/2512.04797v1	SIMA 2: A Generalist Embodied Agent for Virtual Worlds	2026-12-24

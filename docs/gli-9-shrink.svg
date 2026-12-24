@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes gli-9-sh-bar{0%,20%{transform:scaleY(.571)}55%,95%{transform:scaleY(1)}100%{transform:scaleY(.571)}}
+.gli-9-sh-bar{transform-origin:710px 330px;animation:gli-9-sh-bar 10s ease-in-out infinite}
+@keyframes gli-9-sh-gap{0%,55%{opacity:0}62%,95%{opacity:1}100%{opacity:0}}
+.gli-9-sh-gap{animation:gli-9-sh-gap 10s linear infinite}
+}</style>
+<text x="20" y="30" fill="#fff" font-weight="bold">Relief reported in each group</text>
+<text x="190" y="70" fill="#fff" text-anchor="middle" font-weight="bold">Earlier trials</text><line x1="40" y1="330" x2="340" y2="330" stroke="#c4bdf3" stroke-width="2"/><rect x="90" y="120" width="80" height="210" rx="4" fill="#ffc62e"/><text x="130" y="358" fill="#ffc62e" text-anchor="middle">drug</text><text x="250" y="358" fill="#c4bdf3" text-anchor="middle">dummy</text>
+<rect x="210" y="230" width="80" height="100" rx="4" fill="#c4bdf3"/>
+<line x1="302" y1="120" x2="326" y2="120" stroke="#fff" stroke-width="3"/><line x1="302" y1="230" x2="326" y2="230" stroke="#fff" stroke-width="3"/><line x1="314" y1="120" x2="314" y2="230" stroke="#fff" stroke-width="3"/><line x1="170" y1="120" x2="302" y2="120" stroke="#fff" stroke-width="2" stroke-dasharray="4 6"/><text x="334" y="182.0" fill="#fff">lead</text>
+<text x="650" y="70" fill="#fff" text-anchor="middle" font-weight="bold">Later trials</text><line x1="500" y1="330" x2="800" y2="330" stroke="#c4bdf3" stroke-width="2"/><rect x="550" y="120" width="80" height="210" rx="4" fill="#ffc62e"/><text x="590" y="358" fill="#ffc62e" text-anchor="middle">drug</text><text x="710" y="358" fill="#c4bdf3" text-anchor="middle">dummy</text>
+<rect class="gli-9-sh-bar" x="670" y="155" width="80" height="175" rx="4" fill="#c4bdf3"/>
+<g class="gli-9-sh-gap"><line x1="762" y1="120" x2="786" y2="120" stroke="#fff" stroke-width="3"/><line x1="762" y1="155" x2="786" y2="155" stroke="#fff" stroke-width="3"/><line x1="774" y1="120" x2="774" y2="155" stroke="#fff" stroke-width="3"/><line x1="630" y1="120" x2="762" y2="120" stroke="#fff" stroke-width="2" stroke-dasharray="4 6"/><text x="794" y="144.5" fill="#fff">lead</text></g>
+<text x="450" y="402" fill="#c4bdf3" text-anchor="middle">Drug bar: same height. Dummy bar: taller. Lead: smaller.</text>
+</svg>

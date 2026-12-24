@@ -2,13 +2,13 @@
 id: mnd-4
 title: Is what we see a user interface, not reality?
 covers: [mnd-4]
-updated: 2026-12-22
-phenomenon: {rating: Contested, reason: "The narrow claim, that perception is tuned to usefulness and not to accuracy, is mainstream and its strong form is disputed. The wider claims about conscious agents and the end of spacetime are speculation."}
-link: {rating: Weak, reason: "Hoffman says the world is an interface but not a computer simulation, and his own 2024 paper says any simulation we live in runs on consciousness, not a computer. That gives Bostrom's argument nothing to count."}
+updated: 2026-12-23
+phenomenon: {rating: Contested, reason: "That natural selection rewards what helps an animal survive and reproduce, and not accuracy for its own sake, is not seriously disputed. Whether this leaves our perception unlike reality is disputed. The wider claims about conscious agents and spacetime are speculation."}
+link: {rating: Weak, reason: "Hoffman says the world is an interface but not a computer simulation. His 2024 paper with Prentner says any simulation we live in runs in consciousness, so arguments about computer simulations don't carry straight over. The resemblance is an analogy, not evidence."}
 art: {file: mnd-4.svg, alt: "A desktop with one purple folder icon, joined by a dotted line to a tangle of wires and chips behind it", caption: "The icon is useful because it hides the wiring. Whether the wiring looks anything like the icon is the whole dispute."}
 sources:
   1: {title: "The Interface Theory of Perception and the commentaries on it (Psychonomic Bulletin & Review special section, records from Europe PMC)", who: "Donald Hoffman, Manish Singh, Chetan Prakash; Hickok; Schlesinger; McLaughlin and Green", year: 2015, url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22interface%20theory%20of%20perception%22%20AND%20PUB_YEAR:2015&resultType=core&format=json&pageSize=25", read: abstract}
-  2: {title: "Natural selection and veridical perceptions (record from Europe PMC)", who: "Justin Mark, Benjamin Marion, Donald Hoffman, Journal of Theoretical Biology", year: 2010, url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Natural%20selection%20and%20veridical%20perceptions%22&resultType=core&format=json", read: abstract}
+  2: {title: "Natural selection and veridical perceptions (record from Europe PMC)", who: "Justin Mark, Brian Marion, Donald Hoffman, Journal of Theoretical Biology", year: 2010, url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Natural%20selection%20and%20veridical%20perceptions%22&resultType=core&format=json", read: abstract}
   3: {title: "Fitness Beats Truth in the Evolution of Perception (record from Europe PMC)", who: "Chetan Prakash, Kyle Stephens, Donald Hoffman, Manish Singh, Chris Fields, Acta Biotheoretica", year: 2021, url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:33231784&resultType=core&format=json", read: abstract}
   4: {title: "Fact, Fiction, and Fitness", who: "Chetan Prakash, Chris Fields, Donald Hoffman, Robert Prentner, Manish Singh, Entropy", year: 2020, url: "https://www.mdpi.com/1099-4300/22/5/514", read: part}
   5: {title: "Flexible Goals Require that Inflexible Perceptual Systems Produce Veridical Representations", who: "Marlene Berke, Robert Walter-Terrill, Julian Jara-Ettinger, Brian Scholl, Cognitive Science", year: 2022, url: "https://par.nsf.gov/servlets/purl/10573683", read: part}
@@ -33,238 +33,187 @@ sources:
 ---
 ## Hook
 
-Maybe. Donald Hoffman, a cognitive scientist at the University of California, Irvine, argues that evolution didn't build your eyes to show you the world. It built them to show you a handful of icons that keep you alive, the way a desktop folder keeps you from reading the disk. [12]
+Your eyes seem to show you the world as it is, with its trees, cups and snakes sitting out there whether you look or not. Donald Hoffman, a cognitive scientist at the University of California, Irvine, argues that evolution built them to do something else: to show you a handful of icons that keep you alive. [12]
 
-The narrow version is respectable and half-proved: what you see is tuned to usefulness, and plenty of it is not a copy of the world. The strong version, that none of it resembles reality, rests on simulations that a Yale team showed flip when an animal has more than one goal. [5] Hoffman's further step, that conscious agents sit behind spacetime, is a proposal with no test yet. [16]
+If Hoffman is right, the things you see are less like a photograph and more like the folders on a computer screen. That sounds a lot like living inside a simulation, and it rests on arguments you can follow and check for yourself.
 
-## Verdict
+## The desktop comparison
 
-I'm rating the topic as two claims, because the evidence for them is very different.
+Think about a file on your computer. On the screen it might be a blue rectangle in the lower right corner. The file itself isn't blue or rectangular, and it doesn't live in the lower right corner of the machine. The icon is useful all the same, because it tells you what to click and hides circuitry you have no need to see. [12]
 
-The narrow perception claim is Contested. That perception is shaped by what pays, not by accuracy, is hardly disputed. That the best perceivers carry no accurate information about the world at all is disputed. Hoffman's own group proved a theorem and ran simulations that say so. [2, 3] An independent Yale team reran them and got the same result for one goal, then got the opposite once the animal had many goals. [5] A 2021 preprint reran them too and found the interface wins until the environment changes drastically. [7] Hoffman answers that grouping goals into objects restores his result, though I only found that answer in an interview. [6]
+Hoffman's proposal, which he calls the interface theory of perception, is that your senses work the same way. Space is the desktop, and objects such as apples and trains are the icons. [1] Their shapes and colors tell you what to do, and need not tell you what is really there. [12]
 
-The wide metaphysics is Speculation. Conscious agents, spacetime as a projection, and a link to the amplituhedron come from Hoffman's own papers. I found no physicist who endorses them and no test that has been run. [16, 17, 18] Hoffman has said as much himself: "my theory of conscious agents is probably wrong". [6]
-
-My rating of the simulation link is Weak. Hoffman denies that this is a computer simulation, though his 2024 paper with Prentner calls our world a simulation "instantiated, not digitally, but in consciousness". [14, 15] Nothing in that gives Bostrom's counting argument a reason to apply. The headset image does resemble a simulation, but it works as an analogy, not as evidence for one.
-
-My read: keep the icon analogy, which is a good way to think about perception. Be sceptical that it proves much about reality.
-
-## The theory
-
-Hoffman's case has three steps, each bigger than the last. Supporters would defend the first two and many would pass over the third.
-
-### Step 1: fitness beats truth
-
-Evolution rewards what raises your chances of having offspring, not what's true. In his 2010 paper with Mark and Marion, Hoffman put "interface games" on a computer: artificial animals with different ways of perceiving compete for resources. The finding was that "veridical perceptions can be driven to extinction by non-veridical strategies that are tuned to utility rather than objective reality". [2] ("Veridical" means accurate to the world.)
-
-Hoffman's example, as he told Quanta, is water. If more water always meant more fitness, seeing the true amount would win. But real payoffs are bell-shaped: too little and you die of thirst, too much and you drown. An animal that sees only "red" for the extremes and "green" for the middle does better than one that sees the real amounts, and it does so while seeing less. [12]
-
-In 2021 the group published a formal result, the Fitness-Beats-Truth theorem. Its authors say it shows that a strategy that simply maximises expected fitness, with no attempt to estimate the true state of the world, "does consistently better", and that the advantage grows with the size of the perceptual space. [3] A companion paper in 2020 proves that, as worlds get large, the chance that a payoff function preserves a given structure, such as an ordering, "goes to zero". [4]
-
-### Step 2: space and objects are icons
-
-Hoffman then moves from "perception is not exhaustive" to "perception doesn't resemble the world". In the 2015 paper he writes that "our perceptions of space-time and objects do not entail (by the Invention of Space-Time Theorem) that objective reality has the structure of space-time and objects". [1] Space is the desktop and objects are the icons. Taking snakes and trains seriously is not the same as taking them literally: "a logical flaw to think that if we have to take it seriously, we also have to take it literally". [12]
+That doesn't make the icons unimportant. You shouldn't pick up what looks like a snake or step in front of what looks like a train, just as you shouldn't carelessly drag an important file to the trash. Hoffman's point is that taking something seriously and taking it literally are different things. [12]
 
 > "a logical flaw to think that if we have to take it seriously, we also have to take it literally" [12]
 
-### Step 3: conscious agents behind the interface
+A comparison is not an argument, though. Desktops are designed by people who know what's inside the machine, and your senses weren't designed by anyone who did. Most of us assume they were shaped to be accurate: an ancestor who saw the tiger correctly lived longer than one who didn't.
 
-If the desktop hides something, what is behind it? Hoffman proposes conscious agents, defined mathematically as a set of experiences, a set of actions and rules linking them. Networks of agents give new agents, "conscious agents all the way down". [12] Physics enters through the claim that spacetime is "doomed", meaning it can't be the bottom layer, and through a map from agent dynamics to a mathematical object in particle physics called the amplituhedron. [16, 17] His headline claim: "a particle in spacetime is a projection of the Markovian dynamics of a communicating class of conscious agents". [16]
+Hoffman says this gets evolution wrong. [12] Natural selection doesn't check whether a creature's picture of the world is true. It only counts which creatures leave more offspring. Biologists call that success fitness, and the question is whether the fittest way of seeing is also the most accurate one.
 
-The simulation question comes up here. Hoffman says the interface is not a computer simulation, but a "simulation in consciousness". The Rabbit holes section takes that up. [15]
+Hoffman has worked on vision for decades. He took a doctorate at MIT in 1983 under David Marr, a pioneer of computer vision, and joined the faculty at Irvine. [22] He has said the question that drove him as a teenager was "are we machines?", partly because he was reading science while his father, a minister, preached something else. [12] The interface idea reached a wide audience through a 2015 TED talk and a 2019 book, *The Case Against Reality*. [22]
 
-## In plain words
+## A game where truth competes with usefulness
 
-Think of a computer desktop. A blue folder in the bottom right corner tells you where a file is and what you can do with it. It says nothing true about the file itself, which isn't blue, isn't a folder and doesn't sit in a corner. You can't work out the disk's wiring from the desktop, and you don't want to. That is Hoffman's own picture. [12]
+You can't rerun the history of life, so Hoffman and his students built a small version inside a computer. In 2010, Justin Mark, Brian Marion and Hoffman described what they called "interface games", in which artificial animals with different ways of perceiving compete for resources. [2, 6]
 
-Now add the claim: your senses are the desktop and a tree, a car or a snake is the folder. The shape and colour tell you what to do, not what the thing is.
+Here is how such a game works, using numbers from a later study that rebuilt it. There is one resource, say water, that comes in 11 amounts, numbered 1 (very little) to 11 (a great deal). Each amount is worth some number of fitness points. The rule that turns an amount into points is called a payoff function. [5]
 
-The analogy breaks in three places, and this is my own reading. A desktop is designed by engineers who know what's underneath, and evolution has no such overview. Desktop icons are also mostly arbitrary (a trash can could be a shredder), while perception has to track things like distance, which is why you don't walk off cliffs. And a desktop connects a computer to a person, so it presupposes a world and a user who both stand outside the interface. Hoffman's strongest version puts the user inside the same network of agents, so the picture no longer fits. [11, 12]
+For water the sensible rule is hump-shaped. With too little you die of thirst, with too much you drown, and the middle is best. [12]
 
-## Evidence for
+![Eleven bars, one for each amount of water. They rise from 0 points at amount 1 to 20 points at amount 6 and fall back to 0 at amount 11.](mnd-4-step-game.svg "The game. Each amount of water is worth a number of points, and the middle amounts are worth the most. The point values are an example from Berke and colleagues' 2022 paper.")
 
-### The theorem and simulations are real, and replicated for a single goal
-Hoffman's group published the simulations in 2010 and the theorem in 2021. [2, 3] Yale's Berke and Scholl "readily replicated" the result in their own simulations: with one payoff function, 92% of runs ended with a non-veridical perceiver. [5] The 2021 preprint from Tehran also got the interface winning in stable conditions. [7] So the core mathematics holds for the setup it describes.
+The animals don't see the numbers. Each one sees only two colors, red and green, and carries its own fixed rule for which amounts look which color. In each round it is offered a few amounts, picks one and collects the points. [5]
 
-### The logic of "fitness only" is right
-Berke et al. call it "correct and undeniable" that fitness shapes perception, and that only utility, not truth, is rewarded. [5] If two worlds differ in a way that has no payoff effect, there's no pressure to represent the difference.
+One kind of animal sees the truth, in a limited sense: its colors follow the amounts themselves. All the smaller amounts look red and all the larger ones look green, so green reliably means "more water". The word for this is veridical, meaning faithful to how the world is. [5]
 
-### Perception is full of fitness-tuned shortcuts
-My own illustration: colour, taste and pain are not copies of wavelengths, molecules or tissue damage. They are summaries that guide action. Hoffman's beetle example comes from Shermer's account of the Australian jewel beetle, which mounts discarded beer bottles because they're big, brown and shiny. [11] Even a sceptic like Shermer calls the theory "well worth serious consideration and testing". [11]
+Now offer this animal a choice between amount 6, the best one, and amount 10, which is nearly drowning. Both are large, so both look green. It can't tell them apart.
 
-### A serious journal gave it a special section
-Psychonomic Bulletin & Review gave the 2015 paper its own special section with commentaries from 10 other groups, and the editor's introduction asked whether it was "the future of the science of the mind?". [1, 5] That is a measure of how seriously a part of the field took it, not of whether it is right.
+![The same bars. Amounts 1 to 5 are colored red and amounts 6 to 11 green. A choice between amounts 6 and 10 shows two green squares.](mnd-4-step-truth.svg "An animal whose colors follow the amount of water. Amounts 6 and 10 look the same to it, although one is worth 20 points and the other 2.")
 
-### Physics also says spacetime may not be basic
-Physicists such as Arkani-Hamed say "we have indications that both ideas have got to go", meaning locality and unitarity, in a theory of quantum gravity. [19] Hoffman did not invent that conclusion, and it makes his step 3 less strange than it sounds. How far it supports him is the question in the next section.
+The second kind of animal has colors that follow the points instead. Low-value amounts look red, whether they are tiny or huge, and high-value amounts look green. [12] It has no idea which of two red amounts holds more water, so in that sense it sees less of the world. But offered 6 or 10, it sees green and red, takes the 6 and collects 20 points. [5]
 
-## Evidence against
+![The same bars. Amounts 1 to 3 and 9 to 11 are red and amounts 4 to 8 are green. The choice between 6 and 10 shows one green square and one red square.](mnd-4-step-payoff.svg "An animal whose colors follow the points. It loses track of how much water there is, and picks the better option.")
 
-### The result flips when an animal has more than one goal
-This is the strongest single objection, and it comes from a team that reproduced the original. Berke and colleagues add a second payoff function, such as eating an apple and throwing it, and give the animal one fixed perceptual system, which fits how perception is automatic and doesn't change when you change your mind. With one payoff function 92% of runs end non-veridical. With two very different tasks, veridical perceivers dominate in most runs. By 2,000 payoff functions, 97% end veridical. [5] Their conclusion: "the most fit perceptual systems may nevertheless represent the world as it is". [5] Their paper also says the underlying fitness logic "seems correct and undeniable", so they don't say Hoffman's logic is wrong, only that it doesn't lead where he goes. [5]
+The last ingredient is reproduction. Animals that collect more points leave more offspring, which inherit their way of seeing, sometimes with a small random change. Run this for hundreds of generations and you can count which way of seeing is left. [5]
 
-### Hoffman's reply may not close the gap
-In 2022 Hoffman told Ferriss that the Yale team's result is correct under its conditions, but that "as soon as you let organisms cluster the payoff functions into objects", the advantage of not seeing the truth returns. [6] That reply may be right, but in what I could open it appears only in an interview, not a paper. I couldn't check it. Hoffman also says the conditions where truth wins "are probability zero". [6] That is a claim, not a proof I could read.
+![Three boxes show a population of animals early, later and much later. Squares, which see the truth, start as half the population and nearly vanish. Circles, which are tuned to points, take over.](mnd-4-step-generations.svg "Selection at work. The animals tuned to points leave more offspring each generation and crowd out the others. A simplified diagram, not data from any run.")
 
-### Others get "fitness needs truth" by other routes
-A UCL researcher, Robert Worden, argues in a draft that fitness beats truth only when an animal has few action choices, and that vision, which supports complex choices like grasping and throwing, needs a veridical model of space: "fitness needs truth". [8] The Tehran preprint finds that when the environment changes drastically, the interface species goes extinct sooner. [7] Both are unreviewed, and one is a draft. The consistent message is that results depend on the setup.
+In the 2010 paper, truth-seeing strategies could be driven to extinction by strategies tuned to payoff. [2] A fuller paper in 2015, by Hoffman, Manish Singh and Chetan Prakash, reported that this happened routinely across a variety of worlds and payoff functions. Truth survived only where fitness rose or fell steadily with the quantity being seen, as it would if more water were always better. [1]
 
-### "Veridical" is a slippery word
-Jonathan Cohen argues that Hoffman's case rests on misunderstanding what veridical means, and that Hoffman's own account of perception still represents the world veridically in the relevant sense. [10] Zygmunt Pizlo points to 3D shape, which he says is recovered from 2D images "veridically" because of symmetry constraints. [10] Those are two abstracts and I couldn't read the full commentaries.
+## From a game to a theorem
 
-### The beer-bottle beetle proves less than it seems
-Shermer notes that stubbies work because they mimic what the beetle evolved to see, which is accurate for normal females. Mimicry "works only if there is an objective reality to mimic". [11] My own reading: the beetle shows perception can be fooled in unusual conditions, not that it's wrong in usual ones.
+A computer game covers only the cases you run. Hoffman says his group ran the simulations first, then conjectured that the result was general, and Prakash proved it. [12, 14, 23]
 
-### The metaphysics doesn't follow from the biology
-Even if perception hides the world, that doesn't tell you what's behind it. McLaughlin and Green argue that Hoffman hasn't shown that the language of space-time is "the wrong language for describing the true structure of the objective world". [1] Hoffman himself says the physics and evolution "are silent" on what the interface is an interface to. [16] Conscious agents are an added hypothesis.
+The result, published in 2021 by Prakash, Hoffman and colleagues, is called the Fitness-Beats-Truth theorem. It compares two ways of using your senses. One tries to work out the true state of the world. The other skips that question and simply goes for the biggest expected payoff. The theorem says the second does consistently better, and that its lead grows as perception gets more detailed. [3]
 
-### The physics link is thinner than it sounds
-The amplituhedron is a geometric object that simplifies calculations of particle collisions. It was found in a model called planar N=4 supersymmetric Yang-Mills theory, "a toy model for real physics". [18] Wolchover's 2013 report said physicists still had to show that it applies to the particles that exist, not just to the idealised theory. [19] Arkani-Hamed and Trnka say locality and unitarity "emerge hand-in-hand from positive geometry", and say nothing about consciousness. [18] Edward Witten called the work "very unexpected" and said it's "difficult to guess what will happen or what the lessons will turn out to be". [19] Hoffman's own 2024 paper ends with an open question: "A Markovian dynamics of what?" [17]
+Hoffman's spoken version is blunter: an organism that sees reality as it is will never be fitter than one of equal complexity that sees none of it and is tuned to fitness. [12] "Equal complexity" keeps the contest fair, so neither animal wins by having a bigger brain or more colors.
 
-## Existing studies
+A companion paper in 2020 asked how often a payoff rule happens to match the structure of the world, as "more is better" matches the order from small to large. For four kinds of structure, including order and rotation, the authors proved that the chance of a match shrinks toward zero as the number of possible world states and payoff values grows. [4]
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Mark, Marion, Hoffman [2] | 2010 | "Interface games", closed-form maths and Monte Carlo runs, infinite populations | Not stated in the record I read | Veridical strategies can be driven to extinction by fitness-tuned ones | Yes for one goal [5, 7] |
-| Hoffman, Singh, Prakash [1] | 2015 | Evolutionary games and genetic algorithms, many worlds and fitness functions | Not stated in the abstract | Veridical perceivers survive only if fitness rises steadily with truth | Yes for one goal [5] |
-| Prakash and others [4] | 2020 | Proofs for orders, permutation groups, cyclic groups, measurable spaces | n/a, mathematics | Payoff functions almost never preserve the structure, as worlds get large | Not tested elsewhere that I found |
-| Prakash and others [3] | 2021 | Fitness-Beats-Truth theorem, evolutionary game theory and Bayesian decisions | n/a, mathematics | The fitness-only strategy dominates the truth strategy, more so as the perceptual space grows | Mathematics not challenged in what I read. Its reach is [5, 8] |
-| Berke and others [5] | 2022 | Genetic algorithm, 1,000 agents, 100 rounds, many payoff functions at once | 9,000 runs on goal count and 9,000 on goal similarity | 92% non-veridical with one goal, 97% veridical with 2,000 | Code and data published, and reused in 2026 [9] |
-| Rezayati Charan and others [7] | 2021 | Agent-based model of three perceptual species | Not stated in what I read | Interface wins when the world is stable, loses after drastic change | Preprint only |
-| Worden [8] | 2024 | Analysis and a Bayesian 3D-space program | One model | Fitness needs truth when action choices carry a lot of information | Draft only |
-| Shtraukh-Adamsky and others [9] | 2026 | Exact count of every representation in a four-state world | All admissible cases | Less information wins in some cases, more in others. It is not a test of the theorem | Preprint only |
+Both results are mathematics, and they hold for the setups they define. Berke and colleagues, who later challenged Hoffman's conclusion, still call the underlying logic of fitness "correct and undeniable". [5] If two states of the world differ in a way that never affects your survival or reproduction, selection has no reason to show you the difference.
 
-No study tests the idea on living animals or on people. All eight are mathematics or simulations, and the simulations' results depend on the choice of setup. The same 2026 preprint says its authors found no single executable package that reproduces the early simulations exactly. [9]
+## From useful to unreal
 
-### Where Hoffman's reply sits
-Hoffman has said, in a 2022 interview, that his group reran the Yale conditions and that "what they did was correct", but that letting organisms cluster payoff functions into objects brings the advantage back. [6] I found no paper or code for that rerun. It could be in print by now, since I only searched the open web.
+The next step is much bigger. The game shows that perception need not report everything accurately. Hoffman concludes that space, time and objects don't resemble reality at all: the fact that we perceive them doesn't mean the world itself has that structure. [1]
 
-## What people get wrong
+This is different from saying nothing is out there. To show why, Hoffman imagines you and a friend playing tennis in virtual reality. You each wear a headset, and each headset draws a green ball for its wearer. There is no single ball that you share, but something (in this story, a supercomputer) coordinates the two pictures. So "there is some objective reality", in Hoffman's words, only it looks nothing like a ball. [13]
 
-### "Hoffman says there's no real world"
-He says the opposite in the VR tennis picture: two headsets are coordinated by something else, and "there is some objective reality". What he denies is that the objects and space you see resemble it. [13]
+Hoffman also draws support from quantum physics, arguing that it rules out objects with definite properties while nothing observes them. [12, 13] That rests on a particular reading of the theory, and physicists [disagree about it](phy-1-double-slit.md). In physics an observation also needn't involve a person: a detector or a stray air molecule will do.
 
-### "Evolution proves we don't see reality"
-The simulations show it for certain setups, and Berke and colleagues show it fails in others. [2, 5] Many illusions can fool us only because normal perception is accurate enough to be exploited, which is Shermer's point. [11]
+Familiar illusions might seem to back Hoffman up. The science writer Michael Shermer reports Hoffman's signature example: male Australian jewel beetles try to mate with discarded brown beer bottles, which are big, shiny and dimpled like a female. The males will keep at it until they die. [11]
 
-### "The Yale team debunked it"
-They didn't say the logic is wrong. They call the fitness logic "correct and undeniable", and show where its conclusion fails. [5]
+Shermer draws the opposite lesson. A bottle fools the beetle by exaggerating the features of a real female, and that only works because the beetle's senses normally pick those features up accurately. [11] The beetle shows that perception can be tricked in unusual conditions, which is weaker than showing it is wrong in usual ones. Shermer still calls Hoffman's theory "well worth serious consideration and testing". [11]
 
-### "Physicists say spacetime comes from consciousness"
-Physicists say spacetime is probably not basic, and the amplituhedron is a geometric tool for scattering calculations. [18, 19] The step to conscious agents is Hoffman's. His 2024 paper stops at "a Markovian dynamics of what?" [17]
+## What happens when the animal has two goals
 
-### "Hoffman thinks we live in The Matrix"
-He says no. Asked directly, he said it is "not a simulation in Bostrom's sense". [14] More below.
+In the game so far, the animal wants one thing. Real animals want many. In 2022, Marlene Berke, Robert Walter-Terrill, Julian Jara-Ettinger and Brian Scholl at Yale asked what that changes. [5]
 
-### "It's all illusion, so nothing matters"
-Hoffman says take the icons seriously, because they keep you alive, just not literally. [12] He doesn't claim brain science is wrong: he says the brain-experience correlations exist and are "undeniable", but that they don't show the brain causes experience. [14]
+Suppose the same animal sometimes needs water for drinking and at other times for something that works best with only a little. Now there are two payoff functions. The colors that were perfect for drinking lump the smallest amounts together with the largest, which is useless for the second job.
 
-## People and story
+![Two sets of bars. The top set is the drinking payoff, highest in the middle. The bottom set is a second goal, highest at small amounts. The drinking colors put amounts 1 to 3 and 9 to 11 in the same red group.](mnd-4-step-two-goals.svg "One pair of eyes, two goals. Colors tuned to drinking cannot separate the best amounts for the second goal from the worst ones. The second set of point values is made up for illustration.")
 
-Hoffman got his doctorate at MIT in 1983 under David Marr, a pioneer of computer vision, and has been at Irvine since. [22] He told Quanta the question that drove him as a teenager was "are we machines?", in part because his father was a minister. [12]
+The animal could cope if its vision changed with its goal, so that water looked one way when thirsty and another way otherwise. The Yale team didn't allow that. Seeing seems to run automatically: an optical illusion doesn't go away because you know about it or want something different. So each animal had one set of colors for every task, though its choices could change with the task. Whether perception really is that sealed off from our goals is itself debated, and the authors say their argument depends on it. [5]
 
-The sequence went: simulations first, then a theorem. Hoffman says in interviews that his group ran simulations "before we had theorems", saw truth lose, and then conjectured a theorem, which Prakash proved. [12, 14, 23] The 2010 paper was written with two of his graduate students. [2, 6] In 2015 he gave a TED talk and published the interface theory in Psychonomic Bulletin & Review with ten commentaries. [1, 11, 22] The book followed in 2019. [22]
+First they ran the old game with a single payoff function. In 92% of runs the winner did not see the truth, which matches Hoffman's result. The other 8% were runs where the colors tuned to points happened to keep the amounts in order as well. [5]
 
-The Yale exchange is the most useful turn. Berke and Scholl rebuilt the simulations, found a different answer with many goals, and published code and data. [5, 9] Hoffman called the back and forth "very profitable" and said he was "grateful to them". [6] That's how a dispute should go, though the final word in print is still missing.
+Then they added more payoff functions, chosen at random, and ran each setting 1,000 times. With five, the share of runs won by truthful vision rose only to 12%. With 200 it was a majority, and with 2,000 it was 97%. [5]
 
-From about 2020 the project widened into conscious agents and physics, with co-authors Prakash, Prentner, Singh and Fields. [13, 16] In 2026 Hoffman co-founded the Trace Institute, per Wikipedia. [22]
+Numbers aren't the whole story, because goals can be nearly alike. With just two goals that were almost identical, 90% of runs ended with vision tuned to points. With two only moderately different, 91% ended truthful, and with two very different, all of them did. [5]
 
-## Existing media
+![Two bar charts of the share of runs won by truthful vision. By number of random goals: 8% with 1, 12% with 5, 97% with 2,000. With two goals: 10% when nearly identical, 91% when moderately different, 100% when very different.](mnd-4-chart-goals.svg "Results of the Yale simulations. Truthful vision rarely wins with one goal, and wins more as goals multiply or grow more different. Figures from Berke and colleagues, 2022.")
 
-I read the transcripts of the interviews below and read about the talk, and haven't watched any video. Hoffman's own words in them only show what he claims.
+Why would this happen? A set of colors fitted tightly to one job fails at the others. An orderly map of the amounts is rarely the best for any single job, but it is good enough for all of them. Selection still rewards only fitness, yet, in the authors' words, "the most fit perceptual systems may nevertheless represent the world as it is". [5]
 
-- Hoffman's 2015 TED talk, "Do we see reality as it is?", had more than 1.4 million views in 2015, per Shermer. [11, 22]
-- *The Case Against Reality* (2019) is the book-length version. I haven't read it. [22]
-- The Quanta Q&A (2016) is the most readable short statement. [12]
-- The Edge conversation (2020), the Tim Ferriss Show (2022) and The Diary of a CEO (2025) cover conscious agents, spacetime and, in the last, simulation. [6, 13, 14]
-- Shermer's Scientific American column (2015) is a short, sceptical counterpoint. [11]
+Keep the size of that claim in view. "Truthful" here means that two colors keep 11 amounts in order, in a world with one thing to measure. The result shows that Hoffman's conclusion depends on how the game is set up. It doesn't show that human vision is accurate.
 
-The beetle and beer bottle and "seeing the truth would kill you" are the overdone parts. What I couldn't find in any popular treatment is the Yale result set next to Hoffman's reply, or a physicist explaining why the amplituhedron does or doesn't point to consciousness.
+Hoffman replied in a 2022 interview. He said what the Yale team did was correct, but that if organisms can group similar payoff functions together into what we call objects, not seeing the truth pays far more again. He also said the conditions in which truth wins have "probability zero", meaning you shouldn't expect to meet them. [6] Both claims come from an interview, where the simulations behind them aren't laid out for anyone to check.
 
-## What would prove it wrong
+## What else has been argued
 
-### Already tried
-- Rebuilding the simulations. One goal confirms the interface. Many goals flip it, and a stability change hurts it. [5, 7]
-- Asking perception researchers. Commentators in 2015 disagreed on whether the case was "almost" convincing or gave "no reasons to abandon the standard view". [1, 10]
+Other researchers have pushed on the setup from different directions. A 2021 preprint (a paper not yet checked by other experts) from Tehran also found the interface animals winning while conditions stayed steady. When the environment changed drastically, their colors no longer fit and they went extinct sooner. [7]
 
-### What someone could run
-My own suggestions, not from a source.
-- A shared, pre-agreed simulation with Hoffman's team and Berke's team using the same code, with the question of how payoff functions group into objects settled before running. That decides whether the clustering reply works.
-- Measure whether sensory systems preserve real structure. For instance, whether neural responses preserve orderings and distances, as Pizlo says for 3D shape. [10] Real animals have what simulations lack.
-- For conscious agents, derive something physicists could check that standard physics doesn't already give. Hoffman says he wants a theory that makes testable predictions "as quickly as possible", and that the physicists he follows expect decades of hard work. [6] The first test would be a result for a particle process beyond the model's own inputs.
+Robert Worden of University College London argues in a 2024 draft that fitness beats truth only when an animal's choices are simple. Vision guides many fine choices at once, such as how to move your hand and body, all from one model of the space around you. For that, Worden concludes, "fitness needs truth". [8]
 
-## Rabbit holes
+Not every new result cuts against Hoffman. A 2026 preprint counted every possibility in a tiny world with four states, and found cases where keeping less information earned more, and cases where keeping more did. What mattered was which differences were kept. It doesn't test the theorem. [9]
 
-- What Hoffman says instead of a simulation. Asked about Bostrom's idea, he says it fits "up to a point", since "this is not the reality, this is just a headset", but there is "a big, big disagreement": a simulation needs a physical system that somehow gives rise to experience, and nobody has a theory of how. [14] His own proposal, written with Prentner in 2024, is that "we live inside a simulation instantiated, not digitally, but in consciousness", an interface representation of conscious agents' dynamics. [15] Their reason is that consciousness, unlike a physical system, "is not a substrate that could itself be simulated". [15] My read: this keeps the headset and drops the computer. Bostrom's counting argument needs many simulated minds running on hardware. With no hardware, there's nothing to count, so the probability argument in [PHL-1](phl-1-bostrom-multiverse.html) doesn't apply.
-- The VR-tennis picture leaves a gap. In 2020 Hoffman described two headsets coordinated by "a supercomputer". [13] That is a computer behind the interface, and it sits oddly with the later "no computer" position. I couldn't tell whether the supercomputer is only a teaching device. It's worth asking him.
-- If minds are the base layer, does a simulated mind feel anything? His answer is that computation is itself an icon, so the question changes shape. [15] See [MND-2](mnd-2-simulated-minds.html).
-- Does the argument undercut itself? Bagwell (2023, Synthese) argues that the case for non-veridical perception leans on evolutionary premises that are themselves perceptually and cognitively mediated. Hoffman and Singh (2024) reply, per The Unfinishable Map, that the objection wrongly assumes a theory's mathematics can't overturn its own starting concepts. [21] I only have this second-hand and haven't read either paper, so treat it as a lead.
-- A linked-minds design with no centre has an older relative in [Yogacara Buddhism](rel-12-yogacara.html). It also sits opposite hypothesis A (a few central models driving every organism): Hoffman's agents have no central controller. That's my comparison, not a claim in any source.
-- How much of ordinary perception science already agrees that percepts are constructed? See [Does your brain edit reality before you see it?](mnd-11-brain-edits-time.html). Constructed is not the same as non-veridical, which is the gap Berke and Cohen press. [5, 10]
-- Quantum "no public objects" is one of Hoffman's supports. [12] See [Does looking at something change it?](phy-1-double-slit.html) on how far that reading holds.
-- Emergent spacetime in the wider literature: [OPN-10](../topics/new-themes.md#opn-10).
+Some critics question the word "truth" itself. The philosopher Jonathan Cohen argues that Hoffman misunderstands what it means for perception to be accurate, and that Hoffman's own account still has perception representing the world accurately in the relevant sense. Zygmunt Pizlo, a vision researcher, argues that we recover the 3D shapes of things accurately from the flat images in our eyes, by relying on the symmetry of objects. [10]
 
-## Content kit
+Another objection turns Hoffman's argument on itself. The argument that our perceptions are untrue starts from ideas about organisms and genes, which we learned through perception. The philosopher Bagwell argued in 2023 that this makes it self-defeating. According to a summary by The Unfinishable Map, a website, Hoffman and Singh replied in 2024 that a theory's mathematics can overturn the very concepts it started from. [21]
 
-### 60-second script
-You see a tree. Donald Hoffman says the tree is an icon, like a folder on your desktop.
+Here are the studies side by side. All of them are mathematics or computer models, and none tests the idea on living animals or people.
 
-The folder is blue and sits in the corner. The file isn't blue and isn't in a corner. The icon tells you what to click, not what's inside. [12]
+| Year | Study | What they did | What they found |
+|---|---|---|---|
+| 2010 | Mark, Marion, Hoffman | Original simulations and mathematics | Truthful strategies can be driven to extinction [2] |
+| 2015 | Hoffman, Singh, Prakash | Theory paper by the same group, with evolutionary games | Truth survives only if fitness rises or falls steadily with it [1] |
+| 2020 | Prakash and others, including Hoffman | Original proofs about four kinds of structure | Payoffs almost never match the structure in very large worlds [4] |
+| 2021 | Prakash, Hoffman and others | Original theorem | Aiming at fitness beats estimating the truth [3] |
+| 2021 | Rezayati Charan and others, preprint | New model with changing environments | Interface wins in steady conditions, fails after drastic change [7] |
+| 2022 | Berke and others | Replication with one goal, then new runs with many | Result repeats with one goal and reverses with many or very different goals [5] |
+| 2024 | Worden, draft | Analysis of 3D vision | Rich action choices need a truthful model of space [8] |
+| 2026 | Shtraukh-Adamsky and others, preprint | New count of a four-state world | Less information wins in some cases, more in others [9] |
 
-His claim is that evolution built your senses the same way. In his simulations, animals that saw the truth lost to animals that only saw what paid. [2]
+## What Hoffman puts behind the icons
 
-Then a Yale team ran the same code with more than one goal. As goals pile up, seeing the truth starts to win. With 2,000 goals, 97% of runs end with accurate perception. [5] Hoffman replies that grouping goals into objects brings his result back. [6]
+If the desktop hides something, you'd want to know what. The mathematics of evolution can't say. Hoffman and his co-authors write that on this question both physics and evolutionary theory "are silent", so they propose an answer of their own. [16]
 
-His bigger claim is that space itself is an interface, and behind it are conscious agents. He says it isn't a computer simulation. [14] He also says his own theory is "probably wrong". [6]
+Their answer is a world made of conscious agents. A conscious agent, as they define it mathematically, has a set of possible experiences, a set of possible actions and a rule for choosing what to do based on what it experiences. Its actions affect the world, and the world affects what it experiences next. [12, 16]
 
-So is your tree a folder icon? Partly, yes. All the way down? Nobody knows.
+Hoffman then points out that the "world" in that loop can be replaced by another agent, so that what one does becomes what the other experiences. Two interacting agents also meet the definition of a single agent, so they can be stacked into larger networks without limit: "conscious agents all the way down". On this view, experiences are the basic ingredient of reality, and matter is one of the icons. [12]
 
-### Slide outline
-1. The desktop picture: folder icon above wiring
-2. Fitness versus truth: the water bell curve [12]
-3. 2010 simulations and the 2021 theorem [2, 3]
-4. The beetle that mates with beer bottles, and Shermer's reply [11]
-5. The Yale rerun: one goal against 2,000 [5]
-6. Hoffman's reply: clustering goals into objects [6]
-7. Conscious agents behind the interface [16]
-8. "Spacetime is doomed": what physicists say and don't say [18, 19]
-9. Not a simulation, but "a simulation in consciousness" [14, 15]
-10. Close: the narrow claim holds in part, the wide claim is untested
+![First, a loop in which an agent acts on the world and the world feeds experiences back. Second, the same loop with the world replaced by another agent.](mnd-4-agents.svg "Hoffman's building block. The world an agent interacts with can itself be another agent, so no separate physical stuff is needed. A diagram of the proposal, not of anything observed.")
 
-### Short quotes
-Each was matched against its source by the page checker.
+To connect this with physics, Hoffman starts from an idea some physicists take seriously: that space and time are not the bottom layer of nature, or as the slogan goes, that spacetime is "doomed". [17] Arkani-Hamed, a physicist at the Institute for Advanced Study, told Quanta in 2013 that two principles tied to our picture of space and time, roughly that things interact only where they meet and that the chances of all outcomes add to 100%, can't be fundamental in a deeper theory. [19]
 
-> "will never be more fit than an organism of equal complexity" [12]
+In the same year Arkani-Hamed and Jaroslav Trnka introduced the amplituhedron, a geometric shape in an abstract mathematical space. Its volume gives the odds of what comes out when particles collide, without starting from particles moving through space and time. [18, 19, 20]
 
-> "this underlying logic of ITP seems correct and undeniable" [5]
+Hoffman proposes that shapes like this are a sign of the agents underneath. His headline claim is that "a particle in spacetime is a projection" of the back-and-forth within a group of conscious agents in which each can eventually reach every other. [16, 17] A projection here is something like a shadow: a flattened trace of a richer thing.
 
-> "my theory of conscious agents is probably wrong" [6]
+The link is thin in three ways. The amplituhedron was worked out for an idealized theory that gives every known particle an extra partner particle. [19] Its authors argue that for particle collisions this simplified theory comes closer to the real world than any other. [18] In 2013 physicists still had to show that the method applies to the particles that exist. [19] And Arkani-Hamed and Trnka's paper is about geometry and particle collisions, with no role for consciousness. [18]
 
-> "not a simulation in Bostrom's sense" [14]
+Physics can therefore support "spacetime may not be basic" without supporting "consciousness is what lies beneath". Hoffman's own 2024 commentary on time ends by asking what the underlying process would be a process of: "A Markovian dynamics of what?" [17] ("Markovian" means that each step depends only on the current state.) Hoffman has also said, "my theory of conscious agents is probably wrong", and that the aim is to get testable predictions quickly enough to find out. [6]
 
-> "we live inside a simulation instantiated, not digitally, but in consciousness" [15]
+Neither the evolutionary games nor the physics gets you all the way to conscious agents. Even if perception hides the world, that doesn't say what is behind it. The philosophers Brian McLaughlin and E. J. Green argue that Hoffman hasn't even shown that the language of space, time and objects is "the wrong language for describing the true structure of the objective world". [1]
 
-> "A Markovian dynamics of what?" [17]
+## Is this a simulation?
 
-### Visual ideas
-- The desktop-and-wires picture at the top of this page. Drawn for this project, so it's free to use.
-- A line chart of the share of runs that end veridical as goals rise, from Berke's figures: 8% with one goal and 97% with 2,000, with the middle points from their paper still to be read off. [5] Needs drawing.
-- The water bell curve: fitness against the amount of water, with the red and green regions. Needs drawing.
-- A three-step ladder: perception claim, interface claim, conscious-agent claim, each marked with its rating.
-- Photos of Hoffman, Berke or Scholl need a licence each. Check before posting.
+Headsets, icons and a hidden reality sound like The Matrix. Asked directly, Hoffman said it is "not a simulation in Bostrom's sense". [14]
 
-## Sources and gaps
+Bostrom is the philosopher behind the [simulation argument](phl-1-bostrom-multiverse.md), which says that at least one of three things is true: almost no civilizations like ours reach a very advanced stage, almost none that do run many simulations of their ancestors, or we are almost certainly living in a simulation. The argument is about minds running on computers. It doesn't claim that we are simulated.
 
-What I couldn't open or settle:
+Hoffman agrees with part of the picture. A world of nested simulations fits, up to a point, with the idea that what you see is only a headset. The disagreement is about what runs it. In the usual story a physical computer somehow produces conscious experience, and Hoffman says nobody has a theory of how that could happen. [14]
 
-- The three core Hoffman papers (2010, 2015, 2021). Springer, Elsevier and Hoffman's own site wouldn't open for me, so I read their records on Europe PMC, which carry the abstracts and not the methods. [1, 2, 3] The size of the original simulations is therefore missing from the table.
-- The newest work I found by search but couldn't read: Mattes, "The case against The Case Against Reality" (Biological Theory, 2026), and Yang, "The Interface Theory of Perception: A Review and Discussion" (Foundations of Science, 2025). Both are on blocked sites. A 2026 preprint says Mattes reused Berke's code and data, and that is all I know of it. [9]
-- The commentaries by Cohen and Pizlo, and the other 2015 ones, I read only as abstracts. [1, 10] Leslie Allan's critical review wouldn't open.
-- Hoffman's clustering reply to Yale appears only in an interview. I haven't seen the rerun. [6]
-- Bagwell's 2023 argument comes only through The Unfinishable Map, which I haven't checked against the original. [21]
-- No physicist has, as far as I found, answered Hoffman's amplituhedron proposal in print. Absence from my search isn't proof of absence.
-- The Berke paper was read from the introduction through the start of the discussion, not the appendix. The Fusions paper was read for its abstract and introduction, not the Markov-polytope mathematics. [5, 16]
-- The Diary of a CEO and Tim Ferriss pages are transcripts posted by third parties, and the Diary one is automatic. The wording may differ from the audio. [6, 14]
-- The Rezayati Charan and Worden items are an arXiv preprint and a draft, and I don't know if either was later published. [7, 8]
-- Wikipedia is used for biography facts and for the amplituhedron's basic description only. [20, 22]
-- I looked for 2024 to 2026 work. I found the 2024 Hoffman and Prentner pieces, the 2026 atlas preprint and the Mattes title, but I can't say my search was complete. [9, 15, 17]
+A 2024 paper by Robert Prentner and Hoffman turns the order around. Consciousness comes first, and "we live inside a simulation instantiated, not digitally, but in consciousness". Such a simulation is just what the interactions of conscious agents look like through one agent's interface. The authors say they accept a version of the simulation argument with that change, since consciousness, unlike a physical system, is not something that could itself be simulated. [15]
+
+That gives the comparison its best case. Hoffman's world has a real layer you never see, and everything you do see is a display drawn for you. But Bostrom reaches his probabilities by comparing how many minds run on computers with how many don't. Take away the computers and that sum has to be rebuilt from new assumptions, and the evolutionary results don't supply them.
+
+Nor do the games and theorems point toward a simulation. They are about which senses natural selection favors, and they would read the same whether the world is made of matter, run on a machine or made of minds. To count as evidence, a version of the idea would have to predict something that standard science doesn't, and Hoffman's doesn't yet have a tested prediction of that kind.
+
+## What would settle it
+
+Some of this has been tried. Rebuilding the simulations confirmed Hoffman's result for one goal and overturned it for many. [5] Expert opinion split when the 2015 paper appeared with commentaries from 10 groups: one commentator found the theory "almost" convincing, while Cohen saw no reason to give up the standard view that perception represents the world accurately. [1, 5, 10]
+
+The most direct next step would be a shared simulation that both sides agree on before running it, including exactly how goals may be grouped into objects. That would show whether Hoffman's reply to the Yale team holds up.
+
+Simulations can't say what real animals do. For that, you could measure whether signals in actual sensory systems keep real structure, such as which of two things is larger or how far apart they are. Pizlo's claim about 3D shape is the kind of thing such tests could examine. [10]
+
+The conscious-agent theory faces a harder test. It would need to predict something about particle collisions, or about experience, that no existing theory already gives. Hoffman has said that the physicists he follows expect decades of hard work before the deeper structures are understood. [6]
+
+## Where this leaves you
+
+Hoffman's case is three claims stacked on one another, and they don't stand or fall together.
+
+![Three stacked steps. Bottom: selection rewards fitness, broadly accepted. Middle: what we see is unlike reality, disputed. Top: reality is conscious agents, speculation.](mnd-4-ladder.svg "Three claims, each needing more than the one below it.")
+
+The bottom claim is well supported: natural selection rewards whatever leaves more offspring, and accuracy counts only when it helps with that. [5] Your senses have no duty to report everything.
+
+The middle claim, that what you see is unlike reality, is contested. It follows in Hoffman's games and theorem. [2, 3] It can reverse when one fixed way of seeing has to serve many or very different goals. [5] Who is closer to real life depends on questions that are still open: how sealed off perception is from our goals, how goals group together and what "accurate" should mean. None of these studies tests it on a living creature.
+
+The top claim, that conscious agents produce spacetime, is speculation. It comes from Hoffman's own group and hasn't passed an experimental test. [16]
+
+For the simulation question, the desktop is a good way to picture how a mind could be cut off from whatever is underneath it. It is an analogy. You can accept that your eyes simplify and distort, as a lot of research on [how the brain edits what you see](mnd-11-brain-edits-time.md) suggests, without concluding that anyone built a simulator. Simplified is also a long way from wholly unlike the real thing.
+
+## Sources
+
+Several of the central papers, including Hoffman's from 2010, 2015 and 2021 and the critics' commentaries from 2015, were available only as abstracts, so details of their methods aren't given here. Hoffman's answer to the Yale study comes from an interview transcript, and the wording of transcripts may differ slightly from the audio.

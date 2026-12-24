@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" font-family="sans-serif" font-size="21">
+<text x="225" y="38" fill="#ffffff" text-anchor="middle" font-size="28">Gapped</text>
+<text x="675" y="38" fill="#ffffff" text-anchor="middle" font-size="28">Gapless</text>
+<line x1="450.0" y1="20.0" x2="450.0" y2="370.0" stroke="#6f63cf" stroke-width="1"/>
+<line x1="125.0" y1="320.0" x2="325.0" y2="320.0" stroke="#ffc62e" stroke-width="6"/>
+<line x1="125.0" y1="150.0" x2="325.0" y2="150.0" stroke="#c4bdf3" stroke-width="4"/>
+<line x1="125.0" y1="122.0" x2="325.0" y2="122.0" stroke="#c4bdf3" stroke-width="4"/>
+<line x1="125.0" y1="100.0" x2="325.0" y2="100.0" stroke="#c4bdf3" stroke-width="4"/>
+<line x1="125.0" y1="82.0" x2="325.0" y2="82.0" stroke="#c4bdf3" stroke-width="4"/>
+<g><line x1="225.0" y1="235.0" x2="225.0" y2="162.0" stroke="#ffc62e" stroke-width="3"/><polygon points="225,156 219.3,167.7 230.7,167.7" fill="#ffc62e"/></g>
+<g><line x1="225.0" y1="235.0" x2="225.0" y2="308.0" stroke="#ffc62e" stroke-width="3"/><polygon points="225,314 230.7,302.3 219.3,302.3" fill="#ffc62e"/></g>
+<text x="245" y="242" fill="#ffc62e" text-anchor="start">the gap</text>
+<line x1="575.0" y1="320.0" x2="775.0" y2="320.0" stroke="#ffc62e" stroke-width="6"/>
+<line x1="575.0" y1="313.0" x2="775.0" y2="313.0" stroke="#c4bdf3" stroke-width="2"/>
+<line x1="575.0" y1="305.0" x2="775.0" y2="305.0" stroke="#c4bdf3" stroke-width="2"/>
+<line x1="575.0" y1="295.0" x2="775.0" y2="295.0" stroke="#c4bdf3" stroke-width="2"/>
+<line x1="575.0" y1="283.0" x2="775.0" y2="283.0" stroke="#c4bdf3" stroke-width="2"/>
+<line x1="575.0" y1="268.0" x2="775.0" y2="268.0" stroke="#c4bdf3" stroke-width="2"/>
+<line x1="575.0" y1="250.0" x2="775.0" y2="250.0" stroke="#c4bdf3" stroke-width="2"/>
+<line x1="575.0" y1="228.0" x2="775.0" y2="228.0" stroke="#c4bdf3" stroke-width="2"/>
+<line x1="575.0" y1="202.0" x2="775.0" y2="202.0" stroke="#c4bdf3" stroke-width="2"/>
+<line x1="575.0" y1="172.0" x2="775.0" y2="172.0" stroke="#c4bdf3" stroke-width="2"/>
+<line x1="575.0" y1="138.0" x2="775.0" y2="138.0" stroke="#c4bdf3" stroke-width="2"/>
+<line x1="575.0" y1="100.0" x2="775.0" y2="100.0" stroke="#c4bdf3" stroke-width="2"/>
+<text x="225" y="358" fill="#ffc62e" text-anchor="middle">lowest energy</text>
+<text x="675" y="358" fill="#ffc62e" text-anchor="middle">lowest energy</text>
+<text x="70" y="100" fill="#c4bdf3" text-anchor="middle" transform="rotate(-90 70 100)">energy</text>
+<g><line x1="92.0" y1="160.0" x2="92.0" y2="76.0" stroke="#c4bdf3" stroke-width="2"/><polygon points="92,70 86.3,81.7 97.7,81.7" fill="#c4bdf3"/></g>
+</svg>

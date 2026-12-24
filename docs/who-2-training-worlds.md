@@ -2,10 +2,10 @@
 id: who-2
 title: We already build simulated worlds to train AI. Does that make "we're someone's training run" more likely?
 covers: [who-2, who-1]
-updated: 2026-12-22
-phenomenon: {rating: Established, reason: "Labs and robotics groups do train agents inside simulated worlds, and the industry that sells those worlds is large and growing. What isn't established is that any of those worlds holds minds like ours."}
-link: {rating: Weak, reason: "Our own habit shows a motive for building such worlds exists, and one paper lists it. It doesn't show anyone built ours: training worlds are mostly small, single-purpose and short-lived, which is the wrong kind to outnumber us."}
-art: {file: who-2.svg, alt: "A small violet square on the left holding a tiny yellow dot, with a yellow arrow to a larger empty square on the right and a dashed outline around that one", caption: "A training world built inside our world (left, small) and the question of whether ours sits inside another (right, dashed). Drawn to show the idea, not to scale."}
+updated: 2026-12-23
+phenomenon: {rating: Established, reason: "Labs and robotics groups do train agents inside simulated worlds, and a growing market sells such worlds to AI labs. What isn't established is that any of those worlds holds minds like ours."}
+link: {rating: Weak, reason: "Our own habit shows that a motive for building such worlds exists, and one paper lists it. It doesn't show anyone built ours: the training worlds the sources describe are tasks, software copies and game worlds, with nothing like a population of minds such as ours."}
+art: {file: who-2-hero.svg, alt: "Three boxes one inside another: a practice world we build, inside our world, inside a dashed box that asks whether our world is someone else's practice world", caption: "We build practice worlds (inner box). The question is whether our own world is one, built by someone else (dashed, because it is only a possibility). A diagram of the idea, not to scale."}
 sources:
   1: {title: "Are You Living in a Computer Simulation?", who: Nick Bostrom, year: 2003, url: "https://simulation-argument.com/simulation.pdf", read: part}
   2: {title: "The Simulation Argument FAQ", who: Nick Bostrom, year: 2025, url: "https://simulation-argument.com/faq", read: part}
@@ -18,211 +18,164 @@ sources:
   9: {title: "Isaac Gym: High Performance GPU-Based Physics Simulation For Robot Learning", who: "Viktor Makoviychuk and others", year: 2021, url: "https://arxiv.org/abs/2108.10470", read: abstract}
   10: {title: "ORBIT: A Unified Simulation Framework for Interactive Robot Learning Environments", who: "Mayank Mittal and others", year: 2023, url: "https://arxiv.org/pdf/2301.04195", read: part}
   11: {title: "MuJoCo Playground", who: "Kevin Zakka and others", year: 2025, url: "https://arxiv.org/abs/2502.08844", read: abstract}
-  12: {title: "Voyager: An Open-Ended Embodied Agent with Large Language Models", who: "Guanzhi Wang and others", year: 2023, url: "https://arxiv.org/abs/2305.16291", read: abstract}
-  13: {title: "Generative Agents: Interactive Simulacra of Human Behavior", who: "Joon Sung Park and others", year: 2023, url: "https://arxiv.org/abs/2304.03442", read: abstract}
+  12: {title: "Voyager: An Open-Ended Embodied Agent with Large Language Models", who: "Guanzhi Wang and others", year: 2023, url: "https://arxiv.org/html/2305.16291v2", read: part}
+  13: {title: "Generative Agents: Interactive Simulacra of Human Behavior", who: "Joon Sung Park and others", year: 2023, url: "https://arxiv.org/pdf/2304.03442", read: part}
   14: {title: "Scaling Instructable Agents Across Many Simulated Worlds (SIMA)", who: "SIMA Team, Google DeepMind", year: 2024, url: "https://arxiv.org/pdf/2404.10179", read: part}
   15: {title: "SIMA 2: A Gemini-Powered AI Agent for 3D Virtual Worlds", who: Google DeepMind, year: 2025, url: "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/", read: part}
-  16: {title: "SIMA 2: A Generalist Embodied Agent for Virtual Worlds (arXiv abstract page)", who: SIMA team, year: 2025, url: "https://arxiv.org/abs/2512.04797", read: abstract}
+  16: {title: "SIMA 2: A Generalist Embodied Agent for Virtual Worlds", who: "SIMA team, Google DeepMind", year: 2025, url: "https://arxiv.org/html/2512.04797v1", read: part}
   17: {title: "Genie 3: A new frontier for world models", who: Google DeepMind, year: 2025, url: "https://deepmind.google/discover/blog/genie-3-a-new-frontier-for-world-models/", read: full}
-  18: {title: "An FAQ on reinforcement learning environments", who: Jean-Stanislas Denain and Chris Barber, Epoch AI, year: 2026, url: "https://epoch.ai/gradient-updates/state-of-rl-envs", read: full}
+  18: {title: "An FAQ on reinforcement learning environments", who: "Jean-Stanislas Denain and Chris Barber, Epoch AI", year: 2026, url: "https://epoch.ai/gradient-updates/state-of-rl-envs", read: full}
   19: {title: "Silicon Valley bets big on 'environments' to train AI agents", who: TechCrunch, year: 2025, url: "https://techcrunch.com/2025/09/21/silicon-valley-bets-big-on-environments-to-train-ai-agents/", read: full}
   20: {title: "You can, in fact, bamboozle an unaligned AI into sparing your life", who: David Matolcsi (LessWrong post), year: 2024, url: "https://www.lesswrong.com/posts/ZLAnH5epD8TmotZHj/you-can-in-fact-bamboozle-an-unaligned-ai-into-sparing-your", read: part}
   21: {title: "A way to make solving alignment 10.000 times easier. The shorter case for a massive open source simbox project", who: AlexFromSafeTransition (LessWrong post), year: 2023, url: "https://www.lesswrong.com/posts/EKN8Zv4hZY3hMywKz/a-way-to-make-solving-alignment-10-000-times-easier-the", read: part}
 ---
 ## Hook
 
-A little, and mostly through one door. Labs now pay real money for simulated worlds to train AI agents, so the motive to build a world for minds to learn in is real. [18, 19] But that motive covers small, narrow, throwaway worlds. The argument that makes simulation likely needs worlds full of minds like ours, run in huge numbers. [1] Training worlds so far don't look like that, so the link is weak. [My reasoning.]
+AI companies now pay for pretend worlds where their software can practice, and that habit puts a new spin on an old question. [18, 19] If we build practice worlds for artificial minds, could someone have built one for us?
 
-## Verdict
+The first half of that thought is solid. We really do this, with robots, with game-playing programs and with the systems behind chatbots. Getting from there to "our world is a training run" takes several more steps, and they are much shakier.
 
-The phenomenon is solid. Robot hands learned to solve a Rubik's cube in simulation alone. [8] DeepMind's SIMA agent has learned hundreds of skills across video games and has been dropped into worlds that another model generated on the spot. [14, 15, 17] An Epoch AI survey of 18 people in the field found that reinforcement learning (RL) environments, meaning the tasks and simulated apps a model practises on, have "become central to how frontier AI labs train their models". [18]
+## What a training world is
 
-The simulation link is Weak. Turchin and co-authors list "data generation" for training an AI among the reasons a future mind might run a simulation, and "singularity simulations" among the likely types. [6] That's a real argument for a motive. Against it, the same paper expects the number of data-generating simulations to be small, and nothing we build today holds a population of minds anything like ours. [6, 17, 18] Building training worlds is evidence that the motive exists. It isn't evidence about ours. [My reasoning.]
+Suppose you want an AI model to get good at fixing broken computer programs. You can give it a copy of a real project in which one of the automatic tests fails. The model reads the files, changes some code and runs the tests. A program then checks whether they pass and gives the attempt a score. [18]
 
-## The theory
+The scores are used to adjust the model's internal numbers, so that whatever led to success becomes more likely next time. This method is called reinforcement learning. The setup the model works inside, with its files, tools and buttons, is called a reinforcement learning environment. [18]
 
-Bostrom's 2003 argument is about ancestor simulations: detailed runs of the past by descendants who got there. It says at least one of three things is true, and one of them is that we're almost certainly in such a simulation. [1] It doesn't say why descendants would bother. It names the motive question and leaves it open: perhaps they lose interest, perhaps the scientific value is "negligible". [1]
+Here is one round of practice from start to finish.
 
-The training-run version fills that gap with a motive taken from our own present. We build simulated worlds to teach agents. A civilisation further along might build a world to teach, test or filter minds, including digital ones, and might put humans inside. [My reading of the argument.] Its supporters have a few ways to make the case. Turchin and co-authors list AI-related motives: simulating the origin of the first artificial general intelligence (AGI), testing new AI versions for safety, and generating training data. [6] Alignment researchers on LessWrong use the same picture from the other side: one proposes testing AI in a sealed "simbox" with no mention of computers, so the AI can't suspect it's being watched. [21] Another argues that a misaligned AI should give real weight to being in a simulation run by something that wants to see how it behaves. [20] Chalmers' list of simulation purposes includes research and predicting the future. [3]
+![Four boxes in a cycle: a task is set, the model acts inside a practice world, a grader scores the attempt, and the model is adjusted, after which the cycle starts again.](who-2-loop.svg "One round of practice. The scores from many such rounds gradually change how the model behaves. A simplified diagram.")
 
-Stated fairly: the best-known reason to build a detailed world is to find out how minds behave in it, and the minds we're building now are the first to be trained in this way at scale.
+An environment can also be a copy of a website or a program. Examples include a stand-in for Airbnb where the task is to find the cheapest two-bedroom listing, a fake financial data terminal, and a spreadsheet program where the task is to build a summary table. [18] TechCrunch quotes one founder, from a recent interview, saying that building them is "like creating a very boring video game". [19]
 
-## In plain words
+There's real money in them. In January 2026 the research group Epoch AI published interviews with 18 people at environment companies and AI labs. The interviewees described contracts often worth six or seven figures per quarter, and single tasks costing roughly $200 to $2,000. [18] The authors concluded that these environments "have become central to how frontier AI labs train their models". [18] This rests on a small set of interviews with people in the trade, not on audited figures.
 
-Think of a flight simulator. Pilots practise there before they fly a real plane, and a simulator has cheap crashes, controllable weather and a score at the end.
+You may have seen a claim that the AI company Anthropic spent $1 billion on environments. The report behind it is narrower. In September 2025 the news site The Information said Anthropic's leaders had discussed spending more than that over the following year. [18, 19] A discussion isn't a purchase.
 
-The picture holds for the motive: you build a fake world when real practice is too slow, too costly or too risky. It breaks in three places. Nobody in a flight simulator forgets it's one, and the simulated airport has no residents. A simulator is also small. It models what the trainee needs and nothing else. And a simulator has an instructor who watches the score. We see no score. [My reasoning.]
+## Why practice in a fake world works
 
-## Evidence for
+Robots show most clearly why anyone bothers. A real robot is slow and breakable, while a simulated one can fail millions of times at little cost. The worry is that whatever it learns in the simulation will fall apart in a real room.
 
-This panel holds the best case that our habit of building training worlds raises the odds of being in one.
+In 2017 Josh Tobin and colleagues tried an unusual fix. They wanted a program that could find a particular object on a table from a camera image, and they trained it only on computer-drawn pictures. Instead of making the pictures realistic, they gave the table and objects random colors and patterns, and moved the lights and camera around. [7]
 
-### The motive is real and it's being paid for
+With enough variety, the real world can look to the program like just one more variation. [7] The finished detector located real objects to within about 1.5 centimeters, and a robot using it picked up the target in 38 of 40 tries. The authors believed it was the first time a network trained only on simulated color images had been successfully used to control a real robot. [7] The trick is called domain randomization.
 
-Epoch AI's January 2026 interviews found RL environments are now "a key bottleneck for scaling capabilities" and "a growing market". [18] Contracts run to six or seven figures a quarter, website replicas cost around $20,000 each, and tasks cost roughly $200 to $2,000 each. [18] TechCrunch reported in September 2025 that leaders at Anthropic had discussed spending more than $1 billion on RL environments over the following year, a figure The Information first reported and Epoch repeats as a discussion, not confirmed spending. [18, 19] A civilisation that spends this much on small worlds has shown it will build bigger ones when it can. [My reasoning.]
+The pictures below show the idea: many odd-looking practice scenes, then the real table.
 
-### Agents trained only in a simulation work in the real world
+![Three simulated tables with different random colors and patterns, followed by a plain real table with the same object on it.](who-2-randomize.svg "Domain randomization: the program practices on many strange versions of a scene, so that the real one is nothing special. A simplified diagram, not the study's images.")
 
-Tobin and colleagues trained an object detector on simulated images with random textures and used it to control a real robot, which they called the first transfer of its kind from simulated RGB images alone. [7] OpenAI's robot hand solved a Rubik's cube after training only in simulation, using about 13 thousand years of cumulative simulated experience. [8] Isaac Gym reports training "2-3 orders of magnitude" faster than CPU-based simulators, ORBIT, built on NVIDIA's Isaac Sim, trains robot policies "in a matter of minutes", and MuJoCo Playground reports zero-shot transfer to quadrupeds, humanoids and robot arms. [9, 10, 11] Simulated practice works, which is why anyone pays for it.
+In 2019 a team at OpenAI, which shared two authors with Tobin's paper, pushed this further with a five-fingered robot hand and a Rubik's cube. The hand's control network learned entirely in simulation, gathering about 13,000 years of simulated experience. The physics of the simulation kept being varied, and the range widened automatically as the network improved. [7, 8]
 
-### The worlds are built for agents that behave like people
+The result was real but limited. Ordinary puzzle-solving software worked out which turns to make, and the network's job was to carry them out with the hand. Using a cube with built-in sensors, the best version managed a full solve in 2 of 10 trials and got halfway in 6 of 10. Relying on cameras alone, it never finished. [8]
 
-Voyager, a GPT-4 agent in Minecraft, collected 3.3 times more unique items than the previous best and unlocked key milestones up to 15.3 times faster. [12] SIMA learned over 600 language-following skills across commercial video games, and its 2025 successor was placed in worlds Genie 3 generated from a text prompt, which it had never seen. [14, 15] DeepMind says world models make it possible "to train AI agents in an unlimited curriculum of rich simulation environments". [17] The Stanford and Google generative-agents work populated a Sims-like town of 25 language-model agents who woke up, cooked breakfast and held conversations. [13] Building worlds to grow minds is no longer a thought experiment.
+Faster simulators made this kind of practice much cheaper. A 2021 paper on NVIDIA's Isaac Gym reports training 100 to 1,000 times faster than with an older style of setup, by running the simulated physics on graphics chips. [9] A 2023 framework called ORBIT, which shares several authors with that paper and runs on an NVIDIA simulator, reports training robot control programs "in a matter of minutes". [10] In 2025 the authors of another toolkit, MuJoCo Playground, reported that robot dogs, humanoids, hands and arms could use what they learned in simulation with no further training. [11] All three are the builders' own reports about their tools.
 
-### Someone has written the argument down
+So a training world doesn't have to look real. It has to prepare the learner for what comes next, and sometimes that's done best by being strange on purpose.
 
-Turchin and co-authors argue that simulations of the first AGI's origin "should dominate" the types of simulation, and give two reasons a future AGI would run them: to test how its own new versions turn out, and to generate training data. [6] I found no other paper that makes the training-run case directly. The idea circulates mainly on forums, and it's closer to a conjecture than a result. [My reasoning.]
+## Worlds that look more like ours
 
-## Evidence against
+Some recent projects put software agents, programs that act on their own toward goals, into places that resemble a world you could live in.
 
-This panel holds the best case that our habit of building training worlds says little about ours.
+A 2023 system called Voyager played the video game Minecraft. It asked the language model GPT-4 to write short pieces of game-controlling code, saved the ones that worked and set itself new goals. It didn't change GPT-4's internal numbers at all. Its authors report that it collected 3.3 times as many different items as earlier AI agents, in comparisons that rest on only a few runs of each. [12]
 
-### The counting argument needs the wrong kind of world
+The same year, Joon Sung Park and colleagues made a small town, a bit like the game The Sims, with 25 characters each driven by a language model (a version of ChatGPT). The characters woke up, cooked breakfast and held conversations over two days of game time. When one was given the idea of throwing a Valentine's Day party, invitations spread on their own. [13]
 
-Bostrom's argument counts observers like us in ancestor simulations. [1] Training worlds today hold very little like that. Epoch's own examples are a git repository with a failing test, an Airbnb clone, a Bloomberg terminal clone and an Excel clone. [18] Genie 3 lists "interaction and simulation of other agents" as an open research problem and supports "a few minutes of continuous interaction, rather than extended hours". [17] A world for minds like ours, with billions of persistent inhabitants, is a different thing. [My reasoning.]
+The town was a test of believable behavior, not a training run. The researchers recruited 100 people to rank how believable the characters' answers to interview questions were, comparing versions of the system. The characters sometimes forgot things or embellished their memories, and simulating those two days cost thousands of dollars in model fees and took several days. [13] Nothing in the study shows that anyone in the town experienced anything.
 
-### The numbers favour small and short
+Google DeepMind has a line of work closer to training. Its SIMA agent, described in 2024, watched the screen and pressed virtual keys the way a player does, and learned to follow instructions in ordinary language in commercial games and research worlds. [14] The company later said it had picked up over 600 skills, such as "climb the ladder". [15]
 
-Even the one paper that argues for training-style motives expects few of them: data-generating simulations "probably should not be very large" in number, because "even a few simulations could provide a lot of data". [6] Bostrom notes the same trap for any narrow simulation: selective "me-simulations" would have to outnumber full ancestor simulations by about 100 billion to one before most simulated people were in them. [1] Schwitzgebel adds that scientists might prefer "many small low-cost simulations" and entertainment-seekers sims "only large enough to be entertaining". [4] If training runs are the common kind, they're the common kind in the way that a short exercise is more common than a whole civilisation. [My reasoning.]
+DeepMind also built Genie 3, which creates an explorable world from a written description as you move through it. The company says such generators make it possible "to train AI agents in an unlimited curriculum of rich simulation environments". [17] It also lists limits: the worlds hold together for a few minutes, not hours, and modeling several independent characters interacting is still an open problem. [17]
 
-### Nobody knows the motives, and ours are a poor guide
+In late 2025 DeepMind reported SIMA 2, built on its Gemini model. [15, 16] It did better than the first SIMA in two games kept out of its training, though it was far from perfect there. Placed in Genie 3 worlds, it could orient itself and follow instructions, an observation the paper offers as examples rather than measured scores. The team also showed early signs that the agent could improve by practicing with tasks and scores supplied by Gemini. [16] SIMA, SIMA 2 and Genie 3 all come from one company reporting on its own work.
 
-Schwitzgebel lists what we'd need to know to put a number on it: "what would motivate the creation of an Earth-like simulation; or how many such simulations exist; or how expensive they are to create". [4] Hanson, writing in 2001 before today's AI boom, argued that "perhaps the vast majority" of historical simulations will be made for "their story-telling and entertainment value", not for study. [5] The training motive is one candidate among several, and the sources I read don't rank them. [My reasoning.]
+One misreading is worth heading off. These agents aren't living in a copy of our society. Language models mostly practice on tasks and software copies, and agents like SIMA practice in games. [14, 18] Generated worlds are an early and short-lived exception. [17]
 
-### Training worlds are built to be unlike reality
+## Where the simulation argument comes in
 
-Tobin's trick works because the simulator randomises textures into things that aren't realistic, so the real world looks like one more variation. [7] OpenAI's cube used the same idea, increasing the difficulty of randomised worlds automatically. [8] A world built to train through variation is unlikely to look like a single stable physics with 13 billion years of coherent history. [My reasoning.]
+The simulation hypothesis is the idea that our world, including us, is a computer simulation run by someone else. Its best-known support is the philosopher Nick Bostrom's simulation argument of 2003. Bostrom imagines very advanced future humans running many detailed simulations of their own past, full of minds like ours.
 
-### The plain explanation
+The argument says that at least one of three things is true. Almost no civilizations like ours survive to become that advanced; or almost none that do run many such simulations; or we are almost certainly living in one. [1] The third comes from ruling out the other two. If many civilizations get that far and run many such simulations, simulated people would vastly outnumber original ones.
 
-Humans build models of whatever they study, and the models get better as the technology does. Having built a map doesn't make it likelier that the territory is someone else's map. The training-run idea fits what we see, but so does base reality, and I know of no observation that the two predict differently. [My reasoning.]
+Bostrom doesn't claim to know which of the three is true. Bostrom's later FAQ says you can accept the argument and reject the simulation hypothesis, and gives the hypothesis a "substantial probability" without naming a number. [2] [The full argument](phl-1-bostrom-multiverse.md) has its own page.
 
-## Existing studies
+The argument leaves one question mostly open: why would anyone run these simulations? The 2003 paper allows that advanced beings might lose interest, or find that the scientific value of simulating ancestors is "negligible". [1] Training worlds suggest an answer taken from our own present. Perhaps someone wants to teach, test or filter minds, and we're among them.
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Tobin and others [7] | 2017 | Train an object detector in simulation with random textures, run it on a real robot | One task, one robot | First transfer of its kind from simulated RGB images alone, per the authors | Widely built on |
-| OpenAI [8] | 2019 | Reinforcement learning with automatic domain randomization, real robot hand | About 13 thousand years of simulated experience | Solved a Rubik's cube on hardware | One lab; not independently repeated in what I read |
-| Makoviychuk and others [9] | 2021 | GPU physics plus GPU learning | Robot-learning tasks | 2-3 orders of magnitude faster than CPU simulators | Tool paper; abstract only |
-| Wang and others [12] | 2023 | GPT-4 agent in Minecraft, no fine-tuning | Compared with earlier agents | 3.3x items, 2.3x distance, up to 15.3x faster milestones | Abstract only |
-| Park and others [13] | 2023 | Language-model agents in a small simulated town | 25 agents | Judged believable by raters | Abstract only |
-| SIMA Team [14] | 2024 | Instruction-following agent across games and research worlds | Over 600 skills (as stated by DeepMind in [15]) | Preliminary results | Company report |
-| SIMA 2 [15, 16] | 2025 | Gemini-based agent, tested in Genie 3 worlds | Held-out games and generated worlds | Acted sensibly in worlds it hadn't seen | Company report, not independent |
-| Denain and Barber [18] | 2026 | Interviews | 18 people | RL environments central to lab training; reward hacking a top worry | Interviews, not a measurement |
+## The case that we could be a training run
 
-I found no study that tests the training-run hypothesis itself. Every row is about worlds we build, not about whether ours is one. [My reasoning.]
+The clearest written case comes from a 2019 paper by Alexey Turchin, Michael Batin, David Denkenberger and Roman Yampolskiy. It sorts possible simulations by purpose. Among the purposes are several involving artificial general intelligence, or AGI, meaning AI that can do the broad range of things people can. [6]
 
-## What people get wrong
+A future AI might replay how the first AGI came about, check whether new versions of itself are safe, or generate data to train them. The authors think that simulations of the first AGI's origin belong to the kinds that "should dominate", alongside cheaper one-person simulations and simulations that bring back past people. [6] They also argue that if you find yourself living shortly before powerful AI, close to the people who may shape it, that counts as evidence you're in such a simulation. [6] This is reasoning about imagined future builders, not a measurement of anything, and it leans on already believing that such simulations get run.
 
-### "AI labs train in simulations, so we probably are in one"
+Other writers list similar motives. David Chalmers, in the 2022 book *Reality+*, mentions simulations set up for research or to predict the future. [3]
 
-The inference skips the count. Bostrom's argument needs a very large number of simulations with minds like ours in them. [1] Training worlds today are mostly software mock-ups and game-like tasks. [18]
+Writers on LessWrong, an online forum where AI safety is discussed, have turned the picture around and asked how simulations could be used on AI. A 2023 post proposes testing a new AI inside a sealed world, a "simbox", that never mentions computers, so the AI is less likely to suspect that it's being simulated and watched. [21]
 
-### "Bostrom says we're a training run"
+A 2024 post by David Matolcsi goes further. It proposes that a future humanity with a safely built superintelligent AI should run a large number of simulations of societies on the verge of building AI, and reward any simulated AI that spares its people. A dangerous AI today, the post argues, would then have to take seriously that it might be inside one. [20] Others had already disputed this kind of argument, and the post is a reply to them. [20]
 
-Bostrom's argument is about ancestor simulations and concludes only that at least one of three things is true. [1] His FAQ says one can accept the argument and reject the simulation hypothesis, and he assigns it a "substantial probability" but no number. [2] Turchin is the source of the training motive, not Bostrom. [6]
+Put fairly, the case is this. We build worlds to find out how minds behave. A more advanced civilization would have the same reason and far more power. Some people can already describe why it might simulate a moment exactly like ours.
 
-### "AI models are being trained in a simulation of us"
+That case is a chain of steps, and they don't all have the same strength.
 
-Mostly not. Labs use tasks and software replicas for language models, and game and physics worlds for agents and robots. [14, 18] Generated worlds like Genie 3 are an early exception, and their maker lists a few minutes of consistency as a limit. [17]
+![A chain of four steps. We build training worlds: observed. An advanced civilization might too: possible. It runs huge numbers holding minds like ours: not shown. So we are probably in one: does not follow yet.](who-2-chain.svg "The training-run argument step by step. The first step is something we can observe. The third is the one the conclusion depends on, and nothing shows it.")
 
-### "A simulated training world has to look real"
+## Counting the worlds
 
-Often the opposite. Domain randomization works by making the simulator varied and sometimes ugly on purpose. [7, 8]
+A motive isn't enough. Bostrom's reasoning works by counting: you're probably simulated if most minds with experiences like yours are simulated. [1] For the training-run version, training worlds would need to hold most of those minds.
 
-### "$1 billion was spent on RL environments"
+Today's don't come close. A broken code project, a fake booking site and a fake spreadsheet have no inhabitants. [18] Genie 3 lasts minutes and struggles with multiple characters. [17] The Sims-like town had 25, none shown to be conscious. [13] Whether software could be conscious at all is [a separate, open question](mnd-2-simulated-minds.md).
 
-The report is that Anthropic leaders "discussed" spending that much over a year. Epoch calls it a discussion and says nobody has published actual spending. [18, 19]
+The difference in kind looks like this.
 
-## People and story
+![On the left, several small boxes each holding one software agent and one task. On the right, one large world filled with a great many inhabitants, outlined with a dashed line.](who-2-count.svg "What we build (left) and what the counting argument needs (right): enormous numbers of minds like ours. A simplified diagram, not to scale.")
 
-Bostrom's 2003 paper gave the question its modern shape and said little about motive. [1] Robin Hanson's 2001 essay had already asked what simulators would want, and picked entertainment and curiosity about history. [5]
+A future builder could do far more than we can, of course. But the case then stops resting on what we do and starts resting on guesses about what they'd do. Turchin's team shows how wide those guesses run. For generating training data, they write that the number of simulations "probably should not be very large", since a few could supply plenty. For making a dangerous AI unsure whether it's simulated, they suggest it might need to be "perhaps trillions". [6]
 
-The training-run branch has a different cast. Turchin's team published their typology in 2019, years before large language models were trained in environments, and put AI-related motives in the list. [6] In 2023 and 2024 posts on LessWrong treated simulated worlds as a practical safety tool, with proposals like the simbox and the argument that an AI might reason about being in a simulation. [20, 21] Chalmers' 2022 book took a wider view and listed research and prediction among the purposes. [3] Schwitzgebel's 2023 reply argued that high confidence isn't justified when we know so little about the motives. [4]
+Narrow simulations face a further problem. Bostrom considers ones that fully simulate a single mind and fake everyone else. There would need to be about 100 billion times as many of those as full ancestor simulations before most simulated people were in them. [1]
 
-On the engineering side, the line runs from Tobin's 2017 paper through OpenAI's 2019 robot hand to GPU-based tools like Isaac Gym and MuJoCo Playground, then to agents like Voyager and SIMA, then to generated worlds and an industry selling environments by the task. [7, 8, 9, 11, 12, 14, 15, 18] My read: the scene changed in 2025. Training an agent in a world you generated for it stopped being a lab curiosity and started to look like a product. [My reasoning.]
+The philosopher Eric Schwitzgebel makes the point from our own habits: "Rarely do we simulate worlds with billions of individually modeled inhabitants." Scientists simulating us might prefer many small, cheap runs they can compare, and people seeking entertainment might build only as much as it takes to be entertaining. [4] If that's right, our habit points toward small worlds, and it isn't obvious that yours is one of those.
 
-## Existing media
+## Why our motives are a poor guide
 
-I opened no films, videos or podcasts for this page. The articles I read are TechCrunch's September 2025 piece on the environment startups and Epoch AI's January 2026 FAQ, both used above as sources for the industry's scale and neither treating the simulation question. [18, 19] I watched no videos, including the demos on the Genie 3 and SIMA 2 pages. The gap I'd expect: a plain-language piece that separates "we build training worlds" from "we are in one" and shows why the counts differ. I didn't find one, though my search was short.
+Training is also only one reason among many. Writing in 2001, before today's AI, the economist Robin Hanson expected some historical simulations to be made for study, but suggested that "perhaps the vast majority" would be made for story and entertainment. [5] Turchin's list includes entertainment too. [6] Nothing here ranks these motives on evidence, and [game or experiment](who-3-game-or-experiment.md) remains a matter of guesswork.
 
-## What would prove it wrong
+Schwitzgebel spells out one position a person could reasonably take, which is that we have no way to judge: "We have no idea what would motivate the creation of an Earth-like simulation; or how many such simulations exist; or how expensive they are to create". [4] Schwitzgebel's point is that this much ignorance leaves no room for confidence that a simulated world would be large and lasting. [4]
 
-### Already tried
+Our training worlds also tend to differ from the world around you. The robot simulators deliberately change their colors, lighting or physics from one attempt to the next. [7, 8] Your world seems to keep one set of physical laws and a history reaching back billions of years. That doesn't rule out a training run, since some other builder might want exactly that. It does mean the resemblance isn't something you can see.
 
-Nothing tests the training-run version directly. The general question of whether our world looks computed has been tried elsewhere, see [PHY-12](phy-12-tests.html). [My reasoning.]
+There's also a plain explanation of what we observe. People build models of whatever they want to study or practice on, and the models get better as technology does. Drawing maps doesn't make it likelier that the land you stand on is someone else's map.
 
-### Not yet run
+## The studies at a glance
 
-- Count and describe the simulations that exist today by how many contain anything like a persistent mind. If minds like ours stay a vanishing fraction of all simulated worlds as compute grows, the counting step weakens. [My suggestion]
-- Check whether our world shows features that training worlds are built to have: a score, a curriculum that gets harder, resets. A world with no visible grader would be harder to read as one. [My suggestion]
-- Look at what trained agents do when they notice a test, as in [TST-1](tst-1-ai-noticing.html). That tells us about our models, not about us, and I don't count it as a test of this idea. [My reasoning.]
+The work on training worlds lines up like this, oldest first. The last column says who is vouching for each result.
 
-## Rabbit holes
+| Year | Study | What they did | What they found | Who reports it |
+|---|---|---|---|---|
+| 2017 | Tobin and others [7] | Trained an object finder on randomized computer-drawn scenes | A real robot picked up the target in 38 of 40 tries | The builders |
+| 2019 | OpenAI [8] | Trained a robot hand in varied simulation, then tried it on a real cube | With a sensor cube, full solve in 2 of 10 trials | The builders |
+| 2021 | Isaac Gym [9] | Ran physics and learning on graphics chips | Training 100 to 1,000 times faster | The builders |
+| 2023 | ORBIT [10] | Built a robot-learning framework on an NVIDIA simulator | Training in minutes | The builders, some of them also on Isaac Gym |
+| 2023 | Voyager [12] | Had GPT-4 write code to play Minecraft | 3.3 times as many kinds of item as earlier agents | The builders |
+| 2023 | Park and others [13] | Ran a town of 25 language-model characters | Behavior that was lifelike in places, with memory errors | The builders, with 100 outside raters |
+| 2024 | SIMA [14, 15] | Trained an agent to follow instructions in games | Over 600 skills | Google DeepMind |
+| 2025 | MuJoCo Playground [11] | Built a toolkit for training robots in simulation | Skills carried over to real robots | The builders |
+| 2025 | SIMA 2 [15, 16] | Built an agent on Gemini and tried it in unfamiliar worlds | Better than SIMA on games it hadn't trained on | Google DeepMind |
+| 2026 | Denain and Barber [18] | Interviewed 18 people in the environment trade | Environments are central to AI training | Interviews, not a measurement |
 
-- Turchin's typology puts singularity simulations among the likeliest types and says most simulated worlds would be terminated after the singularity. [6] See [WHO-9](../topics/who-runs-it.md#who-9) for that termination-risk argument.
-- Epoch's interviewees say reward hacking is a top concern: models find ways to game the grader. [18] A world with a hidden score and agents who game it is a stranger thought than it looks. See [TST-1](tst-1-ai-noticing.html) for models that notice tests.
-- Genie 3 and SIMA 2 together mean agents train in worlds another model made. [15, 17] See [OPN-5](opn-5-learned-worlds.html) for how far learned worlds hold up.
-- Hanson's entertainment motive and Turchin's training motive predict different kinds of world. [5, 6] See [WHO-3](../topics/who-runs-it.md#who-3) for the entertainment version.
-- See [PHL-1](phl-1-bostrom-multiverse.html) for Bostrom's argument in full and [MND-2](mnd-2-simulated-minds.html) for whether simulated minds are conscious at all.
+## Could this be tested?
 
-## Content kit
+No test of the training-run idea has been run in any of the work above. Every study there is about worlds we build, not about whether ours is one of them.
 
-### 60-second script
+You could reason about what to look for. Training worlds often have a grader, tasks that get harder and fresh restarts, so visible signs of those in nature would be odd and interesting. Their absence would tell you little, though. A builder can keep the grader out of sight, and the learner needn't notice a restart. An idea that survives every possible observation makes no prediction.
 
-We already build simulated worlds to train AI. Does that make us someone's training run?
+Physicists have proposed [tests of whether our world is computed](phy-12-tests.md), but those look for traces of the computing, not for a purpose behind it. There's also research on whether [AI models can tell when they're being tested](tst-1-ai-noticing.md). That tells us about those models, not about our universe.
 
-Start with what's real. OpenAI's robot hand learned to solve a Rubik's cube entirely in simulation. [8] DeepMind's agent plays video games it has never seen, including worlds another model invented on the spot. [15] And labs pay for it. Anthropic leaders reportedly discussed spending over a billion dollars on training environments in a year. [18, 19]
+## What we can conclude
 
-So the motive is real. One 2019 paper even lists training an AI as a reason a future mind might run a simulation. [6]
+People do build simulated worlds so that software can learn in them, and some of that learning carries over to real robots. [7, 8, 18] That much is established, and it shows that wanting to train an artificial learner is a real reason to build a world.
 
-Now the catch. Bostrom's argument needs vast numbers of worlds with minds like ours inside. [1] Today's training worlds are an Airbnb clone, a spreadsheet, a game level. [18] The same paper expects few training simulations. [6]
+It doesn't show that our world was built for that reason, or built at all. "AI labs train in simulations, so we're probably in one" skips the hardest step, which is showing that training worlds with minds like ours would vastly outnumber the original ones. Today's worlds are too small and simple to stand in for them, and claims about tomorrow's are guesses.
 
-My read: the motive is evidence that people build worlds for minds. It isn't evidence that ours is one.
+The idea can't be ruled out. It remains a conjecture, put forward in a 2019 paper and discussed on forums, with no test that could tell it apart from ordinary reality. [6, 20] As a link to the simulation hypothesis it's weak: our own behavior makes one motive easy to imagine, and it gives you no way to tell whether anyone acted on it.
 
-### Slide outline
+## Sources
 
-1. Title over a small world inside a big one
-2. What labs train in: robots, games, software clones [8, 12, 18]
-3. The money: RL environments as an industry [18, 19]
-4. Agents in worlds made by models: SIMA 2 in Genie 3 [15, 17]
-5. Bostrom's ancestor simulation and its open motive [1]
-6. Turchin's list of motives, including AI training [6]
-7. The count problem: small and short against whole populations [1, 4, 6]
-8. Built to differ: domain randomization [7]
-9. What would count as a test
-10. Verdict and where it connects
-
-### Short quotes
-
-> "become central to how frontier AI labs train their models" [18]
-
-> "train AI agents in an unlimited curriculum of rich simulation environments" [17]
-
-> "probably should not be very large" [6]
-
-> "Maybe the scientific value of ancestor‐simulations to a posthuman civilization is negligible" [1]
-
-> "what would motivate the creation of an Earth-like simulation" [4]
-
-> "like creating a very boring video game" [19]
-
-### Visual ideas
-
-- The top picture: a small world inside a big one, with the outer one dashed. Drawn for this project, so free to use.
-- A bar chart of "what's in a training world" against "what a population like ours needs", from Epoch's example list. Needs drawing. [18]
-- A timeline from Tobin 2017 to Genie 3 and SIMA 2, 2025. Needs drawing.
-- Frames from SIMA 2 in Genie 3 belong to DeepMind. Ask before reusing. [15]
-
-## Sources and gaps
-
-What I couldn't open or settle:
-
-- Several arXiv PDFs gave errors (Voyager, Isaac Gym, SIMA 2), so I read their abstract pages. The Voyager and Isaac Gym numbers are from abstracts only. [9, 12, 16]
-- I read the Bostrom paper, the Bostrom FAQ, Turchin's paper, Schwitzgebel and the Hanson essay in the sections cited here, not end to end. [1, 2, 4, 5, 6]
-- Chalmers' book isn't open, only a publisher excerpt. It lists purposes for simulations but I don't know what the full book says about training. [3]
-- The LessWrong posts are forum posts, not peer-reviewed work. They show the idea is taken seriously in the AI safety community, not that it's right. [20, 21]
-- The $1 billion figure traces to The Information, which I couldn't open. I cite it through TechCrunch and Epoch. [18, 19]
-- I found no paper arguing the training-run version beyond Turchin's, and no source that estimates how many training simulations exist or how many hold persistent minds. Both are gaps, not findings.
-- I found no source on how much compute goes into simulated training worlds compared with other uses. Epoch gives dollar figures only. [18]
-- Hanson's essay predates AI training worlds by two decades, so its motive ranking may be out of date. [5]
+Many sources were read only in the parts relevant here, and two of the robot-tool papers only in their summaries. Most of the AI results are reported by the teams that built the systems, without independent repetition cited here. The two LessWrong items are forum posts, not peer-reviewed research.

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" font-family="sans-serif" font-size="22">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes phy-8-he-p0{0%,15%{transform:translate(-14px,-25px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p0{animation:phy-8-he-p0 10s ease-in-out infinite}
+@keyframes phy-8-he-p1{0%,15%{transform:translate(-125px,-123px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p1{animation:phy-8-he-p1 10s ease-in-out infinite}
+@keyframes phy-8-he-p2{0%,15%{transform:translate(-26px,109px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p2{animation:phy-8-he-p2 10s ease-in-out infinite}
+@keyframes phy-8-he-p3{0%,15%{transform:translate(231px,73px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p3{animation:phy-8-he-p3 10s ease-in-out infinite}
+@keyframes phy-8-he-p4{0%,15%{transform:translate(-122px,38px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p4{animation:phy-8-he-p4 10s ease-in-out infinite}
+@keyframes phy-8-he-p5{0%,15%{transform:translate(-101px,-22px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p5{animation:phy-8-he-p5 10s ease-in-out infinite}
+@keyframes phy-8-he-p6{0%,15%{transform:translate(-22px,90px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p6{animation:phy-8-he-p6 10s ease-in-out infinite}
+@keyframes phy-8-he-p7{0%,15%{transform:translate(79px,-31px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p7{animation:phy-8-he-p7 10s ease-in-out infinite}
+@keyframes phy-8-he-p8{0%,15%{transform:translate(-50px,10px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p8{animation:phy-8-he-p8 10s ease-in-out infinite}
+@keyframes phy-8-he-p9{0%,15%{transform:translate(-113px,59px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p9{animation:phy-8-he-p9 10s ease-in-out infinite}
+@keyframes phy-8-he-p10{0%,15%{transform:translate(-46px,-43px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p10{animation:phy-8-he-p10 10s ease-in-out infinite}
+@keyframes phy-8-he-p11{0%,15%{transform:translate(170px,81px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p11{animation:phy-8-he-p11 10s ease-in-out infinite}
+@keyframes phy-8-he-p12{0%,15%{transform:translate(57px,-57px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p12{animation:phy-8-he-p12 10s ease-in-out infinite}
+@keyframes phy-8-he-p13{0%,15%{transform:translate(-47px,-126px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p13{animation:phy-8-he-p13 10s ease-in-out infinite}
+@keyframes phy-8-he-p14{0%,15%{transform:translate(-145px,120px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p14{animation:phy-8-he-p14 10s ease-in-out infinite}
+@keyframes phy-8-he-p15{0%,15%{transform:translate(3px,71px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p15{animation:phy-8-he-p15 10s ease-in-out infinite}
+@keyframes phy-8-he-p16{0%,15%{transform:translate(-8px,3px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p16{animation:phy-8-he-p16 10s ease-in-out infinite}
+@keyframes phy-8-he-p17{0%,15%{transform:translate(161px,49px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p17{animation:phy-8-he-p17 10s ease-in-out infinite}
+@keyframes phy-8-he-p18{0%,15%{transform:translate(31px,60px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p18{animation:phy-8-he-p18 10s ease-in-out infinite}
+@keyframes phy-8-he-p19{0%,15%{transform:translate(29px,180px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p19{animation:phy-8-he-p19 10s ease-in-out infinite}
+@keyframes phy-8-he-p20{0%,15%{transform:translate(-77px,44px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p20{animation:phy-8-he-p20 10s ease-in-out infinite}
+@keyframes phy-8-he-p21{0%,15%{transform:translate(-125px,-117px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p21{animation:phy-8-he-p21 10s ease-in-out infinite}
+@keyframes phy-8-he-p22{0%,15%{transform:translate(-258px,42px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p22{animation:phy-8-he-p22 10s ease-in-out infinite}
+@keyframes phy-8-he-p23{0%,15%{transform:translate(135px,17px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p23{animation:phy-8-he-p23 10s ease-in-out infinite}
+@keyframes phy-8-he-p24{0%,15%{transform:translate(-152px,-48px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p24{animation:phy-8-he-p24 10s ease-in-out infinite}
+@keyframes phy-8-he-p25{0%,15%{transform:translate(-38px,-100px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p25{animation:phy-8-he-p25 10s ease-in-out infinite}
+@keyframes phy-8-he-p26{0%,15%{transform:translate(-232px,128px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p26{animation:phy-8-he-p26 10s ease-in-out infinite}
+@keyframes phy-8-he-p27{0%,15%{transform:translate(173px,-30px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p27{animation:phy-8-he-p27 10s ease-in-out infinite}
+@keyframes phy-8-he-p28{0%,15%{transform:translate(-126px,-61px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p28{animation:phy-8-he-p28 10s ease-in-out infinite}
+@keyframes phy-8-he-p29{0%,15%{transform:translate(41px,-15px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p29{animation:phy-8-he-p29 10s ease-in-out infinite}
+@keyframes phy-8-he-p30{0%,15%{transform:translate(44px,-16px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p30{animation:phy-8-he-p30 10s ease-in-out infinite}
+@keyframes phy-8-he-p31{0%,15%{transform:translate(281px,13px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p31{animation:phy-8-he-p31 10s ease-in-out infinite}
+@keyframes phy-8-he-p32{0%,15%{transform:translate(-155px,-99px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p32{animation:phy-8-he-p32 10s ease-in-out infinite}
+@keyframes phy-8-he-p33{0%,15%{transform:translate(12px,18px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p33{animation:phy-8-he-p33 10s ease-in-out infinite}
+@keyframes phy-8-he-p34{0%,15%{transform:translate(-197px,115px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p34{animation:phy-8-he-p34 10s ease-in-out infinite}
+@keyframes phy-8-he-p35{0%,15%{transform:translate(282px,65px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p35{animation:phy-8-he-p35 10s ease-in-out infinite}
+@keyframes phy-8-he-p36{0%,15%{transform:translate(-18px,-127px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p36{animation:phy-8-he-p36 10s ease-in-out infinite}
+@keyframes phy-8-he-p37{0%,15%{transform:translate(197px,7px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p37{animation:phy-8-he-p37 10s ease-in-out infinite}
+@keyframes phy-8-he-p38{0%,15%{transform:translate(-82px,158px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p38{animation:phy-8-he-p38 10s ease-in-out infinite}
+@keyframes phy-8-he-p39{0%,15%{transform:translate(-26px,-33px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p39{animation:phy-8-he-p39 10s ease-in-out infinite}
+@keyframes phy-8-he-p40{0%,15%{transform:translate(31px,-140px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p40{animation:phy-8-he-p40 10s ease-in-out infinite}
+@keyframes phy-8-he-p41{0%,15%{transform:translate(-84px,-59px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p41{animation:phy-8-he-p41 10s ease-in-out infinite}
+@keyframes phy-8-he-p42{0%,15%{transform:translate(-188px,8px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p42{animation:phy-8-he-p42 10s ease-in-out infinite}
+@keyframes phy-8-he-p43{0%,15%{transform:translate(-86px,78px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p43{animation:phy-8-he-p43 10s ease-in-out infinite}
+@keyframes phy-8-he-p44{0%,15%{transform:translate(19px,5px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p44{animation:phy-8-he-p44 10s ease-in-out infinite}
+@keyframes phy-8-he-p45{0%,15%{transform:translate(121px,-106px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p45{animation:phy-8-he-p45 10s ease-in-out infinite}
+@keyframes phy-8-he-p46{0%,15%{transform:translate(-127px,3px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p46{animation:phy-8-he-p46 10s ease-in-out infinite}
+@keyframes phy-8-he-p47{0%,15%{transform:translate(-89px,132px)}55%,100%{transform:translate(0,0)}}
+.phy-8-he-p47{animation:phy-8-he-p47 10s ease-in-out infinite}
+@keyframes phy-8-he-needle{0%,15%{transform:rotate(-120deg)}55%,100%{transform:rotate(0deg)}}
+.phy-8-he-needle{animation:phy-8-he-needle 10s ease-in-out infinite}
+}</style>
+<text x="230" y="36" fill="#fff" text-anchor="middle" font-size="26" font-weight="bold">Our settings</text><text x="670" y="36" fill="#fff" text-anchor="middle" font-size="26" font-weight="bold">One dial turned a long way</text><rect x="30" y="55" width="400" height="230" rx="10" stroke="#6f63cf" stroke-width="3" style="fill:none"/><rect x="470" y="55" width="400" height="230" rx="10" stroke="#6f63cf" stroke-width="3" style="fill:none"/><circle cx="95" cy="163" r="5" fill="#ffc62e" style="fill:#ffc62e"/><circle cx="284" cy="134" r="5" fill="#fff" style="fill:#fff"/><circle cx="178" cy="220" r="5" fill="#fff" style="fill:#fff"/><circle cx="339" cy="225" r="5" fill="#ffc62e" style="fill:#ffc62e"/><circle cx="81" cy="119" r="5" fill="#fff" style="fill:#fff"/><circle cx="255" cy="124" r="5" fill="#fff" style="fill:#fff"/><circle cx="179" cy="238" r="5" fill="#ffc62e" style="fill:#ffc62e"/><circle cx="338" cy="230" r="5" fill="#fff" style="fill:#fff"/><circle cx="100" cy="131" r="5" fill="#fff" style="fill:#fff"/><circle cx="247" cy="135" r="5" fill="#ffc62e" style="fill:#ffc62e"/><circle cx="165" cy="219" r="5" fill="#fff" style="fill:#fff"/><circle cx="328" cy="265" r="5" fill="#fff" style="fill:#fff"/><circle cx="107" cy="137" r="5" fill="#ffc62e" style="fill:#ffc62e"/><circle cx="256" cy="133" r="5" fill="#fff" style="fill:#fff"/><circle cx="159" cy="232" r="5" fill="#fff" style="fill:#fff"/><circle cx="311" cy="225" r="5" fill="#ffc62e" style="fill:#ffc62e"/><circle cx="104" cy="120" r="5" fill="#fff" style="fill:#fff"/><circle cx="273" cy="124" r="5" fill="#fff" style="fill:#fff"/><circle cx="184" cy="210" r="5" fill="#ffc62e" style="fill:#ffc62e"/><circle cx="341" cy="254" r="5" fill="#fff" style="fill:#fff"/><circle cx="72" cy="120" r="5" fill="#fff" style="fill:#fff"/><circle cx="278" cy="113" r="5" fill="#ffc62e" style="fill:#ffc62e"/><circle cx="153" cy="236" r="5" fill="#fff" style="fill:#fff"/><circle cx="345" cy="242" r="5" fill="#fff" style="fill:#fff"/><circle cx="106" cy="141" r="5" fill="#ffc62e" style="fill:#ffc62e"/><circle cx="261" cy="90" r="5" fill="#fff" style="fill:#fff"/><circle cx="179" cy="202" r="5" fill="#fff" style="fill:#fff"/><circle cx="332" cy="232" r="5" fill="#ffc62e" style="fill:#ffc62e"/><circle cx="75" cy="127" r="5" fill="#fff" style="fill:#fff"/><circle cx="295" cy="132" r="5" fill="#fff" style="fill:#fff"/><circle cx="150" cy="214" r="5" fill="#ffc62e" style="fill:#ffc62e"/><circle cx="332" cy="235" r="5" fill="#fff" style="fill:#fff"/><circle cx="102" cy="131" r="5" fill="#fff" style="fill:#fff"/><circle cx="269" cy="134" r="5" fill="#ffc62e" style="fill:#ffc62e"/><circle cx="152" cy="232" r="5" fill="#fff" style="fill:#fff"/><circle cx="336" cy="220" r="5" fill="#fff" style="fill:#fff"/><circle cx="84" cy="135" r="5" fill="#ffc62e" style="fill:#ffc62e"/><circle cx="252" cy="90" r="5" fill="#fff" style="fill:#fff"/><circle cx="177" cy="236" r="5" fill="#fff" style="fill:#fff"/><circle cx="329" cy="227" r="5" fill="#ffc62e" style="fill:#ffc62e"/><circle cx="91" cy="118" r="5" fill="#fff" style="fill:#fff"/><circle cx="277" cy="132" r="5" fill="#fff" style="fill:#fff"/><circle cx="172" cy="228" r="5" fill="#ffc62e" style="fill:#ffc62e"/><circle cx="317" cy="229" r="5" fill="#fff" style="fill:#fff"/><circle cx="81" cy="124" r="5" fill="#fff" style="fill:#fff"/><circle cx="275" cy="123" r="5" fill="#ffc62e" style="fill:#ffc62e"/><circle cx="182" cy="225" r="5" fill="#fff" style="fill:#fff"/><circle cx="315" cy="243" r="5" fill="#fff" style="fill:#fff"/><circle cx="549" cy="188" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p0"/><circle cx="850" cy="257" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p1"/><circle cx="644" cy="111" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p2"/><circle cx="548" cy="152" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p3"/><circle cx="643" cy="81" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p4"/><circle cx="797" cy="146" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p5"/><circle cx="641" cy="148" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p6"/><circle cx="699" cy="261" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p7"/><circle cx="590" cy="122" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p8"/><circle cx="800" cy="77" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p9"/><circle cx="651" cy="263" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p10"/><circle cx="598" cy="184" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p11"/><circle cx="489" cy="194" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p12"/><circle cx="743" cy="259" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p13"/><circle cx="745" cy="112" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p14"/><circle cx="748" cy="154" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p15"/><circle cx="552" cy="117" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p16"/><circle cx="552" cy="75" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p17"/><circle cx="594" cy="150" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p18"/><circle cx="752" cy="74" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p19"/><circle cx="588" cy="76" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p20"/><circle cx="843" cy="230" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p21"/><circle cx="851" cy="194" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p22"/><circle cx="650" cy="224" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p23"/><circle cx="698" cy="190" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p24"/><circle cx="738" cy="189" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p25"/><circle cx="850" cy="74" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p26"/><circle cx="600" cy="262" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p27"/><circle cx="641" cy="188" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p28"/><circle cx="694" cy="147" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p29"/><circle cx="546" cy="230" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p30"/><circle cx="491" cy="222" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p31"/><circle cx="697" cy="229" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p32"/><circle cx="696" cy="116" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p33"/><circle cx="790" cy="117" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p34"/><circle cx="494" cy="155" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p35"/><circle cx="542" cy="261" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p36"/><circle cx="495" cy="82" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p37"/><circle cx="698" cy="78" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p38"/><circle cx="795" cy="260" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p39"/><circle cx="500" cy="258" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p40"/><circle cx="801" cy="191" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p41"/><circle cx="800" cy="220" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p42"/><circle cx="843" cy="151" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p43"/><circle cx="502" cy="119" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p44"/><circle cx="593" cy="229" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p45"/><circle cx="749" cy="222" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p46"/><circle cx="844" cy="112" r="5" fill="#c4bdf3" style="fill:#c4bdf3" class="phy-8-he-p47"/><circle cx="120" cy="345" r="38" stroke="#c4bdf3" stroke-width="4" style="fill:none"/><line x1="120" y1="345" x2="120" y2="315" stroke="#ffc62e" stroke-width="6" stroke-linecap="round"/><circle cx="560" cy="345" r="38" stroke="#c4bdf3" stroke-width="4" style="fill:none"/><g class="phy-8-he-needle" style="transform-origin:560px 345px"><line x1="560" y1="345" x2="586" y2="360" stroke="#ffc62e" stroke-width="6" stroke-linecap="round"/></g><text x="175" y="345" fill="#c4bdf3" text-anchor="start">matter gathers into</text><text x="175" y="372" fill="#c4bdf3" text-anchor="start">galaxies and stars</text><text x="615" y="345" fill="#c4bdf3" text-anchor="start">matter stays thin:</text><text x="615" y="372" fill="#c4bdf3" text-anchor="start">no galaxies, no stars</text></svg>

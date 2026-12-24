@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 506" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes gli-9-sw-0{0%,2%{opacity:0}6%,95%{opacity:1}100%{opacity:0}}
+.gli-9-sw-0{animation:gli-9-sw-0 12s linear infinite}
+@keyframes gli-9-sw-1{0%,11%{opacity:0}15%,95%{opacity:1}100%{opacity:0}}
+.gli-9-sw-1{animation:gli-9-sw-1 12s linear infinite}
+@keyframes gli-9-sw-2{0%,20%{opacity:0}24%,95%{opacity:1}100%{opacity:0}}
+.gli-9-sw-2{animation:gli-9-sw-2 12s linear infinite}
+@keyframes gli-9-sw-3{0%,29%{opacity:0}33%,95%{opacity:1}100%{opacity:0}}
+.gli-9-sw-3{animation:gli-9-sw-3 12s linear infinite}
+@keyframes gli-9-sw-4{0%,38%{opacity:0}42%,95%{opacity:1}100%{opacity:0}}
+.gli-9-sw-4{animation:gli-9-sw-4 12s linear infinite}
+@keyframes gli-9-sw-5{0%,47%{opacity:0}51%,95%{opacity:1}100%{opacity:0}}
+.gli-9-sw-5{animation:gli-9-sw-5 12s linear infinite}
+@keyframes gli-9-sw-6{0%,56%{opacity:0}60%,95%{opacity:1}100%{opacity:0}}
+.gli-9-sw-6{animation:gli-9-sw-6 12s linear infinite}
+}</style>
+<text x="20" y="32" fill="#fff" font-weight="bold">Along the walk, in the order the book tells it</text><text x="610" y="72" fill="#ffc62e" text-anchor="middle" font-weight="bold">Moberly</text><text x="790" y="72" fill="#fff" text-anchor="middle" font-weight="bold">Jourdain</text><line x1="20" y1="88" x2="880" y2="88" stroke="#c4bdf3" stroke-width="2"/>
+<g class="gli-9-sw-0"><circle cx="32" cy="117" r="13" fill="#6f63cf"/><text x="32" y="124" fill="#fff" text-anchor="middle" font-size="17">1</text><text x="58" y="124" fill="#c4bdf3">A woman shaking a cloth from a window</text><circle cx="610" cy="117" r="14" fill="#ffc62e"/><circle cx="790" cy="117" r="13" fill="none" stroke="#6f63cf" stroke-width="3"/><line x1="20" y1="141" x2="880" y2="141" stroke="#6f63cf" stroke-width="1"/></g>
+<g class="gli-9-sw-1"><circle cx="32" cy="167" r="13" fill="#6f63cf"/><text x="32" y="174" fill="#fff" text-anchor="middle" font-size="17">2</text><text x="58" y="174" fill="#c4bdf3">Farm buildings and an old plow</text><circle cx="610" cy="167" r="13" fill="none" stroke="#6f63cf" stroke-width="3"/><circle cx="790" cy="167" r="14" fill="#fff"/><line x1="20" y1="191" x2="880" y2="191" stroke="#6f63cf" stroke-width="1"/></g>
+<g class="gli-9-sw-2"><circle cx="32" cy="217" r="13" fill="#6f63cf"/><text x="32" y="224" fill="#fff" text-anchor="middle" font-size="17">3</text><text x="58" y="224" fill="#c4bdf3">Two men in long coats, asked the way</text><circle cx="610" cy="217" r="14" fill="#ffc62e"/><circle cx="790" cy="217" r="14" fill="#fff"/><line x1="20" y1="241" x2="880" y2="241" stroke="#6f63cf" stroke-width="1"/></g>
+<g class="gli-9-sw-3"><circle cx="32" cy="267" r="13" fill="#6f63cf"/><text x="32" y="274" fill="#fff" text-anchor="middle" font-size="17">4</text><text x="58" y="274" fill="#c4bdf3">A woman with a jug at a cottage door</text><circle cx="610" cy="267" r="13" fill="none" stroke="#6f63cf" stroke-width="3"/><circle cx="790" cy="267" r="14" fill="#fff"/><line x1="20" y1="291" x2="880" y2="291" stroke="#6f63cf" stroke-width="1"/></g>
+<g class="gli-9-sw-4"><circle cx="32" cy="317" r="13" fill="#6f63cf"/><text x="32" y="324" fill="#fff" text-anchor="middle" font-size="17">5</text><text x="58" y="324" fill="#c4bdf3">A sinister man by a garden pavilion</text><circle cx="610" cy="317" r="14" fill="#ffc62e"/><circle cx="790" cy="317" r="14" fill="#fff"/><line x1="20" y1="341" x2="880" y2="341" stroke="#6f63cf" stroke-width="1"/></g>
+<g class="gli-9-sw-5"><circle cx="32" cy="367" r="13" fill="#6f63cf"/><text x="32" y="374" fill="#fff" text-anchor="middle" font-size="17">6</text><text x="58" y="374" fill="#c4bdf3">A running man who gives directions</text><circle cx="610" cy="367" r="14" fill="#ffc62e"/><circle cx="790" cy="367" r="14" fill="#fff"/><line x1="20" y1="391" x2="880" y2="391" stroke="#6f63cf" stroke-width="1"/></g>
+<g class="gli-9-sw-6"><circle cx="32" cy="417" r="13" fill="#6f63cf"/><text x="32" y="424" fill="#fff" text-anchor="middle" font-size="17">7</text><text x="58" y="424" fill="#c4bdf3">A lady who seems to be sketching</text><circle cx="610" cy="417" r="14" fill="#ffc62e"/><circle cx="790" cy="417" r="13" fill="none" stroke="#6f63cf" stroke-width="3"/><line x1="20" y1="441" x2="880" y2="441" stroke="#6f63cf" stroke-width="1"/></g>
+<circle cx="32" cy="480" r="10" fill="#c4bdf3"/><text x="52" y="487" fill="#c4bdf3">reported it</text><circle cx="212" cy="480" r="9" fill="none" stroke="#6f63cf" stroke-width="3"/><text x="232" y="487" fill="#c4bdf3">not reported as seen</text>
+</svg>

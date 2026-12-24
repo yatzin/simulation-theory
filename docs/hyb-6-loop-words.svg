@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 315" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes hyb-6-lw-w0{0%,9%{opacity:0}12%,96%{opacity:1}100%{opacity:0}}
+.hyb-6-lw-w0{animation:hyb-6-lw-w0 9s linear infinite}
+@keyframes hyb-6-lw-w1{0%,25%{opacity:0}28%,96%{opacity:1}100%{opacity:0}}
+.hyb-6-lw-w1{animation:hyb-6-lw-w1 9s linear infinite}
+@keyframes hyb-6-lw-w2{0%,41%{opacity:0}44%,96%{opacity:1}100%{opacity:0}}
+.hyb-6-lw-w2{animation:hyb-6-lw-w2 9s linear infinite}
+@keyframes hyb-6-lw-w3{0%,57%{opacity:0}60%,96%{opacity:1}100%{opacity:0}}
+.hyb-6-lw-w3{animation:hyb-6-lw-w3 9s linear infinite}
+@keyframes hyb-6-lw-w4{0%,73%{opacity:0}76%,96%{opacity:1}100%{opacity:0}}
+.hyb-6-lw-w4{animation:hyb-6-lw-w4 9s linear infinite}
+@keyframes hyb-6-lw-go{from{offset-distance:0%;opacity:1}to{offset-distance:100%;opacity:1}}
+.hyb-6-lw-dot{animation:hyb-6-lw-go 1.44s linear infinite}
+}</style>
+<text x="20" y="30" fill="#fff" font-size="23" text-anchor="start" font-weight="bold">Written reasoning: every step passes through a word</text><rect x="90" y="85" width="270" height="110" rx="12" style="fill:#2e2870" stroke="var(--accent)" stroke-width="2.5" /><text x="225" y="128" fill="#fff" font-size="25" text-anchor="middle" >The model</text><text x="225" y="164" fill="#c4bdf3" font-size="20" text-anchor="middle" >works in numbers</text><rect x="540" y="85" width="270" height="110" rx="12" style="fill:#2e2870" stroke="#c4bdf3" stroke-width="2.5" /><text x="675" y="128" fill="#fff" font-size="25" text-anchor="middle" >writes a word</text><text x="675" y="164" fill="#c4bdf3" font-size="20" text-anchor="middle" >(or part of one)</text><path d="M360 115H526" style="fill:none" stroke="#c4bdf3" stroke-width="3" /><path d="M540 115L526 123L526 107Z" style="fill:#c4bdf3"/><path d="M540 170H374" style="fill:none" stroke="#c4bdf3" stroke-width="3" /><path d="M360 170L374 162L374 178Z" style="fill:#c4bdf3"/><text x="450" y="102" fill="#c4bdf3" font-size="19" text-anchor="middle" >out</text><text x="450" y="198" fill="#c4bdf3" font-size="19" text-anchor="middle" >read back in</text><text x="20" y="285" fill="#c4bdf3" font-size="20" text-anchor="start" >Written down:</text><rect x="170" y="258" width="128" height="42" rx="12" style="fill:#2e2870" stroke="#6f63cf" stroke-width="2.5" /><g class="hyb-6-lw-w0"><text x="234" y="286" fill="#fff" font-size="22" text-anchor="middle" >10+7</text></g><rect x="312" y="258" width="128" height="42" rx="12" style="fill:#2e2870" stroke="#6f63cf" stroke-width="2.5" /><g class="hyb-6-lw-w1"><text x="376" y="286" fill="#fff" font-size="22" text-anchor="middle" >is</text></g><rect x="454" y="258" width="128" height="42" rx="12" style="fill:#2e2870" stroke="#6f63cf" stroke-width="2.5" /><g class="hyb-6-lw-w2"><text x="518" y="286" fill="#fff" font-size="22" text-anchor="middle" >17,</text></g><rect x="596" y="258" width="128" height="42" rx="12" style="fill:#2e2870" stroke="#6f63cf" stroke-width="2.5" /><g class="hyb-6-lw-w3"><text x="660" y="286" fill="#fff" font-size="22" text-anchor="middle" >plus 5</text></g><rect x="738" y="258" width="128" height="42" rx="12" style="fill:#2e2870" stroke="#6f63cf" stroke-width="2.5" /><g class="hyb-6-lw-w4"><text x="802" y="286" fill="#fff" font-size="22" text-anchor="middle" >is 22</text></g><circle class="hyb-6-lw-dot" r="10" style="fill:var(--accent);offset-path:path('M360 115H540V170H360');offset-distance:0%;opacity:0"/>
+</svg>

@@ -2,10 +2,10 @@
 id: opn-8
 title: Are quantum outcomes fixed in advance, or created when we measure?
 covers: [opn-8, opn-11]
-updated: 2026-12-22
-phenomenon: {rating: Contested, reason: "The theorems and experiments are Established: no simple pre-set values, and random bits certified by loophole-free Bell tests. What that means for 'created at measurement' depends on assumptions and on which reading of quantum theory you pick."}
-link: {rating: Weak, reason: "A simulator could produce outcomes on demand and supply the randomness, but ordinary quantum theory says the same with no simulator, and no finite test can tell a seeded generator from true randomness."}
-art: {file: opn-8.svg, alt: "On the left, three perpendicular lines from one point, labelled 1, 0 and 1. On the right, a swirl of 33 dots. The captions say any three perpendicular directions give 1, 0, 1 and that no fixed list of 0s and 1s fits all 33 directions.", caption: "The Kochen-Specker puzzle. For a spin-1 particle, the squared spin along any three perpendicular directions comes out as 1, 0, 1 in some order. A fixed 0 or 1 for each of Peres's 33 directions can't obey that rule everywhere. Drawn by me; the dot positions are decoration, not the real directions."}
+updated: 2026-12-23
+phenomenon: {rating: Contested, reason: "The theorems and experiments are Established: no simple pre-set values, and random bits certified by a loophole-free Bell test. What that means for 'created at measurement' depends on assumptions and on which reading of quantum theory you pick."}
+link: {rating: Weak, reason: "A simulator could produce outcomes on demand and supply the randomness, but ordinary quantum theory says the same with no simulator, and statistics on the results can never certify that they are truly random."}
+art: {file: opn-8-hero.svg, alt: "Two panels. On the left, labeled written in advance, a card already shows 1 before the measurement and still shows 1 after it. On the right, labeled made when measured, the card shows a question mark before the measurement and 1 after it.", caption: "Two pictures of the same measurement. The result afterwards is identical; the difference is whether there was an answer beforehand."}
 sources:
   1: {title: "The Kochen-Specker Theorem", who: Stanford Encyclopedia of Philosophy, url: "https://plato.stanford.edu/entries/kochen-specker/", read: part}
   2: {title: "The Strong Free Will Theorem", who: "John Conway and Simon Kochen, Notices of the AMS (arXiv copy)", year: 2008, url: "https://arxiv.org/pdf/0807.3286", read: full}
@@ -17,261 +17,218 @@ sources:
   8: {title: "Random Numbers Certified by Bell's Theorem (abstract page)", who: "Stefano Pironio and others", year: 2010, url: "https://arxiv.org/abs/0911.3427", read: abstract}
   9: {title: "Experimentally Generated Randomness Certified by the Impossibility of Superluminal Signals (abstract page)", who: "Peter Bierhorst and others", year: 2018, url: "https://arxiv.org/abs/1803.06219", read: abstract}
   10: {title: "Certified randomness using a trapped-ion quantum processor (abstract page)", who: "Minzhao Liu and others", year: 2025, url: "https://arxiv.org/abs/2503.20498", read: abstract}
-  11: {title: "No extension of quantum theory can have improved predictive power (abstract page)", who: "Roger Colbeck and Renato Renner", year: 2010, url: "https://arxiv.org/abs/1005.5173", read: abstract}
+  11: {title: "No extension of quantum theory can have improved predictive power", who: "Roger Colbeck and Renato Renner", year: 2010, url: "https://arxiv.org/pdf/1005.5173", read: part}
   12: {title: "State-independent experimental test of quantum contextuality (abstract page)", who: "Gerhard Kirchmair and others", year: 2009, url: "https://arxiv.org/abs/0904.1655", read: abstract}
   13: {title: "A Snapshot of Foundational Attitudes Toward Quantum Mechanics", who: "Maximilian Schlosshauer, Johannes Kofler and Anton Zeilinger", year: 2013, url: "https://arxiv.org/pdf/1301.1069", read: part}
-  14: {title: "Challenging local realism with human choices", who: The BIG Bell Test Collaboration, year: 2018, url: "https://arxiv.org/pdf/1805.04431", read: abstract}
+  14: {title: "Challenging local realism with human choices", who: The BIG Bell Test Collaboration, year: 2018, url: "https://arxiv.org/pdf/1805.04431", read: part}
   15: {title: "Rethinking Superdeterminism", who: "Sabine Hossenfelder and Tim Palmer", year: 2020, url: "https://arxiv.org/pdf/1912.06462", read: part}
   16: {title: "Bohmian Mechanics", who: Stanford Encyclopedia of Philosophy, url: "https://plato.stanford.edu/entries/qm-bohm/", read: part}
   17: {title: "A Private View of Quantum Reality (interview with Christopher Fuchs)", who: "Amanda Gefter, Quanta Magazine", year: 2015, url: "https://www.quantamagazine.org/quantum-bayesianism-explained-by-its-founder-20150604/", read: part}
 ---
 ## Hook
 
-Partly fixed, partly not, and it depends on what you assume. Quantum theory rules out the simple picture where a measurement just reads a value the particle already carried. [1] What replaces that picture is still argued over. [13]
+When you measure a tiny particle, are you reading an answer it was already carrying, or does the answer only come into being when you ask?
 
-A simulator could hand out outcomes on demand and supply the dice. But ordinary quantum theory says the same thing with no simulator, and no finite test can tell a seeded random-number generator from the real thing. [7]
+It sounds like a question nobody could settle, but part of it can be settled. Some simple versions of "it was there all along" run into flat contradictions, and experiments back that up. Other versions survive, and physicists still argue about which to believe.
 
-## Verdict
+The question also matters to anyone wondering whether our world is a computer simulation. A program could, in principle, make up each answer only when something asks for it.
 
-The results are solid. The Kochen-Specker theorem is a piece of mathematics, and an ion-trap experiment has tested its consequences without the usual detection loophole. [1, 12] A loophole-free Bell test has produced 1,024 random bits that no theory banning faster-than-light signals could have predicted, provided the experimenters' settings were chosen independently. [9]
+## A measurement with a strict rule
 
-The step from those results to "outcomes are created at measurement" is where it turns into interpretation. Every theorem here carries a condition. Kochen-Specker needs values that don't depend on what else is measured. Bohmian mechanics drops that condition and stays deterministic. [1, 16] The free will theorem needs experimenters' choices to be free, and a 2009 reply argued it doesn't exclude randomness the way its authors claimed. [2, 3]
+Start with the everyday idea of measuring. You measure a table and learn a length the table already had. It's natural to think a physics experiment does the same with a particle.
 
-In a 2013 poll of 33 people at a foundations conference, nobody picked "hidden determinism" and 9% picked "randomness is only apparent". Nobody voted for de Broglie-Bohm either. It's a small, unrepresentative sample. [13]
+In quantum physics, "measuring" doesn't require a person to look. Any physical interaction that leaves a record of the particle's state counts, such as a detector clicking (the [double-slit experiment](phy-1-double-slit.md) shows why). The open question is what the record is a record *of*.
 
-The simulation link is Weak. My reasoning: a computer can generate outcomes when asked, but that's a restatement of the interpretation, not a prediction. The one thing a simulator would add is a random-number source, and the physics literature says randomness can't be certified from nothing. [7]
+One measurement makes the problem sharp. Particles have a property called spin, which you can measure along any direction you choose. For one kind of particle, which physicists call spin 1, a particular version of this measurement (the squared spin) can only ever give 0 or 1. [2]
 
-## The theory
+Now pick three directions at right angles to each other, like the three edges that meet at the corner of a box. Quantum theory lets you measure all three together, and it says the answers are always two 1s and one 0, in some order. [2]
 
-### Contextuality
+![Three small diagrams, each showing three directions at right angles. The first gives the answers 1, 0, 1, the second 1, 1, 0 and the third 0, 1, 1.](opn-8-triple.svg "The rule for a spin-1 particle: along any three directions at right angles, the answers are two 1s and one 0. A simplified drawing, not measured data.")
 
-Suppose every measurable quantity of a particle has a definite value all the time, and a measurement reveals it. The Kochen-Specker (KS) theorem says that, taken together with one more innocent-looking assumption, this contradicts quantum theory. [1] The extra assumption is noncontextuality: a property has the same value however you end up measuring it, meaning whichever other compatible measurements are made alongside. [1]
+So far nothing is strange. You could imagine that the particle carries a hidden list with a 0 or a 1 written next to every possible direction, and that measuring simply reads three entries. The list only has to respect the rule: every set of three right-angle directions must contain exactly one 0.
 
-Conway and Kochen give the cleanest case. For a spin-1 particle, measuring the squared spin along any three perpendicular directions always gives 1, 0, 1 in some order. A set of 33 directions chosen by Asher Peres can't be given a fixed 0 or 1 each so that every perpendicular triple obeys the rule. [2] The original 1967 proof used 117 directions, and Cabello and colleagues later cut it to 18 vectors in four dimensions. [1]
+## Why the list can't be written
 
-So if quantum theory is right, you must give up one of three things: that every quantity has a value, that values don't depend on context, or that properties map one-to-one onto the usual quantum measurements. [1] The popular summary is "measurement creates the value". The theorem itself says only that you can't have all three.
+The trap comes from the fact that one direction belongs to many sets of three. Take the direction pointing straight up. You can pair it with two horizontal directions, or turn that pair a little around the vertical and get another valid set that still includes "up".
 
-### QBism
+![Two sets of three right-angle directions that share the vertical direction. A dashed line asks whether the shared direction has the same value in both sets.](opn-8-context.svg "One direction, two different sets of partners. A list written in advance gives the shared direction a single value, whichever set you measure.")
 
-QBism (from "quantum Bayesianism") takes the contextual road and goes further. Fuchs, Mermin and Schack say a quantum state is an agent's personal degrees of belief, and "a measurement does not, as the term unfortunately suggests, reveal a pre-existing state of affairs." [5] Collapse becomes an update of belief. [5] They conclude that reality differs from one agent to another, tied together by what agents tell each other, and that this removes "quantum nonlocality". [5]
+A list written in advance has one entry for "up". That entry has to work in every set "up" belongs to, and the same is true for every other direction. Each choice you make for one set restricts your choices in the sets that overlap it.
 
-### Randomness and the free will theorem
+In 1967 Simon Kochen and Ernst Specker showed that the restrictions can't all be met. Their proof used a carefully chosen collection of 117 directions. [1] Asher Peres later found a much simpler collection of just 33. Try any way you like of writing 0 or 1 against those 33, and somewhere you'll break the rule. [2] Cabello and colleagues later built a proof with only 18, in a mathematical space with four dimensions instead of three. [1]
 
-Device-independent randomness generation uses a Bell-test violation to certify that output bits are unpredictable, without trusting the hardware. [7] It assumes the settings are chosen independently of the devices and that the devices don't signal each other. [7]
-
-The free will theorem (Conway and Kochen) takes the same ingredients plus relativity. If the experimenters' choices of measurement aren't a function of the past, the particle's response "is not determined by the entire previous history of the universe." [2] They add that quantum randomness doesn't help a deterministic story: random numbers "given in advance" would change nothing. [2] The name is provocative on purpose. They say particles have the same kind of freedom, which is a statement about indeterminism, not about choice. [2]
-
-### The simulation version
-
-The notes behind this page put it like this: outcomes that exist only relative to a measurement look like on-demand computation, and a simulator would need a random-number source whose seed could in principle be told apart from true randomness. I'll call that the on-demand story. I tested it against the sources below.
-
-## In plain words
-
-Picture a party where every guest sits at several overlapping tables of three. Each table must have exactly two guests wearing a "1" badge and one wearing "0". A guest's badge must be the same at every table. For a handful of guests you can do it. For the 33-direction set, you can't, however you hand out badges. [2]
-
-That's the Kochen-Specker result. The badge-keeping picture, where each guest owns one badge for life, is exactly what has to go. Either badges don't exist before the table is set, or a guest's badge can change from table to table.
-
-The picture breaks in three places. The theorem is about a mathematical structure of directions, and real experiments can only test a related inequality. [1] It says nothing about what makes a badge appear, or who. QBism's answer is the agent at the table. That's a reading laid over the theorem, and it isn't "consciousness creates reality" (see What people get wrong).
-
-## Evidence for
-
-The strongest case that outcomes aren't fixed in advance, and so could be produced on demand. It's strongest first, and none of it requires a simulator.
-
-### No pre-set list of values fits
-
-The KS theorem says certain sets of quantum observables "cannot consistently be assigned values at all" if values are fixed and don't depend on context. [1] Conway and Kochen use the 33-direction Peres set and prove it in a page of case-checking. [2] Because it's mathematics, there's nothing to replicate. What can be argued over is which premise to drop.
-
-### The conflict has been tested
-
-A theorem can't be run in a lab, but its consequences can. In 2009 a team using trapped ions reported a state-independent conflict with noncontextuality, in an experiment not subject to the detection loophole. [12] Single-particle tests (Huang and others, 2003) matched quantum predictions too, though Barrett and Kent doubted that such tests refute noncontextuality. [1]
-
-### Bell tests produce random bits that could not have been pre-written
-
-A Bell-test violation certifies that outputs are unpredictable without trusting the devices, because classical devices always satisfy the inequality. [7] The first demonstration, with two trapped ions one metre apart, made 42 random bits in about a month. [7, 8] A 2018 photonic experiment extracted 1,024 bits uniform to within 10<sup>-12</sup>, unpredictable to any physical theory that bars superluminal signalling and allows independent measurement choices. [9]
-
-### No extension can predict better
-
-Colbeck and Renner show that, assuming measurements can be chosen freely, no extension of quantum theory can give more information about future outcomes than quantum theory does. [11] That is a stronger claim than ruling out one family of hidden-variable models.
-
-### Human choices didn't change the result
-
-The BIG Bell Test collected about 100,000 volunteers' choices (97,347,490 binary choices) and sent them to 12 laboratories on five continents, where 13 experiments tested local realism. [14] The authors report strong disagreement with local realism and say settings independence is "in strong disagreement with causal determinism". [14] That second claim is theirs and rests on the same assumptions as the rest.
-
-### A remote quantum computer can certify its own randomness
-
-In 2025 a team used a 56-qubit trapped-ion machine, reached over the internet, to produce 71,313 certified bits of entropy. [10] The security argument is about computing effort, not Bell tests, so it's a different route to the same goal. [10]
-
-## Evidence against
-
-The simplest explanation is that the theorems rule out a narrow set of pictures and leave many readings standing.
-
-### Deterministic theories survive, at a price
-
-Bohmian mechanics is deterministic, and the Stanford entry says the KS theorem, Gleason's theorem and Bell's inequality "show that any hidden-variables formulation of quantum mechanics must be contextual". [16] So the choice is contextual hidden variables or something else, not "no hidden variables". [1, 16] Bohm's theory lets only some quantities, such as position, have definite values. [1]
-
-### Finite precision
-
-Meyer, Kent and Clifton argued that "real measurements have finite precision" and so can't tell a KS-uncolourable set of directions from a nearby colourable one. [1] The Stanford entry notes an obvious reply: the theorem is about possessed values, not measured ones. [1] This one matters for a simulation. A computer grid is a finite-precision world, so I'd expect the argument to be raised against any claim that a grid-based universe is ruled out. That's my reasoning, not a published claim I found.
-
-### The free will theorem proves less than advertised
-
-Goldstein and colleagues read Conway and Kochen's proof as covering deterministic models only. [3] Conway and Kochen argued that adding randomness "given in advance" changes nothing. [2] The reply says that conversion breaks the MIN axiom, and gives stochastic models that satisfy all three axioms. [3] For deterministic models, they say, the conclusion isn't new, because Bell's 1964 result already forces such models to break parameter independence. [3] Conway and Kochen's own text admits that "a determined determinist could maintain" the choice of generator was fixed from the start. [2]
-
-### Randomness can't be certified from nothing
-
-Acin and Masanes: "the generation of randomness from scratch is impossible", because an unfalsifiable super-deterministic model can't be excluded. [7] Bell certification needs some initial randomness for the settings. [7] Statistical tests don't help: it's "impossible to certify with finite computational power that a given sequence is random". [7] Their "memory-stick attack" has a supplier sell a pre-made list of random numbers that passes every test. [7]
-
-### Superdeterminism is still on the table
-
-Hossenfelder and Palmer define a superdeterministic theory as one that violates Statistical Independence, meaning that hidden variables are correlated with measurement settings. [15] They argue the usual objections borrow intuition from classical physics. [15] I'd say this is the nearest published cousin of a simulation, since one program computes settings and outcomes together. The authors don't claim that link.
-
-### QBism is a minority view with limited ambitions
-
-Only 6% of the 33 respondents in the 2013 poll chose Quantum Bayesianism, against 42% for Copenhagen. [13] The Stanford entry says that on QBism "quantum theory has few if any direct implications for the nature of physical reality." [6] So the outcome-creation slogan is about an agent's experience, not about a machine making outcomes.
-
-## Existing studies
-
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Kochen and Specker [1] | 1967 | Mathematical proof | Original set of 117 directions | No value assignment obeys the rules if values are fixed and context-free | Not applicable; later proofs use 33 and 18 vectors [1] |
-| Conway and Kochen; Goldstein and others [2, 3] | 2008, 2009 | Proof from three axioms; published reply | Peres set of 33 directions | Particle response not a function of the past; reply says stochastic models escape | Disputed [3] |
-| Huang and others [1] | 2003 | Single-particle test of a Cabello and Garcia-Alcaine scheme | Not given in the part I read | Matched quantum predictions | See Kirchmair row |
-| Kirchmair and others [12] | 2009 | State-independent contextuality test on trapped ions | Not given in the abstract | Conflict with noncontextuality; no detection loophole | None found |
-| Pironio and others [7, 8] | 2010 | Bell-certified randomness, two trapped ions at 1 m | 42 bits in about a month | Randomness certified without trusting the devices | Later repeated at larger scale [9] |
-| Colbeck and Renner [11] | 2010 | Theorem | Not applicable | No extension of quantum theory predicts better | Not applicable |
-| Schlosshauer, Kofler and Zeilinger [13] | 2013 | Questionnaire at a foundations conference | 33 people | 9% "randomness only apparent", 0% "hidden determinism", 6% for QBism | Not applicable; not representative |
-| Bierhorst and others [9] | 2018 | Loophole-free photonic Bell test | 1,024 bits extracted | Uniform to within 10<sup>-12</sup> under no-signalling and free choice | Pironio's idea, bigger |
-| BIG Bell Test [14] | 2018 | Settings chosen by human volunteers | About 100,000 people; 13 experiments in 12 labs | Local realism rejected | Multiple labs and systems |
-| Liu and others [10] | 2025 | Certified randomness from a 56-qubit machine | 71,313 bits | Certified under a restricted adversary and extra assumptions | None found |
-
-## What people get wrong
-
-The popular version on the left, and what the sources I opened say.
-
-| The claim | What the source shows | Source |
-|---|---|---|
-| "Quantum physics proves outcomes are random, not fixed." | It proves they can't come from simple pre-set values that ignore context. Bohmian mechanics is deterministic, matches the predictions and is contextual. | Stanford KS [1]; Stanford Bohmian [16] |
-| "QBism says consciousness creates reality." | QBism says an outcome is created for the agent when it enters that agent's experience, and its notion of agent covers "agents other than individual, conscious humans". The Stanford entry says the view has few direct implications for physical reality. | Fuchs and others [5]; Stanford QBism [6] |
-| "The free will theorem proves particles and people have free will." | It says that if the experimenter's choice isn't a function of the past, neither is the response. The authors' own sense of "free" is indeterminism. | Conway and Kochen [2] |
-| "The free will theorem rules out all randomness-based theories." | The reply says it only excludes deterministic ones, and gives stochastic models that satisfy the same axioms. | Goldstein and others [3] |
-| "Bell-certified randomness is proven random." | It's certified under assumptions: independent settings, no signalling and the validity of the model. Without initial randomness it can't start. | Acin and Masanes [7] |
-| "A quantum random number generator proves nature isn't a computer." | Statistical tests can't separate true from pseudo-random output, and a pre-made list of random numbers passes every test. | Acin and Masanes [7] |
-| "A simulation would run on a seeded random generator, which could be spotted." | I found no source that has worked out a test. A finite sample can't certify true randomness, and a simulator could use an outside random source. | [7]; my reasoning |
-| "QBism is where physics is heading." | In the one poll I read, 6% of 33 people chose it. | Schlosshauer and others [13] |
-
-## People and story
-
-Simon Kochen and Ernst Specker published their theorem in 1967. [1] It answered a long argument that began with von Neumann's 1932 claim that hidden variables were impossible. John Bell criticised that claim in 1966 and traced the flaw to a hidden assumption of noncontextuality. [1] Asher Peres later found the 33-direction proof that most write-ups now use. [1, 2]
-
-Kochen also co-wrote the free will theorem with John Conway, first published in 2006 and strengthened in 2008 and 2009. [2, 4] Wikipedia says Kochen gave a simpler proof in 2022 that no longer depends on a choice of reference frame. [4] I didn't open that proof. Roderich Tumulka had already argued that the theorem doesn't apply to his relativistic collapse theory. Conway and Kochen answered in an appendix, and Goldstein, Tausk, Tumulka and Zanghi published a separate reply in 2009. [2, 3]
-
-QBism began as a collaboration between Carlton Caves, Christopher Fuchs and Ruediger Schack around 2000, and Caves no longer counts as a QBist. [6] Fuchs is described as its developer and main proponent, and puts the idea as "a law of thought". [17] N. David Mermin joined the circle and co-wrote the 2013 introduction. [5] A common first reaction is that QBism is solipsism, and the Stanford entry gives Mermin's reply: your experience of other people leads to the hypothesis that they have private experience too. [6]
-
-## Existing media
-
-I haven't watched or listened to any video or podcast. What I know about the one piece I opened comes from reading it, and none of it is evidence.
-
-Quanta Magazine's 2015 interview "A Private View of Quantum Reality" has Christopher Fuchs explaining QBism to Amanda Gefter. [17] It presents the wave function as a reflection of the observer's beliefs and treats collapse as an update, and it sets QBism against Copenhagen and many-worlds. [17] I read part of it and didn't check it against Fuchs's own papers beyond [5].
-
-Overdone, in my view: "the universe only exists when you look at it", which none of the theorems here say. What I couldn't find in what I opened is a plain-English piece that lines up the free will theorem with the Goldstein reply, or one that explains why Bell-certified randomness still needs some randomness to start. I haven't searched video sites.
-
-## What would prove it wrong
-
-### Already tried
-
-- Test whether quantum predictions conflict with noncontextuality in an experiment that closes the detection loophole. Done with trapped ions in 2009. [12]
-- Run Bell tests with the settings chosen by people instead of machines. About 100,000 people, 12 labs. [14]
-- Extract random bits under the weakest assumptions available. 1,024 bits in 2018. [9]
-- Look for a no-signalling extension of quantum theory that predicts better. Colbeck and Renner prove there's none, assuming free choice of measurements. [11]
-
-### Not yet run
-
-- A test that tells a seeded generator from true randomness using a finite sample. Acin and Masanes say this can't be done with statistics. [7] So no experiment of this kind will do it, and I'd drop the "spot the seed" idea unless someone finds a Bell-test version. My reasoning, from [7].
-- A contextuality test with the finite-precision loophole closed. The Stanford entry says Meyer, Kent and Clifton's argument is disputed, and I found no experiment that settles it. [1]
-- A Bell test where the settings come from a source that can't be correlated with the particles, such as light from distant quasars. These exist, and [PHY-3](phy-3-bell-tests.md) covers them, so I don't repeat them here.
-- A simulation-specific prediction: something a simulator would do that quantum theory doesn't. I found none in the sources, and the notes behind this page list none.
-
-## Rabbit holes
-
-- Does a simulator need non-local bookkeeping? My speculation: a single program that holds both particles' states and sees both experimenters' settings can produce the Bell-test correlations without any signal between the "ends". [PHY-3](phy-3-bell-tests.md) covers that, and [PHY-4](phy-4-speed-of-light.md) covers what the no-signalling assumption leans on. I haven't checked this against a published argument.
-- Superdeterminism says settings and hidden variables are correlated. [15] Bell's own example sets the measurement by a pseudo-random generator and calls any link to the particle's hidden variables implausible. [15] A simulator that computes both would make that link literal. It's a thought experiment of mine, and [15] doesn't make it.
-- Bohmian mechanics gets its randomness from initial conditions distributed as |ψ|<sup>2</sup>, the "quantum equilibrium" hypothesis. [16] Its predictions match orthodox theory as long as that holds. [16] It's the nearest published analogue I know of to a "seeded" world, which is my comparison.
-- The 2025 certified-randomness result relies on the assumption that the adversary has limited computing power. [10] A simulator with far more computing power than ours isn't such an adversary. My reasoning, from [10].
-- Does QBism's agent have to be conscious? The Stanford entry says its notions of experience and agency cover agents other than individual conscious humans, and that some critics press QBists to define "agent". [6] That bears on [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md), where each agent has its own state. The link is my speculation.
-- Which measurement counts? [PHY-1](phy-1-double-slit.md) covers the double slit and what "observation" does and doesn't mean.
-
-## Content kit
-
-### 60-second script
-
-Are quantum outcomes already decided, or made when you measure?
-
-In 1967 Kochen and Specker proved something awkward. [1] Give a particle a fixed list of answers, and there's a set of directions where the list can't obey quantum rules. A later version needs just 33. [2] Something has to go. Either the answers don't exist beforehand, or they change with how you measure.
-
-That's all the theorem says. One camp, called Bohmian, keeps definite answers and accepts the context-dependence. [16] Another, QBism, says an outcome is created for the agent who gets it. [5] In a small poll of 33 experts, 6% picked QBism. [13]
-
-Randomness is the second half. Bell tests can certify random bits without trusting the hardware. [7] One got 1,024 of them. [9] But you can't certify randomness from nothing. [7]
-
-Could a simulation fake all this? It could. So can plain quantum theory. Nothing here needs a simulator.
-
-### Slide outline
-
-1. Title over the dots-and-axes picture
-2. The 1, 0, 1 rule for spin-1 particles [2]
-3. 33 directions, no fixed list [1, 2]
-4. Three ways out of the theorem [1]
-5. Bohm: deterministic and contextual [16]
-6. QBism: outcomes made for the agent [5]
-7. The 2009 ion experiment [12]
-8. Certified random bits: 42, then 1,024 [7, 9]
-9. The free will theorem and the reply [2, 3]
-10. Why randomness can't be certified from scratch [7]
-11. The 33-person poll [13]
-12. Rating: Contested, simulation link Weak
-
-### Short quotes
-
-Each is matched against its source by the page checker.
+This is the Kochen-Specker theorem. It's a piece of mathematics, so no experiment is needed to check the logic. In the words of the Stanford Encyclopedia of Philosophy, given one extra assumption,
 
 > "certain sets of QM observables cannot consistently be assigned values at all" [1]
 
-> "any hidden-variables formulation of quantum mechanics must be contextual" [16]
+"QM observables" means the things quantum mechanics says you can measure, such as the spin along one direction.
 
-> "A measurement does not, as the term unfortunately suggests, reveal a pre-existing state of affairs." [5]
+The extra assumption is the one you probably made without noticing: the answer for "up" is the same whichever partners you measure alongside it. It's called noncontextuality, meaning a property's value doesn't depend on the context in which you measure it. [1]
 
-> "quantum theory has few if any direct implications for the nature of physical reality" [6]
+The theorem had a forerunner. In 1932 the mathematician John von Neumann offered a proof that no hidden list of this kind could exist. John Bell showed in 1966 that the proof asked too much of the hidden values. Bell then gave a better argument of the same kind, and pointed out that it too leaned on noncontextuality. [1]
+
+## What has to give
+
+The theorem doesn't say "measurement creates reality". It says that three natural ideas can't all be true if quantum theory is right: every measurable property has a value at all times; the value doesn't depend on what else is measured; and each property corresponds to exactly one of the mathematical measurements in quantum theory. [1] Rejecting the third turns out to amount to a form of context dependence, so in practice there are two ways out. [1]
+
+The first is to say that not every property has a value before it's measured. Perhaps none of the disputed ones do, and the result comes about through the meeting of particle and apparatus. This is the reading behind the popular line "measurement creates the value".
+
+The second is to keep pre-set facts but let the result depend on the whole experimental arrangement. A theory called Bohmian mechanics does this. In it, particles always have definite positions and move in a completely determined way, guided by a wave. [16] Its predictions for measurements match standard quantum theory, provided the particles' starting positions are spread out at random in just the right statistical pattern. [16]
+
+Strictly, it borrows from the first way out too, since position is the thing that always has a value. [1] Spin isn't a number the particle carries around. The result depends on where the particle started and on how the apparatus is arranged, so measuring "up" with one set of partners can give a different result from measuring it with another. [16] The Stanford entry on the theory says that the Kochen-Specker theorem and related results
+
+> "show that any hidden-variables formulation of quantum mechanics must be contextual" [16]
+
+"Hidden variables" are extra facts beyond what standard quantum theory describes, like the particle's exact position here. So the theorem rules out the simplest kind of hidden list and leaves cleverer kinds standing. Which way out is right doesn't, for now, look like something an experiment can decide:
+
+> "as things presently stand, the choice between these two options seems not to be a matter of empirical testing, but one of pure philosophical argument" [1]
+
+## Checking it in a laboratory
+
+Mathematics shows that quantum theory clashes with context-free values. Whether nature sides with quantum theory is a job for experiment.
+
+This is harder than it looks. To compare "up" in two different sets, you'd need two different measurements, and one run of an experiment only performs one of them. [1] Physicists have found indirect routes, deriving statistical patterns that context-free values would have to obey and quantum theory says they won't. [1]
+
+In 2003 Huang and others ran a test of this kind on single particles, and the results matched quantum predictions. [1] Barrett and Kent doubted that such tests really refute noncontextual values. [1]
+
+In 2009 Gerhard Kirchmair and colleagues used trapped ions, which are electrically charged atoms held in place by electric fields. They looked for a clash that should appear whatever state the ions were prepared in, and found one. [12] Because their method registered the ions reliably, a common escape route was closed: the idea that the detectors happened to catch a misleading sample. [12] The authors report that imperfections and disturbances in the measurements can't explain the results in noncontextual terms. [12]
+
+One more objection goes like this. No real instrument can point in a direction with perfect precision. Meyer, Kent and Clifton showed that there are sets of directions extremely close to the troublesome ones that *can* be given a consistent list of 0s and 1s. Perhaps, they argued, experiments have only ever tested those neighbors. [1]
+
+There are replies. The theorem concerns the values a particle possesses, whether or not anyone can aim precisely enough to read them. [1] Cabello also showed that these consistent-list models make predictions that differ measurably from quantum theory. [1] The Stanford entry concludes that, as long as there is a continuous range of directions to measure, well-designed statistical tests can still count as evidence that nature is contextual. [1]
+
+## Two particles and the free will theorem
+
+John Conway and Kochen pushed the argument further by using a pair of particles. Their question was whether a particle's answer could be fixed by anything at all in the past. [2]
+
+Quantum theory allows two spin-1 particles to be "twinned": send them far apart, measure both along the same direction, and they give the same answer. [2] This link is an example of entanglement.
+
+Put experimenter A with one particle and experimenter B with the other. A chooses three right-angle directions and measures all three. B chooses a single direction. When B's direction matches one of A's, B's answer matches A's answer for it. [2]
+
+![Animation: a source sends two particles to two experimenters. A picks three directions and gets 1, 0 and 1. B picks the second of those directions and gets 0, matching.](opn-8-twins.svg "The setup of the free will theorem. Where the two experimenters happen to choose the same direction, the twinned particles give the same answer. An illustration of the rule, not measured data.")
+
+The last ingredient comes from relativity. If two events are far enough apart that even light couldn't get from one to the other in time, observers moving differently can disagree about which happened first. [2] So Conway and Kochen assumed that each experimenter can choose freely, and that one particle's response doesn't depend on the other experimenter's choice. They called this assumption MIN. [2]
+
+Now suppose A's particle had its answers settled by facts from the past. The argument then shows that B's particle would have to be carrying a ready-made answer for each of the 33 directions, obeying the two-1s-and-one-0 rule. That's exactly the list that can't exist. [2]
+
+So, if those assumptions hold, the particle's response
 
 > "is not determined by the entire previous history of the universe" [2]
 
+Here "history" means everything earlier than the response, as judged by any observer. The theorem is conditional: *if* the experimenters' choices aren't fixed by the past, then the particles' responses aren't either. [2] The word "free" means only that. The authors chose the provocative phrase "free will" on purpose, and suggest that this freedom in particles may be what ultimately explains ours, but the theorem doesn't show that particles decide anything. [2]
+
+A determinist can also refuse the starting condition. The settings could be chosen by a computer program instead of a person, and the authors argue the proof still holds as long as the particles aren't in on the program. They grant, though, that
+
+> "a determined determinist could maintain" [2]
+
+that the choice of program was fixed from the dawn of time. [2]
+
+### Does it rule out chance as well?
+
+You might think a theory with dice in it could escape: the answers aren't determined, they're rolled. Conway and Kochen said dice don't help. Any random numbers a theory needs could be rolled ahead of time and stored, and as they put it,
+
 > "it will plainly make no difference to let them be given in advance" [2]
+
+The stored numbers would then be part of the past, and the theorem would apply.
+
+In 2009 Sheldon Goldstein, Daniel Tausk, Roderich Tumulka and Nino Zanghì disagreed. They pointed out that storing the dice rolls can break MIN, because working out which stored roll to use may require knowing both experimenters' choices. [3] They gave examples of chance-based models that satisfy all three of the theorem's assumptions, and concluded that
 
 > "letting the randomness be given in advance makes a big difference for the purpose at hand" [3]
 
-> "the generation of randomness from scratch is impossible" [7]
+Their verdict is that the theorem only rules out deterministic models, and that this part wasn't new: Bell had already shown in 1964 that such models need one side's setting to affect the other side. [3] The dispute partly turns on what "doesn't depend on" should mean when outcomes are random. The critics report that Kochen suggested a stricter meaning than theirs, which they didn't accept. [3] Kochen published what is described as a simpler and more general proof in 2022. [4]
+
+One of the critics had a personal stake. Tumulka had built a theory with random events that respects relativity, and had argued that the free will theorem didn't apply to it. Conway and Kochen replied in an appendix to their paper. [2] [3]
+
+## How to check that a number is really random
+
+If particles' answers aren't settled in advance, they should make excellent random numbers. That raises a practical problem: how would you know a random-number box isn't cheating?
+
+Looking at the output doesn't work. It's
 
 > "impossible to certify with finite computational power that a given sequence is random" [7]
 
-> "is a law of thought" [17]
+Imagine a seller who generates a long list of good random numbers, saves a copy, loads the list onto a memory stick inside a box and sells you the box. The numbers pass any statistical test, yet the seller knows every one of them. [7] A computer program that grows a long sequence from a short starting number, called a seed, raises the same worry: the sequence can look random while being completely predictable to whoever holds the seed.
 
-### Visual ideas
+A Bell test gets around this by testing the boxes themselves. You have two separated boxes. In each round you give each one a randomly chosen setting, it returns a 0 or 1, and afterwards you compare the two sets of answers and compute a score. Boxes working from answers written in advance can't push that score above a certain ceiling. Boxes sharing entangled particles can. [7] That ceiling is the heart of a [Bell test](phy-3-bell-tests.md).
 
-- The dots-and-axes picture at the top. Drawn for this project, so it's free to use.
-- The party-badge analogy as a small diagram: tables of three, one guest who can't be given a badge. Needs drawing; uses [2].
-- A ladder of assumptions: KS needs noncontextuality, Bell tests need free choice, certified bits need no signalling. Needs drawing; uses [1, 7, 9].
-- A bar chart of the 33-person poll on randomness. Needs drawing; uses [13].
-- Journal figures and photos belong to their publishers. Ask before reusing.
+![Animation: random settings go into two separated boxes, each returns 0 or 1, and a score bar rises past a marked ceiling.](opn-8-bell.svg "A Bell test judges the boxes by their score, without opening them. A score above the ceiling means the answers weren't all written in advance. A simplified diagram, not measured data.")
 
-## Sources and gaps
+So if your boxes beat the ceiling, their answers contain real unpredictability, and you didn't have to trust whoever built them. [7] This rests on conditions. Your settings mustn't be linked to what's inside the boxes, and the boxes mustn't signal to each other during a round. [7] Notice the circle: you need some randomness for the settings before you can certify more. [7]
 
-What I couldn't open or settle:
+In 2010 Stefano Pironio and colleagues showed the idea working with two entangled atoms about a meter apart. Their result guaranteed 42 new random numbers, with 99% confidence. [8] It took about a month, and a later review notes that the figure assumes the equipment wasn't behaving maliciously. [7]
 
-- Abstract-only sources: Pironio (2010), Bierhorst (2018), Liu (2025), Colbeck and Renner and Kirchmair were read as arXiv abstract pages. I haven't read their methods, error bars or the loopholes they list. The BIG Bell Test paper was read in the first page only, so its claim about "causal determinism" is quoted from the abstract.
-- The Stanford KS entry is long and I read the background, the escape routes and the empirical-testing section. I didn't read the proof sketches. The Stanford QBism and Bohmian entries were read in parts.
-- Wikipedia is used for the free will theorem's 2022 proof and axiom history. It cites papers I didn't open, including Kochen's 2017 and 2022 work.
-- Conway and Kochen's 2006 original paper, Tumulka's comment and their reply were not opened. The 2008 paper and the Goldstein reply were read in full, and both are one side of a dispute.
-- The Huang and others 2003 experiment is described only through the Stanford entry, so I don't have its sample size.
-- The 2013 poll has 33 people from one conference and can't be called representative. I found no larger poll.
-- Quantum equilibrium and Bohmian randomness are described from the Stanford entry only.
-- The simulation reading and the "spot the seed" idea come from the notes for this page. I found no paper that argues them or tests them.
-- The Quanta interview is the only article I name in the media section. I opened no film, video or podcast.
-- Status for 2026: I found no certified-randomness or contextuality result newer than the 2025 paper. That could be a gap in my search.
+In 2018 Peter Bierhorst and colleagues used entangled particles of light in a "loophole-free" Bell test, one designed to close the known ways a classical system could fake the result. They extracted 1,024 random bits, evenly balanced to within one part in a trillion. Those bits couldn't have been predicted within any physical theory that forbids faster-than-light signals and lets the settings be chosen independently. [9]
+
+That year another large project attacked the settings problem. About 100,000 people played an online video game whose purpose was to produce unpredictable choices, and their 97,347,490 choices were sent to 12 laboratories on five continents. [14] The 13 experiments there weren't making random numbers. They tested "local realism", the view that things have their properties before anyone checks and that nothing travels faster than light, and reported strong disagreement with it. [14] The authors also say the results put independent settings "in strong disagreement with causal determinism", the view that every event is fixed by earlier causes. [14] That conclusion is theirs, and it leans on treating human choices as independent.
+
+A different method appeared in 2025. Minzhao Liu and colleagues sent puzzles over the internet to a 56-qubit quantum computer, built from trapped ions, that they didn't have to trust. The puzzles were made from a small random seed and picked so that ordinary computers couldn't quickly produce good answers, and the team checked the replies on supercomputers. They certified 71,313 bits' worth of unpredictability. [10] This route needs no Bell test, but it assumes limits on what a cheater can compute, along with other conditions. [10]
+
+## The assumption behind every result
+
+Every one of these results needs the settings, or the seed, to be independent of the thing being tested. Suppose instead that everything, including your choice of setting, was arranged together from the start. Then a particle's hidden facts could be matched to the question it was going to be asked. This idea is called superdeterminism.
+
+Because nothing can disprove it, Antonio Acín and Lluís Masanes write that, in the strict sense of unpredictable to any possible observer,
+
+> "the generation of randomness from scratch is impossible" [7]
+
+Sabine Hossenfelder and Tim Palmer argue that superdeterminism is dismissed too quickly, and that the usual objections borrow intuitions from everyday physics that may not apply to quantum particles. They also discuss how it might be tested. [15] They note that choosing settings using light from distant quasars, an impressive experiment, can't rule it out: the link could have been there all along. [15]
+
+The same kind of assumption sits behind a stronger result. Roger Colbeck and Renato Renner showed that, if quantum theory's predictions are correct and measurement settings can be chosen freely, no extension of quantum theory can predict the outcomes better than quantum theory itself does. [11] "Freely" has a strict meaning in their paper, and Bohmian mechanics doesn't meet it, because in that theory a distant setting can influence a result. [11] That's how Bohm's determined world and their theorem can both be right.
+
+## What physicists make of it
+
+One response to all this goes further than "there's no value until measurement". QBism was developed by Christopher Fuchs and colleagues. It says the mathematical state that quantum theory assigns to a particle isn't a description of the particle. It's a summary of one person's (or agent's) expectations about what they'll experience. In the words of Fuchs, N. David Mermin and Ruediger Schack,
+
+> "A measurement does not, as the term unfortunately suggests, reveal a pre-existing state of affairs." [5]
+
+For a QBist, a measurement is an action that creates a new experience for the agent, and the famous "collapse" is that agent updating their beliefs. [5] The three authors conclude that reality differs from one agent to another, stitched together by what agents tell each other, and that this removes the apparent faster-than-light influence between distant particles. [5] Fuchs has summed up the theory by saying that quantum mechanics "is a law of thought". [17]
+
+This isn't "consciousness creates reality". The outcome is personal to the agent, but QBism's idea of an agent isn't limited to conscious humans. [6] It also isn't solipsism, the belief that only your own mind exists. Mermin's answer to that charge is that experiencing other people leads to the firm belief that they have private experiences too. [6] On the QBist account, quantum theory has few direct implications for what physical reality is like, although Fuchs also draws from it that agents actively help create what happens next. [6]
+
+Most specialists in one survey preferred something else. A poll of 33 people at a 2011 conference on the foundations of quantum mechanics, published in 2013, let them tick more than one answer. On quantum randomness, 48% chose "irreducible", 9% said it is "only apparent" and none chose "hidden determinism". As favorite interpretation, 42% picked Copenhagen (the traditional textbook approach), 18% many-worlds (every outcome happens, in separate branches), 6% QBism and nobody Bohmian mechanics. [13] It's a small sample from one meeting, and the authors say it can't claim to be representative. [13]
+
+## Could a simulation be doing this?
+
+The argument for a connection goes like this. A video game doesn't need to decide what's in a room until someone opens the door. If particles carry no ready-made answers, perhaps the universe is producing them on demand, the way a program would, and taking its dice rolls from a random-number generator.
+
+The comparison is fair as far as it goes. A program can certainly produce an answer only when something asks, and the theorems really do rule out the simplest ready-made list.
+
+It doesn't go very far, for three reasons. Ordinary quantum theory already says what the experiments show, with no program in it, so they can't favor a simulator over plain physics. The theorems also don't force answers to be made on demand, since a determined, contextual theory like Bohm's still works. [16] And producing answers on demand doesn't obviously save any work: a program would still have to get the links between twinned particles right.
+
+What about the dice? A simulator using a seeded generator might seem catchable. A poor generator could give itself away through patterns in the output. A good one couldn't be exposed that way with any certainty, and no finite amount of data can certify that the results are truly random either. [7]
+
+A Bell test might look like the answer, because a pre-written list in a box can't pass it. But its rules, such as no communication between the boxes, are rules for things inside the world. A single program that computes both particles and both settings isn't bound by them. That's reasoning about a hypothetical machine, and nothing observed suggests there is one.
+
+![Three rows. A pre-written list in each box cannot beat the Bell ceiling. Entangled particles can. A single program that sees both settings could.](opn-8-who.svg "Why a Bell test can expose a cheating box but not a hypothetical simulator. The third row is a thought experiment.")
+
+The same goes for the computer-based method of 2025. Its guarantee assumes a cheater with limited computing power, [10] and whoever could simulate a universe needn't fit that description.
+
+For the idea to be testable, someone would have to say what a simulator does that quantum theory doesn't: a pattern in the dice, a failure of the statistics in some situation, a limit on precision. None of the sources here proposes one. On precision, you might expect a computer grid, which allows only certain directions, to rescue the simple hidden list. Cabello's analysis suggests it wouldn't, because lists of that kind still disagree measurably with quantum theory. [1]
+
+## What's settled and what isn't
+
+The main results, oldest first:
+
+| Year | Who | What they did | What they found |
+|---|---|---|---|
+| 1967 | Kochen and Specker [1] | Mathematical proof with 117 directions | No fixed, context-free list of values fits quantum theory |
+| 2003 | Huang and others [1] | Experiment on single particles | Matched quantum predictions; its force has been questioned |
+| 2008 | Conway and Kochen [2] | Stronger free will theorem (mathematical) | Under their assumptions, responses aren't fixed by the past |
+| 2009 | Goldstein and others [3] | Published reply | Argued the theorem covers deterministic models only |
+| 2009 | Kirchmair and others [12] | Experiment on trapped ions | Clash with context-free values |
+| 2010 | Pironio and others [7, 8] | First demonstration of Bell-certified randomness | 42 certified random numbers |
+| 2010 | Colbeck and Renner [11] | Mathematical proof | With free settings, no extension predicts better |
+| 2013 | Schlosshauer and others [13] | Poll of 33 conference participants (taken 2011) | No agreed interpretation |
+| 2018 | Bierhorst and others [9] | Loophole-free Bell experiment with light | 1,024 certified random bits |
+| 2018 | BIG Bell Test [14] | 13 experiments using human choices | Strong disagreement with local realism |
+| 2025 | Liu and others [10] | Quantum computer used over the internet | 71,313 bits of certified unpredictability |
+
+What's established is that the simplest picture is wrong. A particle can't carry one fixed answer for every question, independent of how it's asked, and still behave as quantum theory says. Experiments side with quantum theory. Bell tests can also produce numbers that are certifiably unpredictable, as long as the settings are independent and the other stated conditions hold.
+
+What isn't established is that answers are created by measurement. A determined theory with context-dependent results remains possible, so does superdeterminism, and the readings of quantum theory that drop pre-set values disagree about what they put in their place. The free will theorem's claim to exclude chance-based models is disputed.
+
+The link to simulation is weak. "Outcomes made on demand" is one way to describe some interpretations, and a program could behave that way, but the description predicts nothing that physics doesn't already predict. It shows that a simulation could be compatible with these results, which is much less than showing there is one.
+
+## Sources
+
+The experiments by Pironio, Bierhorst, Liu and Kirchmair are reported here from their summaries only. The Huang experiment and the Meyer, Kent and Clifton argument are described through the Stanford entry, and the 2022 proof through Wikipedia.

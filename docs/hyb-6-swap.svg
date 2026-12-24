@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes hyb-6-sw-00{0%,8%{opacity:0}12%,96%{opacity:1}100%{opacity:0}}
+.hyb-6-sw-00{animation:hyb-6-sw-00 10s linear infinite}
+@keyframes hyb-6-sw-01{0%,22%{opacity:0}26%,96%{opacity:1}100%{opacity:0}}
+.hyb-6-sw-01{animation:hyb-6-sw-01 10s linear infinite}
+@keyframes hyb-6-sw-10{0%,45%{opacity:0}49%,96%{opacity:1}100%{opacity:0}}
+.hyb-6-sw-10{animation:hyb-6-sw-10 10s linear infinite}
+@keyframes hyb-6-sw-11{0%,59%{opacity:0}63%,96%{opacity:1}100%{opacity:0}}
+.hyb-6-sw-11{animation:hyb-6-sw-11 10s linear infinite}
+}</style>
+<rect x="20" y="20" width="860" height="60" rx="12" style="fill:#2e2870" stroke="#c4bdf3" stroke-width="2.5" /><text x="450" y="58" fill="#fff" font-size="23" text-anchor="middle" >&#8220;The number of legs on the animal that spins webs is &#8230;&#8221;</text><g class="hyb-6-sw-00"><text x="20" y="123" fill="#fff" font-size="20" text-anchor="start" >Normal run</text><rect x="250" y="135" width="300" height="76" rx="12" style="fill:#2e2870" stroke="#c4bdf3" stroke-width="2.5" /><text x="400" y="165" fill="#c4bdf3" font-size="18" text-anchor="middle" >silent step inside</text><text x="400" y="197" fill="#c4bdf3" font-size="28" text-anchor="middle" >spider</text></g><g class="hyb-6-sw-01"><path d="M558 173H662" style="fill:none" stroke="#c4bdf3" stroke-width="3" /><path d="M676 173L662 181L662 165Z" style="fill:#c4bdf3"/><rect x="690" y="135" width="190" height="76" rx="12" style="fill:#2e2870" stroke="#c4bdf3" stroke-width="2.5" /><text x="785" y="184" fill="#fff" font-size="28" text-anchor="middle" >says 8</text></g><g class="hyb-6-sw-10"><text x="20" y="258" fill="#fff" font-size="20" text-anchor="start" >Researchers swap it</text><rect x="250" y="270" width="300" height="76" rx="12" style="fill:#2e2870" stroke="var(--accent)" stroke-width="2.5" /><text x="400" y="300" fill="#c4bdf3" font-size="18" text-anchor="middle" >silent step inside</text><text x="400" y="332" fill="var(--accent)" font-size="28" text-anchor="middle" >ant</text></g><g class="hyb-6-sw-11"><path d="M558 308H662" style="fill:none" stroke="#c4bdf3" stroke-width="3" /><path d="M676 308L662 316L662 300Z" style="fill:#c4bdf3"/><rect x="690" y="270" width="190" height="76" rx="12" style="fill:#2e2870" stroke="#c4bdf3" stroke-width="2.5" /><text x="785" y="319" fill="#fff" font-size="28" text-anchor="middle" >says 6</text></g>
+</svg>

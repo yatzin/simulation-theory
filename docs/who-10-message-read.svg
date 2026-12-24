@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 425" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes mr-d0{0%,5%{transform:translateY(28px)}15%,96%{transform:translateY(0)}100%{transform:translateY(28px)}}
+@keyframes mr-l0{0%,5%{opacity:0}15%,96%{opacity:1}100%{opacity:0}}
+.mr-d0{animation:mr-d0 10s ease-in-out infinite}
+.mr-l0{animation:mr-l0 10s linear infinite}
+@keyframes mr-d1{0%,9%{transform:translateY(28px)}19%,96%{transform:translateY(0)}100%{transform:translateY(28px)}}
+@keyframes mr-l1{0%,9%{opacity:0}19%,96%{opacity:1}100%{opacity:0}}
+.mr-d1{animation:mr-d1 10s ease-in-out infinite}
+.mr-l1{animation:mr-l1 10s linear infinite}
+@keyframes mr-d2{0%,13%{transform:translateY(28px)}23%,96%{transform:translateY(0)}100%{transform:translateY(28px)}}
+@keyframes mr-l2{0%,13%{opacity:0}23%,96%{opacity:1}100%{opacity:0}}
+.mr-d2{animation:mr-d2 10s ease-in-out infinite}
+.mr-l2{animation:mr-l2 10s linear infinite}
+@keyframes mr-d3{0%,17%{transform:translateY(-28px)}27%,96%{transform:translateY(0)}100%{transform:translateY(-28px)}}
+@keyframes mr-l3{0%,17%{opacity:0}27%,96%{opacity:1}100%{opacity:0}}
+.mr-d3{animation:mr-d3 10s ease-in-out infinite}
+.mr-l3{animation:mr-l3 10s linear infinite}
+@keyframes mr-d4{0%,21%{transform:translateY(28px)}31%,96%{transform:translateY(0)}100%{transform:translateY(28px)}}
+@keyframes mr-l4{0%,21%{opacity:0}31%,96%{opacity:1}100%{opacity:0}}
+.mr-d4{animation:mr-d4 10s ease-in-out infinite}
+.mr-l4{animation:mr-l4 10s linear infinite}
+@keyframes mr-d5{0%,25%{transform:translateY(-28px)}35%,96%{transform:translateY(0)}100%{transform:translateY(-28px)}}
+@keyframes mr-l5{0%,25%{opacity:0}35%,96%{opacity:1}100%{opacity:0}}
+.mr-d5{animation:mr-d5 10s ease-in-out infinite}
+.mr-l5{animation:mr-l5 10s linear infinite}
+@keyframes mr-d6{0%,29%{transform:translateY(28px)}39%,96%{transform:translateY(0)}100%{transform:translateY(28px)}}
+@keyframes mr-l6{0%,29%{opacity:0}39%,96%{opacity:1}100%{opacity:0}}
+.mr-d6{animation:mr-d6 10s ease-in-out infinite}
+.mr-l6{animation:mr-l6 10s linear infinite}
+@keyframes mr-d7{0%,33%{transform:translateY(28px)}43%,96%{transform:translateY(0)}100%{transform:translateY(28px)}}
+@keyframes mr-l7{0%,33%{opacity:0}43%,96%{opacity:1}100%{opacity:0}}
+.mr-d7{animation:mr-d7 10s ease-in-out infinite}
+.mr-l7{animation:mr-l7 10s linear infinite}
+@keyframes mr-d8{0%,37%{transform:translateY(28px)}47%,96%{transform:translateY(0)}100%{transform:translateY(28px)}}
+@keyframes mr-l8{0%,37%{opacity:0}47%,96%{opacity:1}100%{opacity:0}}
+.mr-d8{animation:mr-d8 10s ease-in-out infinite}
+.mr-l8{animation:mr-l8 10s linear infinite}
+@keyframes mr-d9{0%,41%{transform:translateY(-28px)}51%,96%{transform:translateY(0)}100%{transform:translateY(-28px)}}
+@keyframes mr-l9{0%,41%{opacity:0}51%,96%{opacity:1}100%{opacity:0}}
+.mr-d9{animation:mr-d9 10s ease-in-out infinite}
+.mr-l9{animation:mr-l9 10s linear infinite}
+@keyframes mr-d10{0%,45%{transform:translateY(28px)}55%,96%{transform:translateY(0)}100%{transform:translateY(28px)}}
+@keyframes mr-l10{0%,45%{opacity:0}55%,96%{opacity:1}100%{opacity:0}}
+.mr-d10{animation:mr-d10 10s ease-in-out infinite}
+.mr-l10{animation:mr-l10 10s linear infinite}
+@keyframes mr-d11{0%,49%{transform:translateY(28px)}59%,96%{transform:translateY(0)}100%{transform:translateY(28px)}}
+@keyframes mr-l11{0%,49%{opacity:0}59%,96%{opacity:1}100%{opacity:0}}
+.mr-d11{animation:mr-d11 10s ease-in-out infinite}
+.mr-l11{animation:mr-l11 10s linear infinite}
+}</style>
+<text x="20" y="30" fill="#fff" font-weight="bold">3. Reading real sky data as 1s and 0s</text><path d="M80 80V345H860" fill="none" stroke="#6f63cf" stroke-width="2"/><text x="90" y="75" fill="#c4bdf3" font-size="18">Strength of the ripples</text><text x="90" y="372" fill="#c4bdf3" font-size="18">Large patches of sky</text><text x="860" y="372" fill="#c4bdf3" font-size="18" text-anchor="end">Small patches</text><polyline points="90,215.0 100,208.2 110,201.6 120,195.3 130,189.4 140,183.9 150,178.9 160,174.6 170,170.9 180,167.9 190,165.7 200,164.3 210,163.6 220,163.8 230,164.7 240,166.4 250,168.9 260,172.0 270,175.7 280,180.0 290,184.8 300,190.0 310,195.5 320,201.2 330,207.1 340,213.0 350,218.9 360,224.7 370,230.2 380,235.5 390,240.3 400,244.7 410,248.6 420,252.0 430,254.7 440,256.8 450,258.2 460,258.9 470,259.0 480,258.4 490,257.1 500,255.2 510,252.7 520,249.6 530,246.1 540,242.1 550,237.8 560,233.2 570,228.3 580,223.4 590,218.3 600,213.3 610,208.4 620,203.7 630,199.2 640,195.0 650,191.2 660,187.8 670,184.8 680,182.4 690,180.5 700,179.2 710,178.5 720,178.3 730,178.7 740,179.6 750,181.1 760,183.0 770,185.4 780,188.3 790,191.5 800,195.0 810,198.7 820,202.7 830,206.8 840,210.9 850,215.0" fill="none" stroke="#c4bdf3" stroke-width="2" stroke-dasharray="6 6"/><circle class="mr-d0" cx="120" cy="167.3" r="8" fill="var(--accent,#e8c547)"/><text x="120" y="336" fill="#fff" font-size="22" text-anchor="middle" font-weight="bold" class="mr-l0">1</text><circle class="mr-d1" cx="182" cy="139.4" r="8" fill="var(--accent,#e8c547)"/><text x="182" y="336" fill="#fff" font-size="22" text-anchor="middle" font-weight="bold" class="mr-l1">1</text><circle class="mr-d2" cx="244" cy="139.3" r="8" fill="var(--accent,#e8c547)"/><text x="244" y="336" fill="#fff" font-size="22" text-anchor="middle" font-weight="bold" class="mr-l2">1</text><circle class="mr-d3" cx="306" cy="221.2" r="8" fill="var(--accent,#e8c547)"/><text x="306" y="336" fill="#fff" font-size="22" text-anchor="middle" font-weight="bold" class="mr-l3">0</text><circle class="mr-d4" cx="368" cy="201.1" r="8" fill="var(--accent,#e8c547)"/><text x="368" y="336" fill="#fff" font-size="22" text-anchor="middle" font-weight="bold" class="mr-l4">1</text><circle class="mr-d5" cx="430" cy="282.7" r="8" fill="var(--accent,#e8c547)"/><text x="430" y="336" fill="#fff" font-size="22" text-anchor="middle" font-weight="bold" class="mr-l5">0</text><circle class="mr-d6" cx="492" cy="228.8" r="8" fill="var(--accent,#e8c547)"/><text x="492" y="336" fill="#fff" font-size="22" text-anchor="middle" font-weight="bold" class="mr-l6">1</text><circle class="mr-d7" cx="554" cy="208.0" r="8" fill="var(--accent,#e8c547)"/><text x="554" y="336" fill="#fff" font-size="22" text-anchor="middle" font-weight="bold" class="mr-l7">1</text><circle class="mr-d8" cx="616" cy="177.6" r="8" fill="var(--accent,#e8c547)"/><text x="616" y="336" fill="#fff" font-size="22" text-anchor="middle" font-weight="bold" class="mr-l8">1</text><circle class="mr-d9" cx="678" cy="210.9" r="8" fill="var(--accent,#e8c547)"/><text x="678" y="336" fill="#fff" font-size="22" text-anchor="middle" font-weight="bold" class="mr-l9">0</text><circle class="mr-d10" cx="740" cy="151.6" r="8" fill="var(--accent,#e8c547)"/><text x="740" y="336" fill="#fff" font-size="22" text-anchor="middle" font-weight="bold" class="mr-l10">1</text><circle class="mr-d11" cx="802" cy="167.7" r="8" fill="var(--accent,#e8c547)"/><text x="802" y="336" fill="#fff" font-size="22" text-anchor="middle" font-weight="bold" class="mr-l11">1</text><text x="450" y="408" fill="#c4bdf3" font-size="19" text-anchor="middle">Above the curve is read as 1, below as 0</text>
+</svg>

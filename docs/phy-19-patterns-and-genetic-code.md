@@ -2,10 +2,10 @@
 id: phy-19
 title: Do patterns in nature, and in DNA, show a designer's hand?
 covers: [phy-19, phy-20]
-updated: 2026-12-22
-phenomenon: {rating: Contested, reason: "Fractal coastlines and Fibonacci spirals are measured and real. The golden ratio “everywhere” is mostly myth, the genetic code’s error tolerance is debated, and the “alien signature” in it is numerology."}
-link: {rating: None, reason: "Every pattern here has a plain natural explanation, and a simulated world and a real one would both show them."}
-art: {file: phy-19.svg, alt: "Dots spiralling out from a centre like a sunflower head, beside a grid of 64 squares with one filled", caption: "Seeds placed one golden angle apart, and the 64 squares of the genetic code. Drawn for this project."}
+updated: 2026-12-23
+phenomenon: {rating: Contested, reason: "Fractal coastlines and Fibonacci spirals in plants are measured and real. Many golden-ratio claims fail when measured, how unusual the genetic code's error tolerance is remains debated, and the claimed artificial signal in the code rests on rules its authors chose and has been criticized as number play."}
+link: {rating: None, reason: "Natural processes can account for the shapes and for the genetic code's error tolerance, and none of the patterns separates a simulated world from any other."}
+art: {file: phy-19-hero.svg, alt: "Three small pictures side by side: dots spiraling like seeds in a sunflower head, a jagged coastline, and three three-letter DNA words each pointing to a part.", caption: "Three places people find patterns: sunflower heads, coastlines and the three-letter words of DNA."}
 sources:
   1: {title: "Fibonacci numbers in phyllotaxis (Do Fibonacci numbers reveal the involvement of geometrical imperatives or biological interactions in phyllotaxis?)", who: Todd J. Cooke, year: 2006, url: "https://science.umd.edu/cbmg/faculty/cooke/BJLS2006.pdf", read: part}
   2: {title: "Golden ratio (section: Disputed observations)", who: Wikipedia, year: 2026, url: "https://en.wikipedia.org/wiki/Golden_ratio", read: part}
@@ -18,263 +18,179 @@ sources:
   9: {title: "Genetic code", who: Wikipedia, year: 2026, url: "https://en.wikipedia.org/wiki/Genetic_code", read: part}
   10: {title: "Wow! signal", who: Wikipedia, year: 2026, url: "https://en.wikipedia.org/wiki/Wow!_signal", read: part}
   11: {title: "Fractal", who: Wikipedia, year: 2026, url: "https://en.wikipedia.org/wiki/Fractal", read: part}
-  12: {title: "Donald in Mathmagic Land", who: Wikipedia, year: 2026, url: "https://en.wikipedia.org/wiki/Donald_in_Mathmagic_Land", read: full}
 ---
 ## Hook
 
-Some of it, and the famous parts are the weakest. Coastlines and sunflower heads follow measurable rules that look like computer-generated scenery. But the golden ratio “in everything” mostly isn’t there, and the claim that DNA carries an alien signature rests on number games. The pattern that holds up best is the least photogenic: the genetic code is unusually good at surviving typos.
+Sunflower heads, ragged coastlines and the code inside your DNA all show patterns neat enough that some people read them as the work of a designer, or as signs that our world is a computer program.
 
-## Verdict
+A pattern can be real and still have an ordinary cause. It can also exist mostly in the eye of the person who went looking for it. All three kinds turn up here, and you can learn to tell them apart.
 
-The patterns split into three groups. Fractal coastlines and Fibonacci spirals in plants are real, measured and well studied. [1, 3] The golden ratio turning up in shells, bodies and paintings mostly fails when somebody measures. [2, 4] The genetic code being tolerant of errors is real, but how unusual it is depends on who ran the numbers and how. [7]
+## One rule, repeated
 
-The “Wow! signal” in the genetic code is a different kind of claim. Its authors say the code contains an arithmetic message from outside the solar system. [5] The one detailed critique I read says the pattern appears only after the authors choose their own grouping rules and alter one amino acid. [6]
+Draw a line. At its tip, add two shorter lines that fork apart. Now do the same at each new tip, and keep going. A few rounds of that one instruction give you something that looks a lot like a tree.
 
-My read: none of this tells us whether we’re simulated. A simulation might well generate fractals, and so would physics. A design signal has to be something natural processes would not produce, and each case here either fails that test or hasn’t been given it.
+![Four drawings of a branching shape. The rule is applied once, twice, four times and seven times, and the shape goes from a simple fork to a bushy tree.](phy-19-tree.svg "The same forking rule applied more and more times. A drawing made by following the rule, not a measured tree.")
 
-## The theory
+Shapes like this, where a small piece looks roughly like a smaller copy of the whole, are called **fractals**. Computers use repeated rules of this kind to draw convincing trees, ferns, lung blood vessels and nerve cells. [11]
 
-The idea has two halves. The first is about shapes. Simple rules repeated many times give complicated results, the way a short program draws a fern. Nature does this all over: branching trees, ragged coastlines, spirals of seeds. A game engine builds scenery the same way, from a few rules and a lot of repetition. So perhaps the world is built from the same toolkit. [11]
+Video games build scenery in a similar way, from a few rules and a lot of repetition, which programmers call procedural generation. So it's tempting to think that nature's branching shapes show the world was built with the same toolkit.
 
-The second half is about code. DNA stores instructions in three-letter words called codons. Four letters taken three at a time give 64 words (my arithmetic), and these map to 20 amino acids, the building blocks of proteins, plus stop signals. [6] If that table has hidden order, maybe someone put it there.
-
-In 2013 two researchers, Vladimir shCherbak and Maxim Makukov, argued exactly that. They said the table shows “arithmetical and ideographical patterns” and called the result a “Wow! signal”. [5] The name borrows from a 1977 radio burst that an astronomer circled on a printout and marked “Wow!”. [10]
-
-> "The signal displays readily recognizable hallmarks of artificiality." [5]
-
-## In plain words
-
-Imagine a sharpshooter who fires at a barn wall, then paints a target around each cluster of holes. Every shot looks like a bullseye. That’s the problem with finding patterns after the fact: if you may choose the target afterwards, you will always hit it.
-
-The analogy breaks because not every target here was painted afterwards. The spiral counts in plants were described first and then reproduced with a physical model in a lab, so that target is real. [1] The 37s in the genetic code are the freshly painted ring.
-
-## Evidence for
-
-### Sunflower and pine-cone spirals really are Fibonacci
-
-Count the spirals curling each way on a sunflower head and you get neighbouring Fibonacci numbers: 1, 2, 3, 5, 8, 13, 21 and so on. [8] Cooke’s review concludes that spiral arrangements of leaves are, in its words, “genuine Fibonacci patterns”. [1] One often-quoted sunflower reportedly had 233 spirals one way and 144 the other. [4]
-
-Table 3 in that review, adapted from a 1938 survey, covers 439 vegetative shoots from 411 species. Reading the table, essentially all of them sit in Fibonacci-type spirals. [1] That count is my reading, not a sentence the paper states. The pattern is common, not rare.
-
-### Coastlines get longer the finer you measure
-
-The Portuguese reported their border with Spain as 987 km, and the Spanish said 1,214 km. Lewis Fry Richardson found the two countries had simply used different-length rulers. [3] The shorter the ruler, the longer the measured border. For Great Britain, a 100 km ruler gives about 2,800 km and a 50 km ruler about 3,400 km. [3] Benoit Mandelbrot turned this into a fractional dimension, about 1.25 for Britain’s west coast. [3]
-
-### The genetic code is hard to scramble
-
-Real mutations are mostly single-letter slips. Many of those change nothing, and most of the rest swap in a chemically similar amino acid. [9] Freeland and Hurst’s 1998 paper is titled “The Genetic Code Is One in a Million”, and Wikipedia says that which amino acids sit on which codon sets is “one in a million” for robustness. [7, 9]
-
-### The authors’ strongest point is that the numbers work
-
-shCherbak and Makukov’s sums are real arithmetic. Take the eight amino acids whose codons are fixed by their first two letters. The side chains add to 333, which is 37 × 3². The “block” parts add to 592, which is 37 × 4², and the total is 925, which is 37 × 5². With the 37 cancelled that leaves 3² + 4² = 5². [6] Anyone with a calculator can check this part.
-
-### Fractal models do copy real plants
-
-Computers draw convincing trees, ferns, lung branches and nerve cells with short recursive programs. [11] That’s the whole case for “procedural generation”, and it’s a fair observation.
-
-## Evidence against
-
-### The golden angle isn’t an instruction, it’s a by-product
-
-The popular story says plants choose 137.5° between leaves because it packs them best. Cooke’s review finds the most common spirals don’t actually give optimal packing, and that the better-supported view is local interaction: new leaves form away from existing ones. [1] The Phyllotaxis article calls the angle “the blind result of this jostling”. [8] A physical model reproduced the pattern on a bench in 1992, using magnetised oil drops that repel each other. [1] No designer is needed, only repulsion.
-
-By my reading of Cooke’s Table 3, the most common arrangement among the 439 shoots (335 of them) is the 2:3 type, with a turn of 144°, not 137.5°. [1]
-
-### Leaf whorls are not Fibonacci
-
-Cooke finds that whorls, where several leaves sprout from one point, aren’t positioned in Fibonacci patterns. [1] So “plants follow Fibonacci” holds for spirals, one of the two basic layouts.
-
-### Real coastlines are only fractal over a range of scales
-
-Natural fractals show self-similarity “over extended, but finite, scale ranges”. [11] My own point: a coast can’t be rough forever, since at some size you reach grains and atoms, and the coast article treats what happens at that scale as open. [3] Mandelbrot’s 1967 paper, as the Wikipedia article describes it, does not claim that any coastline has a fractional dimension. It says Richardson’s results are compatible with the idea. [3]
-
-Looking like a fractal also isn’t proof of how a thing grew.
+The catch is that a matching picture doesn't tell you how the real thing grew. In the words of one reference article on fractals, resemblance between a model and nature
 
 > "does not prove that the phenomenon being modeled is formed by a process similar to the modeling algorithms" [11]
 
-### The golden-ratio-everywhere claim fails when measured
+Real fractal shapes also stop somewhere. A twig doesn't fork forever, and natural objects keep their self-similarity only over a limited range of sizes. [11] The most famous example of this kind of shape is a coastline.
 
-The nautilus is the classic case. Its shell does keep one proportion as it grows, but the proportion generally isn’t the golden ratio. [4] Measurements of nautilus shells don’t support the claim either. [2] The Gutenberg Bible’s page comes out at 1.45 on the historian’s own measurements, not 1.618. [2] Studies of whether people find golden rectangles more beautiful have been, at best, inconclusive. [2]
+## How long is a coastline?
 
-> "None of these assertions have stood up to skeptical scrutiny" [4]
+Shortly before 1951, the scientist Lewis Fry Richardson was studying whether the length of a border affects the chance of war. He noticed that Portugal gave the length of its border with Spain as 987 km, while Spain gave 1,214 km. [3]
 
-### The code’s optimality is graded, and a plain process can produce it
+The difference came down to the length of the ruler. [3] To see why, picture measuring a jagged coast with a straight stick. You lay it down end to end and count how many times it fits. Each placement cuts straight across the small bays and headlands.
 
-Studies range from “one in a million” to merely “near optimal”. Some tests use amino-acid similarity tables built from real substitutions, and those are themselves shaped by the genetic code, so they may flatter it. [7] In 2015 Massey simulated a code growing by adding similar amino acids next to related codons. Codes with error tolerance better than ours emerged without anything selecting for it. He calls this “neutral emergence”. [7]
+![A jagged coastline with nine long straight segments laid end to end along it.](phy-19-coast-long.svg "A long ruler skips over the small wiggles. Here it fits 9 times, giving about 900 units.")
 
-### The “Wow! signal” paper chooses its rules after seeing the data
+Now halve the stick. It can follow bends that the long one jumped across, so the total comes out longer.
 
-Martin Neukamm’s critique makes four points. [6]
+![The same jagged coastline with twenty-one shorter segments following its bends more closely.](phy-19-coast-short.svg "A ruler half as long fits 21 times, giving about 1,050 units. Same coast, longer answer.")
 
-- The grouping of amino acids and the swap rules were chosen by the authors. With a different swap (A for T instead of A for G) the sums change.
-- One amino acid, proline, doesn’t fit. The authors formally move a hydrogen atom to make it fit, and the molecule that results would be chemically impossible. In Neukamm’s words: "The amino acid proline does not fit into the scheme, so the authors modify it."
-- Treating start and stop codons as the number zero is an interpretation, and it was then used as evidence of a number system.
-- The method resembles the Bible code, where anyone can find “messages” by picking grid sizes freely.
+Real coasts do the same. With a 100 km ruler the coast of Great Britain measures about 2,800 km, and with a 50 km ruler about 3,400 km. [3]
 
-My own point, building on his: 111 = 3 × 37, so every multiple of 111 is divisible by 37. Many small sums will hit it by chance if you try enough groupings. Neukamm shows the same thing from the other side, noting that 111, 222 and 333 divided by their digit sums all give 37. [6]
+Richardson had expected the measurements to settle toward one true length, the way they do for a circle. Instead he found that under certain conditions the length keeps growing without limit as the ruler shrinks. [3]
 
-Neukamm is a German chemist and managing editor of an association on evolutionary biology and creationism, and this is a blog post, not a journal article. [6] I didn’t see a reply from the authors.
+The mathematician Benoit Mandelbrot took up the puzzle in 1967. He described curves that are wiggly at every scale with a "dimension" between 1 (a smooth line) and 2 (a filled surface). The rougher the curve, the higher the number. The west coast of Britain comes out around 1.25. [3]
 
-### The plain explanation
+Mandelbrot's 1967 paper didn't claim that any real coast actually has such a dimension, only that Richardson's measurements are compatible with the idea. [3] And a real coast has features from hundreds of kilometers down to fractions of a millimeter, with no obvious smallest one to stop at. [3] So a coast has no single length, which isn't the same as having an infinite one. What happens at the scale of atoms is another matter. [3]
 
-Local physical rules, chance and natural selection are enough for every pattern here. The one open item is a statistics question about the claimed signal: how often would arbitrary rules find equally striking sums in random data? [6]
+## Spirals in a sunflower
 
-## Existing studies
+Look closely at the seeds in a sunflower head and you'll see them lined up in curving rows, some spiraling clockwise and some counterclockwise. Count each set and the two numbers are usually neighbors in this list: 1, 2, 3, 5, 8, 13, 21, 34 and so on, where each number is the sum of the two before it. [8] It's called the **Fibonacci sequence**. One especially sturdy sunflower reportedly had 233 spirals one way and 144 the other. [4]
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Richardson, then Mandelbrot [3] | 1951 to 1967 | Measure borders and coasts with different rulers | Various coasts | Length depends on ruler size. Dimension about 1.25 for Britain’s west coast | Widely repeated; I opened only the Wikipedia summary |
-| Fujita survey, tabulated in Cooke [1] | 1938 | Count spirals in cross-sections of shoots | 439 vegetative shoots, 411 species | Fibonacci-type spirals throughout | Not checked |
-| Douady and Couder [1] | 1992 | Magnetised oil drops that repel each other | One apparatus | Spiral leaf-like patterns without any packing rule | Described in Cooke; not opened |
-| Cooke [1] | 2006 | Review plus a packing model | Review | Whorls aren’t Fibonacci. Common spirals aren’t optimal packings | One review |
-| Freeland and Hurst [7, 9] | 1998 | Compare the code with random reshuffles | Not stated in my sources | “One in a million” error tolerance | Challenged; other studies find “near optimal” [7] |
-| Massey [7] | 2015 | Simulated growing genetic codes | Simulation | Codes as error-tolerant as ours arise neutrally | One paper |
-| shCherbak and Makukov [5] | 2013 | Sum amino-acid masses in chosen groups | One code | Arithmetic patterns, read as a signal | No replication found; criticised [6] |
-| Neukamm [6] | 2021 | Critique | n/a | Rules chosen after the fact; proline altered | One blog critique |
+Leaves do this too. Where they grow one at a time around a stem, their positions form the same kind of spirals. The plant scientist Todd Cooke reviewed the evidence in 2006 and concluded that these spiral arrangements are, in his words, "genuine Fibonacci patterns". [1]
 
-Few of these have been repeated by someone else, as far as I could find. Several rows rest on a summary in another source.
+The pattern is common. A survey from 1938, reproduced in Cooke's review, sorted 439 leafy shoots with spiral arrangements from 411 species. All but one fell into the main Fibonacci sequence. [1] (The survey apparently left out plants whose leaves simply alternate on two sides.) [1]
 
-## What people get wrong
+It isn't universal, though. In the other basic layout, several leaves sprout from the same point on the stem, and Cooke finds that these rings of leaves aren't arranged in Fibonacci patterns. [1]
 
-### “The golden ratio is everywhere in nature”
+### The golden ratio and the golden angle
 
-The common examples fail when measured: nautilus shells, finger bones, the Gutenberg Bible. [2, 4] What survives is narrower. Spiral leaf and seed arrangements often follow Fibonacci numbers, which approach the golden ratio. [4, 8] The mathematician Keith Devlin once debunked many such cases in a talk, and a radio station replayed part of it without the debunking. [4]
+Divide each Fibonacci number by the one before it and the answers close in on one value: 8 ÷ 5 is 1.6, 13 ÷ 8 is 1.625, and 233 ÷ 144 is about 1.618. That value is the **golden ratio**. [1]
 
-### “Fibonacci in plants means they’re packing perfectly”
+If you cut a full circle of 360° into two arcs whose sizes are in that ratio, the smaller arc is about 137.5°. This is the **golden angle**. Imagine making a seed head by placing one seed, turning by a fixed angle, placing the next a little further out, and repeating. The angle you pick changes everything.
 
-Cooke’s review says the most common spirals don’t pack optimally, and that patterns arise from interactions between neighbouring leaves. [1]
+Turn 144° each time, which is exactly two fifths of a circle, and every fifth seed lands in the same direction.
 
-### “A coastline has an infinite length”
+![Dots placed with a 144 degree turn between them, forming five straight arms like a star with wide gaps.](phy-19-turn-144.svg "With a 144° turn the seeds stack into five arms and waste the space between them. A drawing made from the rule.")
 
-Richardson found the measured length keeps growing as the ruler shrinks, and in the mathematics it can grow without limit. [3] Real coasts stop being fractal at some small scale, and nobody can say where without choosing a smallest feature size. That last part is my reasoning, supported by the article’s point that no smallest feature is obvious. [3]
+Turn 137.5° instead, and no seed ever lines up directly behind an earlier one. [8]
 
-### “The code is perfect”
+![Dots placed with a 137.5 degree turn between them, filling a disk evenly with curving spiral rows.](phy-19-turn-golden.svg "With the golden angle the seeds fill the disk evenly, and curving spirals appear. A drawing made from the rule.")
 
-Studies disagree about how optimal it is. [7]
+The fit is delicate. In computer models of seed heads, angles of 137.45° and 137.92° still looked orderly but packed the seeds loosely. [1] It's easy to conclude that plants have calculated the best angle. The better explanation needs no calculation.
 
-### “Scientists found a message in DNA”
+## How a plant gets there without doing math
 
-One pair of authors claims it, and a journal published it. [5] The journal is Icarus, which covers planetary science, not molecular biology. [6] Publication isn’t confirmation.
+A new leaf begins as a tiny bump near the growing tip of a stem. In 1868 Wilhelm Hofmeister proposed that each new bump forms in the least crowded spot. [8] Existing bumps, in effect, push the next one away.
 
-### “It’s the same Wow! as the radio signal”
+In 1992 two researchers, Douady and Couder, tried that idea with no plant at all. They released small drops of a magnetic fluid onto the middle of a dish of silicone oil. A magnetic field made the drops repel one another and drift toward the rim. [1]
 
-Only the name. The 1977 signal was a 72-second radio burst that never came again. [10] The genetic code can be read any time. The two share a label and little else.
+When the drops were released slowly, so that only two were floating at once, each one moved off opposite the one before. As the releases sped up, more drops crowded each other at once, and they arranged themselves into spirals with higher and higher Fibonacci numbers. [1]
 
-### “It looks like procedural generation, so it is”
+![Two dishes of drops. In the slowly fed dish the drops alternate left and right in a straight line. In the faster one they sit in a spiral around the center.](phy-19-drops.svg "Drops that repel each other sort themselves into patterns seen in plants. A simplified diagram, not measured positions.")
 
-A fractal model matching a plant says nothing about whether the plant grew by the same program. [11]
+Nothing in the dish knows the golden angle. One summary of the plant research calls that angle "the blind result of this jostling". [8] The drops show that pushing alone is enough to produce such patterns. Whether plants push in just this way is a question for biology, and experiments point to a plant hormone called auxin as a plausible signal that tells new leaves where to form. [1]
 
-## People and story
+Cooke adds a correction to the popular story that plants are perfect packers. The most common spiral arrangement has 2 spirals one way and 3 the other, and his modeling argues that it doesn't pack as tightly as possible. [1] In one careful study of a plant with this arrangement, the angle between young leaves averaged 139.1° across eight growing tips, and single tips varied widely. [1] So Fibonacci spirals are real, while the exact golden angle and ideal packing often aren't there. Cooke favors the explanation in which leaves respond to their neighbors, with no overall packing rule. [1]
 
-Richardson was researching whether border lengths affect the chance of war when he saw that Spain and Portugal disagreed by over 200 km about their shared border, and traced it to ruler length. [3] The result astonished him, because he expected a coast to settle on a fixed length like a circle does. [3] Mandelbrot took it up and measured it with a different tool, the Hausdorff dimension. [3]
+## Where the golden ratio isn't
 
-The plant story is older. Charles Bonnet noticed golden-ratio spirals in plants in 1754, and in 1837 Auguste Bravais and his brother Louis tied them to the Fibonacci sequence. [8] In 1868 Wilhelm Hofmeister proposed that a new leaf forms at the least crowded spot. [8] Cooke’s review argues the evidence favours this kind of local rule over a global packing law. [1]
+The same number is said to hide in seashells, human bodies, famous books and paintings. Here the story falls apart when people get out a ruler.
 
-The Wow! signal story starts in 1977, when Jerry Ehman, a volunteer reading printouts, circled a strong reading and wrote “Wow!” beside it. The signal never returned. [10] In 2013 shCherbak, a mathematician, and Makukov, a physicist, borrowed the name. [5, 6] Neukamm says the paper has since been picked up by supporters of ancient-astronaut ideas and intelligent design. [6] The arXiv listing shows four versions, the last in 2017, and describes version 4 as “some links updated”. [5]
+The chambered nautilus is the classic case. Its shell spirals outward keeping the same proportion as it grows, which makes it look mathematical, and it is. But that proportion generally isn't the golden ratio. [2, 4]
 
-## Existing media
+The pages of the Gutenberg Bible were said by one historian to be based on the golden ratio, yet the historian's own measurements put height to width at 1.45, not 1.618. [2] Finger bones vary a lot from person to person, and their ratios are often well off the figure. [2] Studies of whether people find golden rectangles especially beautiful have been, at best, inconclusive. [2]
 
-I read about each of these. I haven’t watched or listened to anything below.
-
-- “Math as Myth” by Samuel Arbesman (Nautilus, 2013) is a short piece that admires the golden ratio and then lists the cases that don’t hold. It’s a quick introduction to the myth. [4]
-- *Donald in Mathmagic Land* is a 1959 Disney cartoon. Per its Wikipedia article, a Spirit shows Donald golden rectangles in the Parthenon, the Mona Lisa, the human body and a nautilus, and Donald then over-applies the advice and tries to fit his own body to the ratio. [12]
-- “Does the genetic code reveal a Wow! signal?” (The Panda’s Thumb, 2021) is the critique above. [6]
-
-Overdone: the nautilus shell, the Parthenon and the Mona Lisa.
-
-I didn’t find a popular version of these:
-
-- Richardson’s Spain and Portugal discrepancy as a detective story
-- Cooke’s finding that the commonest spiral in plants is 144°, not the golden angle
-- the proline step in the Wow! paper, a good example of how a “pattern” gets made
-
-## What would prove it wrong
-
-Already done:
-
-- A bench model with repelling drops made leaf-like spirals without any packing rule. [1]
-- A simulation of code growth made error-tolerant codes by chance. [7]
-
-Someone could still run:
-
-- A pre-registered test of the Wow! claim. Fix the grouping and swap rules before looking, then apply them to many random codes with the same amino acids and count how often 37-like sums appear. This is my suggestion and I haven’t seen it done. The simulation in Massey [7] could supply the random codes.
-- A check across the natural variants of the code. Some organisms reassign codons. [7] If the signal were authored into the standard code, the variants should break it; if it’s chance, they would break or keep it at random. I haven’t seen anyone report this.
-- For the simulation link, no test separates “simulated” from “physical”, since both would produce fractal coasts.
-
-## Rabbit holes
-
-- Why does maths work so well on nature at all? See [OPN-1](../docs/opn-1-why-math-works.html). The golden-ratio myth is a small case of finding mathematics where you want it.
-- Gates and the error-correcting codes in physics equations is the other “code” claim, and asks a different question. See the [code in physics deep dive](../docs/phy-11-code-in-physics.html).
-- Fine-tuning has the same “improbable if random, so designed” shape. See the [fine-tuning deep dive](../docs/phy-8-fine-tuning.html).
-- The name “Wow!” invites a comparison with the sky. See the [Fermi paradox deep dive](../docs/phy-18-fermi-paradox.html).
-- Why does the code use only left-handed amino acids? Nobody knows. [9]
-- Where did the code come from? Wikipedia lists three families of ideas: random freeze, chemical affinity and optimality. [9]
-- For your two hypotheses: nothing here shows a central model steering life, so [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md) gets no support. For [hypothesis B](../topics/hypothesis-b-thinking-in-words.md), the genetic code is a lookup table, a fixed mapping from three-letter words to parts. That’s my reading, and it’s a long way from a language that carries a thought.
-
-## Content kit
-
-### 60-second script
-
-You’ve seen it: a sunflower, a nautilus, the golden ratio, “the code of life”. Some say it proves someone designed this. Let’s check.
-
-Start with the sunflower. Count the spirals and you get Fibonacci numbers. That’s real. [1] But the plant isn’t packing seeds perfectly. Each new seed just forms where there’s most room, and the golden angle falls out. [8]
-
-Now the nautilus. Everyone says it’s a golden spiral. It isn’t. [4]
-
-DNA is where it gets strange. In 2013 two researchers said the genetic code hides arithmetic from aliens, and called it a Wow! signal. [5] Critics point out that the sums only work if you pick your own grouping, and bend one amino acid until it fits. [6]
-
-The real puzzle is smaller. The genetic code is unusually good at shrugging off typos, and a computer simulation says that could happen by accident. [7]
-
-Patterns are real. Messages are the part you add.
-
-### Slide outline
-
-1. Title over a sunflower made of dots
-2. The claim: patterns in nature and DNA show a designer
-3. Sunflower spirals: real Fibonacci numbers [1]
-4. But no packing rule is needed: leaves just spread out [1, 8]
-5. The nautilus is not golden [4]
-6. Coastline: Spain says 1,214 km, Portugal says 987 km [3]
-7. Britain: 2,800 km at a 100 km ruler, 3,400 km at 50 km [3]
-8. The genetic code: 64 words, 20 parts [6]
-9. It handles typos well: the “one in a million” claim [7]
-10. The “Wow! signal” sums: 333, 592, 925 [6]
-11. The catch: proline is altered, rules are chosen [6]
-12. Close: patterns are found, messages are added
-
-### Short quotes
-
-Each was matched against its source by the page checker.
-
-> "the blind result of this jostling" [8]
+The science writer Samuel Arbesman, listing claims about the body, the Gutenberg Bible, the *Mona Lisa* and the Parthenon, put it bluntly: [4]
 
 > "None of these assertions have stood up to skeptical scrutiny" [4]
+
+A number like 1.618 is easy to find if you may choose which two lengths to compare and how closely they need to match. Keep that in mind, because the same problem returns with DNA, where the pattern is made of whole numbers.
+
+## A code that forgives typos
+
+Your DNA stores instructions in a chemical alphabet of four letters: A, C, G and T. Cells read them in groups of three, called **codons**. Four letters in three positions make 4 × 4 × 4 = 64 possible words.
+
+Those words stand for 20 **amino acids**, the building blocks that are strung together to make proteins, plus "stop" signals. [9] The table that says which word means which is the **genetic code**. Since there are more words than meanings, several words often share one amino acid.
+
+Copying mistakes happen, and often they change a single letter. Many such typos change nothing, and those that do tend to swap in a chemically similar amino acid. [9] Here is one word and all nine of its possible single-letter typos.
+
+![The DNA word CTT, meaning leucine, with its nine one-letter typos sorted into three groups: three still mean leucine, four give another water-avoiding amino acid, and two give one that mixes with water.](phy-19-typos.svg "Most slips from this word do little harm. It's one example of 64, and some words fare better than others.")
+
+Is that good luck? One way to check is to shuffle which amino acid goes with which group of words, make many imaginary codes, and ask how often a shuffled code limits damage as well as the real one. A 1998 study by Freeland and Hurst was titled "The Genetic Code Is One in a Million", and the real code's assignments have been described that way since. [7, 9]
+
+Other studies call the code only "near optimal", and the answer depends on assumptions. [7] One trap is how you decide that two amino acids are similar. Some tests use records of which swaps actually survive in living things, and those records are themselves shaped by the code, which can flatter it. [7]
+
+Even a very good code needn't have been chosen for the job. In 2015 the biologist Steven Massey simulated codes growing step by step, with each newly added amino acid resembling an existing one and taking over words close to it. Some of these codes came out better at absorbing typos than ours, with nothing selecting for that. He calls this "neutral emergence", meaning a useful property that arrives as a side effect. [7]
+
+How the code really arose isn't settled. Proposals include a random choice that then got locked in, a chemical attraction between amino acids and particular words, and selection for fewer harmful errors, or a mix of these. [9]
+
+## A message hidden in the numbers?
+
+In 1977 a volunteer named Jerry Ehman was reading printouts from a radio telescope in Ohio when he saw a strikingly strong signal. He circled it and wrote "Wow!". It lasted the 72 seconds the telescope could watch that patch of sky, it has never been picked up again, and no explanation has been confirmed. [10]
+
+In 2013 the mathematician Vladimir shCherbak and the physicist Maxim Makukov borrowed the name. They argued that the genetic code itself carries a "Wow! signal": arithmetic patterns too orderly to be natural, perhaps placed there by whoever seeded life on Earth. [5, 6] Their paper appeared in *Icarus*, a refereed journal mainly about planetary science. [6]
 
 > "The signal displays readily recognizable hallmarks of artificiality." [5]
 
-> "pure number mysticism" [6]
+### What the sums are
 
-> "the shorter the ruler, the longer the measured border" [3]
+Every amino acid has a shared block, which is nearly the same in all of them, and a side chain, which makes each one different. You can give each part a weight by counting the protons and neutrons in it. [6]
 
-### Visual ideas
+The authors took the eight amino acids whose codons are decided by the first two letters alone, so the third letter doesn't matter. Their side chains add up to 333, which is 37 × 9. Their shared blocks add up to 592, which is 37 × 16. Both together give 925, or 37 × 25. Cancel the 37 and you're left with 9 + 16 = 25, or 3² + 4² = 5², the numbers of the classic right triangle. [6] The paper reports many more sums like these that divide by 37. [6]
 
-- The sunflower and codon grid at the top of this page. Drawn for this project, so it’s free to use.
-- Two rulers on a map of Britain, one long and one short, with the two lengths. Needs drawing.
-- A nautilus with a true golden spiral drawn over it, to show the drift. Needs drawing from measurements; photos of shells need a licence.
-- The 64-codon table with the 37 sums colour-coded, then the same table with the proline change turned off. Needs drawing.
-- The 1977 printout with “Wow!” is held by Ohio History Connection. [10] Ask before using an image.
-- Stills from the 1959 Disney cartoon belong to the studio. [12]
+### What it takes to get them
 
-## Sources and gaps
+One of the eight, proline, is built differently from the rest: its side chain loops back and joins the shared block. To treat it like the others, the authors move one hydrogen atom on paper from the side chain to the block. [6] Watch what that does.
 
-What I couldn’t open or settle:
+![Proline's side chain weighs 42 and its block 73. Moving one unit changes them to 41 and 74. The totals change from 334 and 591 to 333 and 592, while the combined 925 stays the same.](phy-19-sums.svg "Without the move, the side chains and blocks total 334 and 591, and neither divides by 37. The combined total is 925 either way.")
 
-- Freeland and Hurst (1998), “The Genetic Code Is One in a Million”. PubMed returned a cookie page and Springer a browser check. I know it only through Massey and Wikipedia, so I can’t say how many random codes they compared.
-- Mandelbrot’s 1967 coastline paper, Douady and Couder’s 1992 model and the 1938 Fujita survey. I know them through Wikipedia and Cooke’s review.
-- Prothero and Callahan’s critique of the Wow! paper. Neukamm quotes it and I didn’t open it.
-- The full paper by shCherbak and Makukov. I read only the abstract page, so their sums are described from Neukamm’s account and aren’t checked against the PDF.
-- Cooke’s review was read in the abstract, parts of the main text and Table 3, not in full. The shoot counts are my own reading of the table.
-- Any reply from the authors, and any later version of the paper beyond the 2017 revision listed on arXiv.
-- A Numberphile video on the golden ratio: the YouTube page didn’t load for me, so I can’t describe it.
-- Whether anyone has run a null model for the 37 pattern. I found nothing, which doesn’t mean it doesn’t exist.
-- Wikipedia pages are used as pointers for several background facts, and they can change.
+The German chemist Martin Neukamm, who wrote a critique of the paper, states the problem in one sentence:
+
+> "The amino acid proline does not fit into the scheme, so the authors modify it." [6]
+
+Neukamm adds that the altered molecule would be chemically impossible. The authors themselves say the transfer can happen only "in the mind" of whoever receives the message, and they treat that artificiality as a feature. [6] The grand total of 925 does divide by 37 without any adjustment, but the tidy 9, 16 and 25 need the move.
+
+His critique is a blog post, and he works with a German association that deals with evolutionary biology and creationism. He raises further problems. The authors decided how to group the amino acids and which letter swaps to apply, and a different swap gives different sums. Reading the start and stop signals as the number zero is their own interpretation. [6] Following the authors of another critique, Prothero and Callahan, he compares the method to the "Bible code", where freely chosen grid patterns turn up "messages". [6]
+
+The deeper issue is the same one as with the golden ratio. Any whole number picked at random has about a 1 in 37 chance of dividing by 37. Try enough groupings, sorting orders and swaps, keep the ones that work, and you will collect a list of hits. Neukamm calls the result "pure number mysticism". [6] Cooke makes a related point about plants: a single number can never show that a Fibonacci rule is at work, because every whole number belongs to some sequence built that way. [1]
+
+None of that measures how surprising the paper's full set of patterns is. The authors say it's far beyond chance. [5, 6] A convincing test would give random codes the same freedom the authors had, to choose groups, swaps and adjustments, and count how often something equally striking appears. Until someone runs a test like that, the statistical question stays open.
+
+## The studies side by side
+
+| When | Who | What they did | What they found |
+|---|---|---|---|
+| 1938 | Fujita, reproduced by Cooke [1] | Original survey of spirals in plant shoots | 438 of 439 leafy shoots in the main Fibonacci sequence |
+| Before 1951 | Richardson [3] | Original comparison of border and coast lengths | Shorter rulers give longer lengths |
+| 1967 | Mandelbrot [3] | New analysis of Richardson's data | The data are compatible with a fractional dimension |
+| 1992 | Douady and Couder [1] | Original experiment with repelling drops | Plant-like spirals from pushing alone |
+| 1998 | Freeland and Hurst [7, 9] | Original comparison with shuffled codes | Code described as "one in a million" at limiting errors |
+| 2006 | Cooke [1] | Review and a packing model | Spirals are Fibonacci, rings aren't, common spirals don't pack ideally |
+| 2013 | shCherbak and Makukov [5] | Original analysis of amino acid weights | Patterns read as an artificial signal |
+| 2015 | Massey [7] | Simulation of codes growing | Error-tolerant codes can arise without selection for it |
+| 2021 | Neukamm [6] | Critique of the 2013 paper | Rules chosen by the authors, proline altered |
+
+None of these is an independent replication of another.
+
+## What this says about a simulation
+
+The shapes are real and have been measured: coasts that grow as the ruler shrinks, Fibonacci spirals in plants, and a genetic code that softens many copying errors. The golden ratio "everywhere" mostly isn't there.
+
+For the spirals, repelling neighbors can produce the pattern. For the code, step-by-step growth can produce error tolerance. Neither settles exactly what happened in living things, but each shows that no designer is needed to get the result. The claimed message is different: its evidence is a set of sums whose rules were chosen with the answer in view, and its weight depends on a fair statistical test.
+
+The case for a simulation, built on these patterns, runs like this: simple rules repeated make rich shapes, programs work that way, so nature may be a program. The trouble is that physics and chemistry also apply simple rules over and over. A simulated sunflower and an unsimulated one could look exactly alike, so the sunflower can't tell you which you're looking at. The resemblance is an analogy, and it predicts nothing new.
+
+The genetic message is a better kind of claim, because it could in principle be wrong. A statistically solid message written into life would be a sign of an author. Even then, the authors' idea is that someone seeded life within the universe, which is a different thing from the universe being a computer program. [5] To point toward a simulation, a pattern would need to be something natural processes wouldn't produce and a simulation in particular would. Nothing here has been shown to meet either condition.
+
+## Sources
+
+Several original studies, including those by Freeland and Hurst, Mandelbrot, Douady and Couder, and the 1938 survey, are described through later reviews and reference articles. The paper by shCherbak and Makukov was read only as its abstract, so its method is described from Neukamm's account. [5, 6]

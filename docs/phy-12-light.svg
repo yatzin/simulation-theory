@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" font-family="sans-serif" font-size="22">
+<style>@media (prefers-reduced-motion: no-preference){@keyframes phy-12-lt-go{0%{transform:translateX(-560px)}70%,100%{transform:translateX(0)}}
+@keyframes phy-12-lt-slow{0%{transform:translateX(-616px)}70%{transform:translateX(0)}76%,100%{transform:translateX(56px)}}
+.phy-12-lt-a{animation:phy-12-lt-go 8s linear infinite}
+.phy-12-lt-b{animation:phy-12-lt-slow 8s linear infinite}}</style>
+<text x="20" y="30" fill="#fff" style="fill:#fff" font-size="23" text-anchor="start" font-weight="bold">If light of every energy travels at one speed</text>
+<circle cx="80" cy="90" r="20" style="fill:#ffc62e"/>
+<line x1="110" y1="90" x2="790" y2="90" stroke="#c4bdf3" stroke-width="1" stroke-dasharray="3 6"/>
+<rect x="800" y="55" width="70" height="70" rx="4" style="fill:none" stroke="#c4bdf3" stroke-width="2"/>
+<circle cx="760" cy="72" r="9" style="fill:#8f83e6" class="phy-12-lt-a"/>
+<circle cx="760" cy="108" r="15" style="fill:#ffc62e" class="phy-12-lt-a"/>
+<text x="835" y="150" fill="#c4bdf3" style="fill:#c4bdf3" font-size="19" text-anchor="middle">telescope</text>
+<text x="80" y="138" fill="#c4bdf3" style="fill:#c4bdf3" font-size="19" text-anchor="middle">explosion</text>
+<text x="450" y="150" fill="#c4bdf3" style="fill:#c4bdf3" font-size="21" text-anchor="middle">both arrive together</text>
+<line x1="20" y1="180" x2="880" y2="180" stroke="#4a43a0" stroke-width="2"/>
+<text x="20" y="218" fill="#fff" style="fill:#fff" font-size="23" text-anchor="start" font-weight="bold">If some kind of graininess slowed high-energy light</text>
+<circle cx="80" cy="280" r="20" style="fill:#ffc62e"/>
+<line x1="110" y1="280" x2="790" y2="280" stroke="#c4bdf3" stroke-width="1" stroke-dasharray="3 6"/>
+<rect x="800" y="245" width="70" height="70" rx="4" style="fill:none" stroke="#c4bdf3" stroke-width="2"/>
+<circle cx="704" cy="262" r="9" style="fill:#8f83e6" class="phy-12-lt-b"/>
+<circle cx="760" cy="298" r="15" style="fill:#ffc62e" class="phy-12-lt-a"/>
+<text x="835" y="340" fill="#c4bdf3" style="fill:#c4bdf3" font-size="19" text-anchor="middle">telescope</text>
+<text x="80" y="328" fill="#c4bdf3" style="fill:#c4bdf3" font-size="19" text-anchor="middle">explosion</text>
+<text x="450" y="340" fill="#c4bdf3" style="fill:#c4bdf3" font-size="21" text-anchor="middle">the high-energy one arrives late</text>
+<circle cx="30" cy="378" r="15" style="fill:#ffc62e"/>
+<text x="52" y="385" fill="#c4bdf3" style="fill:#c4bdf3" font-size="19" text-anchor="start">lower-energy light</text>
+<circle cx="300" cy="378" r="9" style="fill:#8f83e6"/>
+<text x="316" y="385" fill="#c4bdf3" style="fill:#c4bdf3" font-size="19" text-anchor="start">high-energy light (delay hugely exaggerated)</text>
+</svg>

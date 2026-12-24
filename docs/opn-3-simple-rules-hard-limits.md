@@ -2,10 +2,10 @@
 id: opn-3
 title: Do unknowable tiny programs and "least action" physics say anything about a computed world?
 covers: [opn-3, opn-7]
-updated: 2026-12-22
+updated: 2026-12-23
 phenomenon: {rating: Established, reason: "Both are settled mathematics: the busy beaver numbers grow faster than any computable function, and action principles give the same equations as the usual local rules."}
-link: {rating: None, reason: "They describe idealised machines and a way of writing physics. Neither needs a simulation, and neither gives a test for one."}
-art: {file: opn-3.svg, alt: "A line chart on a log scale. Dots for 1, 2, 3, 4 and 5 states read 1, 6, 21, 107 and 47,176,870 steps. The line climbs steeply to the fifth dot. An arrow at 6 states points off the top, labelled more than 2 up-up-up 5, unsettled.", caption: "The most steps an n-state machine can run before it halts, drawn on a log scale so the first five values fit. The 6-state value is still unknown."}
+link: {rating: None, reason: "They describe idealized machines and a way of writing physics. Neither needs a simulation, and neither gives a test for one."}
+art: {file: opn-3-hero.svg, alt: "On the left, a card holding a few rules above a short tape of 0s and 1s. On the right, a thrown ball with three dashed imagined routes and one solid route between the same two points.", caption: "Two kinds of simple rule: a tiny program working on a tape, and a way of describing a ball's flight by comparing whole routes. A simplified diagram."}
 sources:
   1: {title: "Determination of the fifth Busy Beaver value", who: "The bbchallenge Collaboration, arXiv", year: 2025, url: "https://arxiv.org/abs/2509.12337", read: abstract}
   2: {title: "Busy beaver", who: "Wikipedia", url: "https://en.wikipedia.org/wiki/Busy_beaver", read: part}
@@ -20,231 +20,183 @@ sources:
 ---
 ## Hook
 
-Because both are real maths, and both are about rules, not about our universe. A 5-rule machine can run for exactly 47,176,870 steps before it stops, and nobody can write down a formula for the next machine up. [1] Physics can be written as "the path taken is the one where one quantity stops changing". [4] Neither fact needs a designer, and neither can show we're in a simulation.
+A certain computer program just ten instructions long runs for exactly 47,176,870 steps and then stops, and proving that no program of its size that stops can run longer took a worldwide online team and software that checks mathematical proofs. [1, 7] Allow more instructions and the answers soon pass anything you could write down, and no method exists that can work them all out. [2]
 
-## Verdict
+Physics has its own surprise about simple rules. You can describe the flight of a thrown ball by comparing whole routes from start to finish and picking out a special one, almost as if the ball had shopped around. [4]
 
-Established, with a catch. The busy beaver numbers and the action principle are both solid results. The simulation link is None, because they say what rules can do in general and nothing about who or what runs ours. [1, 5]
+Both sound like clues that the world is a computation. Each turns out to say something precise, and it's worth knowing exactly what.
 
-The busy beaver function is proved uncomputable: it "grew faster than any computable function". [2] That's a limit on any program that tries to predict other programs. It says nothing about whether physics is such a program.
+## A computer you could run with a pencil
 
-Action principles are equivalent to the ordinary equations of motion. [5] A reader who hears "nature optimises something" and thinks "solver" is reading a convenient way of writing into the world. In quantum theory the "search" comes from interference, with no look-ahead. [4, 6]
+In 1936 Alan Turing described an imaginary machine that captures what it means to compute something step by step. [7] It has a long strip of tape divided into squares, each holding a 0 or a 1. A "head" sits over one square at a time. The tape can go on as far as the machine needs, and at the start every square holds 0. [2]
 
-My read: the useful lesson is narrow. If the world were computed by short rules, we shouldn't expect to be able to predict everything about it. That follows from the maths and holds whether or not anyone is running it. It doesn't help decide whether anyone is.
+The machine is always in one of a few modes, called states, which you can name A, B, C and so on. Its instructions say what to do for each state and each symbol: what to write, whether to move left or right, and which state to switch to. One special instruction is to stop, which computer scientists call halting. [2, 7]
 
-## The theory
+A machine with two states therefore needs four instructions. Here is one such machine run from start to finish on a blank tape, using the table Wikipedia lists. [2]
 
-Start with two facts about simple rules. They come from different fields and are rarely put side by side, so I do that here.
+![A table of four instructions above a run of seven rows. Each row shows six tape squares after a step, with the head's square outlined. The tape gradually fills with 1s, and the machine stops after step six with four 1s.](opn-3-machine.svg "A two-state machine run from a blank tape. It takes 6 steps, leaves four 1s, and stops.")
 
-The first is about tiny programs. In 1962 Tibor Radó defined the busy beaver game: of all Turing machines (a bare-bones model of a computer) with n states that eventually halt, which runs the longest? [2] The answer for n states is written S(n). Radó proved S can't be computed by any program, because it outgrows every computable function. [2] The values known so far are 1, 6, 21 and 107 steps for 1 to 4 states. [2] In 2024 an online team of mostly unpaid contributors, the bbchallenge collaboration, showed S(5) = 47,176,870, with the proof checked by the Coq proof assistant. [1, 7] The 6-state value is already beyond any ordinary number: it is more than 2↑↑↑5, a tower of exponentials. [2, 8]
+Nothing clever happens. The head shuffles back and forth, turning 0s into 1s, until it reads a 1 while in state B, and that instruction says stop.
 
-Chaitin's Omega is the same kind of limit in another form. Take a fixed way of writing programs, pick a program at random by flipping coins, and ask how likely it is to halt. That number is Omega. [3] No algorithm can compute its digits, and knowing the first N digits would settle the halting question for every program up to N bits long. [3]
+Not every machine stops. A one-state machine told to move right whenever it reads a 0 will march along the blank tape forever, because every square it reaches holds another 0. [7]
 
-The simulation reading is mine to state fairly, as supporters would. A short rule set can hide behaviour nobody can shortcut. So a universe with a compact "source code" could still contain facts that its inhabitants cannot compute. The halting limit would also apply to anyone trying to bound or detect a simulator from inside.
+## The contest to run the longest
 
-The second fact is about physics. An action principle starts from a function called the Lagrangian, adds it up along each possible path between two states, and says the path taken is the one where the total (the action) is stationary. [4, 5] "Stationary" means that nearby paths give almost the same total. Classical mechanics, general relativity and quantum field theory are all written this way. [4] The simulation reading: "pick the path that optimises one quantity" sounds like a solver running, and a rule over whole paths sounds more like a computation than a local push. Variational methods are also how some simulation software is built. [9]
+In 1962 the mathematician Tibor Radó turned these machines into a game. Take all the machines with a given number of states, start each on a blank tape, throw out the ones that never stop, and find which of the rest runs longest. [2, 7] The winner is called a busy beaver, and the number of steps it takes is written S(n), where n is the number of states. [2]
 
-## In plain words
+With one state the answer is 1 step. [7] With two it's 6, the run you just saw. With three it's 21, and with four it's 107. [2, 7]
 
-For the busy beaver, picture a game of "who can write the longest-running program, if it must stop". With 1 to 4 rules, people can check every possible program and the winner runs for 107 steps. With 5 rules, it took an online crowd about two years, and a verified proof, to check 181,385,789 of them. [1, 7] With 6 rules, the best known program runs for more steps than 10 to the power of 10 to the power of 10, with the tower ten million levels high, and the later bound is larger still. [8] Adding one rule doesn't add a little difficulty. It changes the kind of problem.
+To settle one of these numbers you have to do two things. Timing a machine that does stop is straightforward: you run it and count. You also have to prove that every machine still running will never stop, and watching it can't do that, because it might stop on the very next step. [7]
 
-For least action, picture a ball rolling through a hilly field from A to B. You can describe where it goes in two ways. One says "at each instant the slope pushes it a bit". The other says "of all routes from A to B, it takes the one where the energy accounting balances out". Both give the same route. The second is a summary of the first, like giving a road trip as a list of turns or as a map.
+Shen Lin and Radó settled the three-state case, publishing in 1965. They ran 82,944 essentially different machines for up to 21 steps, then analyzed the ones still going and showed that none of them would ever stop. [2] Allen Brady found the 107-step machine in 1966 and finished proving it was the winner in 1974. [7]
 
-The pictures break in different places. The busy beaver picture hides a point: halting is undecidable in general, but individual machines get settled all the time, and S(5) is now known. The limit is about one method that works for every machine, not about any single one. The ball picture suggests the ball "tries" routes in advance. It doesn't. The sum over routes is a feature of how we write the maths, and in the quantum version the routes really are all included, then cancel by interference. [4, 6]
+Five states resisted for decades. In 1983, more than 100 competitors met in Dortmund to hunt for the winner and fell short. [7] In 1989 Heiner Marxen and Jürgen Buntrock found a machine that ran for 47,176,870 steps, but nobody could prove that nothing beat it. [2, 7]
 
-## Evidence for
+The proof came from an unusual group. Tristan Stérin, a graduate student, launched a website called the Busy Beaver Challenge in 2022, and it grew to more than 20 contributors around the world, most without traditional academic credentials. [7] There are nearly 17 trillion possible five-state machines, but the great majority differ only in ways that never matter. [7] The team's final proof lists 181,385,789 machines and decides for each one whether it halts. [1]
 
-This is the best case that these two facts say something about a computed world, strongest first. It isn't proof of one.
+The proof was written for Coq, a program that checks every logical step of a mathematical proof. [1, 7] The team announced the result in July 2024, and their paper followed in September 2025. [1, 7] It describes the first new busy beaver value in over 40 years and the first ever to be formally verified in this way. [1]
 
-### Five rules were enough to need a proof by crowd
+## Why no program can work out every answer
 
-Five states is a rule set that fits on an index card. Settling it meant enumerating 181,385,789 machines and deciding, for each, whether it halts. [1] The team calls it the first Busy Beaver value to be formally verified, and the first new one in over 40 years. [1] Short rules can already outrun human and machine shortcuts.
+You might think that with faster computers and more volunteers, the rest of the numbers will fall in turn. The obstacle is deeper than effort, and it starts with a question about stopping.
 
-### Six rules look like an open maths problem
+Could one program read the instructions of any machine and always say correctly whether it will ever stop? Turing proved that no such program can exist. This is the halting problem. [7] [How that proof works](agn-5-undecidable-physics.md) is a short and clever argument.
 
-In July 2024 two contributors found a 6-rule machine, "Antihydra", whose halting question resembles the Collatz conjecture, a famous unsolved problem. [7] Aaronson said it's "conceivable that this is the last busy beaver number that we will ever know". [7] If so, a rule set of six entries already holds a fact that today's mathematics can't settle.
+Now suppose someone handed you the true value of S(n). You could take any machine with n states, start it on a blank tape, run it for that many steps, and watch. If it stops, you know it halts. If it's still running, it has outlasted the longest runner that ever stops, so it never will. [2]
 
-### Omega turns the limit into a statement about knowledge
+![A flow chart. Run any n-state machine for S(n) steps. If it stopped, it halts. If it is still running, it will never stop. A note says this would settle the halting problem, which is impossible.](opn-3-bound.svg "Why the busy beaver numbers are so hard: knowing them all would answer a question that can't be answered in general.")
 
-Knowing the first N digits of Omega would settle the halting problem for all programs up to N bits, which would also settle questions like Goldbach's conjecture. [3] For any fixed formal system there is a point past which no further digit of Omega can be proved. [3] That's a hard limit on what can be known from inside a system, from rules short enough to write down.
+A program that could calculate S(n) for every n would therefore solve the halting problem, so there isn't one. Mathematicians say the function is uncomputable. Radó proved something just as striking: S(n) eventually outgrows every function that any program can calculate. [2]
 
-### Computers already simulate physics through the action
+These numbers hold real mathematics. Goldbach's conjecture says that every even number from 4 upward is the sum of two primes, and nobody has proved it. You can build a machine that checks the even numbers one by one and stops only if it finds an exception. A 25-state version exists. If you knew S(25), you could run it that long and settle the conjecture, although that number is far too large ever to use. [2]
 
-A variational integrator is simulation software built by approximating the action over short time steps and asking for it to be stationary. [9] So action principles are a working method for running physics on a computer, not only a way of writing equations.
+The limit is easy to overstate. It doesn't say that no program's behavior can ever be known. You sorted two machines above, and the five-state team sorted all of theirs. [1] What's impossible is a single method that works for every machine of every size.
 
-### The action principle covers nearly everything
+## Where the known numbers end
 
-Action principles are the basis for Feynman's version of quantum mechanics, general relativity and quantum field theory. [4] One compact idea behind so much physics is what you'd expect from a short source code. That's my reading, not a claim in the source.
+Six states is where the hunt now stands. Nobody knows S(6), but people have found six-state machines that run for absurdly long times and then stop, and each one proves that S(6) is at least that large.
 
-## Evidence against
+The scale needs a little notation. A "tower" of 2s such as 2 to the 2 to the 2 to the 2 is worked from the top down: it equals 65,536. The expression 2↑↑↑5 goes a level further. It's a tower of 2s whose height is itself the result of a tower of 2s that is 65,536 high.
 
-### Neither fact is about physics
+In 2022 Pavel Kropitz showed that S(6) is bigger than a tower of 10s 15 levels high. In 2025 a contributor known as mxdys raised that to a tower ten million levels high, with a proof checked in Coq, and then, days later, past 2↑↑↑5. [8] These are floors, and the true value could be far above them. [2]
 
-The busy beaver game uses an idealised machine with an unbounded tape. [2] Nothing in the sources says our universe has a halting structure, or that any measurement reduces to a halting question. Omega is defined from a chosen way of writing programs, and different choices give different values. [3] That's my reading of the definitions, and it's the main reason the link is None.
+This chart shows the jump. Its vertical scale counts digits, more or less, so that the first five values fit on it.
 
-### The limit is about general methods, not single machines
+![A line chart on a log scale. Dots for 1, 2, 3, 4 and 5 states read 1, 6, 21, 107 and 47,176,870 steps. An arrow at 6 states points off the top, labeled more than 2 up-up-up 5.](opn-3.svg "The most steps a halting machine with n states can run. The vertical scale is logarithmic: each equal rise multiplies the value. The six-state value is unknown, and the arrow marks a lower limit far off the chart.")
 
-No algorithm decides halting for every machine. But the 5-state case was settled by deciding each of the 181,385,789 machines, and the 3-state case was settled in 1965. [1, 2] "Unknowable" here means no single method works for all, not that each case is hidden.
+Size isn't even the main obstacle. In June 2024, mxdys and another contributor known as Racheline found a six-state machine, nicknamed Antihydra, that keeps applying a simple bit of arithmetic. [7] In effect it starts at 4, repeatedly takes one and a half times the number, rounds down and adds 2, and counts how many results are odd and how many even. It stops only if the odd ones ever reach twice the even ones. [2]
 
-### It would hold with or without a simulator
+Nobody knows whether that ever happens. The puzzle resembles the Collatz conjecture, a famous unsolved problem about repeating a simple arithmetic rule, and it appears to need a real mathematical breakthrough. [7] Scott Aaronson, a computer scientist who has worked on busy beavers (and sits on Quanta Magazine's advisory board), told the magazine:
 
-If physics is computable at all, the same limits apply to it, simulated or not. My reasoning: a limit that holds on both sides of the question can't separate them. It fits "a world run by rules", which includes a plain, unsimulated one.
+> "It's conceivable that this is the last busy beaver number that we will ever know" [7]
 
-### The action principle is just another way of writing the same equations
+He was speaking of S(5). This is a judgment about how hard Antihydra looks. It hasn't been proved that S(6) can never be found.
 
-Hamilton's principle "is equivalent to and allows for the derivation of the differential equations of motion". [5] The Newtonian and action-principle forms are equivalent, and either can solve the same problems. [4] So the "optimiser" description adds a convenient form, not an extra fact about nature.
+Some larger machines are out of reach in a stronger sense. Mathematicians usually build their proofs on a standard set of starting assumptions called ZFC. In 2016 Adam Yedidia and Aaronson built a 7,910-state machine whose behavior those assumptions can't settle, provided certain stronger assumptions are consistent. Later work has cut the size to 745 states, and still smaller machines have been claimed. [2]
 
-### The "optimising" is not look-ahead
+## A number nobody can compute
 
-In quantum mechanics every possible path contributes, each with a phase set by its action. [4, 6] The classical path survives because neighbouring paths have similar phases and add up, while the rest cancel. [4] Dirac showed in 1933 that for large actions only paths near the stationary one matter. [6] No path gets picked in advance.
+The mathematician Gregory Chaitin found a way to pack the whole halting problem into a single number. Picture writing a program by flipping a coin for each bit (each 0 or 1), in a programming language set up so the machine can tell where a program ends. Some of these random programs halt and others run forever. The chance of getting one that halts is a number between 0 and 1, called Omega. [3]
 
-### "Least" is often wrong
+Omega is perfectly well defined, but there is no program that can produce its digits one after another without end. The reason is that its digits are extraordinarily informative. If someone gave you the first N bits, you could work out which programs up to N bits long halt, and that would settle questions like Goldbach's conjecture, as long as the program checking it was no longer than N bits. [3]
 
-The stationary point may be a minimum or a saddle point, but not a maximum. [4] On an elliptical orbit, two paths (one each way round) have equal action, so neither is the minimum. [4]
+It also puts a ceiling on proof. For any consistent formal system of the usual kind, a set of starting assumptions and rules of deduction, there is a point after which it can't prove whether any further bit of Omega is a 0 or a 1. [3]
 
-### Using it to run a simulation is a human choice
+Omega's digits pass the tests for randomness, which tempts people to say the universe is random at bottom. That doesn't follow. Omega is a particular mathematical number, there is a different one for each way of encoding programs, and its definition says nothing about physics. [3]
 
-Variational integrators are built by people who discretise the action to get a stable, momentum-preserving scheme. [9] That shows the principle is useful to programmers. It doesn't show nature uses it that way.
+## Physics written as one number for a whole route
 
-## Existing studies
+School physics usually works moment by moment. A force acts on the ball now, so its speed changes a little, and then you repeat. There is a second way to get the same answer.
 
-The entries below are results, not experiments. Nothing here tests whether the world is simulated.
+Fix where the ball starts and ends, and when. Then imagine any route between those two points, sensible or silly. For each route, add up a running score over the whole trip: at every instant, take the energy of motion minus the energy of height, and count it for that slice of time. The total is called the action. [4, 5]
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Radó [2] | 1962 | Proof that the busy beaver functions outgrow every computable function | Mathematical proof | S(n) and Σ(n) are uncomputable | Standard result |
-| Lin and Radó [2] | 1965 | Ran all 3-state machines for up to 21 steps, then argued about the rest | 82,944 machines | S(3) = 21 | Standard result [2] |
-| Marxen and Buntrock [2] | 1989 | Search for the best 5-state machine | Not given in the part I read | Found the 47,176,870-step machine, unproved as the winner | Proved in 2024 [1, 2] |
-| bbchallenge collaboration [1, 7] | 2024 to 2025 | Enumerate and classify every 5-state machine, proof checked in Coq | 181,385,789 machines | S(5) = 47,176,870 | Formally verified |
-| Yedidia and Aaronson [2] | 2016 | Built a Turing machine whose behaviour is unprovable in ZFC under stated assumptions | 7,910 states | First explicit bound on where BB becomes unprovable | Later work cut the size (745 states for the consistency of ZF) [2] |
-| Kropitz, then mxdys [8] | 2022, 2025 | Searches for long-running 6-state machines | 6 states | BB(6) above 10↑↑15, then above 2↑↑↑5 [2, 8] | Bound, not a value |
-| Chaitin [3] | Year not in the part I read | Defined Omega, the halting probability | Mathematical definition | Not computable; algorithmically random [3] | Standard result |
-| Dirac, then Feynman [6] | 1933, later | Showed the classical path comes from the quantum amplitude | Mathematical derivation | Quantum action reproduces classical stationary action | Standard result |
+Here is a case you can check. Throw a ball straight up and catch it at the same height 2 seconds later, ignoring air and taking gravity as 32 feet per second per second. Compare throws of the same smooth shape that reach different peak heights. The picture draws height against time, so each arch is one throw going up and coming down.
 
-Only the S(5) row is a recent, formally checked result.
+![Left: five arches showing height against time, peaking at 8, 12, 16, 20 and 24 feet. Right: their action scores, minus 256, minus 320, minus 341, minus 320 and minus 256, forming a valley with its lowest point at 16 feet.](opn-3-paths.svg "Five imagined throws and their action scores. The real throw, peaking at 16 feet, sits at the bottom of the valley. A worked example, not measured data: each score is the action divided by the ball's mass, in square feet per second.")
 
-## What people get wrong
+The 16-foot throw is the one the ball really makes, and its score sits at the bottom. Look at how flat the bottom is. Changing the peak from 16 feet to 15 or 17 moves the score by only about 1, while changing it from 8 to 9 moves it by about 20.
 
-The popular version on the left, and what the sources I opened say.
+That flatness is the rule. The real route is one where small changes to the route barely change the total. Physicists say the action is "stationary" there. [4, 5] The five throws are only an illustration, since the rule compares the real route with every nearby route of any shape.
 
-| The claim | What the source shows | Source |
-|---|---|---|
-| "Halting is undecidable, so no program's behaviour can ever be known." | There's no one method for all programs. Individual machines are decided all the time, and S(5) was settled by deciding every 5-state machine. | bbchallenge [1]; Wikipedia [2] |
-| "BB(5) was found in 2025." | The 5-state winner was found in 1989 and proved in July 2024. The paper went on arXiv in September 2025 and was revised in March 2026. | Wikipedia [2]; Quanta [7]; arXiv [1] |
-| "Omega is random, so the universe is random." | Omega is a specific number built from a halting probability and depends on how programs are written. It says nothing about physics. | Wikipedia [3] |
-| "Nature takes the path of least action." | It takes a path where the action is stationary, which can be a saddle point. A planet's elliptical orbit has no single minimum. | Wikipedia [4] |
-| "Nature tries every path and picks the best one." | In the classical theory nothing is tried. In the quantum theory all paths are added, and the classical one survives because the others cancel. | Wikipedia [4, 6] |
-| "Least action shows nature has a purpose." | Action and force forms are equivalent, and the action form gives the same equations. | Wikipedia [4, 5] |
-| "A simulation would need these limits, so they show we're in one." | I found no source that makes this claim. Both results hold whatever runs the rules. | [1, 5] |
+People call this the principle of least action, but "least" is not always right. The stationary point can also be a saddle, like the middle of a horse's saddle, which is lowest in one direction and highest in another. [4] For a planet on an oval orbit, going around one way or the other can give two routes with the same action, so neither is the single least. [4]
 
-## People and story
+The method reaches a long way. It covers classical mechanics and is the basis for general relativity, quantum field theory and Richard Feynman's version of quantum mechanics. Friction is one of the main exceptions. [4]
 
-Tibor Radó introduced the busy beaver game in 1962, in a paper titled "On Non-Computable Functions". [2] Alan Turing had conceived the machines in 1936 as a way to model computation. [7] Over 40 years ago, more than 100 competitors met in Dortmund to find the fifth busy beaver and fell short. [7] Heiner Marxen and Jürgen Buntrock found the machine that turned out to be the winner in 1989, but nobody could prove it. [2]
+It doesn't add a new fact about the ball, though. You can derive the ordinary moment-by-moment equations from it, [5] and as one source puts it:
 
-The sequel was a graduate student's website. Tristan Stérin launched the Busy Beaver Challenge about two years before July 2024, and the community grew to more than 20 contributors, most without traditional academic credentials. [7] One of them, Shawn Ligocki, said of his own predictions: "It's kind of like the halting problem. You just never can quite tell what's going to happen." [7] The contributors known as mxdys and Racheline then found Antihydra, the 6-state machine that looks like the Collatz conjecture. [7] Later, mxdys pushed the BB(6) bound to a tower of exponentials, with a proof in Coq. [8]
+> "The Newtonian and action-principle forms are equivalent" [4]
 
-Scott Aaronson, a quantum computing researcher, is the voice that keeps turning up: Quanta quotes him on the last busy beaver, his 2025 blog post tracks BB(6), and with Yedidia he built the 7,910-state machine in 2016. [2, 7, 8] Quanta notes that Aaronson sits on its advisory board. [7]
+So it isn't evidence that nature has a purpose or a goal. The two descriptions predict the same flight, and one is sometimes much easier to calculate with. [4]
 
-For Omega the name is Gregory Chaitin, whose construction gives the halting probability its name. [3]
+## Why it looks as if nature is choosing
 
-On the physics side, Dirac pointed out in 1933 that quantum evolution goes over to the stationary-action rule in the classical limit, and Feynman then turned that hint into a full rule: add up e to the power of iS/ħ over all paths. [6] Feynman had also written electrodynamics as an action principle in his early work, and said so in his Nobel lecture. [10] I haven't read the primary papers by Dirac, Feynman or Chaitin.
+A ball can't know the score of a route it hasn't taken. So how does the stationary route get singled out? Quantum theory offers an answer.
 
-## Existing media
+In Feynman's version, every possible route from start to finish contributes to the odds of the ball, or more realistically the electron, arriving there. Each contribution works like a small arrow whose direction is set by that route's action. To get the result you lay all the arrows end to end, and the longer the total, the better the odds. [4, 6] This is the same adding up of in-step and out-of-step waves that makes the stripes in the [double-slit experiment](phy-1-double-slit.md).
 
-I haven't watched or listened to any video or podcast on these topics, and the two pieces below are articles I read in part. They are not evidence.
+Near the stationary route, neighboring routes have nearly the same action, so their arrows point nearly the same way and add up to something long. Far from it, the action changes quickly from one route to the next. The arrows swing around, curl into circles and largely cancel. [4]
 
-The Quanta Magazine feature by Ben Brubaker (July 2024) is the best plain-English account of the S(5) result and the people behind it. [7] Scott Aaronson's June 2025 blog post covers the BB(6) bounds, with a lot of tetration and some jokes. [8]
+![Arrows laid end to end. They first curl in a tight spiral, then run nearly straight, then curl into a second spiral. The straight middle section supplies most of the total.](opn-3-arrows.svg "Why one route stands out. Routes near the classical one add up, and routes far from it mostly cancel. A simplified diagram with a few routes standing for endlessly many.")
 
-Overdone, in my view: "BB(6) is bigger than the atoms in the universe" as a punchline. It's true, but it hides the point, which is that a handful of rules is already past what anyone can verify. For least action, the common move is a one-line "nature takes the easiest path" that the physics sources say is wrong. [4] What I couldn't find is a piece that sets the two facts side by side and asks what each does and doesn't say about a computed world. I haven't searched video sites.
+For something as large as a real ball the arrows spin so fast that only routes very close to the stationary one count, and you see a single ordinary arc. [4, 6] Nothing looks ahead and nothing is picked in advance.
 
-## What would prove it wrong
+Whether a particle "really" travels every route is a matter of interpretation. The sum over routes gives the same results as the other ways of writing quantum theory. [6]
 
-### Already tried
+Paul Dirac saw in 1933 how this leads back to the stationary-action rule when the action is large, and Feynman developed the full method in 1948. [6] In his Nobel lecture Feynman tells how a visiting physicist showed him Dirac's paper, which said one quantum quantity was "analogous" to a classical one, and how working it through showed him that the link was far closer than an analogy. [10]
 
-- Decide every 5-state machine. All 181,385,789 were classified and the answer was checked in Coq. [1]
-- Check whether the action form adds anything to mechanics. It gives the same equations. [4, 5]
-- Check how the quantum version works. Paths are summed and the classical one survives by interference. [4, 6]
+## The case that these point to a computed world
 
-### Not yet run
+No study cited here tests whether the world is simulated. The case is an argument from resemblance, and in its strongest form it runs like this.
 
-- Name a physical measurement that can be reduced to a halting question and then do it. Nobody in my sources has. [My suggestion; the idea comes from the OPN-3 entry in `topics/`.]
-- Settle the 6-state machines, starting with Antihydra. If a proof appears, it would have to break the Collatz-style barrier Quanta describes. [7] That would sharpen what "short rules hide unknowable facts" means, but it still wouldn't be a test for a simulation.
-- Find a version of "least action as a solver" that predicts something ordinary mechanics doesn't. I found none, and the equivalence in [5] suggests there can't be one in classical physics. [My reasoning.]
-- Look for a measured limit that depends on how physics would be computed, for example a precision or step size. That belongs to the sibling pages below, not this one.
+A very short set of rules can produce behavior that nobody can predict by any shortcut. A universe with compact "source code" could therefore hold facts its inhabitants can never compute, and the same wall would face anyone inside trying to predict or probe whatever is running it.
 
-## Rabbit holes
+Physics, meanwhile, fits into a remarkably compact form. One kind of principle underlies much of it, [4] as you might expect if something short were generating everything.
 
-- If the universe runs on short rules, which facts about it would be undecidable, and which would be settled? See [AGN-5](agn-5-undecidable-physics.md) for work on physics and uncomputability, and [AGN-4](agn-4-godel-proof.md) for the 2025 argument that Gödel-style limits rule out a simulation.
-- [PHY-10](phy-10-digital-physics.md) covers the "world as information" tradition, where rules and computation are the base layer. The two facts here are the maths that tradition has to live with.
-- 745 states is the size of a machine whose halting is equivalent to the consistency of ZF set theory. [2] That's the same shape as Gödel's incompleteness result, in machine form. The machine for the Riemann hypothesis is smaller, at 120 states. [2]
-- Omega depends on the chosen programming language, so it isn't one number but a family. [3] I don't know whether anyone has asked which family member, if any, a physical process could realise.
-- There's a "Super Omega" that can't be approached even by a program that never halts. [3] I haven't looked into what it means.
-- The OPN-7 entry in `topics/` says compute-saving designs often use variational methods. I only found support for the narrow claim that variational integrators exist. [9]
-- Feynman's electrodynamics without fields, written as an action over the paths of charges, is a case where the action form changed the physics people could imagine. [10] I read only the part of the lecture that mentions it.
+That principle is also useful for computing. A variational integrator is a type of simulation software built by cutting time into short steps, approximating the action over each, and requiring the total to be stationary. It's good at preserving quantities such as momentum. [9] So programmers really do run physics through the action.
 
-## Content kit
+## The case against
 
-### 60-second script
+The busy beaver results are about an idealized machine with a tape that never runs out. [2] Proving things about it tells you what rules can do in principle. It doesn't show that our universe contains anything like that machine, though there are [questions about idealized physical systems that no program can answer](agn-5-undecidable-physics.md).
 
-Take a program with five rules. It stops after exactly 47,176,870 steps. It took an online crowd about two years and 181 million checks to prove that's the longest. [1, 7]
+More basically, a limit that holds whether or not someone is running the world can't tell the two apart. If physics is a set of computable rules, these limits apply to it whether it was programmed or simply is that way. A compact set of laws is just as much what an unsimulated, law-governed universe would have.
 
-Add a sixth rule and the answer is more than ten to the power of ten to the power of ten, with the tower ten million high. [8] Nobody knows the number.
+The action principle is another way of writing equations we already had. [5] The "optimizing" that sounds like a solver at work isn't a search: in the quantum account it comes from arrows adding and canceling. [4, 6] And software using the action shows that the principle helps programmers, which is different from showing that nature uses it as a program. [9]
 
-That's a proved limit. No program can compute these values. [2] A short rule set can hide facts nobody can shortcut.
+For these reasons the link to the simulation hypothesis, the idea that our world is a computer simulation run by someone else, rates as none. A simulator could be built to fit either fact, but it could be built to fit almost anything, and a possibility of that kind isn't evidence.
 
-Now physics. Nature takes the path where one quantity, the action, stops changing. [4] It sounds like a solver searching. It isn't: it's the same equations written another way. [5]
+## How you could try to find a difference
 
-So do these point to a simulation? No. They'd hold in a plain universe too. They're about rules, not about who runs them.
+For the idea to be testable, some version of it has to predict an observation that plain physics doesn't. None of the work cited here proposes such a test, so these are only suggestions.
 
-### Slide outline
+One would be to find a physical measurement whose outcome depends on whether a particular program halts, and then carry it out. The catch is that a real system has limited size and time, while the mathematical results assume there's no limit.
 
-1. Title over the busy beaver chart
-2. A Turing machine in one picture [2, 7]
-3. S(1) to S(4): 1, 6, 21, 107 [2]
-4. S(5): 181,385,789 machines, 47,176,870 steps [1]
-5. S(6): bigger than a tower of exponents [8]
-6. Antihydra and the Collatz barrier [7]
-7. Omega: the halting probability [3]
-8. What "uncomputable" does and doesn't mean
-9. The action principle in one picture [4]
-10. All paths, then interference [4, 6]
-11. "Least" is the wrong word [4]
-12. Rating: Established, simulation link None
+Another would be a version of "least action as a solver" that predicts something ordinary mechanics doesn't. In classical physics there is no room for one, since the two give the same equations.
 
-### Short quotes
+Solving Antihydra would be a real advance in mathematics, but it wouldn't test anything about a simulator. The proof would come out the same in a simulated world and an unsimulated one. Searches for signs of a simulation have to look elsewhere, for example at [proposed physical tests](phy-12-tests.md).
 
-Each is matched against its source by the page checker.
+## The main results, by year
 
-> "grew faster than any computable function" [2]
+| Year | Who | What they did | What they found |
+|---|---|---|---|
+| 1933 | Dirac [6] | Carried the action into quantum theory | For large actions, routes near the stationary one dominate |
+| 1948 | Feynman [6] | Completed the sum over routes | The full method, which recovers classical stationary action |
+| 1962 | Radó [2] | Defined the busy beaver game (original proof) | S(n) outgrows every computable function |
+| 1965 | Lin and Radó [2] | Ran and analyzed all three-state machines (original) | S(3) = 21 |
+| 1974 | Brady [7] | Proved his 1966 four-state machine was the winner (original) | S(4) = 107 |
+| 1989 | Marxen and Buntrock [2, 7] | Searched five-state machines; Buntrock reproduced Marxen's find | A 47,176,870-step machine, not yet proved to be the winner |
+| 2016 | Yedidia and Aaronson [2] | Built a 7,910-state machine | ZFC can't settle its behavior, under stated assumptions |
+| 2022 | Kropitz [8] | Found a long-running six-state machine | S(6) above a tower of 15 tens (a floor, not the value) |
+| 2024 to 2025 | bbchallenge team [1, 7] | Decided every five-state machine, checked in Coq | S(5) = 47,176,870 |
+| 2025 | mxdys [8] | Found longer-running six-state machines | S(6) above 2↑↑↑5 (a floor, not the value) |
 
-> "the first Busy Beaver value ever to be formally verified" [1]
+## What's settled and what isn't
 
-> "conceivable that this is the last busy beaver number that we will ever know" [7]
+The mathematics is settled. No program can calculate the busy beaver numbers in general, the first five values are known, and Omega can't be computed. Action principles give the same predictions as the ordinary equations of motion, and the quantum sum over routes explains why the classical route stands out.
 
-> "there is no algorithm to compute its digits" [3]
+The open questions are real but they're mathematical: how large S(6) is, whether Antihydra ever stops, and whether anyone will ever know. How to picture the quantum routes is a question of interpretation.
 
-> "equivalent to and allows for the derivation of the differential equations of motion" [5]
+The simulation connection is the weakest part. These results do support one modest, conditional statement: if our world runs on short rules, we shouldn't assume that everything about it can be predicted by a shortcut. That would be true with a simulator or without one, so it gives no help in deciding between them.
 
-> "Newtonian and action-principle forms are equivalent" [4]
+## Sources
 
-> "may be a minimum or a saddle point" [4]
-
-### Visual ideas
-
-- The busy beaver chart at the top. Drawn for this project, so it's free to use.
-- A 3-state machine running, step by step, for 21 steps. Needs drawing; the rules are in [2].
-- A ball with many dashed paths and one solid one, fading as they cancel. Needs drawing; uses [4, 6].
-- A "ladder" of machine sizes: 5 states settled, 6 open, 745 for ZF consistency. Needs drawing; uses [2, 7].
-- Wikipedia's machine diagrams and journal figures belong to their authors. Check licences before reuse.
-
-## Sources and gaps
-
-What I couldn't open or settle:
-
-- I read the bbchallenge paper as an abstract only. Its method and the 181,385,789 count come from that abstract. I haven't read the proof.
-- The Wikipedia busy beaver, Chaitin and action-principle pages were read in part, and they are secondary. I didn't open Radó's 1962 paper, Chaitin's papers, Dirac's 1933 paper or Feynman's 1948 paper.
-- The Feynman Lectures chapter on least action (feynmanlectures.caltech.edu) returned a 403, so I didn't use it. The Nobel lecture was read in part.
-- The Aaronson post was read in part, and I read none of its 165 comments beyond the first few. His BB(6) bounds are as he reports them.
-- Date of the S(5) result: Quanta says the team declared victory on 2 July 2024, and the arXiv paper was submitted in September 2025. I treat 2024 as the result and 2025 as the paper.
-- I found no source linking either fact to the simulation question. The simulation reading is mine.
-- I opened no film, video or podcast.
+The busy beaver paper was read only as its abstract, so its method is reported no further than the abstract states. The Wikipedia pages are summaries rather than the original papers by Radó, Chaitin or Dirac. The cited works are about mathematics and physics, and the case about simulation weighed here is not one they put forward.

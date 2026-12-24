@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes tw-s{from{transform:translateX(0)}to{transform:translateX(105px)}}
+.tw-s{animation:tw-s 1.6s linear infinite}
+}</style>
+<rect x="20" y="30" width="250" height="140" rx="10" style="fill:#2e2870" stroke="#6f63cf" stroke-width="2"/>
+<text x="145" y="58" text-anchor="middle" fill="#fff" font-size="20">A world made of matter</text>
+<text x="145" y="158" text-anchor="middle" fill="#c4bdf3" font-size="18">not computed</text>
+<g stroke="#c4bdf3" stroke-width="3" stroke-linejoin="round" style="fill:none"><path d="M117.8 101.2L145 75.6L172.2 101.2Z"/><path d="M124.2 101.2V134.8H165.8V101.2"/><path d="M139.4 134.8V115.6H150.6V134.8"/></g>
+<rect x="630" y="30" width="250" height="140" rx="10" style="fill:#2e2870" stroke="#6f63cf" stroke-width="2"/>
+<text x="755" y="58" text-anchor="middle" fill="#fff" font-size="20">Brain</text>
+<text x="755" y="158" text-anchor="middle" fill="#ffc62e" font-size="18">guess, compare, correct</text>
+<g stroke="#ffc62e" stroke-width="3" stroke-linejoin="round" style="fill:none" stroke-dasharray="5 5"><path d="M727.8 101.2L755 75.6L782.2 101.2Z"/><path d="M734.2 101.2V134.8H775.8V101.2"/><path d="M749.4 134.8V115.6H760.6V134.8"/></g>
+<line x1="285" y1="100" x2="610" y2="100" stroke="#6f63cf" stroke-width="2" stroke-dasharray="3 9"/>
+<circle class="tw-s" cx="300" cy="100" r="8" style="fill:#fff"/>
+<circle class="tw-s" cx="405" cy="100" r="8" style="fill:#fff"/>
+<circle class="tw-s" cx="510" cy="100" r="8" style="fill:#fff"/>
+<text x="450" y="75" text-anchor="middle" fill="#c4bdf3" font-size="19">the same signals</text>
+<rect x="20" y="220" width="250" height="140" rx="10" style="fill:#2e2870" stroke="#6f63cf" stroke-width="2"/>
+<text x="145" y="248" text-anchor="middle" fill="#fff" font-size="20">A computed world</text>
+<text x="145" y="348" text-anchor="middle" fill="#c4bdf3" font-size="18">run on some machine</text>
+<g stroke="#c4bdf3" stroke-width="3" stroke-linejoin="round" style="fill:none" stroke-dasharray="4 3"><path d="M117.8 291.2L145 265.6L172.2 291.2Z"/><path d="M124.2 291.2V324.8H165.8V291.2"/><path d="M139.4 324.8V305.6H150.6V324.8"/></g>
+<text x="215" y="300" text-anchor="middle" fill="#6f63cf" font-size="18">0110</text>
+<rect x="630" y="220" width="250" height="140" rx="10" style="fill:#2e2870" stroke="#6f63cf" stroke-width="2"/>
+<text x="755" y="248" text-anchor="middle" fill="#fff" font-size="20">Brain</text>
+<text x="755" y="348" text-anchor="middle" fill="#ffc62e" font-size="18">guess, compare, correct</text>
+<g stroke="#ffc62e" stroke-width="3" stroke-linejoin="round" style="fill:none" stroke-dasharray="5 5"><path d="M727.8 291.2L755 265.6L782.2 291.2Z"/><path d="M734.2 291.2V324.8H775.8V291.2"/><path d="M749.4 324.8V305.6H760.6V324.8"/></g>
+<line x1="285" y1="290" x2="610" y2="290" stroke="#6f63cf" stroke-width="2" stroke-dasharray="3 9"/>
+<circle class="tw-s" cx="300" cy="290" r="8" style="fill:#fff"/>
+<circle class="tw-s" cx="405" cy="290" r="8" style="fill:#fff"/>
+<circle class="tw-s" cx="510" cy="290" r="8" style="fill:#fff"/>
+<text x="450" y="265" text-anchor="middle" fill="#c4bdf3" font-size="19">the same signals</text>
+</svg>

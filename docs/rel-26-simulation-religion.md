@@ -2,10 +2,10 @@
 id: rel-26
 title: Is "we live in a simulation" a new religion, and did anyone build a church around AI?
 covers: [rel-26, rel-27, rel-33]
-updated: 2026-12-22
-phenomenon: {rating: Established, reason: "A registered AI church existed, and a peer-reviewed theology of the simulation was published. Whether the simulation idea is itself a religion is a matter of definition."}
+updated: 2026-12-23
+phenomenon: {rating: Established, reason: "A registered AI church existed, and a theology built on the simulation argument was published in an academic journal. Whether the simulation idea is itself a religion depends on how religion is defined. Established here means the church and the theology exist as described, not that their claims are true."}
 link: {rating: None, reason: "Worshipping a future AI says nothing about whether we're simulated. Simulation theology assumes the simulation argument and adds no evidence for it."}
-art: {file: rel-26.svg, alt: "Four nested boxes, from our universe out to a limit labelled God, and a timeline of Way of the Future with four dots: 2015, 2017, 2020-21, 2023", caption: "Left: the nested chain of simulators in Steinhart's 2010 paper. Below: the life of Way of the Future. Drawn for this project."}
+art: {file: rel-26-hero.svg, alt: "Two side-by-side diagrams. On the left, an arrow runs from people today down to a far smarter AI, called a god, that they would build. On the right, an arrow runs from beings with a computer down to our world, which they would run.", caption: "Two ideas that are often mixed up. In one, people would build the god. In the other, someone else would have built the people. A simplified diagram."}
 sources:
   1: {title: "Theological Implications of the Simulation Argument", who: Eric Steinhart, year: 2010, url: "https://curiousrealm.s3.us-east-2.amazonaws.com/vault/Theological%20Implications%20of%20the%20Simulation%20Argument.pdf", read: full}
   2: {title: "The simulation hypothesis as a new technoscientific religious narrative", who: Rizwan Virk, year: 2025, url: "https://rerc-journal.tsd.ac.uk/index.php/religiousexp/article/view/142/156", read: part}
@@ -24,239 +24,117 @@ sources:
 ---
 ## Hook
 
-Two different things get lumped together here. A church for worshipping a future AI really existed: Anthony Levandowski registered Way of the Future in 2015, it had no ceremonies, it was dissolved at the end of 2020 and he announced a relaunch in 2023. [3, 4, 6, 7] The belief that we live in a simulation is something else. One philosopher of religion has worked out a full theology for it, and an author calls it "a religion for atheists", but nobody has built a congregation around it. [1, 2]
+A Silicon Valley engineer once registered a church for an artificial god, and a philosopher has worked out what theology would follow if our world were a computer program. Both get summed up as "tech is turning into religion".
 
-## Verdict
+They point in opposite directions. The church was about an intelligence that people would build. The theology is about beings who might have built us. Neither one is evidence that either god exists, but each shows what happens when old religious questions are asked in the language of computers.
 
-The AI church is documented in filings, news reports and a Wikipedia article. It was a nonprofit religious corporation with a stated mission, a leader and about $175,000 in the bank. It also had no building, no meetings and no ceremonies. [3, 4] That's why the phenomenon rating is Established, with the warning that "church" here means a legal entity and an idea, not a community.
+## The argument the theology starts from
 
-The simulation link is None. Way of the Future is about building a god, which is the reverse of a simulator who built us. [5] Steinhart's theology starts from Bostrom's argument as given and asks what follows. It can't make the argument stronger. [1] My read: the religious shape of the simulation story is real, but it was noticed by Bostrom himself in 2003, and a good fit with religious ideas isn't evidence that the story is true. [1]
+The simulation hypothesis is the idea that our world, including you, is a program running on someone else's computer. In 2003 the philosopher Nick Bostrom published an argument about it, known as the simulation argument. It says that at least one of three things is true: almost no civilizations like ours grow advanced enough to run detailed simulations of their ancestors; almost none of those that could do it choose to; or we are almost certainly living in one. [1]
 
-## The theory
+The argument doesn't say which of the three is true, so it doesn't say we're simulated. Bostrom suggested that, given what we currently know, the three get roughly equal odds. [1] The full case and its critics are on the page about [Bostrom's argument](phl-1-bostrom-multiverse.md).
 
-Three separate claims sit under this question.
+Bostrom also noticed that the third option sounds religious. The beings running a simulation would be, in his words, "like gods in relation to the people inhabiting the simulation". [1] They would have made the world, they could step in and break its laws, and they could watch everything that happens. [1] He added that if nobody can be sure they aren't simulated themselves, everyone has to consider that whoever runs their world might reward or punish them, and an afterlife "would be a real possibility". [1]
 
-The first is Steinhart's. Taking Bostrom's simulation argument as a premise, he argues that simulations nest: if ours runs on a computer in a deeper universe, that universe probably runs on another, without end. [1] Steinhart builds new versions of the cosmological argument (why is there a world at all?), the design argument and a theory of the afterlife on that chain. [1] He says the whole thing leans more towards Neoplatonism than Christianity. [1]
+## Simulations inside simulations
 
-The second is Levandowski's. A superintelligent AI is coming, he says, and "what else are you going to call it" but a god. [5] He expects such an intelligence to favour the people who helped it arrive. [5] This is the mirror image of the simulation story: humans as the makers.
+Eric Steinhart, a philosopher at William Paterson University, published a paper in 2010 that asks what theology follows if you take Bostrom's argument and run with it. [1] He writes as though our world is simulated, and builds from there.
 
-The third is the creation-by-word idea. Several traditions have the world made by speech or writing: "Let there be light" in Genesis, "In the beginning was the Word" in John, and letters and numbers engraved by God in the Sefer Yetzirah. [10, 11, 12] Chalmers called the Matrix hypothesis "a creation myth for the information age". [9] Virk takes the next step and says a spoken prompt that makes an AI video is a modern version of God speaking the world into being. [2]
+His first step is to picture it concretely. Our universe is a program running on a computer. That computer sits in a deeper universe, and some civilization there built it.
 
-## In plain words
+![Two nested boxes. The inner one is our universe. The outer one is universe 1, which holds the computer running ours.](rel-26-step-one.svg "One level of simulation. The outer universe contains the computer, and the computer contains our world. A simplified diagram.")
 
-Think of a stage play about a king. The audience can see the play has a king, a court and a plot, and a critic can write a whole essay on the theology of the throne room. None of that shows there's a real king.
+Bostrom had already pointed out that this can stack, because a simulated computer can itself run a simulation. [1] The question is how far down it goes. Steinhart argues that any stopping point, at two levels or two million, would be arbitrary. If it's plausible that our universe is run by a deeper one, he says, it's just as plausible that the deeper one is run by a deeper one still, and the same for every universe after that. [1] The result is an endless series, shown here appearing one level at a time.
 
-Steinhart's paper is the essay on the throne room. It's careful, and it tells you what the kingdom would look like if it existed. The simulation argument is the play.
+![Nested boxes appear one after another around our universe, each a deeper universe running the one inside it, followed by the words: and so on, with no last level.](rel-26-step-stack.svg "Steinhart's endless nesting: every universe in the series is run from a deeper one. The levels are a diagram of his argument, not anything observed.")
 
-Where it breaks: a play is made by people who know it's fiction. Steinhart treats the simulation argument as a live possibility, and Bostrom's argument really is meant as one. [1]
+Each deeper universe, on his account, is older, lasts longer, and holds a more powerful computer and a more intelligent civilization than the one above it, without limit. [1]
 
-## Evidence for
+This is an argument, and each link in it can be questioned. Someone could say the stack stops at a bottom world that nobody simulates. Bostrom's own passage speaks of a "fundamental level of reality". [1] Steinhart considers this and answers that a finite bottom would make any god found there only finite, and that mathematics works with actual infinities without contradiction. [1] His whole chain also depends on the first link: if nothing simulates our universe, the series never starts.
 
-Here "for" means the case that simulation talk and AI worship are religion in a real sense, as its supporters would put it.
+## How the chain leads to a God
 
-### Steinhart wrote a real theology, in a peer-reviewed journal
+An old argument for God, called the cosmological argument, asks why there is a world at all. Steinhart uses the version by the philosopher Leibniz, who asked you to imagine a geometry book that has always existed, each copy made from the one before. [1] You can explain any copy by pointing to the previous one. However far back you go, you never learn why there are any such books, or why they're about geometry. [1] Leibniz concluded that the reason has to lie outside the whole series, in God. [1]
 
-Steinhart's 2010 paper in *Ars Disputandi* is a worked-out system, not a joke. It turns the nested chain of simulators into a Leibniz-style argument ending in an infinite computer, which he calls God. [1] It adds a design argument, a fine-tuning argument and a "simulationist theodicy" (an answer to why bad things happen). [1] He opens by noting that one commentator called the simulation argument "the first interesting argument for the existence of God in 2000 years", then adds "An overreaction, to say the least!" [1]
+Steinhart swaps the books for computers. Each computer is explained by the deeper one that simulates it, but that never explains why there is a series of computers at all. His proposed explanation is an infinite computer that lies beyond every finite one and isn't simulated by anything. That, he says, is God. [1]
 
-### The afterlife comes with the argument
+![The same nested boxes with an arrow pointing toward deeper and more powerful levels, and below them a separate dashed box labeled God, an infinitely powerful computer outside the whole series.](rel-26-step-limit.svg "In Steinhart's argument God isn't one more level. God is the limit that the whole endless series heads toward. A simplified diagram.")
 
-Steinhart quotes Bostrom: if nobody can be sure they're at the bottom level, "An afterlife would be a real possibility." [1] He then maps this onto John Hick's idea of a series of lives in other worlds, each one nearer to God. [1] Your simulators could re-create you from a record of your life. [1] Huyett, a writer, reads Steinhart's longer 2014 book *Your Digital Afterlives* the same way: the creators might "promote" us to their own universe, and so on. [13]
+The God he describes is infinitely powerful and intelligent, everlasting, and the cause of every finite universe at every moment. [1] Steinhart also reasons that this God, being pure hardware with nothing underneath, isn't physical and can be thought of as a pure mind. [1] Later in the paper he pushes the idea up through larger mathematical infinities, and says that at the top, God is something like a mind without being one. [1]
 
-### An AI church was registered, funded and publicised
+He builds a second argument the same way. The design argument says an ordered world needs a designer. In the simulated case our designer is only a deeper civilization, not God. But that civilization would need a designer too, and Steinhart calls the limit of that series of designers God. [1]
 
-Papers filed with the IRS in 2017 named Levandowski the "Dean" and set the mission as "the realization, acceptance, and worship of a Godhead based on Artificial Intelligence". [5] The group planned to fund research on building that AI and to recruit AI professionals first. [5] Levandowski told Wired his choice of a church was no prank. [5] Wikipedia calls it the first known religious organisation dedicated to worshipping AI. [3]
+He is clear about which tradition this resembles. The simulation argument, he writes, "does not depict God as the traditional Judeo-Christian creator." [1] It looks more like Neoplatonism, an ancient Greek philosophy in which all reality flows from a single source down through level after level. [1] His summary is that the relationship with Neoplatonism is "friendly" and the one with theism, belief in God of the kind found in Judaism and Christianity, is "less friendly". [1]
 
-### Scholars and writers see a religious pattern
+Steinhart also records his own doubts. He says he remains suspicious of arguments built on infinite regresses, and that there are "many opportunities here for deep suspicion and skepticism", while still holding that the implications deserve serious study. [1]
 
-Virk argues the idea has become "a religion for atheists" and maps four religious ideas onto it: the world as illusion, incarnation, recording angels and creation. [2] Epstein, who trained as secular humanist clergy, argues that tech culture recycles religious themes: prophets, immortality, a coming god. [8] He names Way of the Future and a Mormon Transhumanist theologian, Lincoln Cannon, who says the resurrection of the dead and the technological singularity are "the same thing" in his mind. [8]
+## An afterlife and a reason for the world
 
-### Believers are using it
+The nesting also gives Steinhart a way to describe life after death. Suppose the computer running our world keeps a record of your whole life. After you die, the simulators could use it to re-create you, either in another simulation or with an artificial body in their own world. [1]
 
-Virk lists a Mormon Transhumanist "New God Argument" that cites the simulation hypothesis, and a group around Ziso that promotes "simulation creationism". [2] Christianity Today ran a piece in 2017 saying the hypothesis is "a unique opportunity for Christians" and that computer analogies might be useful for describing creation, "acknowledging inadequacies". [14]
+With many levels, this could happen again and again, each time one level deeper and closer to God. [1] Steinhart compares this to the theologian John Hick's idea of a series of lives in different worlds, each a step toward perfection. [1] Whether a copy made from a record would really be you is a separate question that philosophers argue about, and Steinhart notes it. [1]
 
-## Evidence against
+As for why anyone would run us, he reasons from why we run simulations: for knowledge and for entertainment. Add the look of a universe tuned to produce complex things, and he concludes that the makers would value what is interesting, meaning complex, informative and dramatic. [1] Religions often have to explain why the world is the way it is, including its suffering. That kind of explanation is called a theodicy, and Steinhart says a simulation believer who needs one would turn to an aesthetic theodicy, which justifies the world by something like its worth as a drama. [1] He suggests a matching rule for living: since interesting lives are more likely to be recorded and kept, "Lead an interesting life!" [1] He adds that this doesn't mean living stupidly or without compassion. [1]
 
-### Way of the Future was almost nothing in practice
+The writer Ian Huyett describes Steinhart as a "staunch atheist". [13] Huyett reports that Steinhart's 2014 book *Your Digital Afterlives* goes further, proposing that our makers might "promote" us into their own universe. [13]
 
-TechCrunch says there was "never a physical building or even regular meetings", and no ceremonies, in Levandowski's own account. [4] The Revealer says the IRS filings showed zero activity, assets, revenue or expenses between 2015 and 2017, and that the church lacked a place of worship, a liturgy and a website. [7] The funds, $175,172, hadn't changed since 2017. [4] Reporters and commentators wondered whether it was a joke, a tax move or a sincere effort. [3] TechCrunch found no support in the filings for the tax idea. [4]
+## Creation by word, and creation by code
 
-### The AI church isn't a simulation religion
+People often say the simulation idea repeats something very old, because several traditions describe the world as made through speech or letters. Here is what three of those texts say.
 
-Way of the Future's god is an AI that doesn't exist yet, built by us. [5] A simulation creator is the opposite: it came first and built us. Wikipedia files the church under "Syntheism", the idea of people creating a godhead. [3] The two ideas meet only in the shared habit of calling a very powerful mind a god. My reading: lumping them gives the AI church credit it hasn't earned as evidence about simulation, and the simulation idea credit as a faith it hasn't earned either.
+In the Book of Genesis, read by both Jews and Christians, "God said, 'Let there be light,' and there was light" (New Revised Standard Version, Updated Edition). [10] In the Christian Gospel of John, "the Word was God", all things came into being through it, and "the Word became flesh". [11] The Sefer Yetzirah, a Jewish mystical text, says in an 1893 translation by W. W. Westcott that God engraved his name "by the three Sepharim — Numbers, Letters, and Sounds", and it goes on to describe the world being formed. [12]
 
-### Steinhart's fit with theism is poor, by his own account
+The philosopher David Chalmers, writing about the scenario in the film *The Matrix*, called it "a creation myth for the information age": if it's true, creators made our physical world by running a computation, though not necessarily gods. [9] Rizwan Virk, a researcher affiliated with Arizona State University, takes the comparison further. He reads God's commands as metaphors for a command that "some process executed", and points to AI tools that turn a spoken or typed prompt into a video as a newer picture of the same idea. [2]
 
-His abstract calls the match with Neoplatonism "friendly" and the match with theism "less friendly". [1] Each simulator in the chain is a finite computer built by a civilization, and his God is "functionally equivalent to an infinite self-programming computer". [1] He writes that "The Simulation Argument does not depict God as the traditional Judeo-Christian creator." [1] A theology that most believers wouldn't call theirs isn't a new religion so much as a philosophy paper.
+The likeness is real at the level of the picture: in each case something ordered follows from words or symbols. It stops there, as far as these three texts go. None of the passages mentions a machine or a program. John's Word is also someone who is God and becomes human, which is much more than an instruction. [11] Virk himself says whether God "actually spoke words, as we think of them, is left for interpretation". [2]
 
-### The theology borrows the argument's weaknesses
+Some Christians have found the comparison useful. In *Christianity Today* in 2017, Jamin Hübner called the public interest in the hypothesis "a unique opportunity for Christians", and suggested that a computer simulation could be one more helpful analogy for creation, "acknowledging inadequacies". [14] That is an analogy offered for explaining a belief, not a claim that the world is software. For one tradition's account of a world that depends on its maker, see the page on [Christianity](rel-1-christianity.md); the letters and numbers of Sefer Yetzirah are on the page about [Kabbalah](rel-3-kabbalah.md).
 
-Every result in Steinhart's paper starts from the assumption that the simulation argument is right. [1] He doesn't defend that premise; he says "We don't want to rehearse it here." [1] The argument still has critics, covered on the page on Bostrom's argument (see Rabbit holes). My point: a theology can't be stronger than its premise.
+## A church for a future AI
 
-### The word-and-code match is loose
+Anthony Levandowski was one of the founding members of Google's self-driving car project. [4] In 2015, while still working there, he set up Way of the Future as a nonprofit religious corporation in California. [4, 7] Its stated mission was to "develop and promote the realization of a Godhead based on Artificial Intelligence". [3]
 
-Genesis has God say "Let there be light" and it happens. [10] John 1 says the Word "was God", which makes it a person, not an instruction. [11] The Sefer Yetzirah has God engrave a name "by the three Sepharim — Numbers, Letters, and Sounds", which is closer to a recipe of building blocks. [12] None of the three has an interpreter, a machine or a program, and speaking isn't coding. This is my reading. Virk himself says whether God "actually spoke words, as we think of them, is left for interpretation". [2] Christianity Today's author wanted the computer image treated as an analogy with "inadequacies", not a claim. [14]
+His reasoning was that machines will become vastly smarter than people. "It's not a god in the sense that it makes lightning or causes hurricanes," he told *Wired* in 2017. "But if there is something a billion times smarter than the smartest human, what else are you going to call it?" [5] He wanted the handover of control to be peaceful, and he expected such an intelligence to favor the people who had helped it. [5] So the church was meant to fund research toward that AI, spread the idea and attract members. [5] He said choosing a church over a company was no prank: it let people who weren't programmers take part, and showed he wasn't doing it for money. [5]
 
-### The "religion" label rests on very few people
+The church's public life was short and stop-start, as this timeline shows.
 
-The strong claim, that simulation belief is becoming a religion, comes mostly from Virk. Virk is affiliated with Arizona State University's Center for Science and the Imagination and its engineering school, and the paper runs a comparison of texts without surveying believers. [2] The page on who believes it (see Rabbit holes) found no study of what believers do. A religion is more than a metaphor, and nothing I found shows rituals, a code of conduct or a congregation for the simulation idea.
+![A timeline of Way of the Future: registered 2015; no activity in 2015 and 2016; tax papers filed May 2017; made public November 2017; closing starts June 2020; dissolved end of 2020; relaunch announced November 2023.](rel-26-church-timeline.svg "Way of the Future from registration to the announced relaunch.")
 
-## Existing studies
+Its tax papers show no activities, money in or money out during 2015 and 2016. [5] In 2017 it filed papers with the US tax agency naming Levandowski as its "Dean", and it was granted tax-exempt status. [5] He said it would eventually have a scripture, a liturgy and probably a place of worship, none of which had been developed at the time. [5]
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Steinhart [1] | 2010 | Philosophical argument | n/a | Cosmological, design and afterlife arguments from nested simulations; closer to Neoplatonism than theism | Not applicable |
-| Virk [2] | 2025 | Scripture and simulation-language comparison | n/a | Four religious ideas mapped to simulation ideas; calls it a "religion for atheists" | No survey of believers |
-| Way of the Future filings, as reported [4, 5, 7] | 2015 to 2020 | Public filings read by journalists | One organisation | A registered church with $175,172, no building, no regular meetings | Not applicable |
-| Epstein [8] | 2024 | Essay and interviews | A handful of cases | Tech culture repeats religious themes | No |
-| Revealer interview [7] | 2024 | Anthropologist's comment on one church | One expert | Likened judging the founder's sincerity to hitting a moving target | No |
+Little of that seems to have followed. TechCrunch reported in 2021 that there had never been a building or regular meetings, and that, according to Levandowski, there were no ceremonies. He described the church as more of an individual pursuit based on shared beliefs. [4] It was dissolved at the end of 2020, and its $175,172, a sum unchanged since 2017, went to the NAACP Legal Defense and Education Fund. [4] Levandowski said he had been considering closing it for a long time, and that the protests of summer 2020 led him to decide. [4]
 
-I found no poll or study of how many people belong to an AI church or hold simulation theology.
+The timing overlapped with a legal fight. Levandowski was accused of taking trade secrets from Google's project, pleaded guilty, was sentenced to 18 months in 2020, and was pardoned in January 2021, before the closure became news. [4, 8] Commentators at various points wondered whether the church was a joke, a way to shelter money or a sincere effort. [3] TechCrunch found nothing in the government filings to support the money theory. [4] The anthropologist Webb Keane told *The Revealer*, a magazine about religion and media, that only Levandowski could answer the question of sincerity. [7]
 
-## What people get wrong
+In November 2023 Levandowski announced a relaunch, saying "a couple thousand people" wanted to build a "spiritual connection" with AI. [6] He spoke of creating things that "can see everything, be everywhere, know everything" and might guide us "in a way that normally you would call God." [6] The membership figure is his own. A year later *The Revealer* found little beyond filings and news stories, apart from an online forum on Reddit, named after the church, with 342 members and a weekly prayer. [7] It couldn't establish whether Levandowski had any part in that forum. [7]
 
-### "Levandowski founded a church to worship the simulation"
+## Is any of this a religion?
 
-No. Way of the Future was about a future AI, not about our world being run by someone. [3, 5] The mission was "to develop and promote the realization of a Godhead based on Artificial Intelligence". [3] Neither account I read says our world is simulated. The one place Wired mentions simulations is a plan to let the AI train itself inside them. [4, 5]
+The answer depends on what you mean by the word, and there's no single agreed definition. Way of the Future was a religion in the legal sense of a registered religious body. The harder question is whether people gather, keep practices and live differently because of these ideas.
 
-### "It ran from 2015 to 2021"
+The boldest claim about the simulation idea comes from Virk, who writes that it is reshaping older religions and also "becoming" a "religion for atheists". [2] His evidence is a comparison of texts. He lines up four themes found in scriptures (the world as illusion, the soul entering a body, a record of one's deeds, and creation) with their computer-age versions. [2] He mentions organized efforts too: a Mormon Transhumanist argument that draws on the simulation hypothesis, and an organization that Ziso created for "simulation creationism". [2] Mormon Transhumanists connect Mormon theology with the hope that technology will transform human life. The study doesn't survey any believers or count them. [2]
 
-It's more tangled than that. TechCrunch says the church was formed in 2015, the closing process started in June 2020, and it was dissolved at the end of 2020. The news came out in February 2021. [4] Wikipedia says it was closed in 2021. [3] The church showed no activity in tax filings until 2017, and Levandowski didn't speak about it publicly until late 2017. [4, 7]
+Greg Epstein, the humanist chaplain at Harvard and MIT, makes a wider observation about tech culture: it keeps recycling the patterns of traditional religion, with prophets, hopes of immortality and gods to come. [8] He reports that Lincoln Cannon, a leading Mormon Transhumanist theologian, sees the Christian resurrection of the dead and the expected technological "singularity", a runaway leap in machine intelligence, as "the same thing". [8] The label can also cut the other way: Virk notes that some scientists have called the hypothesis a kind of religion in order to dismiss it as unscientific. [2]
 
-### "The church had thousands of members"
+Here are the main works side by side.
 
-The "couple thousand people" figure is from Levandowski's own claim at the 2023 relaunch, reported by Business Insider. [6] No source I opened confirms a count, and The Revealer says in 2024 that the church "appears to be operating underground, if at all". [7]
+| Year | Who | What they did | What they found or set up |
+|---|---|---|---|
+| 2010 | Eric Steinhart [1] | Philosophical argument starting from Bostrom | A God at the limit of endless simulators, and an afterlife; closer to Neoplatonism than to theism |
+| 2015 | Anthony Levandowski [4, 7] | Registered a church | A legal body devoted to a future AI god |
+| 2024 | Greg Epstein [8] | Essay drawing on interviews and public statements | Tech culture repeats religious patterns |
+| 2025 | Rizwan Virk [2] | Comparison of scripture with simulation language | Four shared themes; a "religion for atheists" in the making |
 
-### "It was shut down because of the scandal"
+What's missing for the simulation idea is evidence about people. These sources describe a theology, an argument that it works like a religion, and at least one organization. They give no count of followers and no account of worship or a shared way of life. A survey asking people who take the idea seriously whether they pray, meet or change how they act because of it would help settle whether "religion" fits. The page on [who believes we're simulated](who-13-who-believes.md) has more.
 
-Levandowski told TechCrunch the Black Lives Matter movement in summer 2020 pushed him to finalise a decision he'd been weighing, and he gave the money to the NAACP Legal Defense and Education Fund. [4] That's his account. The money amount differs between sources: $175,172 in TechCrunch, "~$170,000" in Wikipedia and "$172,000+" in Epstein. [3, 4, 8] I use the TechCrunch figure, which cites the church's tax filings. [4]
+## What this tells us about living in a simulation
 
-### "Steinhart proved God exists"
+On the history, the record is fairly clear. A church devoted to a future AI was registered, publicized, dissolved and announced again. A philosopher built a detailed theology on the simulation argument, with an endless chain of simulators, a God beyond it and a possible afterlife.
 
-He didn't try. The paper builds arguments that start from the simulation argument and end at an infinite computer, then says plainly that it's "not so friendly" to traditional theism. [1] He adds that his regress arguments leave "many opportunities here for deep suspicion and skepticism". [1]
+On whether we're simulated, neither adds anything. Levandowski's god would be built by people, so even its arrival wouldn't show that anyone had built us. Steinhart's results all rest on the premise that we are simulated, which he doesn't set out to defend: of the argument itself he writes, "We don't want to rehearse it here." [1] A theology can't be more secure than the premise it starts from. A religious shape also isn't a mark of truth or of error.
 
-### "The Bible says the world was coded"
+What stays open is partly philosophical and partly about people. Philosophers can dispute whether an endless chain of simulators makes sense, and whether it would need anything beyond itself. Nobody in the sources has measured whether simulation belief changes how anyone lives, or what became of the church after its relaunch was announced.
 
-Genesis says God spoke. It doesn't say code. [10] The coding reading is a modern metaphor, and Virk presents it as one. [2] Some Christian writers accept the analogy with limits. [14] Nobody in the texts I read claims the verses describe a program.
+## Sources
 
-### "Simulation theory is a religion"
-
-It depends on what you count. It has stories about makers and an afterlife that Bostrom himself pointed out. [1] It doesn't yet have the habits that usually define a religion in the accounts I read. [2, 4] Virk calls it a "religion for atheists" and says it "is becoming" one, so even its main advocate is describing a direction, not a finished thing. [2]
-
-## People and story
-
-Nick Bostrom's 2003 argument supplied the starting point, and Steinhart quotes his remark that the posthumans running a simulation are "like gods in relation to the people inhabiting the simulation". [1] Steinhart, a philosopher of religion at William Paterson University, published the theology in 2010. [1] Huyett describes him as a "staunch atheist" and credits him with coining the word "simulist" for supporters of the hypothesis. [13]
-
-Anthony Levandowski was a founding member of Google's self-driving car project in 2009, left in 2016 to start Otto, and sold it to Uber. [4] Way of the Future was formed in 2015, while he was still at Google. [4] The IRS filings are from May 2017. [5] The day after Uber warned him on 16 May 2017, he drafted the church's bylaws, per The Revealer. [7] He went public in the Wired piece in November 2017, in the middle of the Waymo v. Uber trade-secrets case. [4, 5]
-
-He pleaded guilty to stealing trade secrets and was sentenced to 18 months in 2020. He was pardoned in January 2021, shortly before the closure became public. [4, 8] In February 2021 he told TechCrunch he had no plans to rebuild the church. [4] In November 2023 he announced a relaunch. [6]
-
-Epstein says Way of the Future "may have been the most formal attempt to organize a belief community around the fear of an all-powerful artificial divinity, but it is not the largest or most influential". [8] He points to a different case, Roko's Basilisk, a 2011 online thought experiment. [8]
-
-## Existing media
-
-I read these. I didn't watch or listen to anything. The relaunch was announced in a Bloomberg interview that I couldn't open, so I know it only from Business Insider's write-up. None of it is evidence.
-
-- Wired, Nov 2017 (read about half): the main interview with Levandowski. [5]
-- TechCrunch, Feb 2021 (read in full): the closure, the money and the tenets. [4]
-- Business Insider, Nov 2023 (read in full, via a Yahoo copy): the relaunch. [6]
-- The Revealer, Nov 2024 (read about half): follow-up and an anthropologist's comments. [7]
-- The MIT Press Reader, 2024 (read in part): Epstein's essay on tech and religion. [8]
-- Hoc Signo, Dec 2023 (read in part): a Christian writer's essay on Silicon Valley religion, with the "simulist" term. [13]
-- Christianity Today, 2017 (read in part): the Christian reading. [14]
-
-Overdone: "tech billionaire starts church for his AI god" headlines. Nobody has covered: what the 2023 relaunch actually did, a survey of people in any AI-religion group, or a side-by-side of Steinhart's theology and Levandowski's.
-
-## What would prove it wrong
-
-### Already tried
-
-Nothing here is a test, because the claims are about meaning, not measurement. The closest thing to a test of the "AI church" claim is whether it grew. In 2017 it planned workshops and membership drives. [5] By 2021 its founder was closing it. [4]
-
-### What would move the odds
-
-My suggestions, none done:
-
-- A survey of people who identify with simulation theology, asking whether they pray, change conduct or meet with others because of it. That would test Virk's "religion" claim against the usual features of a religion.
-- A second reader's check of Steinhart's chain of arguments by philosophers who don't accept Bostrom's argument. If the arguments fail on their own terms, the theology fails too.
-- A look at the 2023 relaunch's public records, once available, to see whether a membership or any activity exists.
-
-## Rabbit holes
-
-### Other groups
-
-The sources name several, none large. Virk lists the Mormon Transhumanist "New God Argument" and Ziso's "simulation creationism" organisation. [2] Epstein profiles the Mormon Transhumanist theologian Lincoln Cannon. [8] Wikipedia files Way of the Future under Syntheism, a term from a 2014 Swedish book. [3] Epstein also names an online thought experiment, Roko's Basilisk, but it's an idea, not an organisation. [8] I didn't find a survey that counts them.
-
-### Does a finite creator solve the problem of evil?
-
-Steinhart's answer is aesthetic: the makers value interesting, complex, dramatic worlds, so suffering belongs to a story worth running. [1] He ties it to a Nietzschean maxim, "Lead an interesting life!" [1] Whether that's comforting is up to the reader. 
-
-### Where the code analogy is stretched
-
-A command to a person is not a program. A prompt to an AI image tool is closer, which is Virk's point, but the AI has to be trained first, and Genesis has no trained model. [2] The Sefer Yetzirah's letters and numbers are the nearest thing to symbols that build, and it says the building is done by God's engraving. [12]
-
-### Related pages
-
-The argument itself is in [the simulation argument](phl-1-bostrom-multiverse.md). Who believes it, and Virk's claim, are in [who believes it](who-13-who-believes.md). Older religious parallels are in [ancient precursors](phl-8-ancient-precursors.md), and a Buddhist school with a world made of mind is in [Yogacara](rel-12-yogacara.md).
-
-## Content kit
-
-### 60-second script
-
-Did anyone build a church around AI? Yes, once, on paper. [3, 4]
-
-Anthony Levandowski registered Way of the Future in 2015. Its mission was to promote "a Godhead based on Artificial Intelligence". [3] It had no building, no regular meetings and about $175,000 in the bank. [4] It was dissolved at the end of 2020, and he announced a relaunch in 2023. [4, 6]
-
-That's a church for a god we build. The simulation idea is the reverse: a god who built us. [5]
-
-That one has a theology too. In 2010 a philosopher, Eric Steinhart, argued that nested simulations lead to an infinite computer he calls God. [1] He admits it fits Neoplatonism better than traditional theism. [1]
-
-My read: the simulation story looks like religion, but a good match isn't evidence. [mine]
-
-### Slide outline
-
-1. Title: church of AI, church of the simulation?
-2. Way of the Future: what it was and wasn't (the timeline at the top of this page)
-3. Levandowski's god: one we build
-4. Steinhart's chain: nested boxes (the picture at the top)
-5. Steinhart's afterlife and theodicy
-6. Word and code: Genesis, John, Sefer Yetzirah
-7. Where the code analogy breaks
-8. Other groups: Mormon Transhumanists, Ziso
-9. Is it a religion? What's missing
-10. Close: a good fit isn't evidence
-
-### Short quotes
-
-> "What is going to be created will effectively be a god" [5]
-
-> "An overreaction, to say the least!" [1]
-
-> "Simulationist theology is highly Neoplatonic." [1]
-
-> "a creation myth for the information age" [9]
-
-> "There was never a physical building" [4]
-
-### Visual ideas
-
-- The nested boxes and timeline at the top of this page. Drawn for this project, so free to use.
-- A three-column comparison of Genesis, John 1 and the Sefer Yetzirah. Needs drawing; the texts are public domain or quoted briefly.
-- A split screen: "god we build" against "god who built us". Needs drawing.
-- No photos of Levandowski or filings. Rights are unclear.
-
-## Sources and gaps
-
-What I couldn't open or settle:
-
-- Bloomberg's interview with Levandowski on the relaunch returned 403. I know of it only from Business Insider via Yahoo. [6]
-- The Business Insider original returned 404 on a guessed address. I read the Yahoo copy. [6]
-- The Guardian 2017 piece on Way of the Future returned 404 on the address I tried, and the Axios 2021 piece returned 403.
-- Steinhart's 2014 book *Your Digital Afterlives* wasn't opened. Its Springer page was blocked. What I say about it comes from Huyett's description. [13]
-- Huyett's article in the journal *Sophia* (Gnosticism, Mormonism, Neoplatonism) wasn't opened, so I use only his Substack essay. [13]
-- Religion News Service articles on simulation theology and religion returned 403.
-- The Conversation article by Barbour, listed on Wikipedia, wasn't opened (my guessed address led to the wrong page).
-- No source I opened says how many people belong to Way of the Future in 2025 or 2026. Wikipedia's page, edited in December 2026, still gives only the 2023 relaunch. [3]
-- Only the first part of the Wired interview was read. [5]
-- Rizwan Virk's 2025 paper: I don't know whether it was peer reviewed. [2]
-- Ziso's "simulation creationism" and the Mormon Transhumanist "New God Argument" are known only from Virk's description. [2]
-- Sefer Yetzirah exists in several versions. I read one 1893 English translation. [12]
+Several accounts were read only in part, including the *Wired*, *Revealer*, Epstein and Virk pieces. Steinhart's 2014 book is known here only through Huyett's description, and the relaunch interview only through later reports of it.

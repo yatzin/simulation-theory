@@ -2,10 +2,10 @@
 id: hyb-1
 title: Do some people have no inner voice, and does that make them “NPCs”?
 covers: [hyb-1, hyb-2, hyb-3]
-updated: 2026-12-22
+updated: 2026-12-23
 phenomenon: {rating: Contested, reason: "That people differ a lot in how much inner speech they report is well shown. Whether anyone has none at all, and what a very quiet inner voice costs, is still argued."}
 link: {rating: None, reason: "These are findings about how minds differ. Nothing in them is more likely if we are simulated, and quiet inner speech doesn't suggest a missing mind."}
-art: {file: hyb-1.svg, alt: "Three rows of ten dots, one row per person, where yellow dots mark moments of inner speaking: many in the first row, two in the second, none in the third", caption: "Beeper sampling in one picture: three people, ten random moments each. The pattern is illustrative, not data. Drawn for this project."}
+art: {file: hyb-1-hero.svg, alt: "Two figures remembering to buy milk. One has a bubble containing a sentence about the milk. The other has a dashed bubble saying the milk is remembered with no words.", caption: "The question in one picture: can someone think of a thing without saying it to themselves? A simplified diagram, not data."}
 sources:
   1: {title: "Not Everybody Has an Inner Voice: Behavioral Consequences of Anendophasia", who: "Johanne Nedergaard and Gary Lupyan", year: 2024, url: "https://par.nsf.gov/servlets/purl/10547757", read: full}
   2: {title: "Toward a phenomenology of inner speaking", who: "Russell Hurlburt, Christopher Heavey and Jason Kelsey", year: 2013, url: "https://www.hurlburt.faculty.unlv.edu/hurlburt-heavey-kelsey-2013-inner-speaking.pdf", read: part}
@@ -17,238 +17,167 @@ sources:
   8: {title: "Aphantasia and hyperphantasia: exploring imagery vividness extremes", who: Adam Zeman, year: 2024, url: "https://medicine-vet-medicine.ed.ac.uk/sites/default/files/2025-09/Zeman%202024%20%28Trends%20in%20Cognitive%20Sciences%29.pdf", read: part}
   9: {title: "Behavioral and Neural Signatures of Visual Imagery Vividness Extremes: Aphantasia versus Hyperphantasia (full text via Europe PMC)", who: "Fraser Milton and others", year: 2021, url: "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8186241/fullTextXML", read: part}
   10: {title: "The silent inner world of anendophasia", who: "Emma Young, British Psychological Society Research Digest", year: 2024, url: "https://www.bps.org.uk/research-digest/silent-inner-world-anendophasia", read: full}
-  11: {title: "Not everyone has an inner monologue. What do scientists say about it?", who: "NPR Short Wave", year: 2025, url: "https://npr.org/2025/11/19/nx-s1-5607093/inner-monologue-speech-consciousness-brain", read: abstract}
   12: {title: "People With No Internal Monologue Explain What It's Like In Their Head", who: "James Felton, IFLScience", year: 2020, url: "https://www.iflscience.com/people-with-no-internal-monologue-explain-what-its-like-in-their-head-57739", read: full}
   13: {title: "Not everyone has an internal monologue (Hacker News thread)", who: Hacker News, year: 2020, url: "https://news.ycombinator.com/item?id=22193451", read: part}
   14: {title: "Mind-Blowing Revelation: Not Everyone Has An Internal Monologue", who: Happy magazine, year: 2023, url: "https://happymag.tv/not-everyone-has-an-internal-monologue/", read: full}
   15: {title: "NPC (meme)", who: Wikipedia, url: "https://en.wikipedia.org/wiki/NPC_(meme)", read: part}
-  16: {title: "“Unseen strategies”: what can the experience of Aphantasia teach us about cognitive strategies in memory? (summary page)", who: "Hayes, Miles and Evans, via Aphantasia Network", year: 2025, url: "https://aphantasia.com/research/10.1016/j.newideapsych.2025.101215", read: abstract}
 ---
 ## Hook
 
-Yes, some people report almost no inner voice. No, that doesn't make them NPCs. In the beeper studies that count it, the voice is on in a minority of random moments for the average person, and a few people never catch it at all. The people who report a quiet inner voice still think, plan and talk. They do a little worse on a few word tasks and the same on others. [1, 2]
+Some people are astonished to learn that others talk to themselves silently all day, and the others are just as astonished that anyone could think without doing it.
 
-## Verdict
+The discovery spread online with an insult attached. If some people have no voice in their head, the story went, maybe they are "NPCs": non-player characters, the figures in a video game that follow a script and have no one inside.
 
-The phenomenon is real at the level of reports. People differ widely in how much inner speech they say they have, and that holds across questionnaires and beeper sampling. [1, 2, 4] What stays open is the far end: whether anyone has none at all. Lind says the 2024 study doesn't show it. Hurlburt thinks such people probably exist but says his method can't prove it. [5, 7]
+To judge that, you need to know how anyone could measure a voice that only one person can hear, what the measurements show, and where they stop.
 
-The simulation link is None. The "NPC" jump is the part that fails. The 2024 authors measured reported inner speech and four task scores, not whether anyone has an inner life. [1]
+## What people mean by an inner voice
 
-## The theory
+Think about the last time you silently rehearsed a phone call, repeated a shopping list, or told yourself "don't forget your keys." No sound came out, yet there were words, and you may have felt that you were saying them. This is called inner speech, or the inner voice.
 
-The online version goes like this. A scientific paper shows that some people have no inner monologue. Everyone else has one that runs all day. So the no-monologue people lack something basic about thought, and "NPC" (non-player character, a game figure run by a script) is the right word for them. Some versions tie this to the simulation idea, which the [NPC page](phl-13-npcs.md) covers.
+It isn't all one thing. The psychologist Charles Fernyhough has proposed that it has two main forms. One is expanded, with full phrases and even the back and forth of a conversation. The other is condensed, a shortened form that gets close to "thinking in pure meanings." [3] Researchers have linked inner speech to child development, to the mental skills used for planning and self-control, and to mental health. [3]
 
-Held fairly, there's a real finding underneath. For a long time, scientists and philosophers wrote as if everyone talks to themselves constantly. Hurlburt's group quotes three such claims, including "inner dialog is … universal and continuous to human beings." [2] Nedergaard and Lupyan open with the same point: it "is commonly assumed" that inner speech is a human universal. [1] That assumption is shaky, and the research on it is recent.
+Plenty of writers have assumed that everyone does it all the time. One writer put it that "inner dialog is … universal and continuous to human beings." [2] Most people do report having an inner voice, and because each of us tends to assume that other minds work like our own, the majority's experience came to be treated as everyone's. [1]
 
-## In plain words
+The catch is that you can't look into anyone else's head. Two people can live together for years, both remembering the milk and both holding conversations, and never find out that one of them narrates the day and the other doesn't.
 
-Think of music. Most people have a radio in their head that plays a song they can hum. Some people have a radio that plays all day, and some almost never switch it on. A few have a radio, but it only plays when they read or write.
+## How researchers try to count a private voice
 
-None of them lack hearing or taste in music. They just don't use the radio to get through the day.
+The easy method is to ask. A questionnaire offers statements such as "I think about problems in my mind in the form of a conversation with myself," and you rate how much you agree. [1] This is quick and works on large numbers of people, but it asks you to sum up thousands of passing moments from memory.
 
-The picture breaks in one place. A radio is either on or off, and anyone can see it. Nobody can see an inner voice, so every number on this page is somebody's report of what they noticed, and people turn out to be unreliable reporters of that. [7]
+The psychologist Russell Hurlburt developed another method, with a long name: descriptive experience sampling. You carry a beeper through your ordinary day, and it goes off at random. Each time, you note what was in your experience in the instant just before the beep. [2]
 
-## Evidence for
+Within a day, a researcher interviews you about each of those moments in detail. Then you do it all again, usually over several days, and both you and the interviewer get better at describing exactly what was there and leaving out what you assume must have been there. [2]
 
-This panel holds the best case that inner speech varies hugely and that a quiet inner voice has real effects.
+The picture shows one such day, with a filled dot where the beep caught you speaking inwardly.
 
-### Beeper sampling finds big differences between people
+![A timeline of one day. Six beeps appear one after another; two catch inner speaking and four catch something else. Then a box shows the follow-up interview.](hyb-1-beeper.svg "Random beeps sample single moments, and an interview follows within a day. A made-up example, not data.")
 
-In descriptive experience sampling (DES), a beeper goes off at random and the person describes what was in their mind just before. In one sample of 30 students, inner speaking filled 26% of sampled moments on average, ranged from 0% to 75% by person, and five of the 30 had none in about ten samples each. [2] A second sample found six of 21 with none. [2] Across the two samples the average was 23% and the median 20%. [2] Hurlburt's later summary says that across about 500 people, many never or almost never speak inwardly in everyday life. [7]
+Hurlburt's group also doesn't set out to look for inner speech in particular, because announcing that focus would likely lead people to report more of it. [2] It's still a report from memory, though. Hurlburt's group says the method makes an accurate description more likely but can't guarantee one. [2]
 
-### A quiet inner voice shows up in task scores
+## What the beeper found
 
-Nedergaard and Lupyan screened 1,037 people on a questionnaire, then tested the bottom fifth (46 people) against the top 29% (47 people). The low group did worse at remembering sets of five words and at judging whether two picture names rhyme. [1, 4] The gap disappeared among people who said they had spoken the words aloud, which suggests speaking aloud made up for the missing silent version. [1, 10]
+In a study published in 2008, Christopher Heavey and Hurlburt sampled 30 students, chosen to represent a mixed student population, at about ten moments each. On average, inner speaking showed up in 26% of those moments. For individual students the figure ran from 0% to 75%. [2]
 
-### The sampling work wasn't alone
+Five of the 30 had no inner speaking in any of their sampled moments. A 2010 study by Mihelic used the same method on 21 people and found six with none. [2]
 
-Reviewers Alderson-Day and Fernyhough say inner speech has been tied to child development, executive function and mental health, and that it takes more than one form: expanded, with turn-taking like a conversation, and condensed, closer to "thinking in pure meanings." [3] That helps explain why people disagree about what they have.
+![Two sets of dots. In the first, 5 of 30 dots are highlighted; in the second, 6 of 21.](hyb-1-zeros.svg "Each dot is one person in the two studies. Highlighted dots are people whose beeps never caught inner speaking. It doesn't show that they never do it.")
 
-### Aphantasia shows the same pattern for pictures
+Taking the two studies together, the average was 23% of moments. That doesn't mean a typical person talks to themselves 23% of the time. The middle person in the group came in at 20%, and people were spread very widely around that. [2] These were also small groups, so neither figure is a rate for people in general.
 
-Aphantasia is the marked reduction or absence of conscious, wakeful mental imagery. Around 1% of people have it at the extreme, and around 3% have its opposite, hyperphantasia. [8] A community biobank sample, as cited by Milton and colleagues, gave 0.7% and 2.5%. [9] Galton noticed in the 1880s that for some people "power of visualisation was zero," and the topic was then largely ignored until the term "aphantasia" was coined. [8] So "everyone has the inside I have" has failed before, for pictures, and it may fail for words.
+Hurlburt's group concluded that the idea of nonstop inner speech is wrong, "not just slightly wrong but dramatically wrong." [2]
 
-## Evidence against
+You might wonder what fills the other moments. Some are things like noticing a color or a physical sensation. Others are what Hurlburt calls unsymbolized thinking: a clear, specific thought with no words or pictures in it. [2]
 
-This panel holds the best case that "none at all" hasn't been shown, and that the NPC step doesn't follow.
+One person was beeped while wondering whether the friend giving her a ride would bring his car or his pickup truck. She was definitely wondering that, but no words for "car" or "truck" and no image of either were there. Thoughts like this turned up in about 22% of sampled moments. [1, 2]
 
-### Nobody has yet shown a person with zero inner speech
+## Why people can be wrong about their own minds
 
-Lind's commentary says Nedergaard and Lupyan present "no compelling evidence that some individuals lack inner speech." [5] The authors' own paper agrees that "many of the participants in our low inner speech group reported having some inner speech," and Fernyhough points out the low group was only the bottom fifth: "by no means an absence of inner speech." [1, 4] The authors reply that their data fit a continuum and that people's reports of little inner speech are worth treating as real data. [6]
+You'd expect questionnaires and beepers to agree, since both ask the same people about the same thing. In a study that Hurlburt and colleagues published in 2022, they didn't come close. On a questionnaire, people's estimates of how often they used inner speech averaged about 70%. When the same people were beeped, the average was under 20%. [7]
 
-### Questionnaires and beepers disagree sharply
+Hurlburt's group argues that untrained people often label other experiences as inner speech. Someone who has a wordless thought, or is absorbed in the shine on a phone case while dialing, may later say they were "saying to themselves" something. Many people find the difference easy to see once they have practiced looking for it. [2]
 
-In one study cited by Hurlburt, the same people reported inner speech about 70% of the time on a questionnaire, while beeper sampling put it under 20%. [7] Hurlburt says people are "substantially ignorant" about their own everyday inner experience. [7] That cuts both ways: someone who says they have none may be missing it, and someone who says they have a constant voice may be overestimating.
+Reading is a striking example. Hurlburt reports that many people, perhaps most, don't speak or hear the words inwardly as they read, although they are confident that they do. [7]
 
-### Quiet inner speech isn't an empty head
+His broader conclusion is that many people, perhaps most, are "substantially ignorant" about what their own everyday experience is like. [7] The error could run either way. A person who says they have a constant voice may be overestimating it, and a person who says they have none may be missing it.
 
-In Hurlburt's sampling, a good share of moments contain thinking with no words or images at all, which he calls unsymbolized thinking. Nedergaard and Lupyan say roughly 22% of sampled moments fit that description. [1] People who scored low on both inner speech and imagery say they "think in concepts," though the authors admit it isn't clear what that means. [1] The 2024 study also found no difference on task switching or on telling silhouettes apart. [1, 4]
+Nobody has a neutral instrument that settles which method is right, because both depend on what people report. That leaves a fair question: do these reports track anything outside themselves?
 
-### The people with weaker voices adapt
+## Does a quieter voice change what people can do?
 
-The authors suggest people with little inner speech use other strategies, which can hide differences in everyday life. [1, 10] Zeman's review of aphantasia draws a similar line: "lack of imagery does not imply lack of imagination," and effects on everyday life are subtle. [8]
+Johanne Nedergaard of the University of Copenhagen and Gary Lupyan of the University of Wisconsin–Madison tested this in a study published in 2024. If people who report little inner speech really do use it less, they should struggle more with jobs that seem to need it. [1]
 
-### Aphantasia isn't a clean comparison
+The researchers started with 1,037 people who had already filled in an inner-experience questionnaire. They invited some from each end of the inner speech scores. The final "less inner speech" group had 46 people from the bottom fifth, and the "more inner speech" group had 47 from the top 29%. [1]
 
-Around 40% of people with aphantasia report trouble recognising faces, and the condition is variably linked to weaker autobiographical memory. [8] That does show a cost. Even so, visual dreaming is often preserved. [8] My reading: the costs are partial, and none points to a missing mind.
+Both groups then did four tasks. The first was to see five words one at a time and type them back in order. Saying the words over silently is an obvious way to hold on to them.
 
-### The plain explanation
+![Five words, plea, friend, sleigh, row and board, appear one after another, then vanish, followed by the instruction to type all five.](hyb-1-task-words.svg "The word memory task. A simplified diagram; the real task mixed several word lists.")
 
-My own reasoning: people differ in how much of their thinking comes with words attached, and until recently nobody compared notes. The "NPC" reading adds a step that no study took, going from "reports less inner speech" to "has less inner life." The studies don't test that.
+The second task showed two pictures and asked whether their names rhymed. No words appeared, so you had to name both pictures to yourself and compare the sounds.
 
-## Existing studies
+![Drawings of a sock and a clock side by side.](hyb-1-task-rhyme.svg "Sock and clock rhyme, but you only find that out from the names you supply. The drawings are stand-ins for the study's pictures.")
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Heavey and Hurlburt, via [2] | 2008 | Random-beep sampling | 30 students | Inner speaking in 26% of moments, 0 to 75% by person, 5 with none | One lab's method; questionnaires disagree [7] |
-| Mihelic, via [2] | 2010 | Random-beep sampling | 21 people | 6 of 21 had no inner speaking in their samples | Not checked |
-| Hurlburt and others, via [7] | 2022 | Questionnaire against beeper sampling | Not given in the source | About 70% against under 20% | Not checked |
-| Nedergaard and Lupyan [1] | 2024 | Four tasks, low against high inner speech | 46 and 47, picked from 1,037 | Low group worse on word recall and rhyme; no difference on task switching or silhouettes | Disputed by Lind [5]; no outside replication found |
-| Lind [5] | 2025 | Commentary on the above | n/a | Study doesn't show anyone lacks inner speech | Answered by [6] |
-| Zeman [8] | 2024 | Review of imagery extremes | Many studies | About 1% extreme aphantasia, 3% hyperphantasia | Mixed, per the review |
-| Milton and others [9] | 2021 | Imagery questionnaire and brain scans | Biobank figure cited from earlier work | 0.7% extreme aphantasia, 2.5% hyperphantasia | Cited, not rerun there |
-| Hayes, Miles and Evans [16] | 2025 | Interviews, thematic analysis | 5 adults with aphantasia | A theme of condensed inner speech, a possible memory workaround | Too small to test |
+The third task had people switch between adding and subtracting, which you might manage by telling yourself "plus" and "minus." The fourth asked whether two animal shapes were identical. It checked whether having different names, such as "cat" and "dog," affects how quickly you tell shapes apart. [1]
 
-Most numbers come from small samples and one lab's method. The only direct comparison of beepers against questionnaires is in a paper I read through Hurlburt's account of it.
+The group with less inner speech did worse on the first two tasks. On the other two there was no clear difference. [1, 4]
 
-## What people get wrong
+![Bar chart. Word recall: 4.2 of 5 with more inner speech, 3.7 with less. Rhyming pairs: 92% against 84%. Switching and shape tasks showed no clear difference.](hyb-1-results.svg "Group averages from the 2024 study. The two bar charts show one part of each task; the gap also appeared on the other word lists and rhyme pairs.")
 
-### “Everyone has a constant inner monologue”
+Afterwards the researchers asked who had spoken out loud during the tasks. About as many in each group had. Among people who did, the gap in word memory and rhyming went away, which suggests that saying words aloud can stand in for saying them silently. [1, 10] This part rests on smaller numbers, and the authors urge caution about it. [1]
 
-That was the textbook assumption, and Hurlburt's group calls it “dramatically wrong,” not slightly wrong. In their samples inner speaking was in a minority of moments, and the average of 23% shouldn't be read as “most people have it 23% of the time,” because the median was 20% and the spread was huge. [2]
+The authors think people with little inner speech may use other strategies, so the difference often doesn't show in everyday life. [1, 10] For switching between sums, Lupyan suggests something like keeping track on your fingers. [4]
 
-### “Some people have no inner voice” (stated as a fact)
+The study has limits. The groups were sorted by their own answers on a questionnaire. It compares people who already differ, so something else about them, such as how carefully they look inward, could explain part of the gap. The authors say they can't rule that out. [1]
 
-What's shown is that some people report little or none. Whether any has none is the live argument. Lind says no one has shown it, and Hurlburt, who built the sampling method, thinks it's likely true for some people but can't be proved by sampling. [5, 7] The study that coined “anendophasia” is itself a continuum story. [1, 6]
+Still, the reports predicted performance on two tasks, which is something a meaningless answer wouldn't do. Hurlburt, who doubts that questionnaire answers describe experience accurately, grants that the questionnaire did predict behavior. [7]
 
-### “Anendophasia is a condition”
+## Is anyone's inner voice completely silent?
 
-It's a proposed name, not a diagnosis. The authors coined it to help researchers find each other's work, as happened with aphantasia. [4, 10] Fernyhough dislikes the idea, because “it runs the risk of this pattern of experience being taken as a condition.” [4]
+Nedergaard and Lupyan proposed a name for a lack of inner speech: anendophasia, built from Greek words for "without inner speech." They hoped a shared name would help researchers find each other's work. [1, 4] It isn't a medical diagnosis, and Fernyhough objects that a new term "runs the risk of this pattern of experience being taken as a condition." [4]
 
-### “It went viral in 2022”
+A name doesn't show that anyone fits it completely. The authors themselves wrote that many people in their low group reported having some inner speech. [1] Fernyhough pointed out that the group was simply the bottom fifth on one scale, and that this is "by no means an absence of inner speech." [4]
 
-The earliest wave I found is older. A Hacker News thread titled “Not everyone has an internal monologue” had 1,225 points and 876 comments by the time I opened it, and was posted on 30 January 2020. [13] IFLScience wrote up a Reddit thread in November 2020, where someone told their mother they had no internal monologue and she “stared at me like I have three heads.” [12] Happy magazine covered another viral tweet in June 2023. [14] What I could place in 2022 is the NPC meme's TikTok moment, not the monologue posts. [15]
+In 2025 Andreas Lind of Lund University published a reply arguing that the study presents "no compelling evidence that some individuals lack inner speech." [5] Lupyan and Nedergaard answered that their data fit a smooth range from a lot to very little, and that people who report very little should be taken seriously and studied. [6]
 
-### “No inner voice means no thoughts”
+Hurlburt then separated two things. Someone who almost never speaks inwardly in daily life is "mostly" without it. Someone who never does at all is "completely" without it. [7]
 
-The 2024 study measured reported inner speech and four tasks. It didn't measure thought, and the low group did as well as the high group on two of the four tasks. [1, 4] People who report little inner speech say they “think in concepts,” and Reddit accounts say they “just feel it.” Those are anecdotes. [1, 12]
+He is confident, after sampling about 500 people, that the first kind exists: many never or almost never speak inwardly in everyday situations. About the second kind he writes: "I suspect such people exist, but DES is sampling based and therefore cannot prove completeness." [7] DES is short for descriptive experience sampling.
 
-### “Aphantasia means no imagination”
+The reason is that beeps only catch some moments. In the made-up example below, one moment in sixty contains inner speech, the beeps miss it, and the record says "none."
 
-Zeman's review says it directly: “lack of imagery does not imply lack of imagination,” and visual dreaming is often preserved. [8]
+![A grid of sixty moments with one containing inner speech. Ten beeps land one by one on other moments, and the record shows no inner speech.](hyb-1-sampling-limit.svg "Sampling can show that something is rare. It can't show that it never happens. A made-up example, not data.")
 
-## People and story
+More beeps would shrink the gap but never close it. Recruiting people with the very lowest questionnaire scores would help, and Lupyan says that is on the agenda. [4] Brain recordings that can detect inner speech without relying on a report might help too, though that is a goal and not yet a tool that answers the question. [4]
 
-Writers such as Baars, Archer and Ihde described inner speech as constant or universal, which is what Hurlburt's group set out to test. [2] Galton noticed in the 1880s that some people couldn't visualise at all, and nobody followed it up for more than a century. [8]
+## Pictures in the head went a similar way
 
-Russell Hurlburt at the University of Nevada, Las Vegas has spent about 50 years refining beeper-based sampling, and says it's built to describe moments faithfully, not to measure traits. [7] Charles Fernyhough at Durham, with Ben Alderson-Day, wrote the 2015 review of inner speech. [3, 4]
+Inner speech has a close cousin in mental imagery. Picture an apple. Some people see something almost as vivid as a real one, and some see nothing at all, although they know perfectly well what an apple looks like.
 
-In 2024 Johanne Nedergaard (Copenhagen) and Gary Lupyan (Wisconsin-Madison) named “anendophasia” and ran the four tasks. [1, 4] Andreas Lind (Lund) published a commentary in 2025 saying the data show less, not none. The authors replied that their data fit a continuum. [5, 6] Hurlburt's 2026 commentary, which I read as a penultimate draft, sides with neither completely: he says many people never or almost never speak inwardly, but complete absence can't be proved. [7]
+The second experience is called aphantasia: imagery that is greatly reduced or absent. The opposite extreme is hyperphantasia. A 2024 review by Adam Zeman, whose group coined the word aphantasia, puts the extremes at around 1% and 3% of people. [8] A community sample quoted in another study gave 0.7% and 2.5%. [9] These also rest on people rating their own experience.
 
-The popular side was separate. Posts in 2020 asked how anyone could think without a voice, and people who had no monologue said they'd assumed everyone worked like them. [12, 13] The NPC joke arrived in the comments. [12] That mix of discovery and insult connects to the 2016 to 2018 NPC meme, which is covered in [the NPC page](phl-13-npcs.md).
+Francis Galton noticed in the 1880s that for some people the "power of visualisation was zero," and the subject was then largely neglected for a long time. [8] So a basic difference between minds can sit unnoticed for generations.
 
-## Existing media
+Aphantasia can have costs. Around 40% of people with it report trouble recognizing faces, and it is also linked, though not in everyone, to thinner memories of events in their own lives. Yet they often still see images in dreams, and Zeman concludes that "lack of imagery does not imply lack of imagination." [8]
 
-I've read about these, not watched or listened to them, except where noted. All of it is media and none is evidence.
+This comparison shows that "everyone's inner life is like mine" has been a bad assumption before. It doesn't show that inner speech works the same way. That has to be settled with evidence about speech.
 
-- Scientific American's July 2024 piece (read in full) is the clearest news account of the 2024 study, and carries Fernyhough's objection to coining the term. [4]
-- The British Psychological Society's Research Digest (read in full) summarises the same study in plain terms. [10]
-- NPR's Short Wave episode from November 2025 has Hurlburt and Fernyhough. I read the episode page, not a transcript, and haven't heard it. [11]
-- IFLScience's 2020 article (read in full) collects Reddit accounts from both sides. [12]
-- The 2020 Hacker News thread (partly read) shows how the discovery landed with technical readers. [13]
-- Happy magazine's 2023 item (read in full) is a typical viral write-up, built around a tweet. [14]
-- Wikipedia's NPC article (partly read) places the meme's TikTok boom in 2022. [15]
+## How an inner voice got tangled up with "NPCs"
 
-Overdone: “which type are you” polls, and headlines that say science has proved some people have no thoughts.
+The NPC meme began in July 2016 on the message board 4chan, as a cartoon figure standing for people who supposedly don't think for themselves. In September 2018 a user there shared a magazine article about research suggesting that not everyone experiences inner speech, and presented it as evidence that NPCs exist. [15]
 
-Not covered anywhere I saw: the questionnaire against beeper gap (about 70% against under 20%), and the fact that the 2025 and 2026 commentaries dispute whether total absence has been shown. [5, 7]
+The surprise kept returning. A January 2020 discussion titled "Not everyone has an internal monologue" drew hundreds of comments on the tech forum Hacker News. [13] Later that year a Reddit user described telling their mother they had no inner monologue, and said she "stared at me like I have three heads." Other users brought up the NPC label. [12] Another viral post set it off again in 2023. [14]
 
-## What would prove it wrong
+The argument behind the insult runs in three steps. Some people have no inner voice. A mind without an inner voice has no thoughts or experiences. So those people are empty scripted figures.
 
-### Already tried
+The first step is partly right: some people report little or none. The second step is where it fails. The beeper work describes explicit thinking with no words in it, as well as sensations and other experiences. [2] People with little inner speech remembered words, judged rhymes and switched between sums, somewhat less well on two of those and about as well on the third. [1]
 
-Nedergaard and Lupyan tested whether a quiet inner voice predicts worse performance on four tasks. It predicted two. [1] DES sampling asks about real moments, and finds some people with none in their samples, but can't show none ever. [2, 7]
+The people themselves describe plenty going on. One Reddit user with no inner monologue said that they "just feel it," and another said they have to "translate" their thoughts into words before speaking. [12] These are anecdotes rather than data, but they are hardly descriptions of nobody being home.
 
-### What would move the odds
+There is a deeper problem too. Whether someone has experiences is a different question from whether those experiences come in sentences. A game character can be scripted to say "I was just thinking to myself," so talk about an inner voice couldn't separate the scripted from the real in either direction. The old puzzle of a being that behaves normally but feels nothing is covered on the page about [whether some people are just background characters](phl-13-npcs.md).
 
-- A bigger screening of people who score at the very bottom on inner speech, which Lupyan said is “definitely on the agenda.” [4]
-- Objective measures, such as brain recordings that can tell when someone is hearing an inner voice, which Nalborczyk called the “logical next step.” [4]
-- Long beeper sampling on people who say they have no inner voice, to see whether the report holds. Hurlburt says it can show “mostly” but not “completely.” [7]
-- Tasks that should need silent self-talk, like multi-step planning. My suggestion; the 2024 paper's tasks didn't cover it. [1]
+## What is known, what is open, and what it says about a simulation
 
-## Rabbit holes
+Some things are reasonably well supported. People differ widely in how much inner speech they report, and both beepers and questionnaires find that variation. [1, 2, 4] Nonstop verbal thought isn't a feature of every human mind. And in one study, reporting less inner speech went with somewhat weaker word memory and rhyming. [1]
 
-### Inner speech, imagery, and people who have neither
+Other things are open. Nobody has shown that any person has no inner speech whatsoever. [5, 7] The task results come from one study and haven't been independently repeated as far as is known, and Lind disputes what they imply about people with no inner speech. [5] It's also unclear how much questionnaires describe experience itself, or what thinking without words consists of. [1, 7] The larger dispute is covered in [do we think in words](hyb-6-language-thought.md).
 
-Nedergaard and Lupyan say people who score low on both inner speech and imagery claim to “think in concepts.” [1] I found no study that counts how many people lack both. A 2025 interview study of five people with aphantasia found a theme of inner speech that is known rather than heard, and calls it a possible memory workaround. [16] That's too small to say anything about the population. The page I read for it is a summary written with AI, so check the paper.
+Now the simulation hypothesis, the idea that our world and everyone in it is a computer simulation run by someone else. The fairest case for a link goes like this. You can't check from outside what another person's inner life is like, and it turns out to vary far more than most people guessed. A designed world could, in principle, contain figures who act like people and experience nothing.
 
-### Reading without a voice
+Nothing in these studies rules that out. They also give it no support. A simulation could be built with chatty minds, quiet minds or any mix, so finding quiet ones is not more expected in a simulated world than in an ordinary one. And an inner voice is a poor marker for who is "real," since a scripted figure could report one as easily as anyone.
 
-Hurlburt's group has found that many people, when reading, don't speak the words inwardly, despite believing they do. [7] If that's right, a lot of “I hear the words” reports are wrong.
+That is why the link is rated None. What the research offers is smaller and more useful: a reason not to assume that the person next to you thinks the way you do, and no reason at all to think they aren't thinking.
 
-### Why it matters for medicine and school
+The main studies are listed here for reference.
 
-Lupyan suggests that people who lean on language more might be hit harder by a stroke that damages it, and may need different treatment. Another researcher says children's differences in representing speech sounds may affect learning to read. Both are suggestions, not findings. [4]
+| Year | Study | What they did | What they found | Original or repeat |
+|---|---|---|---|---|
+| 2008 | Heavey and Hurlburt | Beeped 30 students | Inner speaking in 26% of moments; 5 students with none [2] | Original |
+| 2010 | Mihelic | Beeped 21 people | 6 with no inner speaking caught [2] | Same method, new people |
+| 2021 | Milton and others | Studied extreme imagery | Quotes an earlier community figure: 0.7% with no imagery, 2.5% extremely vivid [9] | Figure quoted, not re-measured |
+| 2022 | Hurlburt and others | Compared questionnaire with beeper | About 70% against under 20% [7] | Original |
+| 2024 | Nedergaard and Lupyan | Four tasks, two groups | Gap on word memory and rhyme only [1] | Original; no independent repeat known |
+| 2024 | Zeman | Reviewed imagery research | About 1% and 3% at the two extremes [8] | Review |
+| 2025 | Lind | Commented on the 2024 study | Says it doesn't show anyone lacks inner speech [5] | Commentary; authors replied [6] |
 
-### Related pages
+## Sources
 
-The wider fight over whether thought needs words is in [do we think in words](hyb-6-language-thought.md). The NPC meme, its history and the philosophical zombie are in [the NPC page](phl-13-npcs.md).
-
-## Content kit
-
-### 60-second script
-
-You may have seen the post: some people have no inner voice. Others find that impossible. [13]
-
-Here's what the research says. Researchers beeped people at random and asked what was in their minds. Inner speech showed up in about a quarter of moments, and some people had none in their samples. [2]
-
-In 2024 a team gave the lack a name, “anendophasia,” and found people with weak inner voices did a bit worse on word memory and rhyming, but the same on other tasks. [1]
-
-Is anyone's voice completely silent? Nobody has shown it. One commentator says no. The researcher behind the beepers says probably, but sampling can't prove it. [5, 7]
-
-And “NPC”? The studies measured reports and task scores. Nothing in them says anyone has no inner life. [1]
-
-### Slide outline
-
-1. Title and the viral post
-2. The old assumption: everyone talks to themselves all day
-3. How beeper sampling works
-4. The numbers: 26% on average, 0 to 75%
-5. The 2024 study: four tasks
-6. What the low group could and couldn't do
-7. The debate: “none” against “less”
-8. Aphantasia as the comparison
-9. Why “NPC” doesn't follow
-10. Close: what we still can't measure
-
-### Short quotes
-
-Each was matched against its source by the page checker.
-
-> "I suspect such people exist, but DES is sampling based and therefore cannot prove completeness." [7]
-
-> "no compelling evidence that some individuals lack inner speech." [5]
-
-> "by no means an absence of inner speech" [4]
-
-> "lack of imagery does not imply lack of imagination." [8]
-
-### Visual ideas
-
-- The three rows of dots at the top of this page. Drawn for this project, so it's free to use.
-- Two bars: questionnaire about 70% against beeper under 20%. Needs drawing from [7].
-- A line from “none” to “constant” with the 2024 groups marked. Needs drawing.
-- Don't use screenshots of the viral posts without checking each author's rights.
-
-## Sources and gaps
-
-What I couldn't open or settle:
-
-- The 2020 “cognitive profile” aphantasia paper cited in the topic entry wouldn't open, so aphantasia numbers come from Zeman's review and Milton and colleagues' full text. [8, 9]
-- The Psychology Today article by Hurlburt on inner speech wasn't found at the URL I tried (404).
-- The Brinthaupt commentary on questionnaire versus sampling was logged but I didn't use it.
-- The Lind commentary and the Lupyan reply opened as abstracts only. Lind's rebuttal preprint didn't open. The published 2026 Hurlburt commentary wasn't checked; I read the penultimate draft. [5, 6, 7]
-- The 2025 Taylor and Francis aphantasia study and a 2026 commentary on inner speech did not open (403, and a cookie wall). I know them only from search snippets, so they aren't cited.
-- I couldn't confirm the exact date or author of the first viral tweet. The Hacker News thread links to a blog post I didn't open. [13]
-- The IFLScience article describes a 2011 beeper study without naming it; I treated the figures there as the 2008 and 2013 work above, not as a separate study. [12]
-- No survey of what share of people lack inner speech exists in anything I opened. Treat any single percentage with caution.
+The questionnaire-against-beeper comparison is reported here through Hurlburt's own account of it, and his 2026 commentary was read as a draft made before publication. Lind's commentary and the authors' reply were read only as summaries (abstracts).

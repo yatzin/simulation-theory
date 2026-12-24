@@ -2,10 +2,10 @@
 id: rel-28
 title: Do the world's religions keep saying the same things, and would a simulation explain why?
 covers: [rel-28, rel-29, rel-30, rel-32, rel-34]
-updated: 2026-12-22
+updated: 2026-12-23
 phenomenon: {rating: Contested, reason: "Some themes do recur (a record of deeds, judgment, an afterlife), but scholars dispute that they add up to a shared core, and the traditions answer each theme in different ways."}
-link: {rating: None, reason: "Every theme has ordinary explanations (human psychology, borrowing, the same puzzle arising twice), and no tradition describes anything that a simulation predicts and these explanations don't."}
-art: {file: rel-28.svg, alt: "Three panels. One big circle linked to six small ones, labelled One Self, Advaita: identity. Six circles all linked to each other, labelled A net of reflections, Huayan: mutual dependence. Six separate circles with no links, labelled Many separate souls, Dvaita: distinct and accountable.", caption: "Three Indian answers to 'are we all connected?': one Self, a net of mutual dependence, or many separate souls. Drawn for this project."}
+link: {rating: None, reason: "Each theme has possible ordinary explanations, such as borrowing or people facing the same puzzles, and nothing in the traditions described here is something a simulation predicts and those explanations don't."}
+art: {file: rel-28-hero.svg, alt: "One sentence, We are all connected, leads to three different pictures. In the first, several dots sit inside one circle, labeled Advaita: one self. In the second, dots are all linked to one another, labeled Huayan: all depend on all. In the third, separate dots each hang from one larger dot, labeled Dvaita: souls differ from God.", caption: "One sentence, three meanings. Three Indian and Chinese schools could be said to teach that things are connected, and they mean different things by it. A simplified diagram."}
 sources:
   1: {title: "Mysticism (sections on essentialism, perennialism and constructivism)", who: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/mysticism/", read: part}
   2: {title: "Perennial philosophy", who: "Wikipedia", url: "https://en.wikipedia.org/wiki/Perennial_philosophy", read: part}
@@ -28,237 +28,156 @@ sources:
 ---
 ## Hook
 
-Five ideas turn up again and again in the world's religions: everything is connected, deeds are recorded and judged, there's life after death, our choices may be fixed in advance, and many minds come from one source. Do they point to one underlying reality, and would a simulation explain it?
+The Book of Revelation describes the dead being judged from books of their deeds, and the Quran describes each person being handed a record on the Day of Judgment. [8, 9]
 
-Partly yes on the first half. A book of deeds opens in Revelation and in the Quran, and karma works as an impersonal ledger. [8, 9, 11] But the matching words hide different claims: one Hindu school says you are the ultimate reality, another says you are permanently distinct from it. [4, 6] Scholars who study this have argued for decades about whether a "common core" exists at all. [1, 2]
+Matches like that lead many people to say the world's religions are all telling one story. Some now add a twist: maybe they agree because our world is a computer simulation, and the same design shows through everywhere.
 
-## Verdict
+Before asking what would explain the agreement, you have to check how much of it there is. Take the sentence "we are all connected." One Hindu school says your self is the ultimate reality. Another says you are permanently different from it. [4, 6]
 
-The recurrence is real for a few themes and overstated for the rest. A record plus judgment shows up in Christian and Islamic texts, and a judgment of the dead in Egyptian ones, and karma and rebirth are shared across several Indian traditions. [8, 9, 10, 11] Interconnection, afterlife and free will get different answers inside single religions, and sometimes inside a single tradition. [4, 5, 6, 12, 14]
+## The idea that there is one story underneath
 
-Whether the overlaps add up to a shared core is a live dispute. "Perennialists" say yes. "Constructivists" say each tradition's culture shapes even the experience, so the core is an illusion. [1] Both camps have papers from the 2010s and 2020s. [1]
+The claim that religions share a hidden truth is much older than computers. An Italian scholar, Agostino Steuco (1497 to 1548), coined a name for it: *philosophia perennis*, the perennial philosophy, meaning a wisdom that is always there. [2] The German philosopher Leibniz later took up the term. [2]
 
-My read: a simulation adds a vocabulary (log, substrate, respawn) to these themes and no evidence. Other explanations cover each theme without a designed world, and none of the sources I opened offers a test that would separate them.
+In the twentieth century, writers called perennialists argued that a common core of hidden, or "esoteric", teachings lies beneath the public face of each religion. [1] The best known is Aldous Huxley, whose book *The Perennial Philosophy* appeared in 1945. [1, 2] For Huxley, the idea was expressed most briefly in the Sanskrit phrase *tat tvam asi*, "That thou art": your innermost self is one with the ultimate reality. [2]
 
-## The theory
+That phrase comes from a particular Hindu tradition, and Huxley was inspired by a modern form of it. [2] So one way to test the perennial claim is to go theme by theme and ask whether other traditions say the same.
 
-The perennial idea is old. Agostino Steuco (1497 to 1548) coined the phrase "philosophia perennis" for a wisdom he saw behind every faith. [2] In the 20th century Aldous Huxley's book of that name carried a version into popular reading, and the Traditionalist school of René Guénon, Ananda Coomaraswamy and Frithjof Schuon made a stricter one. [1, 2] The claim is that "a common core of esoteric doctrines" lies beneath the visible differences of each religion. [1]
+The test has to look past the words. Two traditions can both speak of a record, or of unity, and mean things that can't both be true. Five themes come up again and again in these discussions: a record of deeds and judgment, life after death, the connection of all beings, many minds from one source, and the question of whether our choices are already fixed.
 
-The simulation version, as its fans would put it, takes four of the themes from this list.
+## A record of what you did
 
-- One source behind many minds (REL-28, REL-34). Advaita's one Brahman behind many selves reads like a few shared models behind many organisms, which is the idea of [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md). [4]
-- A record of deeds (REL-29). An action log reviewed against a standard looks like an event log plus a final score. [8, 9]
-- Afterlife and rebirth (REL-30). Chalmers notes that life after death in a Matrix "depends on just what happens to the envatted systems once their simulated bodies die", so rebirth could be a pattern run again. [13]
-- Free will and fate (REL-32). A programmed world whose agents feel they choose is the modern form of divine determinism. [15, 16]
+In the Book of Revelation, the last book of the Christian Bible, the writer sees the dead standing before a throne. In the New Revised Standard Version Updated Edition, "books were opened", and the dead "were judged according to their works, as recorded in the books". [8] There is also a book of life, and anyone whose name isn't in it is thrown into a lake of fire. [8]
 
-The mapping is mine, not any tradition's. Steinhart's worked-out simulation theology and the group that built a church around AI are on [the simulation as religion page](rel-26-simulation-religion.md).
+The Quran, in Mustafa Khattab's translation, says that on the Day of Judgment God will bring out for each person "a record which they will find laid open". [9] The next verse tells the person to read it. [9]
 
-## In plain words
+Ancient Egypt had a judgment of the dead too. A papyrus made for a man named Hunefer, more than 3,000 years ago, shows Hunefer's heart on a pair of scales, weighed against a feather that stands for truth, while the god Thoth writes down the result. [10] A heart lighter than the feather lets Hunefer pass into the afterlife. Otherwise a waiting monster eats it. [10]
 
-Picture two recipes from different countries. Both say "bake." That's a real match, and it tells you something about ovens. It doesn't tell you the dishes are the same, or that both cooks used one cookbook.
+Indian religions have a fourth idea that often gets listed alongside these. *Karma* means action, and in its wider sense it is the principle that what you do brings results, later in this life or in a future one. [11] In Buddhist teaching, this works by causal law: good actions bring pleasant results to the one who did them, and bad actions bring unpleasant ones. [12] The picture sets the four side by side.
 
-Religious themes work like that. "A record is kept" appears in Revelation, the Quran and Indian karma. [8, 9, 11] Under the shared verb sit different dishes: a personal judge in two of them, no judge in the third. [8, 9, 11]
+![Four columns. Revelation: books are opened, the one on the throne presides, the dead are judged once. Quran: a record is laid open, the person reads it on the Day of Judgment. Egypt: a heart is weighed and Thoth records the result, after death. Buddhist karma: an action brings its result by causal law, with no judge and no final day.](rel-28-judgment.svg "Four accounts of how deeds catch up with people. The first three have a judgment after death; Buddhist karma has a causal law. A simplified comparison.")
 
-The picture breaks in one place. Two cooks in different countries seldom share a source. Religions often did. Traditions weren't sealed off from each other, so agreement can come from contact and not from a common cause. I haven't traced who borrowed from whom for these five themes.
+The first three share a shape: something is written or weighed, and a verdict follows. Buddhist karma has consequences without a courtroom.
 
-## Evidence for
+It would be wrong to say that all karma works without a judge, though. The Vedanta schools of Hindu philosophy accept karma but hold that it doesn't run by its own power. God is the one who hands out its results. [11] Jainism has [its own account of karma](rel-15-taoism-sikh-jain-zoroastrian.md) as well. [11] Some Indian traditions treat karma as essential and rebirth as optional, and a few have concluded that both are "flawed fiction". [11] Scholars mostly treat a Last Judgment as different from karma: one is a single review at the end of a life, and the other is a process that goes on every day. [11]
 
-This is the best case that the themes recur for a reason, strongest first. It isn't proof of a designed world.
+## What happens after death
 
-### A record and a judgment turn up in several places
+Revelation's judgment happens once. The dead come before the throne, and their fate follows. [8]
 
-Revelation 20:12 says "books were opened" and the dead "were judged according to their works, as recorded in the books". [8] Quran 17:13 has God bring out "a record which they will find laid open" for each person on the Day of Judgment. [9] Egyptian afterlife texts describe a judgment in the Hall of Maat, where the heart is weighed against a feather, and the god Thoth records the result in a picture from about 1375 BC. [10] These are three sources with a judgment step and some kind of record.
+Buddhist teaching describes something else: a being is reborn again and again, under the law of karma, and the aim is to get free of the cycle. [12] Buddhist teaching also holds that there is no permanent self. What continues is a chain of physical and mental events, each helping to cause the next. [12] The [page on Buddhist teachings](rel-11-buddhism.md) explains how rebirth can work with no soul moving house.
 
-### Three Indian and Buddhist schools put interconnection at the centre
+The Baha'i scriptures give a third picture. The soul, after it leaves the body, "will continue to progress until it attaineth the presence of God". [14] The diagram draws the three as paths through time.
 
-Advaita says the individual self is "not different from Brahman". [4] Huayan Buddhism says each thing is "dependent for both its existence and its identity upon every other thing that exists", pictured as Indra's net of jewels that each reflect all the others. [5] Yogacara has many mind-streams that share a store of karmic "seeds". [7] None says the world is made of separate lumps. See [Yogacara](rel-12-yogacara.md) for that school's own story.
+![Three timelines appearing step by step. Revelation: one life, then death, then one judgment. Buddhist teaching: life after life in a chain, ending in release. Baha'i: one life, then the soul continuing to progress toward the presence of God.](rel-28-afterlife.svg "Three accounts of what follows death: one judgment, repeated rebirth with a way out, and continuing progress. A simplified diagram.")
 
-### Karma and rebirth are a shared frame across Indian religions
+You can say all three hold that death isn't simply the end. That is real common ground, but it's thin. They disagree on how many lives there are and on whether there is a lasting soul at all.
 
-Wikipedia says karma is "closely associated with the idea of rebirth" in Hinduism, Buddhism, Jainism and Sikhism. [11] The Stanford entry on the Buddha lists, as core teachings, that beings undergo rebirth and that "rebirth is governed by the causal laws of karma". [12] The ledger works with no judge.
+Some people also report experiences that they take as glimpses of an afterlife, and those are a [separate question about near-death experiences](mnd-8-near-death.md).
 
-### Divine determinism has a long theological form
+## Are all beings connected?
 
-al-Ghazali's school held that God creates events one by one, and the Stanford entry says that in his view "Humans have only the impression of a free will". [15] The Yoruba idea of Ori says a person's life is "predetermined by the type of Ori chosen" in heaven before birth. [18] The reasoning that foreknowledge may make acts unfree is old enough that the Stanford entry says there's "a long history of debate". [16] Different cultures reached "fate" as an answer.
+Three schools show how far apart "connected" can be.
 
-### Scholars argue for shared mystical cores
+Advaita Vedanta is a Hindu school whose name means "non-dualism". It holds that the individual self is "not different from Brahman", Brahman being the ultimate reality. [4] You seem to be one person among many because of ignorance, and knowledge of Brahman removes the error and frees you. [4]
 
-W. T. Stace, Huston Smith and Robert Forman each argue that mystical experience has "core similarities" across religions, cultures and eras. [2] That position is called essentialism in the Stanford entry, and it still has defenders. [1]
+Dvaita, or "dualist", Vedanta says the reverse. Its founder, Madhva (1238 to 1317), taught a fundamental difference between the individual self and Brahman, and often attacked the Advaita reading fiercely. [6] Souls depend on God for their existence, but that very dependence is what sets them apart from God. [6] Madhva also argued that we plainly perceive ourselves as different from one another. [6]
 
-## Evidence against
-
-### Same words, opposite claims
-
-Take interconnection. Advaita says the self is Brahman. [4] Madhva (Dvaita) taught "a fundamental difference between the human soul or atman and the ultimate reality", and attacked the Advaita reading. [6] Huayan's net is about dependence, not identity. [5] These are three claims, and they exclude each other: you can't be identical to the ground, permanently different from it and a reflection in a net at once. "All religions say we are all one" is a slogan, not a finding.
-
-### The afterlife pictures conflict
-
-Revelation has the dead stand before a throne in one judgment. [8] Buddhist teaching has repeated rebirth, and also argues there is no self. [12] The Baha'i writings say the soul, after death, "will continue to progress until it attaineth the presence of God". [14] One life or many, a permanent soul or none: you can't call that agreement. My reasoning: what the traditions share is that death isn't the end. That's the thinnest possible common core, and it needs no source beyond a wish not to die.
-
-### Personal judge or impersonal law
-
-The Abrahamic books are accountability before a God who is a person. [8, 9] Karma needs no one to read the ledger. [11] Wikipedia notes that "karma has not one, but multiple definitions and different meanings", and that some Indian traditions treat karma as essential and rebirth as optional, while a few conclude karma and rebirth are "flawed fiction". [11]
-
-### The "common core" claim is disputed by the scholars who study it
-
-Constructivists argue that culture is built into the experience itself: "Context penetrates mystical experiences themselves, not merely the post-experiential understanding". [1] The Stanford entry cites Steven Katz's work from 1978 and 1983 for this view, and lists Forman among those who answer it. [1] There's also no agreed definition: Wikipedia says "There is no universally agreed upon definition of the term 'perennial philosophy'". [2] Philosophers of religious diversity add a third option, pluriform pluralism, where different religions may be reaching "multiple, distinct paths to different divine realities". [3]
-
-### The idea has its own history
-
-Wikipedia says the 19th-century Transcendentalists and Hindu mystics such as Ramakrishna and Vivekananda shaped modern perennialism, and that those mystics had themselves taken over Western notions of universalism. [2] That doesn't make it false. It does mean the claim is partly a product of a period, not a plain reading of the texts. (My inference from [2].)
-
-### Free will has no need of a simulation
-
-The foreknowledge puzzle exists whether or not anyone runs a computer. Philosophers who accept infallible foreknowledge either find a flaw in the argument or deny that the freedom in question is the kind that matters. [16] Compatibilism, the view that free will fits with determinism, is a standard position with its own entry. [17] A simulated world with determinism inherits these replies. It doesn't add a new reason to think we're in one.
-
-### The tradition's source isn't a model
-
-My reasoning, from [4, 5]: in Advaita and Huayan the source is consciousness or a ground of being, and the goal is to realise the unity, not to exploit it. Advaita says there is one Self, so it would reject "several main models behind many organisms". [4] Dvaita rejects the whole picture by making each soul distinct. [6]
-
-## Existing studies
-
-These are arguments by scholars, not experiments. I found no data study that tests whether traditions share these themes.
-
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Agostino Steuco [2] | before 1548 | Philosophical and historical writing | Not a data study | Coined "philosophia perennis" for wisdom behind all faiths | Not applicable |
-| Aldous Huxley [1, 2] | 1945 | Book | Not given in the parts I read | Popularised a universal core of mystical doctrine | Not applicable |
-| Steven Katz [1] | 1978, 1983 | Philosophical argument | Not a data study | Culture over-determines mystical experience, so no shared core | Disputed: Forman, Stoeber and others reply [1] |
-| Robert Forman [1] | 1989, 1990 | Edited volume and papers on mystical texts | Not given in the parts I read | Defends "pure consciousness events" reported in mystical literature, and answers Katz | Disputed [1] |
-| John Hick [3] | 2004 | Philosophical argument | Not a data study | Several religions can be equally close to one divine reality | Disputed by radical pluralists [3] |
-| Heim and Runzo [3] | 1995, 2011 | Philosophical argument | Not a data study | Religions are irreducibly diverse; don't hunt for a shared reality | Not applicable |
-| Chalmers [13] | not given in the part I read | Philosophical argument | Not a data study | A simulated world is a real world; afterlife depends on what happens to the "envatted systems" | Not applicable |
-
-The year for Chalmers wasn't on the part of the page I read.
-
-## What people get wrong
-
-The popular version on the left, and what the sources I opened say.
-
-| The claim | What the source shows | Source |
-|---|---|---|
-| "All religions say we are all one." | Advaita says the self is Brahman. Dvaita says soul and ultimate reality are fundamentally different. Huayan says things depend on each other, which isn't the same as being one. | Advaita [4]; Madhva [6]; Huayan [5] |
-| "Every religion teaches an afterlife, so there must be one." | They disagree on what it is: a single judgment, repeated rebirth with no self, or a soul that keeps progressing. | Revelation [8]; Buddha [12]; Baha'i [14] |
-| "Karma is the same as the Day of Judgment." | The Abrahamic records belong to a personal God. Karma is a causal law, and Wikipedia says it has "multiple definitions". | [8, 9, 11] |
-| "Karma and rebirth are one package." | Some Indian traditions treat karma as essential and rebirth as optional, and a few call both "flawed fiction". | Wikipedia [11] |
-| "The perennial philosophy is ancient wisdom every culture shared." | The phrase was coined in the 16th century by Steuco, and the modern form leans on 19th and 20th century writers. | Wikipedia [2] |
-| "Mystics of every religion describe the same experience." | Constructivists say culture shapes the experience itself. The question is open. | SEP Mysticism [1] |
-| "Fate and free will can't both be true." | Compatibilists hold that free will is compatible with determinism, and several replies say foreknowledge doesn't remove freedom. | SEP [16, 17] |
-| "A simulation explains why all religions agree." | I found no source that makes this argument, and agreement is partial. Contact, shared psychology and the same hard questions explain the overlaps without one. | [1, 2] and my reasoning |
-
-## People and story
-
-Agostino Steuco (1497 to 1548) coined the phrase, and Leibniz later picked it up. [2] The mixed history is part of the story. Wikipedia says the Catholic Church didn't ban Steuco's book but did ban his Cosmopoeia, and that many of the texts behind the school of thought he drew on later "turned out to be bogus". [2]
-
-Aldous Huxley's 1945 book made the idea widely known, drawing on Neo-Vedanta. [1, 2] The Traditionalists Guénon, Coomaraswamy and Schuon took a stricter, anti-modern line, and Wikipedia says they reject mixing religions. [2] Stace, Huston Smith and Forman argued from mystical experience itself. [2]
-
-Steven Katz led the reply, and the Stanford entry quotes him as saying a mystic's religious setting "over-determines" the experience. [1] Forman, Evans, Stoeber and Jones answered him. [1]
-
-One real feud sits inside Vedanta. Madhva, who considered himself an avatar of the wind-god Vayu, "often vociferously attacked" Shankara's Advaita. [6] Al-Ghazali, who defended occasionalism, changed his life after deciding that only virtuous actions count for the afterlife, and took up the Sufi path. [15]
-
-## Existing media
-
-I haven't watched or read any of these. What I know comes from the pages I opened, which aren't evidence.
-
-Huxley's The Perennial Philosophy (1945) is the best-known popular book on the idea, and the Wikipedia article I read describes it. [2] Chalmers's paper "The Matrix as Metaphysics" uses the film The Matrix to ask what a simulated world would mean for questions such as life after death. [13] I opened no film, video, podcast or article about religion and simulation beyond the pages in the source list.
-
-What's overdone, in my view: "all religions are saying the same thing", usually without naming which tradition says which. What I couldn't find is a piece that puts the disagreement between Advaita, Huayan and Dvaita beside the simulation claim, theme by theme, in one place. I haven't searched video sites.
-
-## What would prove it wrong
-
-### Already tried
-
-- The debate between essentialists and constructivists has been run as argument, not as data. It has not settled. [1]
-- Philosophers of religious diversity have tested the "one reality, many paths" idea by argument, and the field still splits into unitary and pluriform pluralism. [3]
-
-### Not yet run
-
-- Code the primary texts. Write down in advance what counts as "a record of deeds" or "interconnection", have coders who don't know the hypothesis score a set of traditions, and report where they agree and where they don't. [My suggestion. Nothing like it appeared in the sources I opened.]
-- Separate contact from independence. For each theme, list traditions with no known contact and see whether the theme still appears. Shared wording among isolated traditions would be stronger evidence than agreement among neighbours. [My suggestion.]
-- Ask what a simulation predicts that human psychology doesn't. For example, if themes come from a shared source, they should recur in the same form in traditions that had no contact. If they come from human minds, the form should vary with the culture. [My suggestion, and neither side has run it.]
-- Hypothesis A has no test here. I found no tradition that describes models or training, only that some describe one source behind many selves. [4]
-
-## Rabbit holes
-
-- Is the Abrahamic "book of deeds" borrowed from Egyptian or Mesopotamian precedent? The Egyptian judgment scene dates to about 1375 BC. [10] I didn't open anything on Mesopotamia.
-- Yogacara offers a third design: many linked stores of seeds with no single source. [7] [The Yogacara page](rel-12-yogacara.md) covers it, and it fits "several linked minds" better than "one source".
-- al-Ghazali's view that God re-creates every event at each moment looks like frame-by-frame rendering. [15] That is my analogy. The Stanford entry describes it as a theory about causality and God's habit, not about computation.
-- The tradition-by-tradition pages cover the detail: Christianity (REL-1), Kabbalah (REL-3), Islam (REL-5), Hinduism (REL-8), Buddhism (REL-11), Taoism, Sikhism, Jainism and Zoroastrianism (REL-15), Indigenous and African traditions (REL-17), and Baha'i and Mormon (REL-24). I haven't linked them because their file names aren't final.
-- [Simulation as religion](rel-26-simulation-religion.md) covers Steinhart and the AI church.
-- [Hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md) and [HYA-12](hya-12-one-model-many-minds.md) look at the "one source, many minds" idea from the AI side. [HYA-8](hya-8-shared-patterns-jung-twins.md) covers shared patterns across minds.
-- [MND-8](mnd-8-near-death.md) covers claims about an afterlife that people report from experience.
-- [PHL-1](phl-1-bostrom-multiverse.md) is the argument that gives the simulation side its starting point.
-
-## Content kit
-
-### 60-second script
-
-Do all religions say the same thing? Some people think so, and say a simulation would explain it.
-
-Take the idea that we're all connected. A Hindu school called Advaita says you are the ultimate reality. [4] Another, Dvaita, says you are permanently different from it. [6] A Buddhist school, Huayan, says everything depends on everything else, like jewels in a net that each reflect all the others. [5] That's three answers.
-
-Records are another. Revelation says "books were opened". [8] The Quran says each person gets a record "laid open". [9] Karma works with no judge. [11]
-
-Scholars have argued for decades over whether there's a shared core. [1, 2] Some say yes. Others say each culture shapes the experience itself. [1]
-
-Does a simulation explain it? It gives you a new vocabulary, not a new test. Contact between cultures and the same hard questions explain a lot already.
-
-### Slide outline
-
-1. Title over the three-panel picture
-2. Five themes people say recur
-3. Connection: one Self, a net, many souls [4, 5, 6]
-4. Records and judgment: Revelation, Quran, Egypt [8, 9, 10]
-5. Karma: a ledger with no judge [11]
-6. Afterlife: three pictures [8, 12, 14]
-7. Fate and free will: Ghazali, Ori, foreknowledge [15, 16, 18]
-8. The perennialism debate: Steuco to Huxley [2]
-9. Constructivists reply [1]
-10. Hypothesis A, side by side with the traditions [4]
-11. What a simulation adds, and doesn't
-12. Rating: Contested, simulation link None
-
-### Short quotes
-
-Each is matched against its source by the page checker.
-
-> "books were opened" [8]
-
-> "a record which they will find laid open" [9]
-
-> "the individual self is not different from Brahman" [4]
-
-> "a fundamental difference between the human soul or atman and the ultimate reality" [6]
+Huayan, a Chinese Buddhist school, uses the image of Indra's net, a vast net with a jewel at every knot, each jewel reflecting all the others. [5] The Stanford Encyclopedia of Philosophy says the image stands for the way each thing is
 
 > "dependent for both its existence and its identity upon every other thing that exists" [5]
 
-> "Context penetrates mystical experiences themselves" [1]
+The image is about dependence, but Huayan says more than that. It also speaks of a "One Mind", a kind of self beyond individuals, of which all the passing, interdependent parts of reality are aspects. [5] So Huayan has a oneness of its own, reached by a different route from Advaita's.
 
-> "There is no universally agreed upon definition of the term" [2]
+Advaita and Dvaita can't both be right: your self can't be identical to Brahman and also fundamentally different from it. Huayan starts from a Buddhist denial of individual selves and fits neither slot neatly. [5] "All religions say we are all one" leaves these differences out.
 
-> "karma has not one, but multiple definitions and different meanings" [11]
+## Do many minds come from one source?
 
-> "Humans have only the impression of a free will" [15]
+A version of the connection question matters for one modern idea. A large language model is the kind of program behind chatbots, and one model can play many different characters. Some have asked [whether many living minds could be one model in different roles](hya-12-one-model-many-minds.md), or a few models, each creature with its own personality and memory.
 
-> "depends on just what happens to the envatted systems" [13]
+Which traditions look anything like that? Advaita comes to mind first: many apparent selves, one reality behind them. [4] But Advaita says there is just one self, so "several main models behind many creatures" isn't what it teaches. [4]
 
-### Visual ideas
+Yogacara, an Indian Buddhist school, has a different design. Each being is its own stream of experience with its own "store" of karmic seeds, which are potentials left by past actions that later ripen into experience. Certain Yogacara works explain why different beings see the same world: their stores hold matching seeds, left by a shared past. [7] There is no master copy behind them, as [the page on Yogacara](rel-12-yogacara.md) explains.
 
-- The three-panel picture at the top. Drawn for this project, so it's free to use.
-- A table with five themes down the side and traditions across the top, with each cell saying "same", "different" or "not checked". Needs drawing; uses [4, 5, 6, 8, 9, 11, 12, 14].
-- The Papyrus of Hunefer weighing scene (about 1375 BC). Museum images carry rights; check before reuse. [10]
-- A timeline from Steuco to Huxley to the constructivist reply. Needs drawing; uses [1, 2].
+Dvaita gives yet another answer: many real souls, each different from God. [6] The picture puts the modern idea next to the four traditions.
 
-## Sources and gaps
+![Five panels answering where many minds come from. Modern model idea: a few models, each playing several creatures. Advaita: many apparent selves that are one self. Huayan: interdependent parts of One Mind. Yogacara: separate streams with matching seeds and no single source. Dvaita: separate souls depending on God and different from God.](rel-28-minds.svg "The modern model idea beside four traditional answers. None of the four is the same design. A simplified diagram.")
 
-What I couldn't open or settle:
+The differences go beyond the wiring. A language model is a trained piece of software. Advaita's Brahman and Huayan's One Mind are the ultimate reality itself, and in both schools seeing the unity is meant to free people or make them compassionate, not to run them. [4, 5]
 
-- The Stanford and Wikipedia pages are secondary. I didn't open Huxley, Katz, Forman, Hick or Steuco, so the views of those authors come from the encyclopedias' summaries.
-- Britannica wasn't tried. The Internet Encyclopedia of Philosophy karma and rebirth entry returned 404, and the Wikipedia page on Prothero's book God Is Not One returned 404.
-- Wikipedia's Karma and Egyptian afterlife pages are tertiary. I used them to show that the claims exist, not to settle their detail. The Weighing of the Heart link opened a page titled "Ancient Egyptian afterlife beliefs".
-- I read only part of every page except Madhva, Revelation 20, Quran 17:13 and the Baha'i passage.
-- I didn't open anything on Zoroastrian, Mormon, Sikh, Jain, Sufi, Haudenosaunee or Indigenous views for this page. The topic entries claim Jainism holds many distinct souls, Sufism teaches unity of being, and LDS teaches pre-earth life. I couldn't verify those here, so I left them out.
-- The Baha'i passage says the soul "will continue to progress". I didn't read what Baha'i sources say about judgment or rebirth.
-- I found no source that argues a simulation explains why religions agree. The mapping in the theory section is mine.
-- I found no data study of cross-tradition themes. The table lists arguments, not experiments.
-- Status for 2026: the newest scholarship I saw cited is from 2021 (in the Stanford entry). That could be a gap in my search.
+## Is everything already decided?
+
+The last theme is fate. Al-Ghazali, a Muslim theologian of the eleventh and early twelfth centuries, held that God's will determines every event. In the words of the Stanford Encyclopedia's account, "Humans have only the impression of a free will": people are in fact compelled to choose whatever they judge best. [15] How God brings events about, directly each time or through chains of causes, is something the same account says Al-Ghazali left undecided, though some scholars read him differently. [15] Muslim thought has [much more to say](rel-5-islam-and-sufism.md) on this.
+
+Among the Yoruba of Nigeria, the idea of *Ori* (literally the head, and also a person's inner self or soul) ties a life to something chosen or given before birth. An encyclopedia of African religion says a person's life is "predetermined by the type of Ori chosen" in heaven, or by the one the creator attaches. [18]
+
+These two sound alike in one way, since much of a life is settled in advance. They differ in who settles it: God's will in Al-Ghazali's account, and in the Yoruba one either the person's choice or the creator's assignment. [15, 18] Christians are divided on the question too, as the [page on Christianity](rel-1-christianity.md) describes.
+
+A related puzzle needs no decree at all. If God already knows, without any possibility of error, what you'll do tomorrow, can you do anything else? Philosophers have a long history of debate over whether that argument works. [16] Some reply that knowing and freedom fit together and point to the faulty step. Others accept that they clash and give up either the perfect foreknowledge or that kind of freedom. [16] A related position, called compatibilism, holds that free will is compatible with determinism, the view that earlier events fix later ones. [17]
+
+So "religions teach fate" is too simple. The question keeps coming up, and it keeps getting different answers.
+
+## Is there a common core?
+
+Scholars have argued about this for decades, and they separate two claims that are easy to blur. Perennialism, as above, is about shared teachings. The second claim is about shared experiences. [1]
+
+People in many traditions describe mystical experiences, such as a sense that everything is one, or an awareness with nothing in it at all. Scholars called essentialists hold that such experiences have a common core across cultures. [1] W. T. Stace, Huston Smith and Robert Forman are among those who have argued for similarities across religions and eras. [2] The psychologist Ralph Hood argues that psychological measurement studies strongly support a common core. [1]
+
+Their opponents, called constructivists, answer that a mystic's culture shapes the experience while it is happening, and not only the description given afterward. [1] A leading figure, Steven Katz, wrote that a mystic's social and religious setting "over-determines" the experience. [1] On this view, a Christian and a Buddhist may not be having the same experience and then naming it differently. They may be having different experiences. Forman and others have replied, and brain research has found different patterns of activity for different kinds of mystical and meditative states, which at least leaves room for the experiences to differ. [1]
+
+Philosophers who study religious diversity ask a third question: could different religions all be valid? John Hick argued that the major religions are differing ways of experiencing one ultimate divine reality, while openly granting that
+
+> "the differences of belief between (and within) the traditions are legion" [3]
+
+Others, called pluriform pluralists, hold that there may be no single reality behind them, and that different religions may be reaching different ones. [3] There are also many who hold that their own tradition is right, or closer to right, where traditions disagree. [3]
+
+The idea of a common core has a history of its own, too. In the nineteenth century, American writers called the Transcendentalists, and Hindu reformers, promoted the unity of all religions. [2] The Hindu teachers who influenced Huxley and others had themselves absorbed Western ideas of universalism. [2] A separate Traditionalist school, led by writers such as René Guénon and Frithjof Schuon, held that the great religions share one metaphysical source while rejecting any mixing of them. [2] This history doesn't show the idea is false. It does show that it isn't simply what anyone finds on opening the scriptures.
+
+Set in order of date, the main positions look like this. Most are arguments, not experiments.
+
+| Who | Year | What they argued |
+|---|---|---|
+| Agostino Steuco | before 1548 | One wisdom has always been known among all peoples [2] |
+| Aldous Huxley | 1945 | A shared teaching lies under the world's religions [1, 2] |
+| Steven Katz | 1978, 1983 | Culture shapes mystical experience itself [1] |
+| John Hick | 1984 | Religions respond in differing ways to one divine reality [3] |
+| Robert Forman | 1989, 1990 | Mystical writings report a pure awareness without content [1] |
+| Mark Heim | 1995 | Religions have truly different paths and goals [3] |
+| Ralph Hood | 2006, 2017 | Psychological measurements support a common core [1] |
+
+## Why might the same idea turn up twice?
+
+Suppose two traditions do match on some point. There are at least four ways that could happen, and the reasoning below isn't any particular scholar's proposal.
+
+One is contact. Neighbors trade, argue, convert each other and borrow. A second is that people face the same situations: everyone dies, and everyone sees wrongdoers who are never caught, so a final accounting is a natural thing to hope for. A third is that the traditions are responding to something real, whether that is God, Brahman or something else. A fourth is that the match is partly made by the person comparing, who files a scale, a book and a law of cause and effect under one heading.
+
+![Two boxes, tradition A and tradition B, holding a similar idea. Four possible routes lead to them: one borrowed from the other; both faced the same human situation; both respond to something real; or the person comparing grouped different things under one word.](rel-28-explain.svg "Four possible reasons for a match between two traditions. A match alone doesn't say which applies.")
+
+Telling these apart would take more than a list of parallels. You would write down in advance what counts as, say, a record of deeds, then have people who don't know which answer is hoped for sort passages from many traditions, counting misses as well as hits. Matches between traditions with no known contact would count against borrowing. They still wouldn't separate shared human situations from a shared source outside us.
+
+## Does a simulation explain any of this?
+
+The simulation hypothesis is the idea that our world, including us, is a computer simulation run by someone else. You can translate each theme into its language. A book of deeds becomes an activity log. Rebirth becomes a character being run again. Fate becomes a program whose characters feel that they choose. One source behind many minds becomes one model playing many roles.
+
+The philosopher David Chalmers, writing about the film *The Matrix*, gives one of these some substance. He imagines minds that are separate systems plugged into a computed world, and says that whether there is life after death there
+
+> "depends on just what happens to the envatted systems once their simulated bodies die." [13]
+
+"Envatted" means hooked up to the simulation, like the brain in a vat of the old thought experiment. So a simulation could include an afterlife, or not. That is the trouble with using it to explain religion. It can be fitted to one judgment, to endless rebirth, to continuing progress or to nothing at all.
+
+The translations also leave things out. Revelation and the Quran describe answering to God, not being scored by a program. [8, 9] Buddhist rebirth isn't a file being reloaded, since there is no fixed self to save and the aim is to end the cycle. [12] The puzzle about foreknowledge arises whether or not a computer is involved. [16]
+
+A simulation would explain the matches only if it predicted something that contact, shared human situations and the rest don't. No version described here does. It falls under "responding to something real", with a programmer as the something, and it offers no way to tell that programmer apart from the other candidates. Some people have gone on to build [religious ideas out of the simulation idea itself](rel-26-simulation-religion.md).
+
+## What you can fairly say
+
+Some themes do recur. Christian and Islamic scripture both describe books of deeds opened at a judgment, and Egyptian art shows a judgment with a written result. [8, 9, 10] Karma and rebirth are shared, in varying forms, across several Indian religions. [11]
+
+The agreement thins when you ask what is meant. A personal judge and a causal law differ, and so do one life and many. "We are all connected" can mean that you are the ultimate reality, that everything depends on everything else, or that you are permanently distinct from the God you depend on. [4, 5, 6]
+
+Whether there is a common core underneath is still disputed, both for teachings and for experiences. [1, 3] Nothing here settles whether any of these traditions is true.
+
+The connection to a simulation is rated none. A simulation gives new words for old themes, but the words aren't evidence, and it can absorb opposite answers too easily to be tested by any of them.
+
+## Sources
+
+The accounts of the scholars and most of the traditions come from encyclopedia articles, mostly read in part, so the views of Steuco, Huxley, Katz, Forman, Hick, Heim and Hood are second-hand. Many traditions are missing here or only linked, and none of the sources used here tests whether these five themes recur across cultures.

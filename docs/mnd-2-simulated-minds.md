@@ -2,10 +2,10 @@
 id: mnd-2
 title: Could a simulated mind feel anything?
 covers: [mnd-2, agn-13]
-updated: 2026-12-21
+updated: 2026-12-23
 phenomenon: {rating: Contested, reason: "Serious researchers hold each answer, and no experiment has tested whether a program can feel anything."}
-link: {rating: Strong, reason: "Bostrom's counting only starts if simulated minds can feel, and he takes that as given. But the question is a premise of the argument, not evidence for or against being simulated."}
-art: {file: mnd-2.svg, alt: "Two identical networks of dots and lines side by side, the left one filled in yellow, the right one hollow", caption: "Same wiring, one lit and one dark. Whether the second one is lit too is the whole question."}
+link: {rating: Moderate, reason: "Bostrom's counting only starts if simulated minds can feel, and he takes that as given. So the question bears directly on his argument, but nothing here is evidence that we're in a simulation."}
+art: {file: mnd-2-hero.svg, alt: "A person and a computer copy of that person both say Ouch. The person has a glow labeled feels it. The copy has a question mark.", caption: "A person stubs a toe and it hurts. A computer copy of that person says the same word. Is anything felt? A simplified diagram."}
 sources:
   1: {title: "Absent Qualia, Fading Qualia, Dancing Qualia", who: David Chalmers, year: 1995, url: "https://consc.net/papers/qualia.html", read: part}
   2: {title: "Are You Living in a Computer Simulation?", who: Nick Bostrom, year: 2003, url: "https://simulation-argument.com/simulation.pdf", read: part}
@@ -30,294 +30,185 @@ sources:
   21: {title: "Subjective Experience in AI Systems: What Do AI Researchers and the Public Believe?", who: "Noemi Dreksler and others", year: 2025, url: "https://arxiv.org/pdf/2506.11945", read: part}
   22: {title: "Why the simulation hypothesis is pseudoscience", who: "Sabine Hossenfelder, Big Think", url: "https://bigthink.com/thinking/why-the-simulation-hypothesis-is-pseudoscience/", read: full}
   23: {title: "Taking AI Welfare Seriously", who: "Robert Long, Jeff Sebo and others", year: 2024, url: "https://arxiv.org/abs/2411.00986", read: abstract}
-  24: {title: "Reality+ (book page)", who: David Chalmers, year: 2022, url: "https://consc.net/reality/", read: part}
-  25: {title: "Permutation City", who: Wikipedia, url: "https://en.wikipedia.org/wiki/Permutation_City", read: part}
-  26: {title: "Being You: A New Science of Consciousness", who: Wikipedia, url: "https://en.wikipedia.org/wiki/Being_You", read: part}
 ---
 ## Hook
 
-Nobody knows. Bostrom's simulation argument only works if a program running on a computer can feel something, and he assumes it can. The people who study consciousness for a living split three ways: yes, no, or only on the right kind of hardware.
+Suppose a computer ran a copy of you, accurate down to the connections in your brain, and the copy stubbed its toe: would anything actually hurt?
 
-## Verdict
+The copy would yell and hop around just as you would. That tells you what it does. It doesn't tell you whether anything is felt behind the yell.
 
-The question is open, and it has more weight than most on this list. If simulated minds can't feel, the simulation argument has no minds to count. If they can, it goes ahead as before. [2]
+A well-known argument that we may be living in a computer simulation takes it for granted that the answer is yes. People who have spent years on the question don't agree that it is.
 
-Where the people stand, as far as I can measure it: functionalists, who say what a mind does is what counts, are the largest single group of philosophers in the 2020 survey, at a third. Most consciousness researchers in a 2018 to 2019 survey said machines could be conscious. Neither number says anything about a simulation specifically. [19, 20]
+## What the question is asking
 
-My rating of the simulation link is Strong, and it needs explaining. It's strong because the argument depends on it, not because it points to a simulation. It's a gate the argument must pass through. The answer doesn't depend on whether you're simulated, and it doesn't tell you whether you are.
+When you stub your toe, several things happen. A signal travels to your brain, you pull your foot back, you say something rude. You could describe all of that from the outside.
 
-My read: nothing here favours the thought experiments over the theory-heavy views or the other way round. Chalmers's replacement argument is the best case for "yes" and Seth's life-based view is the best case for "no". Both admit they have no knock-down argument. [1, 15]
+There's also the hurting. It feels like something to be you at that moment. Philosophers and scientists call this consciousness: there is something it is like to be you, while there is presumably nothing it is like to be a chair. [1]
 
-## The theory
+So the question about the copy isn't whether it's clever, or whether it acts upset. It's whether there is anyone in there having the experience, or whether all of that activity goes on "in the dark".
 
-The question is whether consciousness depends on what a system is made of or only on what it does. Five positions, each as its holders put it.
+This matters for the [simulation argument](phl-1-bostrom-multiverse.md), published by the philosopher Nick Bostrom in 2003. He argued that at least one of three things is true. Almost no civilization like ours survives to become enormously advanced, or almost none that does runs many simulations of its ancestors, or we are almost certainly living in one. [2]
 
-### Computational functionalism and substrate independence
+The third option comes from counting. If there are vastly more simulated people with experiences like yours than original ones, you're probably one of the simulated ones. But a simulated person only goes into that count if they have experiences at all.
 
-What matters is the pattern of causes and effects, not the material. A silicon chip that does what a neuron does should do the same for experience. Bostrom writes that silicon processors "could in principle do the trick as well". [2] The 2023 Butlin report states it plainly: "performing computations of the right kind is necessary and sufficient for consciousness", adopted as a working hypothesis. They call it mainstream but disputed, and say they use it because, unlike its rivals, it makes the question testable on AI. [7]
+Bostrom says so openly. He assumes that "a computer running a suitable program would be conscious", notes that this is not entirely uncontroversial, and takes it as given. [2] Whether that assumption is true is the whole question.
 
-Chalmers gives it a sharper form called organizational invariance: any system with the same fine-grained functional organization has qualitatively identical experiences. [1] The Stanford Encyclopedia reports his rule for simulation: a simulation of X can be an X when being an X depends only on organization. It adds that the line between simulation and the real thing blurs for artificial hearts and artificial limbs. [5]
+## Is a mind something you do, or something you're made of?
 
-How strong: Contested. It's the most common single view among philosophers of mind in the 2020 survey, but only at 33% of those who answered, and it has been argued over for decades. [6, 19]
+Think about a computer that simulates a rainstorm. It can predict where the rain will fall, but nothing inside the machine gets wet.
 
-### Chalmers on fading and dancing qualia
+Now think about a computer that adds 2 and 2. It doesn't produce a mere imitation of addition. It adds, because adding is nothing more than following the right steps, and it makes no difference what does the following.
 
-This is the best argument for the position above, so it gets its own entry. Suppose a silicon chip that works exactly like a neuron replaces one neuron at a time. Chalmers says there are only three ways it can end. Experience could vanish suddenly at some arbitrary neuron. It could fade while the person keeps saying everything is vivid. Or it doesn't change at all. [1]
+![Two rows. In the top row a real storm is wet and a simulated storm on a computer is dry. In the bottom row a person adding and a computer adding both get 4, a real sum.](mnd-2-step-storm.svg "A simulated storm isn't wet, but a computer's sum is a real sum. The question is which of these a mind is more like. A simplified diagram.")
 
-The first needs a sudden jump in nature's laws from one neuron. The second makes the person "utterly out of touch with his conscious experience" while being fully rational. Chalmers finds both implausible and concludes experience stays. [1]
+If consciousness is like addition, then running the right steps produces it, in brain tissue or in silicon. If it's like rain, then a computer can describe it in perfect detail and still not have any.
 
-The dancing version targets the claim that a silicon copy might have different experiences, such as seeing blue for red. Install a backup silicon circuit in your head with a switch. If the experience changed when you flip the switch, your qualia would flip while you went about your business "not noticing anything unusual". [1]
+The first view is called functionalism: what makes something a thought or a pain is the job it does inside a system, not what the system is made of. [6] The version that matters here says the job is a computation, so that performing the right computations is all consciousness needs, whatever performs them. [7] You will also see this idea called substrate independence, where the "substrate" is the physical stuff doing the work. Bostrom's way of putting it is that silicon processors "could in principle do the trick as well". [2]
 
-Chalmers is careful about what this shows. He says the arguments "do not constitute conclusive proof", that they are plausibility arguments, and that they establish only that functional organization suffices "with natural necessity", not that it's logically necessary. [1]
+His argument doesn't need the boldest form of the idea. It needs only that copying the computations of a human brain "in suitably fine-grained detail, such as on the level of individual synapses" would be enough to produce experience. [2] Synapses are the junctions where one nerve cell passes signals to the next.
 
-How strong: Contested, and best read as a cost argument. Denying it means accepting something odd, and some people accept it. Searle, for one, accepts experience shrinking while behaviour stays the same. [1]
+The pictures of rain and addition show what the two sides disagree about, but they can't settle it. We know addition is only a matter of steps because we defined it that way. Nobody knows that about minds.
 
-### Integrated information theory
+## The case that the stuff doesn't matter: replace your brain one cell at a time
 
-IIT holds that consciousness depends on the actual physical cause-and-effect structure of a system, not on what it computes. Its proponents say the same input and output can come from a conscious system and an unconscious one. Their paper's conclusion: "two systems can be functionally equivalent without being phenomenally equivalent", and a digital computer can simulate a brain "without replicating our experience". [10]
+The best-known argument for the "something you do" side comes from the philosopher David Chalmers, in a paper from 1995. [1] It's a thought experiment, which means nobody has carried it out.
 
-IIT 4.0 puts it more bluntly: a computer running a program as capable as ours could do everything a conscious person does "without experiencing anything". [11] Koch's version: "it's never wet inside the computer". A perfect software model of a brain would be dark inside, he says, while a computer built with the same circuitry as the brain would have consciousness. [9] Findlay and colleagues agree that brain-like neuromorphic hardware is an open question. [10]
+Your brain is made of nerve cells called neurons, which pass signals to each other. Imagine swapping one of them for a tiny silicon chip that does exactly the same job: it receives the same signals and sends out the same ones. Then swap a second, and a third, until no neurons are left. [1]
 
-How strong: Contested, and weakened but not dead. A big preregistered test found one of IIT's key predictions failed, and the same test challenged its rival too. [12] In 2023, 124 scholars signed a letter calling IIT pseudoscience; others, including Seth, called that label inflammatory. [13] In the 2018 to 2019 survey, 44.9% of 166 consciousness researchers called IIT promising. [20] The digital-hardware verdict follows from IIT's postulates, so if IIT is wrong, the verdict has no support from this route.
+![A network of round nerve cells is replaced one cell at a time by square chips. Throughout, the speech bubble above it keeps saying the shirt is bright red.](mnd-2-step-replace.svg "Each chip does the same job as the cell it replaces, so the person keeps behaving and talking exactly as before. A simplified diagram of a thought experiment.")
 
-### Searle and the Chinese room
+Because every chip does the same job as the cell it replaced, your behavior never changes. Suppose you're at a basketball game when this starts. You keep cheering, and you keep saying how bright the red uniforms are. [1]
 
-In 1980 Searle argued that a person following rules to shuffle Chinese symbols doesn't understand Chinese, and neither does a program doing the same. The target was "Strong AI", the claim that a suitably programmed computer has cognitive states. [4, 5]
+Now ask what you experience along the way. Suppose the finished, all-chip version feels nothing. Then somewhere between the first swap and the last, your experience has to go from rich to nothing. There are two ways that could happen.
 
-Searle's reply to the version where the program simulates a brain neuron by neuron: swap the person's job for opening water valves arranged like neurons, and still nothing understands. Intentionality, he says, is "a biological phenomenon", as dependent on biochemistry as lactation or photosynthesis. "No one would suppose that we could produce milk and sugar by running a computer simulation" of them. [4] He allows that "only a machine could think", but the machine has to have the same causal powers as a brain. [4]
+It could vanish all at once, when one particular chip goes in. That would mean a single cell switches your whole experience off, and Chalmers finds that far-fetched, because it needs a sudden jump unlike anything else in the laws of nature. [1]
 
-How strong: Contested. His narrow verdict is popular: in the 2020 survey 67% said the person in the room doesn't understand and 18% said it does. [19] But the room is about understanding, not feeling, and the step from "this program doesn't understand" to "no brain simulation could" is what critics attack. Copeland argues Searle makes a simulation fallacy himself, and the water-pipe case rests on an intuition that the gradual-replacement arguments of Pylyshyn and Chalmers are built to challenge. [5]
+Or it could fade gradually. Halfway through, the red uniforms would look a washed-out pink to you, while you carried on saying they're bright red and believing it. You would be thinking clearly and still be completely wrong about what you're experiencing. Chalmers finds that far-fetched too. [1]
 
-### Biological and predictive-processing views
+![Three small graphs of how much is felt as cells are replaced. In the first it drops suddenly to nothing. In the second it slides down while the words stay the same. In the third it stays level.](mnd-2-step-options.svg "The three possibilities. Chalmers argues that the first two are implausible, which leaves the third. A simplified diagram, not data.")
 
-Anil Seth's 2025 Behavioral and Brain Sciences article argues consciousness depends on being a living organism, a view he calls biological naturalism. His conclusion: "real artificial consciousness is unlikely along current trajectories but becomes more plausible as AI becomes more brain-like and/or life-like". [14] I read only the abstract of that paper. His Noema essay gives several lines of argument, which he says can each stand without the others. [15]
+That leaves the third possibility: nothing fades and nothing vanishes. The all-chip version of you feels what you feel. [1]
 
-Our own biases push us to see minds in things that talk. Brains aren't computers: they run in continuous time, with chemistry and fields that algorithms don't capture, and it is "difficult, and likely impossible, to separate what they do from what they are". And "life (probably) matters", because every candidate for consciousness that most people agree on is also alive. He adds that he doesn't have a "knock-down argument" for that last position. [15]
+A second version targets the idea that the chips might give a different experience, say blue where you saw red. Build a chip copy of one small circuit in your brain, fit it alongside the original, and add a switch that chooses which one is in use. [1]
 
-Seth's framework is predictive processing, where the brain is a prediction engine, and the same framework shows up on the other side of the debate. The Butlin checklist counts predictive coding as one of its 14 indicators, and treats it as something a computer could do. [7] So predictive processing as a theory doesn't settle substrate. The life-based argument is an extra step on top of it.
+![A brain circuit and a chip copy of it sit side by side with a switch between them. As the switch flips, the supposed experience changes between red and blue, while the words spoken stay the same.](mnd-2-step-switch.svg "Suppose the chip circuit gave a different color experience. Flipping the switch would change what you see, and you would never remark on it. A simplified diagram of a thought experiment.")
 
-How strong: Contested, and its author says it lacks a knock-down argument. Predictive processing was rated promising by 61.3% of researchers in the survey, more than any other theory, but that doesn't mean they accept the life requirement. [20]
+If the chip circuit really produced a different experience, your world would change color each time someone flipped the switch. Yet your brain would be working just as before, so you would go about your business "not noticing anything unusual". [1] Chalmers thinks it's far more reasonable to conclude that the experience never changed.
 
-### The Butlin checklist
+His conclusion is that two systems organized the same way, in enough detail, have the same experiences. He is careful about its strength. The arguments "do not constitute conclusive proof", and they aim to show what is true given the laws of nature we have, not that it's impossible to imagine otherwise. [1]
 
-This is a method more than a position. A 2023 report by 19 authors, which Bostrom proposed to the two lead authors, takes five scientific theories plus agency and embodiment, extracts 14 "indicator properties" such as a global workspace that broadcasts information to all modules, and checks AI systems against them. [7] It excludes IIT because "it is not compatible with computational functionalism". It rejects behavioural tests as unreliable because AI systems "can be trained to mimic human behaviours while working in very different ways". [7]
+An opponent can still say no by accepting one of the odd outcomes. The philosopher John Searle considered a case in which your experience shrinks away as silicon goes in while your outward behavior stays the same, and took it to be possible. [1] Chalmers's point is that this position costs more than it first appears to.
 
-Its verdict: no current AI system looks like a strong candidate, but there are "no obvious technical barriers" to building one that meets the indicators. [7] A 2025 follow-up in Trends in Cognitive Sciences, with Chalmers among the authors, presents the method more formally and adds a "gaming problem": a system built to show an indicator doesn't thereby have it. [8]
+Notice what is being swapped. The chips are physical parts that push and pull on one another the way the cells did. Chalmers argues that the reasoning stretches further, even to a system of marks on paper, as long as that pattern of cause and effect is preserved. [1] Whether an ordinary computer running a simulation preserves it in the way that matters is where the other side digs in.
 
-How strong: Sound if you grant its starting assumption. It doesn't test that assumption, and its authors say satisfying the indicators "would not mean that such an AI system would definitely be conscious". [7]
+## The case that a program isn't enough: the Chinese room
 
-## In plain words
+In 1980 Searle proposed a thought experiment of his own. He imagines himself locked in a room. He knows no Chinese, but he has a thick set of rules, written in English, for handling Chinese characters. [4]
 
-Picture a flight simulator and an aeroplane. The simulator copies everything about flying: the controls, the instruments, the way the plane responds. Nobody thinks it can take off. Now picture a perfect simulator of a calculator. It calculates. Whether a simulated mind is like the plane or like the calculator is the question.
+People outside pass in questions written in Chinese. Searle looks up the shapes, follows the rules, and passes back other shapes. With good enough rules, his answers look exactly like those of a native speaker. [4]
 
-Functionalists say a mind is like a calculator: it's a thing you do, so anything that does it has it. Searle, Koch and Seth say a mind is more like flight or digestion, a process in a particular kind of stuff, and copying it is not doing it.
+![Slips with symbols go into a room through one slot. A person inside consults a rule book and passes different symbols out of another slot.](mnd-2-step-room.svg "The Chinese room. Sensible answers come out, but the person inside is only matching shapes. A simplified diagram of a thought experiment.")
 
-The picture breaks in two places. We know a calculator is just a function because we built it. Nobody knows that about minds, and that's the whole dispute. And the airplane comparison makes the answer sound obvious, when the point of the debate is that the answer is not.
+Yet Searle doesn't understand a word of it. He is doing just what a computer does when it runs a program, so, he argued, running a program can't by itself produce understanding. His target was what he called "strong AI", the claim that a suitably programmed computer literally has mental states such as understanding. [4, 5]
 
-## Evidence for
+You might object that real brains don't work from a rule book, so the program should copy the brain instead, neuron by neuron. Searle's answer is to give the man in the room a huge set of water pipes and valves, laid out like the connections in a Chinese speaker's brain. The rules now say which valves to open. The right answers come out, and still neither the man nor the plumbing understands Chinese. [4]
 
-### Replacing neurons one at a time
+Searle doesn't say machines can't think. He says brains are machines, and that only machines with the same causal powers as brains could think. [4] Causal powers means what a thing can actually make happen. A stomach can break down food, and a computer model of a stomach can't.
 
-Chalmers's argument is the strongest. If a silicon chip can do what a neuron does, replacing neurons gradually can't make experience vanish suddenly or fade unnoticed. [1] Opponents have to accept one of two odd things: sudden jumps, or a person who is wrong about their own experience while being fully rational. [1]
+He puts mental states in the same family as digestion or photosynthesis: something a particular kind of physical stuff does. "No one would suppose that we could produce milk and sugar by running a computer simulation" of how mammals make milk and plants make sugar. [4] He leaves open that some other chemistry might do what ours does, and calls that a question for experiment. [4]
 
-It is only an argument about what is plausible. Chalmers says so. [1]
+His narrow verdict has a lot of support. In a 2020 survey, 67% of philosophers who answered said the man in the room doesn't understand, and 18% said he does. [19]
 
-### Copies can be the real thing
+The wider conclusion is much more disputed. The room is about understanding, not about feeling, and critics attack the step from "this setup doesn't understand" to "no simulation of a brain could". The philosopher Jack Copeland argues that the step is faulty: from the fact that the man running a simulation doesn't understand, it doesn't follow that the thing he is simulating doesn't. [5] Others point back to replacing brain cells gradually, which pulls intuition the opposite way from the water pipes. [5]
 
-Searle's distinction between simulation and duplication is clear for storms and digestion. It gets less clear for artificial hearts and artificial limbs. Chalmers's rule is that a simulation counts as the real thing when the property depends only on organization. [5] The question then becomes whether consciousness is that kind of property, which is what the two sides disagree about. This one is mine: the rule is a good way to say the disagreement, not a way to settle it.
+## The case that wiring matters: integrated information theory
 
-### It's what researchers mostly assume
+Searle says the physical stuff matters but doesn't say exactly which feature of it. One theory of consciousness does. Integrated information theory, usually shortened to IIT and developed by the neuroscientist Giulio Tononi and colleagues, says that consciousness depends on how the physical parts of a system act on one another, not on what the system calculates. [10, 11]
 
-Of 166 consciousness researchers surveyed in 2018 and 2019, 67.1% said machines could have consciousness, now or later. [20] Of the philosophers who chose between five views in 2020, functionalism came first at 33.04%. [19] Neither survey asked about a digital copy of a brain. The first asked about machines in general, which includes brain-like hardware that IIT allows.
+The neuroscientist Christof Koch, a supporter, gives the flavor. In your brain one neuron can receive input from 10,000 others and send output to 10,000 more. The basic switches in an ordinary computer chip are each connected to only a few. The two can produce the same behavior while their webs of cause and effect look nothing alike. [9]
 
-### Bostrom needs less than full functionalism
+![On the left, units in a brain-like web each connect to many others and act together. On the right, a processor works through stored values one at a time. Both produce the same output.](mnd-2-step-wiring.svg "Two systems can give the same output with very different physical wiring. According to IIT, the wiring is what counts. A simplified diagram, not the theory's actual calculation.")
 
-The argument doesn't need the strong version. He writes that it needs only that "a computer running a suitable program would be conscious", and in particular that copying a brain's computation "in suitably fine-grained detail, such as on the level of individual synapses" would be enough. [2] That's a smaller claim than functionalism, and it's one that Chalmers's replacement argument supports directly.
+In 2024 a team including Tononi and Koch worked this through with small, simple systems, where the theory's measures can be calculated. A basic computer simulating another system did everything that system did, but did not share its experience as IIT measures it. They conclude that "two systems can be functionally equivalent without being phenomenally equivalent", meaning they act the same without feeling the same. [10]
 
-### Denying it needs a reason
+On this theory, a digital computer could simulate your brain neuron by neuron without reproducing your experience. [10, 11] Koch put it this way in 2014: a computer can predict a storm, "it's never wet inside the computer", and a perfect software model of a brain would likewise be dark inside. [9]
 
-Hossenfelder, a physicist who is no friend of the simulation hypothesis, says this is the least problematic part. For all we know consciousness is a property of systems that process information, so "it would require an explanation to assume that it is not possible". [22] A June 2026 preprint by Kanai and Ma makes the same move formally: "to deny consciousness to a simulation, one must identify a consciousness-relevant intrinsic causal-computational structure that the simulation fails to realize". [17] That is one team's argument and I haven't seen peer review. IIT supplies exactly such a structure, which is why it matters so much to the other side.
+IIT doesn't say that no machine could ever be conscious. A computer physically built like a brain, sometimes called neuromorphic hardware, might be. Koch said so in 2014, and the 2024 team calls it an open question. [9, 10]
 
-## Evidence against
+All of this follows if IIT is right, and that is very much in dispute. In a 2025 study with about 250 people, researchers tested IIT against a rival, the global workspace theory, which ties consciousness to information being broadcast widely across the brain. Predictions were written down in advance. One of IIT's key predictions failed, and the rival was seriously challenged too. [12] The study tested claims about human brains, not about computers.
 
-### Hardware may matter in a way programs can't capture
+In 2023, 124 scholars signed a letter calling IIT pseudoscience. Others, including some who don't support the theory, objected to the label. [13] In an earlier survey of consciousness researchers, taken in 2018 and 2019, 44.9% of 166 called IIT promising. [20] If IIT turns out to be wrong, its verdict on computers falls with it.
 
-IIT's formal result is the sharpest challenge. Under it, a conventional computer with a CPU can simulate a brain neuron by neuron and still lack the brain's physical cause-and-effect structure, so it lacks the experience. [10, 11] This is a result about a theory, not about nature, and the authors include IIT's founders. [10]
+## The case that it takes a living thing
 
-### The replacement argument may not apply
+The neuroscientist Anil Seth argues for something broader: consciousness depends on our nature as living organisms. The view is called biological naturalism. In a 2025 article he concludes that real artificial consciousness "is unlikely along current trajectories but becomes more plausible as AI becomes more brain-like and/or life-like". [14]
 
-Seth targets Chalmers directly. A neuron does metabolic jobs, and he says "the only way to seamlessly replace a biological neuron is with another biological neuron". [15] If that's true, the silicon replacement can't be a perfect functional match.
+A 2026 essay by Seth sets out several reasons. One is that we are biased: we tend to see a mind in anything that talks to us. Another is that brains aren't much like computers. A computer keeps its software cleanly separate from its hardware, while in a brain it is "difficult, and likely impossible, to separate what they do from what they are". [15]
 
-Chalmers saw this coming. If silicon can't match a neuron's function, then a silicon isomorph is impossible, and the principle doesn't apply to it. [1] That sounds like a standoff. My own read is that it moves the fight to what "same function" means. A simulation could include the metabolism, but then the question is whether simulating the chemistry is the same as having it, and that's the original question again.
+This leads Seth to an objection to Chalmers. A neuron does more than pass signals. It keeps itself alive, using energy and clearing away waste, and a chip can't take over that job. "The only way to seamlessly replace a biological neuron is with another biological neuron", Seth writes. [15]
 
-### A simulation is not the thing simulated
+Chalmers had considered the possibility that silicon can't do what a neuron does. His answer was that in that case no chip version with the same organization could be built, so his principle simply wouldn't apply to it. [1] The principle survives, but it would then tell us nothing about silicon. The dispute moves to what "doing the same job" has to include.
 
-Searle's analogy and Koch's both rest on the same intuition: a simulated storm is dry, a simulated black hole bends no space. [4, 9] Seth adds that brain models rich enough to matter are interesting because they include things that aren't computation, so "simulating the brain" doesn't automatically capture them. [15] The reply from the other side is that the intuition begs the question when applied to minds. [5, 17]
+Seth also makes the rain argument directly. A simulated rainstorm doesn't make anything wet, and a simulated digestive system digests nothing. A simulated brain would be conscious only if consciousness is a matter of computation, which is the very point in question. [15]
 
-### We can't test for it from outside
+The last reason is that life probably matters. Every case that most people agree is conscious is also alive. Seth says openly that there is no "knock-down argument" for this. [15] The observation shows where all our examples come from. It can't show where the boundary lies, because we have no agreed case of a conscious thing that isn't alive to compare.
 
-If looking and talking like a conscious person isn't enough, what is? The Butlin report says behaviour is unreliable here. [7] The 2025 follow-up adds that any indicator can be gamed. [8] A 2026 preprint by Love goes further and argues that for machines "neither attribution nor denial is scientifically adjudicable". [18] I read only the abstract. If it's right, the debate ends by being declared unanswerable.
+## Why can't we just test it?
 
-### Everything we agree is conscious is alive
+You might think the way to settle this is to ask the machine, or watch it closely. The trouble is that AI systems can be trained to mimic human behavior while working in very different ways, so acting conscious is weak evidence. [7]
 
-Seth's simplest point, which he doesn't call proof: every case most people accept as conscious is a living thing. [15] It's weak as evidence, because we have no non-living test cases at all. It tells you where the evidence is, not where the boundary is.
+A 2023 report by 19 researchers, led by Patrick Butlin and Robert Long, tried looking inside instead. They took several scientific theories of consciousness and drew from them 14 "indicator properties", features of how a system processes information. One example is a shared workspace that broadcasts information to all of a system's parts. Then they checked AI systems against the list. [7]
 
-## Existing studies
+They found no current system to be a strong candidate, and saw "no obvious technical barriers" to building one that has the indicators. [7] The chance that such a thing is on the way is taken seriously: a 2024 report by Long, Jeff Sebo and others argued there is a realistic possibility that some AI systems will be conscious, or able to act with goals of their own, in the near future. [23] Chalmers, writing in 2023, put the chance that the chatbot-style language models of the time were conscious at under 10 percent, and gave 25 percent or more to conscious, extended versions of them within a decade, while warning against taking the numbers too seriously. [16]
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Searle [4] | 1980 | Thought experiment | n/a | A program shuffling symbols doesn't understand | Disputed in 27 commentaries and since [5] |
-| Chalmers [1] | 1995 | Thought experiment | n/a | Absent and inverted qualia are very unlikely | Disputed by Searle and Seth [1, 15] |
-| Francken and others [20] | 2022 | Survey of consciousness researchers | 166 | 67.1% said machines could be conscious | One survey, from 2018 to 2019 |
-| PhilPapers [19] | 2020 | Survey of philosophers | 1,785 | Functionalism 33%, 3% yes on current AI, 39% yes on future AI | One survey |
-| Butlin and others [7] | 2023 | Review of theories | 5 theories | 14 indicators, no current AI a strong candidate | Extended in 2025 [8] |
-| Findlay and others [10] | 2024 | Formal analysis under IIT | simple Boolean systems | Digital simulation can lack the experience | IIT's own authors; not tested |
-| Cogitate [12] | 2025 | Preregistered test of IIT against workspace theory | about 250 people | One IIT prediction failed, so did one workspace prediction | Second experiment in analysis |
-| Dreksler and others [21] | 2025 | Survey of AI researchers and the public | 582 and 825 | Researchers' median chance current AI has experience: 1% | One survey |
-| Kanai and Ma [17] | 2026 | Formal argument, preprint | n/a | A matching simulation has the same properties, if theory is right | Not peer reviewed |
+The checklist has a limit built into it. It starts by assuming that the right computations are enough, because that assumption is what makes AI testable this way. The authors call it a mainstream but disputed working hypothesis, and they leave IIT out because it conflicts with it. [7] So the list can't test whether computation is enough. Its authors also say that a system with every indicator would not definitely be conscious. [7]
 
-No study has tested whether a program or a chip has experience. Eight of the nine are arguments, reviews or opinion surveys. The Cogitate test is the only experiment and it tested two theories of human brains, not machines.
+A follow-up in 2025, with Chalmers among the authors, added a warning called the gaming problem: a system can be built to show an indicator without having what the indicator was meant to reveal. [8] One researcher, Bradley Love, argued in 2026 that for machines "neither attribution nor denial is scientifically adjudicable", which means science can't rule either way. [18]
 
-### What the surveys say
+Others think progress is possible. A useful test would need theories that give different answers about a system we can actually build, with both sides stating their predictions beforehand, as in the 2025 brain study. Chalmers also wrote that performing the switch experiment on a real person is "not out of the question", though the practical difficulties would be immense. [1] Even then, the two sides might read the result differently.
 
-The PhilPapers survey asked about current AI and future AI separately. Of 1,092 philosophers who answered, 3.39% accepted or leaned to current AI systems being conscious and 82.42% rejected it. For future AI, 39.19% accepted and 26.83% rejected. [19]
+## What philosophers and researchers think
 
-Dreksler and others asked 582 AI researchers who had published in leading venues, and 825 US adults. Researchers' median chance that AI has subjective experience was 1% in 2024, 25% by 2034 and 70% by 2100. The public's were 5%, 30% and 60%. [21] Both groups say it's unlikely now and more likely than not by the end of the century. AI researchers are not consciousness scientists, and none of these surveys asked about a simulated universe.
+Opinion can't settle the question, but it shows that neither answer is a fringe view.
 
-## What people get wrong
+In the 2020 survey, philosophers chose among several accounts of consciousness. Functionalism came first, accepted or leaned toward by about 33% of the 1,020 who answered, which makes it the most popular single option and still well short of a majority. [19]
 
-### "An AI passed a test, so it's conscious"
+Asked whether current AI systems are conscious, 3% said yes or leaned that way and 82% said no. For future AI systems, 39% leaned yes and 27% leaned no. [19]
 
-The Butlin team's whole method is built on the idea that this fails: behaviour can be copied by a system working in a different way. [7] Searle's argument says the same from the other side. [4]
+Among 166 consciousness researchers surveyed at their field's conference in 2018 and 2019, 67.1% said that machines have or could in the future have consciousness. [20] That question covered machines in general, which includes the brain-like hardware IIT allows for.
 
-### "Searle proved computers can't think"
+A 2024 survey asked 582 AI researchers and 825 US adults how likely it is that AI systems have subjective experience. The researchers' middle answer was 1% for that year, 25% by 2034 and 70% by 2100. The public's was 5%, 30% and 60%. [21]
 
-His own words are narrower. He says "only a machine could think", just only machines with a brain's causal powers, and his target was programs defined by their symbols. [4] The Stanford article says the narrow argument is aimed at "Strong AI". [5]
+None of these surveys asked whether a simulated copy of a brain would be conscious, or anything about a simulated universe.
 
-### "Fading qualia proves machines can be conscious"
+| Who | When published | What kind of work | What came out |
+|---|---|---|---|
+| Searle [4] | 1980 | Thought experiment | Running a program isn't enough for understanding. Disputed from the start [5] |
+| Chalmers [1] | 1995 | Thought experiment | Same organization very probably means same experience. Disputed [15] |
+| PhilPapers [19] | 2020 | Survey of philosophers | Functionalism the most popular option, at about a third |
+| Francken and others [20] | 2022 | Survey of consciousness researchers, taken 2018 to 2019 | Two thirds said machines could be conscious |
+| Butlin and others [7] | 2023 | Review of theories, extended in 2025 [8] | No current AI a strong candidate |
+| Findlay and others [10] | 2024 | Calculation within IIT, including IIT's founder | A computer simulation can lack the experience, if IIT is right |
+| Cogitate project [12] | 2025 | Experiment on human brains | One key IIT prediction failed, and the rival theory was challenged |
+| Dreksler and others [21] | 2025 | Survey of AI researchers and the public, taken 2024 | Unlikely now, more likely than not by 2100 |
+| Kanai and Ma [17] | 2026 | Theoretical argument, not yet peer reviewed | A matching simulation would be conscious, if their premise is right |
 
-Chalmers says it doesn't. It makes the opposite view costly, and establishes at most a natural law, not a necessary truth. [1]
+## What this means for the simulation question
 
-### "IIT says AI can never be conscious"
+No study has tested whether a program or a chip has experiences. The replacement argument is the strongest reason to say yes. The reasons to say no rest on claims about wiring or life that are not established either.
 
-IIT's proponents leave room for hardware that mimics the brain's physical structure, and call it an open question. [9, 10] What IIT rules out is ordinary CPU-based computers, even when they run a perfect copy of a brain.
+You could ask who has to prove their case. The physicist Sabine Hossenfelder, a critic of the simulation hypothesis, says this assumption is not its weak point: for all we know consciousness is simply a property of certain systems that process large amounts of information, so "it would require an explanation to assume that it is not possible". [22] A 2026 paper by Ryota Kanai and Shuqin Ma, not yet peer reviewed, argues similarly that to deny a simulation consciousness you must name the relevant structure it fails to reproduce. [17] IIT claims to have named one. [10]
 
-### "Seth says AI can't be conscious"
+Seth points out what follows if the assumption fails: "the simple fact that we are conscious would rule out that we exist in a simulation". [15] You are conscious, so you couldn't be one of the programs.
 
-His abstract says it becomes more plausible as AI becomes more brain-like or life-like. [14] His Noema essay says outright that he has no knock-down argument. [15]
+That doesn't let you decide anything today, because nobody knows whether the assumption is true. It also doesn't cover every version of the idea. A host using brain-like hardware might escape the objection, although Bostrom's estimates of computing power were not made for such a machine. [2, 9, 10]
 
-### "The big consciousness experiment disproved IIT"
+Nor does a simulation have to make everyone conscious. Bostrom's own FAQ notes that simulators could render some characters in full and fill in others with shortcuts "that do not result in conscious experience". [3] So the counting depends on how many real minds a simulation holds, not on how many figures appear in it.
 
-It tested three key predictions from two theories and found IIT's sustained-synchronisation prediction failed. A co-author's message was that better experiments matter more than more theories. [12]
+The connection to the simulation hypothesis is moderate. It's direct, because Bostrom's counting can't begin without this premise, but it isn't evidence in either direction. Learning that simulated minds can feel would leave his three options standing and would not tell you that you are simulated. Learning that they can't would remove the simulated people from his count, at least for simulations that are programs on ordinary computers.
 
-## People and story
+So the copy that stubs its toe stays an open case. You can say what each answer depends on: whether experience comes with the right pattern of activity, with a particular kind of physical wiring, or only with being alive. Which of those is true is unknown. The answer also turns on [which theory of consciousness is right](phy-16-consciousness-theories.md), and the leading ones disagree about a simulated mind.
 
-Chalmers published the fading and dancing arguments in 1995 in a volume edited by Metzinger. [1] Searle's room is older: it appeared in Behavioral and Brain Sciences in 1980 with 27 commentaries, and in 1990 Searle and the Churchlands took the argument to Scientific American. [5]
+## Sources
 
-Christof Koch, an IIT proponent, framed the split in 2014 by saying the functionalist belief is held by "99 percent of people at MIT". That's rhetoric, not a count. [9] The 2023 letter calling IIT pseudoscience, signed by 124 scholars, split the field further, and Seth, who disagrees with IIT, was among those who objected to the label. [13]
-
-Bostrom proposed the project that became the Butlin report, according to the report's own acknowledgements. [7] Chalmers appears on the 2025 follow-up and on the 2025 survey of AI researchers. [8, 21] Kanai co-wrote the 2023 report and the 2026 preprint arguing that simulations can be conscious. [7, 17] The people who study this overlap more than the debate suggests. In 2024 Long, Sebo and others argued there's a realistic possibility that some AI systems will be conscious in the near future, without saying they are. [23]
-
-## Existing media
-
-I've read about these and haven't watched or read them in full.
-
-- *Reality+* by David Chalmers (2022) argues that virtual reality is genuine reality, and that a simulated world has real tables and people. [24] It assumes simulated minds are real minds, so it hands this page's question straight to the reader.
-- *Permutation City* by Greg Egan (1994) is a novel that explores the difference between a computer simulation of a person and a real person. It assumes consciousness is Turing-computable, so it takes the functionalist side as a premise. [25]
-- *Being You* by Anil Seth (2021) is a book on the author's theory of consciousness. It includes the question of machines having consciousness. [26]
-
-I'd call the thought experiments overdone: the Chinese room and the brain-in-a-vat get retold in every article. What I couldn't find is a popular treatment of the dancing qualia case, or one that sets Seth's neuron objection against Chalmers's reply. Nor a video that explains why IIT, uniquely among major theories, says a perfect brain simulation on a laptop isn't conscious.
-
-## What would prove it wrong
-
-No single result would settle it, because the theories disagree about what counts as evidence. The Butlin team says as much: a system that satisfies the indicators wouldn't be definitely conscious. [7]
-
-### Already tried
-
-- The Cogitate project tested IIT and workspace theory head to head on human brains, and each lost a prediction. [12] It says nothing about machines, and a co-author's lesson was that better experiments matter more than more theories. [12]
-- Surveys of philosophers and researchers measure opinion, not truth. [19, 20, 21]
-
-### What would move the odds
-
-My own suggestions, not from a source:
-
-- A theory-based test on which functionalism and IIT give different answers for a system we can build. This is why Findlay and others work with simple systems where the verdicts can be computed. [10]
-- An adversarial test like Cogitate that includes artificial systems, with both sides naming predictions beforehand.
-- The experiment Chalmers calls "not out of the question": install a switchable backup circuit and see what a person reports. [1] The practical difficulties are huge, and both sides could read the result their own way.
-- Better theories. Kanai and Ma's claim is that denying simulated consciousness requires naming the missing structure. [17] A named, tested structure would turn that from a challenge into a result.
-
-## Rabbit holes
-
-- Does the objection reach LLM-run agents in hypothesis A? If they run on ordinary digital hardware, IIT says no, and the Butlin checklist says current systems fall short. [10, 7] Chalmers's rough credence in 2023 for current paradigmatic language models being conscious was "under 10 percent", and he thought a conscious successor within a decade was reasonable to put at 25% or more. [16] See [AGN-13](../topics/case-against.md#agn-13) and [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md).
-- Does a simulation need conscious inhabitants at all? Bostrom's FAQ says simulators could give key people full detail and render extras with techniques "that do not result in conscious experience". [3] That makes the odds a question about who the real minds are.
-- Seth points out that if the premise fails, "the simple fact that we are conscious would rule out that we exist in a simulation". [15] That holds only for simulations on digital hardware. If the host used the right kind of hardware, as Koch and Findlay allow, the argument could run again. My own caution: Bostrom's computing estimates would need redoing for that hardware. [2, 9, 10]
-- What's the number? My own arithmetic: if you put 50% on simulated minds being able to feel, and a 99% chance on everything else in the argument, you end near 50%. The dependence is multiplicative, so this premise caps the answer.
-- Is a neuroscience theory of consciousness ever going to be decisive about machines? Love says no. [18] See [MND-1](../topics/mind-and-perception.md#mnd-1).
-- What does the simulated universe look like if the premise is true? See [PHL-1](phl-1-bostrom-multiverse.html), which covers Bostrom's counting.
-
-## Content kit
-
-### 60-second script
-
-Bostrom's simulation argument has a hidden first step. It says that if a computer simulates a brain well enough, the simulated person feels what you feel. [2]
-
-Nobody knows if that's true.
-
-One camp says feeling is about what a system does. Swap your neurons for chips one at a time, same behaviour, and Chalmers says nothing could vanish without you noticing. [1]
-
-Another camp says feeling depends on the stuff. Koch says it's never wet inside the computer. [9] Seth says it may need to be alive. [14]
-
-In the 2020 philosophy survey, a third picked functionalism. Most consciousness researchers in a 2018 survey said machines could be conscious. [19, 20]
-
-So who counts the minds? If the stuff matters, there may be no simulated minds to count, and the argument has nothing to say about you.
-
-Which would you bet on?
-
-### Slide outline
-
-1. Two identical networks, one lit, one dark
-2. The hidden step in Bostrom's argument: "a computer running a suitable program would be conscious" [2]
-3. Position 1: it's what you do (Chalmers, functionalism)
-4. The replacement thought experiment, one neuron at a time [1]
-5. Position 2: it's what you're made of (Koch, IIT)
-6. Position 3: it's being alive (Seth)
-7. Searle's Chinese room and the water pipes [4]
-8. The checklist approach: score the AI against 14 indicators [7]
-9. Where researchers actually stand: surveys [19, 20, 21]
-10. What follows for the simulation argument
-11. Close: which would you bet on?
-
-### Short quotes
-
-Each was matched against its source by the page checker.
-
-> "it's never wet inside the computer." [9]
-
-> "not noticing anything unusual" [1]
-
-> "the simple fact that we are conscious would rule out that we exist in a simulation" [15]
-
-> "it would require an explanation to assume that it is not possible" [22]
-
-### Visual ideas
-
-- The two-network picture at the top of this page. Drawn for this project, so it's free to use.
-- One neuron turning into a chip, step by step, with a dimmer switch. Needs drawing.
-- Flight simulator beside a calculator for the analogy. Needs drawing.
-- A bar of philosophers' views from the 2020 survey, using the numbers on this page.
-- Photos of Chalmers, Seth, Koch or Searle need a licence each. Check before posting.
-
-## Sources and gaps
-
-What I couldn't open or settle:
-
-- Seth's full Behavioral and Brain Sciences article. The page showed only the abstract, and the commentaries weren't open to me. The Noema essay is Seth's own summary and I've used that for the arguments.
-- Searle's full 1980 paper. I read an excerpt posted by a course, and the Stanford Encyclopedia's account of the rest.
-- The Nature paper from the Cogitate project (blocked). I used the University of Birmingham release, which is a press account.
-- The consciousness researchers' survey on its publisher's site (blocked). I read an open-access XML copy from Europe PMC, and it reports an earlier survey from 2018 and 2019.
-- A 2026 conference paper surveying perceptions of AI consciousness across fields (blocked), the Trends in Cognitive Sciences page (blocked), and an effective-altruism forum summary of the field (rate-limited). I used the open copy of the Trends paper from LSE.
-- I found no survey that asks whether a digital simulation of a brain would be conscious. The closest are the PhilPapers questions on future AI and the researchers' question on machines.
-- Koch's "99 percent of people at MIT" is a figure of speech. No source I opened measures it.
-- I read the first 40 pages of the Butlin 2023 report (88 in the full version) and only the passages on digital hardware in the IIT 4.0 paper.
-- I found no 2026 reply to Chalmers's replacement argument from the Seth side beyond the Noema essay.
-- Block's China brain and Dennett's replies come only through the Stanford Encyclopedia.
+Most of these works were read in part. Seth's 2025 journal article was open only as a summary, so the detailed arguments here come from Seth's 2026 essay, and the account of the 2025 brain study comes from a university press release.

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes gli-9-rc-0{0%,2%{opacity:0}6%,95%{opacity:1}100%{opacity:0}}
+.gli-9-rc-0{animation:gli-9-rc-0 12s linear infinite}
+@keyframes gli-9-rc-1{0%,14%{opacity:0}18%,95%{opacity:1}100%{opacity:0}}
+.gli-9-rc-1{animation:gli-9-rc-1 12s linear infinite}
+@keyframes gli-9-rc-2{0%,26%{opacity:0}30%,95%{opacity:1}100%{opacity:0}}
+.gli-9-rc-2{animation:gli-9-rc-2 12s linear infinite}
+@keyframes gli-9-rc-3{0%,38%{opacity:0}42%,95%{opacity:1}100%{opacity:0}}
+.gli-9-rc-3{animation:gli-9-rc-3 12s linear infinite}
+@keyframes gli-9-rc-4{0%,50%{opacity:0}54%,95%{opacity:1}100%{opacity:0}}
+.gli-9-rc-4{animation:gli-9-rc-4 12s linear infinite}
+@keyframes gli-9-rc-5{0%,62%{opacity:0}66%,95%{opacity:1}100%{opacity:0}}
+.gli-9-rc-5{animation:gli-9-rc-5 12s linear infinite}
+}</style>
+<text x="20" y="32" fill="#fff" font-weight="bold">When things were said, written and looked up</text><line x1="250" y1="66" x2="250" y2="426" stroke="#6f63cf" stroke-width="4"/>
+<g class="gli-9-rc-0"><text x="226" y="91" fill="#ffc62e" text-anchor="end" font-weight="bold">10 August 1901</text><circle cx="250" cy="84" r="11" fill="#ffc62e"/><text x="280" y="91" fill="#fff">The walk. Nothing is written down.</text></g>
+<g class="gli-9-rc-1"><text x="226" y="157" fill="#c4bdf3" text-anchor="end" font-weight="bold">A week later</text><circle cx="250" cy="150" r="11" fill="#c4bdf3"/><text x="280" y="157" fill="#fff">“Is the Petit Trianon haunted?” “Yes.”</text></g>
+<g class="gli-9-rc-2"><text x="226" y="223" fill="#c4bdf3" text-anchor="end" font-weight="bold">About 3 months later</text><circle cx="250" cy="216" r="11" fill="#c4bdf3"/><text x="280" y="223" fill="#fff">They compare memories, then write</text><text x="280" y="249" fill="#fff">separate accounts and start reading.</text></g>
+<g class="gli-9-rc-3"><text x="226" y="289" fill="#c4bdf3" text-anchor="end" font-weight="bold">1904 to 1910</text><circle cx="250" cy="282" r="11" fill="#c4bdf3"/><text x="280" y="289" fill="#fff">Research: books, portraits, costumes.</text><text x="280" y="315" fill="#fff">Sights are matched to the 1700s.</text></g>
+<g class="gli-9-rc-4"><text x="226" y="355" fill="#c4bdf3" text-anchor="end" font-weight="bold">1911</text><circle cx="250" cy="348" r="11" fill="#c4bdf3"/><text x="280" y="355" fill="#fff">The book is published.</text></g>
+<g class="gli-9-rc-5"><text x="226" y="421" fill="#c4bdf3" text-anchor="end" font-weight="bold">1913 and after</text><circle cx="250" cy="414" r="11" fill="#c4bdf3"/><text x="280" y="421" fill="#fff">New editions. The book grows.</text></g>
+
+</svg>

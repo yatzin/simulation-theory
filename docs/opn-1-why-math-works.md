@@ -1,11 +1,11 @@
 ---
 id: opn-1
-title: Why does maths describe the universe so well, and is that a sign it's code?
+title: Why does math describe the universe so well, and is that a sign it's code?
 covers: [opn-1, opn-2]
-updated: 2026-12-22
-phenomenon: {rating: Established, reason: "Physical laws are short and their maths predicts to many decimal places, and nobody disputes that record. Why it works is the contested part."}
+updated: 2026-12-23
+phenomenon: {rating: Established, reason: "Short physical laws have predicted results to many decimal places. Why that works is the contested part."}
 link: {rating: Weak, reason: "A short-program universe predicts what we see, but so does a plain lawful one. The 'it's code' reading adds a runner without adding anything we could check."}
-art: {file: opn-1.svg, alt: "Two lines across a violet picture: a jagged random-looking line on top, and a smooth wave below it that a short rule could redraw.", caption: "Drawn for this page. The jagged line has to be copied out point by point. The smooth wave can be regenerated from a short rule, which is what 'compressible' means."}
+art: {file: opn-1-hero.svg, alt: "A dropped object drawn at five equal moments of time. It has fallen 0, 1, 4, 9 and 16 steps. A box beside it reads: one short rule, distance grows with time times time.", caption: "One short rule gives the position of a falling object at every moment. A simplified diagram that ignores air resistance, not measured data."}
 sources:
   1: {title: "The Unreasonable Effectiveness of Mathematics in the Natural Sciences", who: Eugene Wigner, year: 1960, url: "https://www.maths.ed.ac.uk/~v1ranick/papers/wigner.pdf", read: part}
   2: {title: "The Unreasonable Effectiveness of Mathematics", who: Richard Hamming, year: 1980, url: "https://math.dartmouth.edu/~matc/MathDrama/reading/Hamming.html", read: part}
@@ -20,256 +20,171 @@ sources:
   11: {title: "PhilPapers Survey 2020: Abstract objects, Platonism or nominalism?", who: PhilPapers, year: 2020, url: "https://survey2020.philpeople.org/survey/results/4818", read: part}
   12: {title: "Large Language Models as Computable Approximations to Solomonoff Induction", who: Jun Wan and Lingrui Mei, year: 2025, url: "https://arxiv.org/pdf/2505.15784", read: abstract}
   13: {title: "Large Language Models are Shannon Lossy Compressors Not Solomonoff Induction Estimators", who: "Hector Zenil, Abicumaran Uthamacumaran and Luan Ozelim", year: 2026, url: "https://arxiv.org/pdf/2601.05280", read: abstract}
-  14: {title: "The Reasonable Ineffectiveness of Mathematics in the Biological Sciences", who: Seymour Garte and Perry Marshall, year: 2025, url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11941032/", read: abstract}
+  14: {title: "The Reasonable Ineffectiveness of Mathematics in the Biological Sciences", who: "Seymour Garte, Perry Marshall and Stuart Kauffman", year: 2025, url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11941032/", read: abstract}
 ---
 ## Hook
 
-A handful of short equations predict the behaviour of atoms, planets and light to many decimal places. In 1960 the physicist Eugene Wigner called that "something bordering on the mysterious". [1] One tempting answer is that the universe is the output of a short program, so of course maths fits. It's a fair idea with real names behind it. But a lawful universe with no programmer fits the same facts, and nothing yet separates the two.
+A few short equations predict how atoms, planets and light behave, in some cases to many decimal places. In 1960 the physicist Eugene Wigner called the usefulness of mathematics in science "something bordering on the mysterious". [1]
 
-## Verdict
+One tempting answer is that the universe is the output of a short computer program, so of course math fits it. Serious people have argued along these lines. The difficulty is that a universe that simply has laws, with no programmer anywhere, would look the same from inside.
 
-The observation is solid. The world has regularities, we've written them as short maths, and the maths keeps working on cases it wasn't built for. Wigner's own examples include a calculation of the helium atom's lowest energy that agreed with experiment to one part in ten million. [1]
+## What is so surprising
 
-The leap to "so it's code" is much weaker. Two serious versions exist. Jürgen Schmidhuber argues that one short program running every computable universe is cheaper than one program for ours alone. [3] Max Tegmark argues the universe is a mathematical structure, so maths fitting it is no surprise. [8] Both are arguments about what is simplest to assume. Neither has made a prediction that tells a program apart from a universe that simply has laws.
+Start with the fact that there's anything to describe. Drop two heavy rocks from the same height at the same moment and they land together. That's true in Pisa and everywhere else on Earth, today and last century, rain or shine. Wigner pointed out, citing the physicist Erwin Schrödinger, that it's remarkable such regularities exist in a world this complicated, and that people can find them. [1]
 
-My read: compressibility is a fact about our world, and "code" is one of several stories about it. I rate the link Weak because it's consistent with the facts but adds nothing testable.
+A law of nature is a statement of one of these regularities, and in physics the statement is mathematical. It lets you work out what will happen before it happens.
 
-## The theory
+What struck Wigner was how far the math reaches beyond the evidence it was built on. His first example is Newton's law of gravity. Newton based it on very thin observations and could check it to about 4 percent. By Wigner's time it had proved accurate to better than one ten-thousandth of a percent. [1]
 
-### Wigner's puzzle
+His second is quantum mechanics, the physics of atoms. Werner Heisenberg had worked out some odd rules for calculating, and Max Born noticed they were the same as the rules for matrices (grids of numbers) that mathematicians had developed long before. [1] The theory also reached the helium atom, a case where Heisenberg's original rules made no sense. The calculated lowest energy of helium agreed with experiment to one part in ten million. [1] "Surely in this case we 'got something out' of the equations that we did not put in," Wigner wrote. [1]
 
-In his 1959 lecture, published in 1960, Wigner noted that mathematics built for its own sake keeps turning out to fit physics. [1, 7] Complex numbers are his best case: he says "nothing in our experience suggests" them, and mathematicians took them up for the beauty of the theorems they allowed. [1] Heisenberg's rules of calculation turned out to be the matrix algebra that mathematicians had worked out long before. [1] He ends by calling it "a wonderful gift which we neither understand nor deserve". [1]
+His third is a tiny shift in the energy levels of hydrogen called the Lamb shift. The theory of it is purely mathematical, and it agreed with measurement to better than one part in a thousand. [1, 7]
 
-Wigner also points at an earlier and deeper surprise, one Schrödinger had already named: that the world has regularities at all. [1] A rock dropped in Pisa and a rock dropped here fall alike, and always did. [1] Wikipedia notes that Einstein and Whitehead had both called the success of maths in physics a mystery before Wigner. [7]
+The math that turns up is often math that was developed for other reasons. Wigner's best case is complex numbers, which involve the square root of minus one. He wrote that "nothing in our experience suggests" them, and that mathematicians pursued them for the beauty of the theorems they led to. [1] Quantum mechanics, he argued, comes close to requiring them. [1]
 
-### Compression: the idea in one line
+Wigner gave this as a lecture in 1959 and published it in 1960. Albert Einstein and the philosopher Alfred North Whitehead had already treated the success of math in physics as a mystery, but Wigner's essay became the classic statement. [7] He said there was "no rational explanation" for it, and ended by calling it "a wonderful gift which we neither understand nor deserve". [1]
 
-The Kolmogorov complexity of something is the length of the shortest computer program that produces it. [4] A string of a million ones can be produced by a few words of code, so its complexity is tiny. A string of a million coin flips has no shortcut, so the shortest program is about as long as the string itself. (That example is mine.) Complexity is not computable by any general method, but it can be bounded, and changing the programming language shifts it only by a fixed amount. [4]
+## What "short description" means
 
-Ray Solomonoff turned this into a rule for reasoning. His induction gives more prior weight to theories that have a shorter description, a formal version of Occam's razor. [5] Its prior gives every computable theory some weight, and the whole procedure can be approximated but not run exactly. [5, 6]
+The code idea rests on one observation: a huge amount of what happens can be captured by something very small. Computer scientists have a precise way of saying this.
 
-### Schmidhuber's "Great Programmer"
+Look at two strings of 32 characters. The first is "ab" repeated sixteen times. You can describe it completely with the instruction "write ab 16 times", which is 17 characters long. The second is a jumble with no visible pattern, and the only obvious way to describe it is to write "write" followed by the whole jumble, 38 characters. [4]
 
-Schmidhuber's 1997 paper starts with a playful assumption: a "Great Programmer" wrote a program that runs all possible universes, where "possible" means computable. [3] Then he counts. Almost all possible histories are random, because there are far more strings than short programs. [3] So the few lawful universes are special, and he notes: "Apparently, we live in one of the few highly regular universes." [3]
+![Two 32-character strings. The first is rebuilt, letter by letter, from the short instruction "write ab 16 times". The second has to be quoted in full inside its instruction.](opn-1-compress.svg "A patterned string can be rebuilt from an instruction shorter than itself. A jumbled one can't, as far as anyone can see. The two strings are Wikipedia's example.")
 
-His main claim is that "all universes are cheaper than just one". The program that enumerates and runs everything is very short, while one particular universe with its noise "tends to be very expensive" to specify. [3] He puts it as "More is less!" [3] His conclusion is that, by adopting the Great Programmer's point of view, "classic problems of philosophy go away". [3] The paper is a short, partly tongue-in-cheek essay. I'd read it as a thought framework rather than a worked-out theory.
+The length of the shortest computer program that produces something is called its Kolmogorov complexity. [4] A million ones in a row has very low complexity, because a few lines of code print it. A million coin flips will almost always have no shortcut, so the shortest program has to be about as long as the list of flips. Something with a much shorter program than itself is called compressible.
 
-### Tegmark's mathematical universe
+Choosing a different programming language changes the length only by a fixed amount, so the idea doesn't depend much on the language. There's also a catch: there is no general method a computer can follow to find the shortest program. [4] You can always show that something is compressible by compressing it, but if you fail you can't be sure nobody else will succeed. [4]
 
-Tegmark's 2007 paper (published 2008) runs the other way. If there's an external reality, he argues, a full description of it has to be free of human "baggage", which leaves mathematical structure. [8] So the Mathematical Universe Hypothesis (MUH) says "our physical world is an abstract mathematical structure". [8] He says that explains Wigner: maths fits because the world is maths, and "we are simply uncovering this bit by bit". [8] He also proposes that only computable structures exist, which "may help explain why our physical laws appear so simple". [8] For the longer story of this idea, see [Is the universe made of information or mathematics?](phy-10-digital-physics.md).
+Ray Solomonoff turned this into a rule for reasoning around 1960. When several theories fit what you've observed, give more weight to the ones that can be written as shorter programs. [5] It's a mathematical version of Occam's razor, the advice to prefer the simpler explanation. Every theory that a computer could calculate keeps some weight, and the full method can only be approximated, never run exactly. [5, 6]
 
-### Where "code" comes in
+The idea is still in use, including in arguments about AI. A 2025 paper argues that training a large language model (the kind of system behind chatbots) approximately carries out Solomonoff's method. [12] A paper first posted in January 2026 argues that this kind of training "cannot alone implement" it. [13] That dispute is about AI. It tells you nothing about the universe.
 
-Schmidhuber's version literally has a programmer and a computer. Tegmark's has neither, since a simulation is just another structure inside his mathematical world. [8] My distinction: "short laws" is a fact, "short program" is a model of it, and "someone ran it" is an extra claim on top. Most of this page is about the gap between the second and the third. For the simulation argument itself, see [Are we living in a simulation?](phl-1-bostrom-multiverse.md).
+A law of physics does for observations what "write ab 16 times" does for the string. Instead of listing where the rock was at every instant, you write one rule. The question is what follows from the fact that the world allows this.
 
-## In plain words
+## Three claims that are easy to blur
 
-Think of a zip file. A page of repeating text shrinks to almost nothing, and a page of random characters barely shrinks at all. The universe is like the first kind: a little rule unfolds into a huge amount of structure. The "code" reading says the zip file exists because someone zipped it.
+The first claim is that the world has short laws. That's an observation, and the record above supports it.
 
-The analogy breaks where it counts. A zip file is made from a bigger file by someone who had the original. Nothing says our laws were compressed from anything. The shortness may just be how this universe is, with no earlier, longer version and no one who packed it.
+The second is that the world can be treated as the output of a short program. This is a model: a way of describing the facts, which assumes that everything in them can be calculated by a computer.
 
-## Evidence for
+The third is that somebody actually ran that program. This is an extra claim about what exists outside the world. A short description doesn't need an author. A salt crystal repeats one simple arrangement over and over, and nobody typed it in.
 
-### Short laws, long reach
+A zip file is a useful comparison up to a point. A page of repetitive text shrinks to almost nothing when zipped, and a page of random characters barely shrinks. The universe's observations seem to be more like the first page. But a zip file was made by someone who had the long version first. Nothing shows that our laws were compressed from anything.
 
-The record is real. Wigner's cases include Newton's law of gravitation, drawn from "very scanty observations" and then right for planets, and matrix mechanics, which a few months later matched hydrogen. [1, 7] Quantum electrodynamics' Lamb shift is "a purely mathematical theory" whose agreement with calculation Wigner puts at better than one part in a thousand. [7] A few equations generating most of the structure we see is exactly what a short generating program looks like.
+## Schmidhuber's case: run every universe
 
-### Counting says lawful universes are rare
+The computer scientist Jürgen Schmidhuber published a short, playful essay in 1997 that takes the program idea all the way. It begins: suppose that long ago a "Great Programmer" wrote a program that runs every possible universe on a big computer. [3] By "possible" Schmidhuber means computable: time moves in separate steps, and the state of a universe at any step can be written down with a finite number of bits, the 0s and 1s of computing. [3] That is an assumption the essay starts from, not something anyone has found out.
 
-Schmidhuber's counting argument is plain mathematics. Short programs are scarce and random histories are plentiful, so a universe with simple laws is a very special case. [3] It's a fair point that our world belongs to the special case. It doesn't say why.
+A universe here is just the long string of symbols recording its states one after another. Some strings follow rules. Almost all don't, because there are vastly more long strings than short programs to produce them. [3]
 
-### Occam's razor has a formal version
+Here is the counting with small numbers. There are 1,024 different strings of ten 0s and 1s. Each program produces at most one string, and there are only 31 programs shorter than five bits (1 + 2 + 4 + 8 + 16 = 31). So at least 993 of the strings can't come from any program that short.
 
-Solomonoff's induction gives a precise reason to prefer shorter theories, and it's the base for a body of work on prediction. [5, 6] That the same preference keeps working in physics is, in my reading, one more way the universe behaves like a short-description world.
+![A grid of 1,024 small squares, with 31 of them highlighted.](opn-1-count.svg "Short programs are scarce. Even if each produced a different string of ten bits, they would cover only 31 of the 1,024. A simplified illustration of the counting argument.")
 
-### The mathematical-universe route predicts a kind of future finding
+The gap gets far more extreme as the strings get longer. So a universe with simple laws is a very unusual one, and Schmidhuber writes: "Apparently, we live in one of the few highly regular universes." [3]
 
-Tegmark says the MUH makes one testable prediction: more mathematical regularities remain to be found in nature. [8] That's weak, but it does say what would count as success, and physics has so far kept finding them.
+His main claim is about cost, measured as the amount of information you need to specify something. You might think that making one universe is cheaper than making all of them. He argues the opposite. The instruction "run every program" is very short. Picking out one particular universe, with all its random-looking details, "tends to be very expensive". [3] In the small example, "print every string of ten bits" is an easy instruction, while asking for one particular patternless string means writing it out.
 
-### Recent work connects compression and AI
+The big program doesn't have to finish one universe before starting the next, which it couldn't do if a universe ran forever. It takes turns. It gives every second step to the first program, every second one of the remaining steps to the second program, and so on. [3] Every step of every computable universe is reached eventually. [3]
 
-A 2025 paper argues that training a large language model approximately implements Solomonoff induction. [12] I read only the abstract and it is a theory paper, not a result about physics. It shows that compression as a principle is still being taken seriously, which isn't the same as showing it describes the universe.
+![Four rows of boxes filling in one at a time. The first universe gets every other turn, the second every fourth, the third every eighth.](opn-1-dovetail.svg "The turn-taking schedule. One short procedure eventually reaches every step of every program. A diagram of the method described in the essay.")
 
-## Evidence against
+The running time would be enormous. Schmidhuber's answer is that the Programmer is in no hurry, and that people inside a universe couldn't tell, since they only experience their own time steps. [3] So short laws don't mean a universe is cheap to run, which is [a separate question](opn-5-learned-worlds.md).
 
-### The plain explanation needs no programmer
+Real physics also contains what looks like chance: quantum theory gives only odds for many outcomes. If those outcomes were truly random and the universe went on forever, no finite program could produce just that one history. [3] The all-universes program gets around this by running every branch. [3] Schmidhuber also notes that outcomes that look random to us could come from a short rule we haven't spotted. [3]
 
-A universe with simple laws is compressible whether or not anyone wrote the laws. Kolmogorov complexity measures how short a description can be. [4] It says nothing about where the thing came from. Take the lawful world as a bare fact and every observation on this page follows. So "short laws" doesn't favour "it's code" over "it's just lawful". That's my reasoning, and I don't know of a source that argues otherwise. Schmidhuber himself notes that rules which hold for creatures inside a universe need not hold outside it, so the inside view can't settle what lies beyond. [3]
+Is our own universe run by a short program? Schmidhuber's answer uses a weighting like Solomonoff's: since our history so far has been regular, the odds favor a short program behind it. [3] He concludes that the future is then likely to stay at least partly predictable. [3] A universe that simply has stable laws would lead you to expect the same thing.
 
-### Observers can only live in a regular world
+## Tegmark's case: the universe is mathematics
 
-A world with no regularities would give no observers anything to notice, let alone write down. We ask the question from inside one of the few lawful universes, which is the point of Schmidhuber's own counting. [3] That alone doesn't make the lawfulness a selection effect, because something still has to make the lawful world exist. It does mean "we find short laws" is less surprising than "short laws exist". (My reasoning.)
+The physicist Max Tegmark reaches a related place by a different road, in a 2007 paper published in 2008, with no programmer in it. [8, 9]
 
-### We pick and shape the maths to fit
+He starts by assuming that there is a physical reality that exists independently of us. A complete description of it, he argues, couldn't depend on human words and intuitions such as "particle" or "observation", which he calls "baggage". [8] Strip all of that away and what's left is pure structure: things and the relations between them.
 
-Hamming's 1980 reply gives four partial explanations. First, "we see what we look for": we approach the world with tools that only find certain things. [2] He argues the inverse square law falls out of conservation of energy plus three-dimensional space, so measuring its exponent is partly a test of whether space is Euclidean. [2] Second, we choose the maths for the job. When scalars failed for forces, people invented vectors and then tensors, and it's "simply not true that the same mathematics works every place". [2]
+He gives a small example. Take the rules 0+0=0, 0+1=1, 1+0=1 and 1+1=0. Now write "even" for 0, "odd" for 1 and "and" for plus, and you get rules such as "odd and odd make even". The words changed and the pattern didn't. [8] That bare pattern is what mathematicians call a structure.
 
-Wikipedia adds that Ivor Grattan-Guinness thought the effectiveness "eminently reasonable", partly because much mathematics was motivated by science in the first place. [7] That cuts against Wigner's picture of maths invented in a vacuum. Michael Atiyah turned the title around, arguing physics is unreasonably effective for mathematics. [7]
+Tegmark's conclusion is that "our physical world is an abstract mathematical structure". [8] This is the Mathematical Universe Hypothesis. If it's right, Wigner's mystery dissolves: math fits the world because the world is math, and "we are simply uncovering this bit by bit". [8] More on this family of ideas is in [Is the universe made of information or mathematics?](phy-10-digital-physics.md).
 
-### The fit is patchy outside physics
+He names two predictions. One is that physics will keep finding mathematical regularities. The other is that a vast collection of other structures also exist as universes, so we should find ourselves in a fairly typical one, though he says testing this requires solving a hard problem about how to count them. [8]
 
-Hamming's third point is that science answers comparatively few questions, such as what truth, beauty and justice are. [2] A 2025 paper by Seymour Garte and Perry Marshall argues biology has "resisted the formulation of precise mathematical laws". [14] I read only the abstract, and the authors argue from a particular view of evolution that others dispute. The general point still holds: the success has been uneven, and we remember the wins.
+Computer simulations fit inside the picture as just more mathematical structures. [8] Tegmark questions whether it makes any difference to a world's existence whether anyone actually runs it on a computer. [8] So his idea doesn't say that someone is running us.
 
-### Evolution may have tuned us to a lawful world
+He also suggests that only computable structures exist, which "may help explain why our physical laws appear so simple". [8] He admits a serious problem with this addition: virtually all historically successful theories of physics break the rule, mostly because they use continuous numbers that would take infinitely many digits to write down. [8]
 
-Hamming's fourth explanation is that evolution gave us minds suited to reality. He gives it "some truth" but doesn't think survival alone explains long chains of reasoning. [2] Wigner is also doubtful, calling it "hard to believe" that natural selection produced such reasoning power. [1] So the two people who raised the puzzle aren't convinced by this answer either, but they don't rule it out. It's one of the open parts.
+The wider hypothesis is disputed. Schmidhuber objects that with infinitely many mathematical objects, you can't give them all an equal, non-zero probability. [9] The physicists Piet Hut and Mark Alford have suggested it clashes with Gödel's theorem, a result about the limits of formal proof, and Tegmark's reply leans on the computable version. [9]
 
-### The program idea leans on contested assumptions
+## Reasons the fit may be less amazing
 
-Schmidhuber assumes the universe is computable, that is, discrete steps and finite bits. [3] That's an assumption, not a finding. Kolmogorov complexity can't be computed in general, so "the shortest program for our universe" is not something anyone could look up. [4] Solomonoff's prior is only approximable. [5, 6] Schmidhuber objects to Tegmark that with infinitely many mathematical objects you can't weight them all equally. [9] His own paper reaches for a universal prior over programs for that reason. [3]
+In 1980 Richard Hamming, a mathematician who had spent decades using math in industry, answered Wigner with four partial explanations. [2, 7]
 
-### Claims that AI models do Solomonoff induction are disputed
+The first is that "we see what we look for". [2] Hamming borrows a parable from Arthur Eddington about people who fish with a net, examine the catch and conclude that there is a smallest size of fish in the sea. [2] The limit they found belongs to the net. Hamming argues that some laws are like this, put there by the tools we use to look. [2]
 
-One 2025 paper says training approximately implements Solomonoff induction. [12] A January 2026 paper says the opposite, that next-token training "cannot alone implement" it, and calls models Shannon compressors. [13] I read only both abstracts. Whichever is right, this is a question about AI, and it isn't evidence about the cosmos.
+![Fish swimming toward a net. Small fish pass through the holes and large ones are stopped. Only large fish appear in the catch.](opn-1-net.svg "The net decides what can be caught, so the catch alone misleads about the sea. Eddington's parable as Hamming retells it.")
 
-### Maths may be partly ours
+One of his examples is the inverse square law: gravity at twice the distance is a quarter as strong. Picture something spreading evenly from a point, with none lost on the way. At twice the distance it has to cover four times the area, so each patch gets a quarter as much.
 
-Philosophers are divided on whether maths exists independently of us. [10] In the 2020 PhilPapers survey of 1,639 philosophers, 38.4% accepted or leaned toward Platonism (numbers exist apart from us) and 41.9% toward nominalism (they don't). [11] A standard objection is Benacerraf's: if numbers are outside space and time, how could mathematicians reliably know about them? [10] If maths is a human tool, Wigner's puzzle shrinks, and so does the idea that maths is the universe's source code.
+![A source with areas at three distances: one square at distance 1, four at distance 2, nine at distance 3, each with strength 1, 1/4 and 1/9.](opn-1-spread.svg "The same amount spread over 1, 4 and 9 squares. A diagram of the geometry, not measured data.")
 
-## Existing studies
+Hamming argues that if you accept conservation of energy and a three-dimensional space with ordinary geometry, this is how such a force has to fall off. [2] Measuring the exponent is then largely a test of the geometry of space. [2] The argument still depends on those starting facts, and they had to be found out about the world.
 
-Mostly arguments and calculations. No lab experiment tests this question.
+His second explanation is that we choose the math to fit the job. When ordinary numbers couldn't describe forces, which have a direction, people developed vectors and then tensors. In his words, it's "simply not true that the same mathematics works every place". [2] The historian of mathematics Ivor Grattan-Guinness made a related point: much mathematics was motivated by science in the first place, so the effectiveness is reasonable. [7] The mathematician Michael Atiyah turned the puzzle around and wrote about the unreasonable effectiveness of physics in mathematics. [7]
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Wigner [1] | 1960 | Essay with worked examples | A handful of cases | Maths fits physics well, with "no rational explanation" | Not applicable |
-| Hamming [2] | 1980 | Essay | One author, engineering cases | Four partial explanations, "unanswered" | Not applicable |
-| Schmidhuber [3] | 1997 | Counting argument on programs | None | A short program for all universes is cheaper than one | Not tested |
-| Tegmark [8] | 2007 | Philosophical argument | One paper | MUH predicts more regularities | Not applicable |
-| PhilPapers [11] | 2020 | Survey | 1,639 philosophers | 38.4% Platonism, 41.9% nominalism | The survey's own 2009 comparison shows a similar split |
-| Wan and Mei [12] | 2025 | Theory and text-classification tests | One paper | LLM training approximates Solomonoff induction | Disputed by [13] |
-| Zenil and others [13] | 2026 | Theory and 26 model checkpoints | One paper | LLMs are not Solomonoff estimators | Not checked |
-| Garte and Marshall [14] | 2025 | Review essay | One paper | Biology resists precise mathematical laws | Not checked |
+This explanation has trouble with Wigner's strongest cases, where the math existed first or gave far more than was put in.
 
-## What people get wrong
+Hamming's third explanation is that science answers comparatively few questions. It has contributed nothing, he says, to what truth, beauty and justice are. [2] Success is also uneven within science. A 2025 paper by Seymour Garte, Perry Marshall and Stuart Kauffman argues that biology has "resisted the formulation of precise mathematical laws". [14] The same authors go much further and argue that life goes beyond what can be computed, a far stronger claim that is not an established result. [14]
 
-### "Compressible means someone computed it"
+His fourth is that evolution shaped our minds to fit the world. Hamming grants this "some truth" but judges that it can explain only a small part, since it's hard to see how survival would select for very long chains of reasoning. [2] Wigner had doubted it too. [1]
 
-Compressible means a short description exists. [4] A snowflake pattern has a short description and no author. Schmidhuber's own paper is a thought experiment with a Great Programmer as its premise, not a measurement that found one. [3]
-
-### "Wigner proved the universe is mathematical"
-
-He didn't. He called the fit a mystery and said we have "no rational explanation" for it. [1] He ends by calling it a gift. [1] Tegmark is the one who turns the puzzle into a claim about what exists. [8]
-
-### "Maths always works on nature"
-
-It works very well in physics and unevenly elsewhere. [2, 14] Hamming adds that we choose the maths to suit the problem. [2]
-
-### "Tegmark says we're in a simulation"
-
-His paper treats a simulation as one more mathematical structure, so the question of a builder stops mattering. [8] I covered that in [Is the universe made of information or mathematics?](phy-10-digital-physics.md).
-
-### "Short laws mean the universe is cheap to simulate"
-
-Short laws are a different thing from cheap to run. A short program can take enormous time to run, and Schmidhuber admits his all-universes program takes time. [3] Cost of running is a separate problem, covered in [Could a universe be cheap enough to simulate?](opn-5-learned-worlds.md).
-
-### "Fine-tuning and compressibility are the same puzzle"
-
-They're related but separate. One asks why the laws are lawful and short. The other asks why their constants allow life. See [Why are the constants of nature just right for life?](phy-8-fine-tuning.md).
-
-## People and story
-
-Eugene Wigner gave the lecture in 1959 as the Richard Courant Lecture at New York University, and it was published in 1960. [7] Wikipedia says Einstein and Whitehead had already puzzled over the same thing. [7]
-
-Richard Hamming, a mathematician and Turing Award winner, answered in 1980. [7] He said he left part of Wigner's title out and didn't feel he could improve on Wigner's examples. [2] His summary: after all his explanations, "the residue is still so large as to leave the question essentially unanswered". [2]
-
-Andrey Kolmogorov first published his complexity measure in 1963, and Wikipedia records that he acknowledged Solomonoff's earlier priority. [4] Solomonoff developed the inductive method around 1960. [5]
-
-Jürgen Schmidhuber wrote his Great Programmer essay in 1997, and it was later posted to arXiv in 1999. [3] Max Tegmark's 2007 paper came out as a sequel to one he wrote in 1996, and his 2014 book *Our Mathematical Universe* took the idea to a general audience. [8, 9] Piet Hut and Mark Alford questioned it on Gödel grounds, and Tegmark answered by limiting existence to computable structures. [9]
-
-## Existing media
-
-I haven't watched or listened to anything for this page, so I name no videos or podcasts. What I opened and read:
-
-- Wigner's 1960 essay. Short, clearly written, and it is the original. [1]
-- Hamming's 1980 reply. Plain and sceptical, with engineer's examples. [2]
-- Schmidhuber's 1997 essay. Light in tone and easy to follow in the first pages. [3]
-- Tegmark's 2007 paper. Technical in places, but the introduction is readable. [8]
-- The Stanford Encyclopedia entry on Platonism, for the philosophy side. [10]
-
-Overdone: the "universe is made of maths" line, often presented as Wigner's own view. Not covered in anything I found: a side-by-side of Hamming's four explanations against Wigner's examples, case by case.
-
-## What would prove it wrong
-
-### Already tried
-
-Nothing has been aimed at the idea directly. The record so far is that physics keeps finding regularities, which is what both a program and a plain lawful universe predict. The partial failures are in other fields. [2, 14]
-
-### Could still be done
-
-- Show that nature has truly random behaviour. Schmidhuber says an infinite universe with true randomness couldn't come from a finite algorithm that computes only it. His reply is that the program runs every noisy branch too. [3]
-- For Tegmark's MUH: say what a result against it would look like. He offers only "more regularities". [8]
-- Count the cases. Take mathematics invented for its own sake, and check how many turned out to fit physics against how many never did. Nobody has published a base rate that I found. That's the cleanest test of whether the "unreasonable" is real or a memory effect.
-- For the Solomonoff-and-AI claims: check them against each other with the same tests. [12, 13]
-
-## Rabbit holes
-
-- Is a lawful universe with no short description possible? Schmidhuber says truly random noise could not be produced by a finite algorithm that computes only that universe. [3] Quantum randomness is one place this might bite. See [Is the universe made of information or mathematics?](phy-10-digital-physics.md) and [Could we test whether we're in a simulation?](phy-12-tests.md).
-- What does a Gödel-style limit on mathematics mean for a computable universe? See [Did physicists prove in 2025 that we can't be in a simulation?](agn-4-godel-proof.md).
-- Hamming's view that the foundations of maths are better called "the top battlements" of it. [2]
-- What if the question is backwards, and physics is unreasonably effective for maths? [7]
-- Is "compressible" the right word for quantum randomness, chaotic systems and other places where short rules give long unpredictable results? (My question; I found no source.)
-
-## Content kit
-
-### 60-second script
-
-Why does maths describe the universe so well?
-
-In 1960 physicist Eugene Wigner called it "a wonderful gift which we neither understand nor deserve". [1]
-
-One answer: the universe is the output of a short program. Computer scientist Jürgen Schmidhuber pointed out that almost every possible universe is random, and ours isn't. A short program that runs them all is cheaper than one for ours alone. [3]
-
-Another: Max Tegmark says the universe is maths, so of course maths fits. [8]
-
-But a lawful universe needs no programmer. A short description is not a sign someone wrote it. Mathematician Richard Hamming gave four plain reasons the fit may be less amazing than it looks: we see what we look for, we invent the maths to match, science only answers some questions, and evolution tuned our minds. [2]
-
-So is it code? Nothing so far can tell code from law.
-
-What would you bet on?
-
-### Slide outline
-
-1. Title over the jagged line and the smooth wave
-2. Wigner, 1960: the puzzle
-3. What "compressible" means (zip file picture)
-4. Schmidhuber: the cheaper program
-5. Tegmark: the universe is maths
-6. Hamming's four reasons it's less amazing
-7. Biology as the counter-case
-8. Do philosophers think maths exists? (41.9 vs 38.4)
-9. Why a lawful universe fits equally well
-10. Close: nothing tells code from law yet
-
-### Short quotes
-
-> "something bordering on the mysterious" [1]
-
-> "a wonderful gift which we neither understand nor deserve" [1]
+Hamming himself didn't think the four added up to an answer:
 
 > "the residue is still so large as to leave the question essentially unanswered" [2]
 
-> "More is less!" [3]
+There's also a dispute underneath all this about what math is. Platonism holds that things like numbers exist independently of us, and nominalism holds that they don't. [10] In a 2020 survey of philosophers, 38.4 percent of the 1,639 who answered accepted or leaned toward Platonism and 41.9 percent toward nominalism, with the rest giving other answers. [11] One well-known objection to Platonism runs like this: if numbers are outside space and time and can't affect anything, how could mathematicians reliably know about them? [10]
 
-> "our physical world is an abstract mathematical structure" [8]
+If math is a human tool, calling it the universe's source code loses much of its appeal. Wigner's question wouldn't vanish, though, since you'd still want to know why the tool works so well.
 
-### Visual ideas
+## Can anything tell code from law?
 
-- The jagged line against the smooth wave drawn for this page. Free to reuse.
-- A zip file icon, full of repeated pattern, next to one full of noise. Needs drawing.
-- A bar showing 38.4 versus 41.9 for Platonism and nominalism. Needs drawing.
-- Portraits of Wigner, Hamming, Schmidhuber and Tegmark: check each image's licence before use. I haven't looked at any.
+Imagine two universes. In one, the laws simply hold. In the other, a computer somewhere runs a program that produces exactly the same events. Ask what someone inside could measure.
 
-## Sources and gaps
+![Two columns. One has laws with no programmer, the other laws run as a program. The boxes listing what an inhabitant measures are identical.](opn-1-two-worlds.svg "If both produce the same events, no observation inside can separate them. A diagram of the argument.")
 
-What I couldn't find, open or settle:
+Every fact in this article is compatible with both. Kolmogorov complexity measures how short a description can be, and says nothing about where the thing described came from. [4] So short laws don't favor "it's code" over "it's lawful". Preferring the simpler account doesn't rescue the program either, if the runner adds something to the story and no new prediction.
 
-- Most sources were read in part, with the sections on the key claims, not cover to cover. Items 12, 13 and 14 were abstract only.
-- Wigner's essay and Hamming's essay are the original texts. The Wikipedia pages were used for summaries and for the Grattan-Guinness and Atiyah points, and I didn't open those authors' own papers.
-- I didn't open Ellis's criticism of the MUH or Hut and Alford's Gödel paper. Both are as Wikipedia reports them. [9]
-- Schmidhuber's essay is a short opinion piece from 1997. I found no peer-reviewed test of the "all programs run" idea.
-- The PhilPapers numbers are for all respondents. The survey page says they shouldn't be compared directly with 2009. [11]
-- The full PhilPapers paper (Bourget and Chalmers) returned a 403, so I used the survey results page.
-- I didn't find the base rate of mathematics that fit physics against mathematics that didn't. If it exists, it would be the key figure.
-- No video, podcast or film was opened.
-- The most recent items I read are the January 2026 Zenil paper and the 2025 Wan paper. I found no 2025 or 2026 result that changes the core argument.
+The strongest reply is Schmidhuber's: a program that runs everything can be shorter than a description of one universe. [3] That is a reason to find the picture economical if you already accept that all those universes get run. It isn't an observation that they do.
+
+There is also a selection effect. Schmidhuber notes that learning is possible only in regular universes, and that regularity alone isn't enough. [3] A creature able to ask why the laws are simple could hardly find itself in pure noise. This makes it less surprising that we see order, though it doesn't explain why an orderly world exists. It's also a different puzzle from [why the constants of nature allow life](phy-8-fine-tuning.md).
+
+The program version does say one thing that bare lawfulness doesn't: everything must be computable. Something in nature that no program could produce would count against it. The trouble is that any set of measurements is finite, and a long enough list of random-looking results can't be shown to have no rule behind it. Schmidhuber also points out that rules binding the inhabitants of a universe need not bind whoever is outside, who could read states that the inhabitants can't. [3] Whether physics could ever be shown to be uncomputable is taken up in [a related article](agn-5-undecidable-physics.md), and proposed tests of simulation in [another](phy-12-tests.md).
+
+You could also imagine testing Wigner's puzzle itself. Take a fair sample of mathematics invented for its own sake and count how much of it later found a use in physics. A high share would be striking, and a very low one would suggest we remember the hits. The essays by Wigner and Hamming offer examples rather than a count. [1, 2] Even a surprising result would be about math and physics, and would still leave open whether anyone ran anything.
+
+## The main arguments by year
+
+None of these is an experiment about whether the universe is code. They are essays, arguments, a survey and some papers on neighboring questions.
+
+| Year | Who | What they offered | Main claim |
+|---|---|---|---|
+| 1960 | Eugene Wigner | Essay with examples from physics | The fit of math to physics has no rational explanation [1] |
+| 1980 | Richard Hamming | Essay from engineering experience | Four partial explanations, which aren't enough [2] |
+| 1997 | Jürgen Schmidhuber | Argument about computer programs | Running all universes takes less information than running one [3] |
+| 2007 | Max Tegmark | Physics and philosophy paper | The physical world is a mathematical structure [8] |
+| 2020 | PhilPapers | Survey of philosophers | Opinion on Platonism and nominalism is divided [11] |
+| 2025 | Jun Wan and Lingrui Mei | AI theory paper | Model training approximates Solomonoff's method [12] |
+| 2025 | Seymour Garte, Perry Marshall and Stuart Kauffman | Paper on biology | Biology resists precise mathematical laws [14] |
+| 2026 | Hector Zenil and others | AI theory paper with tests | Model training alone can't implement Solomonoff's method [13] |
+
+## What you can fairly say
+
+The record is solid. The world has regularities, people have written many of them as compact mathematics, and some of that mathematics has proved far more accurate than the evidence that first suggested it.
+
+Why this is so remains open. Wigner found no explanation, Hamming offered four and judged them too weak, and Tegmark's answer depends on accepting that the world is a mathematical structure. The answers aren't all rivals, and none has been shown to be right.
+
+One popular shortcut fails. "The universe can be compressed, so someone computed it" confuses a short description with an author. A second shortcut fails too. Wigner didn't say the universe is made of math. He said the fit was a mystery.
+
+The link to the simulation hypothesis (the idea that our world is a computer simulation run by someone else) is weak. Short laws are what you'd expect of a short program, so the comparison is a fair one. They are also what you'd find in a world that is simply lawful, and as long as both predict the same observations, the fit of math to nature can't choose between them. The broader case for and against living in a simulation is in [Are we living in a simulation?](phl-1-bostrom-multiverse.md).
+
+## Sources
+
+Most sources were read in part, and three (12, 13 and 14) only as summaries. The points from Grattan-Guinness, Atiyah, Hut and Alford come through Wikipedia's accounts, not their own papers.

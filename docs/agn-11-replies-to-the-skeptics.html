@@ -3,7 +3,7 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>If the simulators&#x27; physics could be anything, can the idea be tested, and does Occam&#x27;s razor favour it?</title>
+<title>If the simulators&#x27; physics could be anything, can the idea be tested, and does Occam&#x27;s razor favor it?</title>
 <style>
 /* Motion conventions for SVG graphics (full list: tools/ANIMATION.md). Plays once, only when motion is allowed.
    .a-draw  line trace; needs pathLength="1" on the element. --d delay, --t duration (default 1.4s)
@@ -19,6 +19,7 @@ header{background:#231d5c;color:#fff;scroll-margin-top:0}header a{color:var(--ac
 h1{font-size:clamp(2.7rem,9vw,6.4rem);font-weight:750;letter-spacing:-.045em;line-height:.95;max-width:11ch}
 .lede{font-size:clamp(1.2rem,2.4vw,1.55rem);line-height:1.4;max-width:38rem;margin:1.6rem 0 2.4rem;color:#dcd8fb}
 .hero-art{margin:0}.hero-art svg{display:block;width:100%;fill:#6f63cf}.hero-art .one{fill:var(--accent)}figcaption{font-size:.95rem;color:#c4bdf3;margin-top:1rem}
+.fig{margin:1.8rem 0;background:#231d5c;color:#fff;padding:1.4rem;border-radius:.4rem}.fig svg{display:block;width:100%;fill:#6f63cf}.fig .one{fill:var(--accent)}
 .verdict{background:var(--accent);color:#231d5c;scroll-margin-top:1rem}.verdict a{color:#231d5c}.verdict .in{max-width:76rem;margin:auto;padding:1.8rem 1.5rem}
 .ratings{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}.verdict h2{font-size:1.6rem;font-weight:450;letter-spacing:-.02em}.verdict b{font-weight:800}.verdict p{margin:.4rem 0 0;max-width:32rem}.verdict .more{max-width:44rem;margin-top:1rem}.verdict .more p{max-width:none;margin-top:.8rem}.verdict .more p{max-width:none}
 nav,main>section{max-width:76rem;margin:auto;padding-inline:1.5rem}nav{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;padding-top:1.3rem}
@@ -46,210 +47,218 @@ blockquote{background:#231d5c;color:#fff;margin:1.6em 0;padding:1.8rem 1.8rem .8
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 @media print{*{animation:none!important}:root{color-scheme:light}nav{display:none}.sides{display:block}header,blockquote,.verdict,.sides section{print-color-adjust:exact;-webkit-print-color-adjust:exact}blockquote,h2,h3{break-inside:avoid;break-after:avoid}}
 </style>
-<header id="hook"><div class="in"><h1>If the simulators&#x27; physics could be anything, can the idea be tested, and does Occam&#x27;s razor favour it?</h1><div class="lede"><p>Not as a whole, and the razor doesn&rsquo;t help it much. If the simulators&rsquo; physics could be anything, then no limit from our physics rules them out. That&rsquo;s also why nothing from our physics can count for them. Kipping&rsquo;s Occam&rsquo;s razor argument puts the odds at no better than 50-50.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a><span class="c">, </span><a class="c" href="#s4" aria-label="Source 4">4</a></span></p></div><figure class="hero-art"><svg role="img" aria-label="Two bars. The left one, labelled Our physics, has a solid top marked limit we can compute. The right one, labelled Their physics: unknown, is dashed with a question mark and no marked limit." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" font-family="sans-serif" font-size="20"><path class="a-fade" style="--d:0s" d="M40 40H760M40 290H760" stroke="#6f63cf" stroke-width="1"/><line class="a-draw" pathLength="1" style="--d:.2s" x1="150" y1="290" x2="150" y2="110" stroke="#c4bdf3" stroke-width="40"/><line class="a-draw" pathLength="1" style="--d:.7s" x1="100" y1="110" x2="200" y2="110" stroke="var(--accent)" stroke-width="5"/><line class="a-fade" style="--d:1s;stroke:var(--accent)" x1="560" y1="290" x2="560" y2="60" stroke-width="40" stroke-dasharray="8 10" opacity=".55"/><text class="a-fade" style="--d:1.4s;fill:var(--accent)" x="560" y="160" font-size="64" text-anchor="middle">?</text><text class="a-fade" style="--d:1.6s" x="150" y="312" text-anchor="middle" fill="#c4bdf3">Our physics</text><text class="a-fade" style="--d:1.7s" x="230" y="120" fill="#c4bdf3">limit we can compute</text><text class="a-fade" style="--d:1.8s" x="560" y="312" text-anchor="middle" fill="#c4bdf3">Their physics: unknown</text><text class="a-fade" style="--d:1.9s" x="40" y="26" fill="#c4bdf3">A limit with a height, and one without</text></svg>
-<figcaption>Why the unknown-physics reply is slippery. Limits worked out from our physics have a height. The host&#x27;s limits have none, so they can&#x27;t be used for or against.</figcaption></figure></div></header>
-<div class="verdict" id="verdict"><div class="in"><div class="ratings"><div><h2>The idea is <b>speculative</b></h2><p>These are arguments about the argument, not observations. Each reply is logically open, and none has data behind it.</p></div><div><h2>There is <b>no</b> simulation link</h2><p>Each reply protects the idea from objections without giving a reason to think it is true, and the simplicity test I found leans against it.</p></div></div><div class="more"><p>Three replies get used to defend the idea: the host&rsquo;s physics may be different, our evidence may be faked so we can&rsquo;t argue either way, and simplicity doesn&rsquo;t count against it. Each one works as a defence and none works as evidence.</p>
-<p>The unknown-physics reply is the strongest of the three. It blocks the energy argument in Vazza&rsquo;s 2025 paper, and Bostrom himself says the host&rsquo;s physics &ldquo;may or may not resemble&rdquo; ours.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a><span class="c">, </span><a class="c" href="#s2" aria-label="Source 2">2</a></span> It also removes whatever else would let you predict what the host does. The self-undermining reply is a standoff that cuts both ways.<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a><span class="c">, </span><a class="c" href="#s7" aria-label="Source 7">7</a></span> The Occam reply is a judgement call, and the one calculation I found puts &ldquo;we are simulated&rdquo; at under 50%.<span class="cs"><a class="c" href="#s4" aria-label="Source 4">4</a></span></p>
-<p>My read: the idea is safe from being refuted and, for the same reason, safe from being tested. That&rsquo;s a bad trade for a claim about the world. Bostrom&rsquo;s three-way choice still stands, since it doesn&rsquo;t need our physics to be the host&rsquo;s.<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span></p></div></div></div>
-<nav aria-label="Contents"><a href="#the-theory">The theory</a><a href="#in-plain-words">In plain words</a><a href="#evidence-for">Evidence for</a><a href="#evidence-against">Evidence against</a><a href="#existing-studies">Existing studies</a><a href="#what-people-get-wrong">What people get wrong</a><a href="#people-and-story">People and story</a><a href="#existing-media">Existing media</a><a href="#what-would-prove-it-wrong">What would prove it wrong</a><a href="#rabbit-holes">Rabbit holes</a><a href="#content-kit">Content kit</a><a href="#sources-and-gaps">Sources and gaps</a></nav>
-<main><section id="the-theory"><h2>The theory</h2><div class="b"><p>The case against has three strands, and each one has a reply.</p>
-<h3>Unknown host physics</h3>
-<p>Franco Vazza worked out the energy needed to simulate the universe, or just Earth, using known physics. His abstract says the amounts are &ldquo;entirely incompatible with physics or (literally) astronomically large&rdquo;, and that &ldquo;only universes with very different physical properties can produce some version of this Universe as a simulation&rdquo;.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span> The reply is that this is exactly what a simulation fan expects. Bostrom wrote in 2003 that the physics where the computer sits &ldquo;may or may not resemble the physics of the world that we observe&rdquo;.<span class="cs"><a class="c" href="#s2" aria-label="Source 2">2</a></span> Chalmers goes further, with creators &ldquo;outside physical space-time&rdquo;.<span class="cs"><a class="c" href="#s6" aria-label="Source 6">6</a></span></p>
-<h3>Self-undermining doubt</h3>
-<p>If we&rsquo;re simulated, the instruments and equations we use to argue about simulation could be fake. Vazza concedes in a footnote that a simulator could also feed us fake data to keep astrophysicists busy, at modest extra cost.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span> That leaves two questions. Can anyone argue from physics to a simulation, as Bostrom&rsquo;s forecasts of computing power do? And can anyone argue against it, as Vazza&rsquo;s energy sums do? Chalmers replies that being in a simulation is not sceptical in the first place. If you&rsquo;re in the Matrix, &ldquo;there are still chairs and tables&rdquo;, only with a different fundamental nature.<span class="cs"><a class="c" href="#s6" aria-label="Source 6">6</a></span></p>
-<h3>Parsimony</h3>
-<p>Occam&rsquo;s razor says to prefer the explanation that postulates less. The objection is that a simulation adds a host, a simulator and a purpose to a world that already exists. David Kipping, an astronomer, gave a Bayesian version in 2020. Because it&rsquo;s unproven that simulations can be built, he argued, the model has to count that doubt, and the chance that we are simulated comes out below 50%, rising towards 50% only as the number of simulations grows.<span class="cs"><a class="c" href="#s4" aria-label="Source 4">4</a></span> The defence is Bostrom&rsquo;s counting move: if many minds are simulated, &ldquo;simulated&rdquo; is the common case and &ldquo;original&rdquo; is the odd one.<span class="cs"><a class="c" href="#s2" aria-label="Source 2">2</a><span class="c">, </span><a class="c" href="#s3" aria-label="Source 3">3</a></span> I read that as a parsimony argument of its own, though Bostrom doesn&rsquo;t call it that.</p></div></section><section id="in-plain-words"><h2>In plain words</h2><div class="b"><p>You find a locked box on a beach and say its contents can&rsquo;t be anything you&rsquo;ve seen before. Nobody can prove you wrong. Nobody can use your claim either. A box that holds anything predicts nothing about what&rsquo;s inside.</p>
-<p>That&rsquo;s the unknown-physics reply in a sentence. It keeps the idea alive by giving up on saying what the idea implies.</p>
-<p>The analogy breaks in one place. Unlike a locked box, this one has a trail. Bostrom&rsquo;s argument still says something about the host: that its descendants are similar enough to us to care about ancestors.<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span> So the box isn&rsquo;t empty. It&rsquo;s just that the trail leads only as far as that one narrow case.</p></div></section><div class="sides"><section id="evidence-for"><h2>Evidence for</h2><div class="b"><p>This section is the best case that the replies work and the razor doesn&rsquo;t kill the idea, strongest first. It doesn&rsquo;t show we&rsquo;re simulated.</p>
-<h3>Our physics may not be their physics</h3>
-<p>We have no way to know the host&rsquo;s rules. Bostrom&rsquo;s 2003 paper says posthuman computers might use &ldquo;novel physical phenomena, not allowed for in current physical theories&rdquo;.<span class="cs"><a class="c" href="#s2" aria-label="Source 2">2</a></span> His FAQ adds that the basement universe&rsquo;s physics &ldquo;might allow for vastly more powerful computers&rdquo; than ours.<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span> Vazza himself calls saying anything consistent about other universes &ldquo;an impossible task&rdquo;.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span></p>
-<h3>Even a bounded simulator could cheat</h3>
-<p>The FAQ&rsquo;s answer to Vazza&rsquo;s whole-universe sums is that the argument never needs a full simulation. Simulators could run &ldquo;vastly more simplified simulations&rdquo; than fully comprehensive ones, filling in detail only where someone looks.<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span> That reply doesn&rsquo;t depend on exotic physics at all.</p>
-<h3>The knowledge worry has an answer</h3>
-<p>The FAQ says we can still know two conditional things from inside: if we are in a simulation, the base reality permits simulations; if not, the evidence about computing limits is true at face value. Either way the three-way choice holds.<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span> Chalmers independently says the Matrix idea is &ldquo;not a skeptical hypothesis&rdquo;.<span class="cs"><a class="c" href="#s6" aria-label="Source 6">6</a></span></p>
-<h3>Occam&rsquo;s razor is slippery</h3>
-<p>The Stanford Encyclopedia says the default razor in philosophy counts kinds of thing, not how many of each.<span class="cs"><a class="c" href="#s8" aria-label="Source 8">8</a></span> David Lewis, quoted there, recognises &ldquo;no presumption whatever in favour of quantitative parsimony&rdquo;.<span class="cs"><a class="c" href="#s8" aria-label="Source 8">8</a></span> My reasoning: by that standard, a simulation adds one more level of the same kind of thing, a computer running a world, and a thousand copies cost little. Bostrom also pushes back on Kipping&rsquo;s even prior, calling the use of indifference &ldquo;rather shaky&rdquo;.<span class="cs"><a class="c" href="#s5" aria-label="Source 5">5</a></span></p></div></section><section id="evidence-against"><h2>Evidence against</h2><div class="b"><h3>The reply empties the claim</h3>
-<p>My reasoning, partly following Birch&rsquo;s and Kipping&rsquo;s papers: Bostrom&rsquo;s argument counts descendants of civilisations like ours running ancestor simulations. The FAQ says the paper uses that case &ldquo;because the methodology is more solid&rdquo;, and admits it&rsquo;s &ldquo;unclear&rdquo; how to estimate the odds that simulators resemble us.<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span> If the host can be anything, nothing says what it would run, how often, or whether we&rsquo;d be in the count. The statement &ldquo;most observers are simulated&rdquo; then has no number behind it.</p>
-<h3>It cuts both ways</h3>
-<p>Vazza&rsquo;s own paper doesn&rsquo;t treat different physics as a free pass. He lets the constants vary over 20 orders of magnitude in a million random universes. A low-resolution Earth simulation becomes possible, but only if the constants differ from ours by orders of magnitude.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span> He still concludes that even there &ldquo;we can still robustly constrain&rdquo; what the host&rsquo;s constants would be.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span> The point stands that the reply relies on laws of the same form, and a truly different host is beyond any calculation.</p>
-<h3>Selective scepticism</h3>
-<p>Jonathan Birch argues the simulation argument needs a curious split. It trusts our evidence about the physical limits of computing and doubts our evidence about our own make-up.<span class="cs"><a class="c" href="#s7" aria-label="Source 7">7</a></span> He writes that &ldquo;there is no good reason to uphold the selective scepticism the Simulation Argument presupposes&rdquo;.<span class="cs"><a class="c" href="#s7" aria-label="Source 7">7</a></span> That&rsquo;s the self-undermining point used against the argument rather than for it. My view: the FAQ&rsquo;s two-conditional reply handles it for the computing forecasts, but not for the step from &ldquo;simulations exist&rdquo; to my own odds.<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a><span class="c">, </span><a class="c" href="#s7" aria-label="Source 7">7</a></span></p>
-<h3>The razor, in the one calculation I found, goes against it</h3>
-<p>Kipping&rsquo;s paper compares &ldquo;simulations exist&rdquo; with &ldquo;they don&rsquo;t&rdquo; and finds a Bayes factor &ldquo;approximately unity&rdquo;, with &ldquo;a slight preference&rdquo; for no simulations.<span class="cs"><a class="c" href="#s4" aria-label="Source 4">4</a></span> It adds that even-odds priors could be &ldquo;too generous&rdquo; to the simulation, since it is &ldquo;an intrinsically far more complex model&rdquo;.<span class="cs"><a class="c" href="#s4" aria-label="Source 4">4</a></span> He told Scientific American the idea is &ldquo;such an overly complicated, elaborate model&rdquo; that Occam&rsquo;s razor &ldquo;really should&rdquo; disfavour it.<span class="cs"><a class="c" href="#s5" aria-label="Source 5">5</a></span> The most generous figure he allows is one half.<span class="cs"><a class="c" href="#s4" aria-label="Source 4">4</a></span> The Bayes factor itself needs no extra penalty for complexity: MacKay&rsquo;s treatment, as summarised on Wikipedia, says a prior bias towards simpler models &ldquo;is not required&rdquo;.<span class="cs"><a class="c" href="#s9" aria-label="Source 9">9</a></span></p>
-<h3>Both sides can use the doubt</h3>
-<p>If the evidence might be faked, then the evidence for a simulation might be too. The result is a standoff and not a finding: whoever wants to use physics in an argument is trusting it, and whoever doubts it has nothing left to argue with.<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a><span class="c">, </span><a class="c" href="#s7" aria-label="Source 7">7</a></span></p></div></section></div><section id="existing-studies"><h2>Existing studies</h2><div class="b"><p>None of these are experiments on the idea. They&rsquo;re arguments and calculations, listed with what they say about the three replies.</p>
+<header id="hook"><div class="in"><h1>If the simulators&#x27; physics could be anything, can the idea be tested, and does Occam&#x27;s razor favor it?</h1><div class="lede"><p>Suppose someone tells you that our universe is a program running on a computer, and you answer that no computer could be big enough. They reply that the computer sits outside our universe, where the laws of physics might be completely different.</p>
+<p>That reply is hard to beat, and it has a price. It also leads to two more questions: whether we could ever trust evidence gathered from inside a simulation, and whether the simplest explanation is that there&rsquo;s no simulation at all.</p></div><figure class="hero-art"><svg role="img" aria-label="A box labeled our world, with rules we can study, sits inside a larger dashed box labeled the host world, where the computer runs, with a question mark for its rules." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" font-family="sans-serif" font-size="21">
+<rect x="40" y="30" width="720" height="280" rx="6" fill="none" stroke="#c4bdf3" style="stroke:#c4bdf3" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="70" y="70" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="start">Host world, where the computer runs</text>
+<text x="630" y="185" fill="var(--accent)" style="fill:var(--accent)" text-anchor="middle" font-size="90">?</text>
+<text x="630" y="235" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">its rules</text>
+<rect x="90" y="100" width="420" height="170" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="3"/>
+<text x="300" y="170" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle" font-size="28">Our world</text>
+<text x="300" y="210" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">rules we can study</text>
+<text x="300" y="240" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle" font-size="18">(everything we can measure)</text>
+</svg>
+<figcaption>The idea in one picture: our world runs on a computer in some other world. Everything we can measure is inside the small box. A simplified diagram.</figcaption></figure></div></header>
+<div class="verdict" id="verdict"><div class="in"><div class="ratings"><div><h2>The idea is <b>speculative</b></h2><p>These are arguments about the argument, not observations. Each reply is logically open, and none has data behind it.</p></div><div><h2>There is <b>no</b> simulation link</h2><p>Each reply protects the idea from objections without giving a reason to think it is true.</p></div></div><div class="more"></div></div></div>
+<nav aria-label="Contents"><a href="#what-is-being-defended">What is being defended</a><a href="#the-objection-from-energy">The objection from energy</a><a href="#reply-one-their-physics-may-be-different">Reply one: their physics may be different</a><a href="#what-the-reply-costs">What the reply costs</a><a href="#reply-two-the-evidence-might-be-fake">Reply two: the evidence might be fake</a><a href="#does-occam-s-razor-cut-the-simulation-away">Does Occam&#x27;s razor cut the simulation away?</a><a href="#putting-odds-on-it">Putting odds on it</a><a href="#can-the-idea-be-tested">Can the idea be tested?</a><a href="#where-this-leaves-the-argument">Where this leaves the argument</a><a href="#sources">Sources</a></nav>
+<main><section id="what-is-being-defended"><h2>What is being defended</h2><div class="b"><p>The simulation hypothesis is the idea that our world, including us, is a computer simulation run by someone else. The someone else is usually called the host, or the simulator, and the world where their computer sits is the host world.</p>
+<p>The best-known case for taking it seriously is the philosopher Nick Bostrom&rsquo;s simulation argument, published in 2003. Imagine that our descendants one day own enormous computers and use them to run detailed simulations of their ancestors, with conscious people inside. They could run a great many, so most beings with experiences like ours would be simulated ones, and you&rsquo;d have no inside way of telling which kind you are.<span class="cs"><a class="c" href="#s2" aria-label="Source 2">2</a></span></p>
+<p>Bostrom doesn&rsquo;t conclude from this that we&rsquo;re simulated. He concludes that at least one of three things is true. Almost no civilization like ours survives to become that advanced, or almost none that do are interested in running many such simulations, or we are almost certainly living in one.<span class="cs"><a class="c" href="#s2" aria-label="Source 2">2</a><span class="c">, </span><a class="c" href="#s3" aria-label="Source 3">3</a></span></p>
+<p>He says he would give the third a &ldquo;substantial probability&rdquo;, but he avoids naming a number, partly because a number could suggest more precision than there is.<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span> The full argument has <a href="phl-1-bostrom-multiverse.md">its own page</a>. Three challenges put it under pressure: that the computer is impossible, that our evidence may be fake, and that the story is needlessly complicated.</p></div></section><section id="the-objection-from-energy"><h2>The objection from energy</h2><div class="b"><p>Computing isn&rsquo;t free. Storing and processing information takes matter and energy, and physics sets limits on how much work a given amount of them can do. So you can ask what it would cost to simulate the world we see.</p>
+<p>In 2025 Franco Vazza, an astrophysicist at the University of Bologna, did that sum. He looked at three jobs: simulating the whole visible universe, simulating only Earth, and simulating Earth in much coarser detail, just fine enough to agree with what particle detectors have recorded.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span></p>
+<p>All three came out as out of reach. Even for the coarse copy of Earth, he found that running it would need computing power no system could supply under known physics.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span> His summary says the amounts are &ldquo;entirely incompatible with physics or (literally) astronomically large&rdquo;.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span> His sum is one attempt to settle <a href="agn-2-can-a-computer-simulate-physics.md">whether any computer could simulate the universe</a>.</p>
+<p>You may see this reported as proof that we can&rsquo;t be in a simulation. His paper&rsquo;s title does say it is &ldquo;(nearly) impossible&rdquo;. But the same summary adds that &ldquo;only universes with very different physical properties can produce some version of this Universe as a simulation&rdquo;.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span> The result rules out a host that plays by our rules. It leaves other hosts open.</p>
+<figure class="fig"><svg role="img" aria-label="Two bars for a host that shares our physics. The bar for computing needed rises far above the line marking the most that physics allows." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 355" font-family="sans-serif" font-size="21">
+<line x1="80" y1="300" x2="720" y2="300" stroke="#6f63cf" style="stroke:#6f63cf" stroke-width="2"/>
+<rect x="170" y="50" width="110" height="250" rx="6" fill="#6f63cf"/>
+<text x="225" y="335" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">Computing needed</text>
+<text x="575" y="335" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">Most the host can do</text>
+<rect x="520" y="240" width="110" height="60" rx="6" fill="#c4bdf3"/>
+<line x1="120" y1="240" x2="680" y2="240" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="4"/>
+<text x="575" y="225" fill="var(--accent)" style="fill:var(--accent)" text-anchor="middle">limit from physics</text>
+<text x="400" y="30" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">Host with our physics: ruled out</text>
+</svg>
+<figcaption>A host with our physics: the job needs far more than the limit allows, so this host is ruled out. Heights are not to scale.</figcaption></figure></div></section><section id="reply-one-their-physics-may-be-different"><h2>Reply one: their physics may be different</h2><div class="b"><p>Every limit in Vazza&rsquo;s sum comes from physics measured here, inside what might be the simulation. Nothing forces the host world to share it.</p>
+<p>Defenders didn&rsquo;t invent this after the objection appeared. Bostrom wrote in 2003 that the physics where the computer sits &ldquo;may or may not resemble the physics of the world that we observe&rdquo;.<span class="cs"><a class="c" href="#s2" aria-label="Source 2">2</a></span> His published list of answers to common questions (the FAQ) adds that the host world&rsquo;s physics &ldquo;might allow for vastly more powerful computers&rdquo; than ours.<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span> The philosopher David Chalmers, in a 2003 essay, goes further and considers creators who are &ldquo;outside physical space-time&rdquo;, meaning outside the space and time we know.<span class="cs"><a class="c" href="#s6" aria-label="Source 6">6</a></span></p>
+<p>Vazza offers a picture of this himself. Imagine conscious creatures living inside the video game Pac-Man. From everything around them, they could never work out how our world functions: they wouldn&rsquo;t guess that gravity exists, or that there is a third dimension.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span> We might stand in the same relation to a host.</p>
+<figure class="fig"><svg role="img" aria-label="The same two bars, but the limit line is gone and the host&#x27;s capacity is a dashed bar with a question mark." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 355" font-family="sans-serif" font-size="21">
+<line x1="80" y1="300" x2="720" y2="300" stroke="#6f63cf" style="stroke:#6f63cf" stroke-width="2"/>
+<rect x="170" y="50" width="110" height="250" rx="6" fill="#6f63cf"/>
+<text x="225" y="335" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">Computing needed</text>
+<text x="575" y="335" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">Most the host can do</text>
+<rect x="520" y="90" width="110" height="210" rx="6" fill="none" stroke="#c4bdf3" style="stroke:#c4bdf3" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="575" y="215" fill="var(--accent)" style="fill:var(--accent)" text-anchor="middle" font-size="80">?</text>
+<text x="575" y="75" fill="var(--accent)" style="fill:var(--accent)" text-anchor="middle">no limit to draw</text>
+<text x="400" y="30" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">Host with unknown physics: can’t tell</text>
+</svg>
+<figcaption>A host with unknown physics: the job may be just as big, but there is no limit to compare it with. The energy objection can&#x27;t be applied.</figcaption></figure>
+<p>Vazza did try to go one step past our own physics. He kept the same laws but let the basic constants, such as the speed of light and the strength of gravity, take very different values. He drew a million imaginary universes, each constant ranging across 20 orders of magnitude, which means factors of ten. Some of them could run the coarse Earth, but their constants had to differ from ours by many factors of ten.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span></p>
+<p>He argues that this still tells us something about what a host would have to be like.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span> It does, for hosts whose laws have the same form as ours, and it assumes that intelligent beings could arise there, which he calls a very bold assumption. For a host with entirely different laws, he writes that guessing whether the simulation is possible appears impossible.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span></p>
+<p>There&rsquo;s a second, simpler answer to the energy sum that needs no exotic physics. Bostrom says his argument never required every atom to be computed. A simulator could leave out what nobody is looking at and fill in details when needed, much as a video game draws only what the player can see. On that ground he says critiques like Vazza&rsquo;s miss the point.<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span> It&rsquo;s a different shortcut from Vazza&rsquo;s coarse Earth, where the detail was lowered evenly, everywhere at once.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span> Whether nature shows any such shortcuts is <a href="opn-4-level-of-detail.md">a question of its own</a>, and how much computing a shortcut would save for a whole world of observers isn&rsquo;t settled.</p>
+<p>So the energy objection is weaker than the headlines suggest. The trouble is what the first reply gives up in exchange.</p></div></section><section id="what-the-reply-costs"><h2>What the reply costs</h2><div class="b"><p>A claim earns support by sticking its neck out. If a theory says some things will happen and others won&rsquo;t, then seeing the right things counts in its favor. If it&rsquo;s compatible with anything you could see, nothing you see can count for it.</p>
+<p>A host with unknown physics can have a computer of any size, running for any length of time, for any purpose. No observation is ruled out. The same move that protects the idea from our physics stops our physics from supporting it.</p>
+<figure class="fig"><svg role="img" aria-label="A dashed host box with a question mark sends arrows to three different possible worlds, all marked as allowed." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350" font-family="sans-serif" font-size="21">
+<rect x="40" y="120" width="240" height="120" rx="6" fill="none" stroke="#c4bdf3" style="stroke:#c4bdf3" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="160" y="165" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">Host, rules</text>
+<text x="160" y="192" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">unknown</text>
+<text x="160" y="225" fill="var(--accent)" style="fill:var(--accent)" text-anchor="middle" font-size="34">?</text>
+<line x1="280" y1="180" x2="470" y2="60" stroke="#6f63cf" style="stroke:#6f63cf" stroke-width="2"/>
+<circle cx="470" cy="60" r="6" fill="#c4bdf3"/>
+<rect x="480" y="30" width="280" height="60" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<text x="620" y="57" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">A world like ours</text>
+<text x="620" y="80" fill="var(--accent)" style="fill:var(--accent)" text-anchor="middle" font-size="18">allowed</text>
+<line x1="280" y1="180" x2="470" y2="180" stroke="#6f63cf" style="stroke:#6f63cf" stroke-width="2"/>
+<circle cx="470" cy="180" r="6" fill="#c4bdf3"/>
+<rect x="480" y="150" width="280" height="60" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<text x="620" y="177" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">A world with other laws</text>
+<text x="620" y="200" fill="var(--accent)" style="fill:var(--accent)" text-anchor="middle" font-size="18">allowed</text>
+<line x1="280" y1="180" x2="470" y2="300" stroke="#6f63cf" style="stroke:#6f63cf" stroke-width="2"/>
+<circle cx="470" cy="300" r="6" fill="#c4bdf3"/>
+<rect x="480" y="270" width="280" height="60" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<text x="620" y="297" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">A world with no order</text>
+<text x="620" y="320" fill="var(--accent)" style="fill:var(--accent)" text-anchor="middle" font-size="18">allowed</text>
+</svg>
+<figcaption>If the host could work in any way at all, every kind of world fits. Finding our kind of world then tells us nothing about the host.</figcaption></figure>
+<p>It also strains Bostrom&rsquo;s own argument, which counts simulations run by civilizations that grew out of ones like ours. His FAQ says the original paper concentrated on simulations of ancestors because the method is &ldquo;more solid&rdquo; for that case, and that it&rsquo;s unclear how to estimate the chance that simulators are similar to us.<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span> If the host can be anything at all, nothing says what it would run or how often, and &ldquo;most observers are simulated&rdquo; has no number behind it.</p>
+<p>This doesn&rsquo;t empty the idea completely. Bostrom&rsquo;s three-way choice is still a statement about what follows if civilizations like ours go on to run simulations, and it holds up because it talks about a particular kind of host. The more that host&rsquo;s world resembles ours, the more there is to say about it, and the more squarely objections like Vazza&rsquo;s apply. Bostrom leaves open how alike the two worlds are.<span class="cs"><a class="c" href="#s2" aria-label="Source 2">2</a><span class="c">, </span><a class="c" href="#s3" aria-label="Source 3">3</a></span></p></div></section><section id="reply-two-the-evidence-might-be-fake"><h2>Reply two: the evidence might be fake</h2><div class="b"><p>Here the challenge runs the other way. If we&rsquo;re simulated, then our telescopes, instruments and measurements are all part of the program, and the host could make them report anything.</p>
+<p>Vazza grants this in passing. A simulator able to run Earth could also spend a little extra computing on fake data to keep astronomers busy.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span> That would undo his own objection. It seems to undo Bostrom&rsquo;s argument too, because the claim that future computers could run many simulations also rests on physics measured here.</p>
+<p>Bostrom answers by splitting the question into two cases. If we are in a simulation, then the host world evidently allows simulations. If we aren&rsquo;t, then our measurements mean what they appear to mean, and they suggest advanced civilizations could run enormous numbers of them. Either way, he says, his three-way choice holds.<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span></p>
+<figure class="fig"><svg role="img" aria-label="A diagram that splits into two cases, we are simulated or we are not, with both leading to Bostrom&#x27;s three-way choice. A note on the first branch says Birch disputes the step to your own odds." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="sans-serif" font-size="21">
+<rect x="250" y="20" width="300" height="56" rx="6" fill="none" stroke="#c4bdf3" style="stroke:#c4bdf3" stroke-width="2"/>
+<text x="400" y="55" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">Are we simulated?</text>
+<line x1="330" y1="76" x2="200" y2="130" stroke="#6f63cf" style="stroke:#6f63cf" stroke-width="2"/>
+<line x1="470" y1="76" x2="600" y2="130" stroke="#6f63cf" style="stroke:#6f63cf" stroke-width="2"/>
+<rect x="40" y="130" width="320" height="110" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<text x="200" y="165" fill="var(--accent)" style="fill:var(--accent)" text-anchor="middle" font-size="26">Yes</text>
+<text x="200" y="197" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">Then the host world</text>
+<text x="200" y="223" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">allows simulations</text>
+<rect x="440" y="130" width="320" height="110" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<text x="600" y="165" fill="var(--accent)" style="fill:var(--accent)" text-anchor="middle" font-size="26">No</text>
+<text x="600" y="197" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">Then our evidence about</text>
+<text x="600" y="223" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">computing means what it says</text>
+<line x1="200" y1="240" x2="330" y2="320" stroke="#6f63cf" style="stroke:#6f63cf" stroke-width="2"/>
+<line x1="600" y1="240" x2="470" y2="320" stroke="#6f63cf" style="stroke:#6f63cf" stroke-width="2"/>
+<rect x="200" y="320" width="400" height="60" rx="6" fill="none" stroke="#c4bdf3" style="stroke:#c4bdf3" stroke-width="3"/>
+<text x="400" y="357" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">The three-way choice holds</text>
+<text x="40" y="285" fill="var(--accent)" style="fill:var(--accent)" text-anchor="start">Birch (2013) disputes</text>
+<text x="40" y="311" fill="var(--accent)" style="fill:var(--accent)" text-anchor="start">the step to your odds</text>
+</svg>
+<figcaption>Bostrom&#x27;s two-case answer. Birch, writing in 2013 about the original argument, disputes the step from this choice to your own odds.</figcaption></figure>
+<p>The philosopher Jonathan Birch had raised a sharper version of the worry in 2013. To get from &ldquo;most observers are simulated&rdquo; to &ldquo;so I probably am&rdquo;, you have to suppose that nothing you know helps you tell which group you&rsquo;re in. Bostrom compares it to a stretch of DNA with no visible effect: if 60% of people carry it and you know nothing else about yourself, you should put your own chance at 60%.<span class="cs"><a class="c" href="#s2" aria-label="Source 2">2</a><span class="c">, </span><a class="c" href="#s7" aria-label="Source 7">7</a></span></p>
+<p>Birch&rsquo;s point is that this asks you to know very little. You would have to treat your evidence that you have two real hands as worthless, while still trusting your evidence about the deepest physical limits of computers. He sees no good reason for that mix, which he calls selective skepticism, and so no good reason to accept the argument&rsquo;s conclusion.<span class="cs"><a class="c" href="#s7" aria-label="Source 7">7</a></span></p>
+<p>He also questions the left branch of the diagram. If we&rsquo;re simulated, the true limits on computing might be tighter than they look to us. The host might barely manage to simulate us once, and then it wouldn&rsquo;t follow that most beings like us are simulated.<span class="cs"><a class="c" href="#s7" aria-label="Source 7">7</a></span></p>
+<p>David Chalmers takes a different line. Picture yourself in the Matrix, the film&rsquo;s computer-generated world, all your life. Chalmers argues that your beliefs wouldn&rsquo;t mostly be false: &ldquo;there are still chairs and tables&rdquo;, but what they are ultimately made of is different from what you thought.<span class="cs"><a class="c" href="#s6" aria-label="Source 6">6</a></span> On this view, being simulated is a claim about what underlies reality, and it doesn&rsquo;t wreck everyday knowledge. It also doesn&rsquo;t tell you what the host&rsquo;s physics is, which is the thing Vazza and Bostrom are arguing about.</p>
+<p>Put together, this reply ends in a standoff. Anyone who uses physics to argue against a simulation is trusting that physics, and so is anyone who uses it to argue for one. Doubting it takes the evidence away from both.<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a><span class="c">, </span><a class="c" href="#s7" aria-label="Source 7">7</a></span></p></div></section><section id="does-occam-s-razor-cut-the-simulation-away"><h2>Does Occam&#x27;s razor cut the simulation away?</h2><div class="b"><p>Occam&rsquo;s razor is a rule of thumb named after William of Ockham, a 14th-century thinker: when two explanations account for the same facts, prefer the one that assumes less.<span class="cs"><a class="c" href="#s9" aria-label="Source 9">9</a></span> A lawn is wet. Rain explains it, and so does rain plus a neighbor who also secretly watered it. Without a reason to suspect the neighbor, you go with rain.</p>
+<p>The simulation story looks like an obvious target. It takes the world we already have and adds a host world, a computer and someone with a motive for running it.</p>
+<p>It&rsquo;s less simple than that, because &ldquo;assumes less&rdquo; can mean two things. It can mean fewer kinds of thing or fewer individual things. According to the Stanford Encyclopedia of Philosophy, philosophers usually mean kinds.<span class="cs"><a class="c" href="#s8" aria-label="Source 8">8</a></span> The philosopher David Lewis wrote that he saw &ldquo;no presumption whatever in favour of quantitative parsimony&rdquo;, that is, in preferring fewer items of a kind you already accept.<span class="cs"><a class="c" href="#s8" aria-label="Source 8">8</a></span></p>
+<p>A defender can use this. If the host is just people with computers, running a thousand simulated worlds adds many copies but hardly any new kinds of thing. The trouble is that this host is the one with familiar physics, the one Vazza&rsquo;s sums apply to. A host with unknown physics escapes the sums, but it is plainly something new, and the razor counts that. The two defenses pull against each other.</p>
+<p>Bostrom&rsquo;s counting offers another answer: if many simulated minds exist, then being simulated is the ordinary case and being original is the odd one.<span class="cs"><a class="c" href="#s2" aria-label="Source 2">2</a><span class="c">, </span><a class="c" href="#s3" aria-label="Source 3">3</a></span> That works once you accept that the simulations exist. The razor&rsquo;s question is whether to accept it.</p>
+<p>The razor is also only a guide. It applies when explanations fit the facts equally well, and it can&rsquo;t show that the simpler one is true.<span class="cs"><a class="c" href="#s8" aria-label="Source 8">8</a><span class="c">, </span><a class="c" href="#s9" aria-label="Source 9">9</a></span> So the objection can&rsquo;t be settled by saying &ldquo;simplest wins&rdquo;. Someone has to weigh the odds.</p></div></section><section id="putting-odds-on-it"><h2>Putting odds on it</h2><div class="b"><p>David Kipping, an astronomer at Columbia University, tried that in 2020. He started by sorting Bostrom&rsquo;s three options into two possibilities. Either no one ever runs such simulations, whether because they can&rsquo;t or because they won&rsquo;t, or someone does.<span class="cs"><a class="c" href="#s4" aria-label="Source 4">4</a><span class="c">, </span><a class="c" href="#s5" aria-label="Source 5">5</a></span></p>
+<p>Nobody knows which, because nobody has shown that such simulations can be built. So Kipping gave each possibility an even start, 50% each. This is called the principle of indifference: with nothing to favor either side, split the difference.<span class="cs"><a class="c" href="#s4" aria-label="Source 4">4</a><span class="c">, </span><a class="c" href="#s5" aria-label="Source 5">5</a></span></p>
+<p>In the first half, there are no simulations, so we are certainly in an original world. In the second half there are many simulated worlds, but there is still one original world running them, and we might be in it. Add up both ways of being original and the chance comes to slightly more than half.<span class="cs"><a class="c" href="#s4" aria-label="Source 4">4</a></span></p>
+<p>Here is the sum with a number chosen only for illustration. Say the second possibility contains one original world and nine simulated ones. The chance of being original there is 1 in 10, and 1 in 10 of 50% is 5%. Add the 50% from the first half and you get 55% original, which leaves 45% simulated.</p>
+<figure class="fig"><svg role="img" aria-label="A bar split into two equal halves. The right half is then cut into ten slices, one original and nine simulated. The totals are 55 percent original and 45 percent simulated." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 410" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes agn11od-b{0%,22%{opacity:0}28%,95%{opacity:1}100%{opacity:0}}
+@keyframes agn11od-c{0%,52%{opacity:0}58%,95%{opacity:1}100%{opacity:0}}
+@keyframes agn11od-a{0%{opacity:0}5%,95%{opacity:1}100%{opacity:0}}
+.agn11od-a{animation:agn11od-a 11s linear infinite}
+.agn11od-b{animation:agn11od-b 11s linear infinite}
+.agn11od-c{animation:agn11od-c 11s linear infinite}
+}</style>
+<g class="agn11od-a">
+<text x="40" y="30" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="start">1. Start even: 50% each</text>
+<rect x="40" y="45" width="360" height="70" rx="6" fill="#6f63cf"/>
+<rect x="400" y="45" width="360" height="70" rx="6" fill="none" stroke="#c4bdf3" style="stroke:#c4bdf3" stroke-width="2"/>
+<text x="220" y="76" fill="#fff" style="fill:#fff" text-anchor="middle">No one ever simulates</text>
+<text x="220" y="103" fill="#fff" style="fill:#fff" text-anchor="middle">we are original</text>
+<text x="580" y="88" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">Someone does</text>
+</g>
+<g class="agn11od-b">
+<text x="40" y="160" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="start">2. Cut the right half into 1 original and 9 simulated worlds</text>
+<rect x="40" y="175" width="360" height="70" rx="6" fill="#6f63cf"/>
+<text x="220" y="218" fill="#fff" style="fill:#fff" text-anchor="middle">50% original</text>
+<rect x="400" y="175" width="36" height="70" rx="6" fill="#6f63cf"/>
+<rect x="438" y="175" width="32" height="70" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<rect x="474" y="175" width="32" height="70" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<rect x="510" y="175" width="32" height="70" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<rect x="546" y="175" width="32" height="70" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<rect x="582" y="175" width="32" height="70" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<rect x="618" y="175" width="32" height="70" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<rect x="654" y="175" width="32" height="70" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<rect x="690" y="175" width="32" height="70" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<rect x="726" y="175" width="32" height="70" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<text x="418" y="272" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">5%</text>
+<text x="598" y="272" fill="var(--accent)" style="fill:var(--accent)" text-anchor="middle">nine slices, 5% each = 45%</text>
+</g>
+<g class="agn11od-c">
+<text x="40" y="320" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="start">3. Add up</text>
+<rect x="40" y="335" width="396" height="60" rx="6" fill="#6f63cf"/>
+<text x="238" y="373" fill="#fff" style="fill:#fff" text-anchor="middle">original: 55%</text>
+<rect x="440" y="335" width="320" height="60" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="3"/>
+<text x="600" y="373" fill="var(--accent)" style="fill:var(--accent)" text-anchor="middle">simulated: 45%</text>
+</g>
+</svg>
+<figcaption>The sum with nine simulated worlds, a number picked for illustration.</figcaption></figure>
+<p>With 999 simulated worlds instead of nine, the result is 50.05% original and 49.95% simulated. However many you add, the chance of being simulated creeps toward one half and never passes it. That is why Kipping calls one half &ldquo;the most generous probability that can be assigned to the idea that we live inside a simulation&rdquo;.<span class="cs"><a class="c" href="#s4" aria-label="Source 4">4</a></span></p>
+<p>He also fed in one clue, that we haven&rsquo;t built any such simulations ourselves. On its own it barely favors either side, with a slight tilt toward no simulations, and it doesn&rsquo;t change the broad result.<span class="cs"><a class="c" href="#s4" aria-label="Source 4">4</a></span></p>
+<p>The razor doesn&rsquo;t appear inside this sum. It comes in at the starting line. Kipping writes that an even split could be challenged as &ldquo;too generous&rdquo; to the simulation side, because that is a far more complex account.<span class="cs"><a class="c" href="#s4" aria-label="Source 4">4</a></span> He told Scientific American that such an elaborate model &ldquo;really should&rdquo; be disfavored by Occam&rsquo;s razor.<span class="cs"><a class="c" href="#s5" aria-label="Source 5">5</a></span> If that challenge is right, the chance is lower still, but no one has a number for how much lower.</p>
+<p>There is a counterpoint from statistics. The same kind of calculation, called Bayesian, already marks down a theory that could fit almost any outcome, because it gets less credit for the particular outcome that happens. David MacKay, as summarized on Wikipedia, stresses that an extra prior bias toward simple theories &ldquo;is not required&rdquo;.<span class="cs"><a class="c" href="#s9" aria-label="Source 9">9</a></span> In Kipping&rsquo;s sum that automatic penalty is tiny, since both possibilities expect a civilization like ours not to have built a simulation yet, or very nearly so. So the result leans heavily on the starting split.</p>
+<p>Bostrom agrees that Kipping&rsquo;s answer doesn&rsquo;t conflict with his argument, but he calls the even start &ldquo;rather shaky&rdquo;. One could just as well give a third to each of his original three options, he says, or divide things another way and &ldquo;get any result one wishes&rdquo;.<span class="cs"><a class="c" href="#s5" aria-label="Source 5">5</a></span> Kipping&rsquo;s figure is what follows from his assumptions. It isn&rsquo;t a measurement.</p></div></section><section id="can-the-idea-be-tested"><h2>Can the idea be tested?</h2><div class="b"><p>Kipping&rsquo;s model has one dramatic feature. If we ever build simulations containing conscious beings, the &ldquo;no one can or will&rdquo; half is gone, and his odds swing from about even to nearly certain that we are simulated too.<span class="cs"><a class="c" href="#s4" aria-label="Source 4">4</a><span class="c">, </span><a class="c" href="#s5" aria-label="Source 5">5</a></span></p>
+<p>So some evidence could move the odds, and Bostrom says the hypothesis is testable in that sense. A window could pop up in front of you announcing that you&rsquo;re in a simulation. Less fancifully, finding that advanced civilizations almost always destroy themselves would make it less likely, and seeing our own approach that stage safely would push the other way.<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span></p>
+<p>A direct experiment is much harder. Kipping doubts the question is testable at all.<span class="cs"><a class="c" href="#s5" aria-label="Source 5">5</a></span> The computing researcher Houman Owhadi argues that a simulator with unlimited power could never be caught, so any detection has to start from one with limited resources.<span class="cs"><a class="c" href="#s5" aria-label="Source 5">5</a></span> Bostrom himself says a test looks difficult to design, partly because the simulators could fake the results.<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span></p>
+<p>A version of the idea that could be tested would have to say things that the open-ended version leaves blank. What exactly is computed, and in how much detail? What makes the program fill something in? What would an instrument read that ordinary physics says it shouldn&rsquo;t? None of the three replies answers these. Some <a href="phy-12-tests.md">proposed tests</a> pick particular answers, and such a test can only count against the kind of simulator it assumed.</p></div></section><section id="where-this-leaves-the-argument"><h2>Where this leaves the argument</h2><div class="b"><p>The first reply works as a defense. Limits worked out from our physics can&rsquo;t bind a host that doesn&rsquo;t share it. They do count against a host that does, unless it cuts corners in a way nobody has pinned down. The price is that the unlimited version predicts nothing, so it can&rsquo;t gain support from anything we observe.</p>
+<p>The second reply is a standoff. Bostrom&rsquo;s two cases keep his three-way choice alive, and Birch&rsquo;s objection to the further step, from that choice to your own odds, is a serious one. Philosophers disagree, and no observation decides between them.</p>
+<p>The razor is a judgment call. It gives no verdict by counting copies, it counts against new kinds of thing, and Kipping&rsquo;s calculation gets no higher than one half before any extra penalty for complexity, on a starting point that Bostrom rejects.</p>
+<p>As evidence that we live in a simulation, these replies add nothing. They show that several objections aren&rsquo;t knockouts, which is a different thing. A possibility that survives every objection by saying less each time is still only a possibility. What would change that is a version that commits to something: a kind of host, a shortcut it takes, and a result we&rsquo;d see if it did.</p>
 <div class="tw" tabindex="0" role="region" aria-label="Table"><table>
 <thead>
 <tr>
 <th>Who</th>
 <th>Year</th>
-<th>Method</th>
-<th>Size</th>
-<th>Result</th>
-<th>Replicated?</th>
+<th>What they did</th>
+<th>What they concluded</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Bostrom<span class="cs"><a class="c" href="#s2" aria-label="Source 2">2</a></span></td>
 <td>2003</td>
-<td>Philosophical argument, with rough computing estimates</td>
-<td>Not a data study</td>
-<td>Host physics &ldquo;may or may not&rdquo; resemble ours; focus kept on ancestor simulations</td>
-<td>Not applicable</td>
+<td>Original philosophical argument, with rough computing estimates</td>
+<td>One of three options is true; host physics &ldquo;may or may not&rdquo; resemble ours</td>
 </tr>
 <tr>
 <td>Chalmers<span class="cs"><a class="c" href="#s6" aria-label="Source 6">6</a></span></td>
 <td>2003</td>
-<td>Philosophical argument</td>
-<td>Not a data study</td>
-<td>A simulation is a metaphysical hypothesis, not a sceptical one</td>
-<td>Not applicable</td>
+<td>Philosophical essay</td>
+<td>A simulation would change what reality is made of, not make it unreal</td>
 </tr>
 <tr>
 <td>Birch<span class="cs"><a class="c" href="#s7" aria-label="Source 7">7</a></span></td>
 <td>2013</td>
-<td>Philosophical critique</td>
-<td>Not a data study</td>
-<td>The argument needs selective scepticism, with no good reason for it</td>
-<td>Not applicable</td>
+<td>Critique of Bostrom&rsquo;s argument</td>
+<td>The step to your own odds needs a doubt that isn&rsquo;t justified</td>
 </tr>
 <tr>
 <td>Kipping<span class="cs"><a class="c" href="#s4" aria-label="Source 4">4</a></span></td>
 <td>2020</td>
-<td>Bayesian model comparison of &ldquo;simulations exist&rdquo; against &ldquo;they don&rsquo;t&rdquo;</td>
-<td>Not a data study</td>
-<td>Probability of a simulation under 50%, tending to 50%</td>
-<td>Not applicable; Bostrom disputes the priors<span class="cs"><a class="c" href="#s5" aria-label="Source 5">5</a></span></td>
+<td>Original probability calculation</td>
+<td>Chance of being simulated is under one half on his assumptions</td>
 </tr>
 <tr>
 <td>Vazza<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span></td>
 <td>2025</td>
-<td>Energy and information sums from known physics, then a Monte Carlo run over constants</td>
-<td>1,000,000 random universes</td>
-<td>Only very different physics could host a simulation of Earth</td>
-<td>Not found; Bostrom&rsquo;s FAQ answers it<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span></td>
+<td>Original energy calculation from known physics</td>
+<td>A host like our universe couldn&rsquo;t do it; very different constants might</td>
 </tr>
 <tr>
 <td>Bostrom<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span></td>
 <td>2025</td>
 <td>FAQ answering objections</td>
-<td>Not a data study</td>
-<td>Simulators could use cheaper simulations; the knowledge worry fails</td>
-<td>Not applicable</td>
+<td>Cheaper simulations are enough; being simulated doesn&rsquo;t sink the argument</td>
 </tr>
 </tbody>
 </table></div>
-<p>Nobody has run a test of the unknown-physics reply, because nothing about it makes a prediction.</p></div></section><section id="what-people-get-wrong"><h2>What people get wrong</h2><div class="b"><p>The popular version on the left, and what the sources I opened say.</p>
-<div class="tw" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>The claim</th>
-<th>What the source shows</th>
-<th>Source</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>&ldquo;A physicist proved we can&rsquo;t be in a simulation.&rdquo;</td>
-<td>Vazza says it&rsquo;s impossible only if the host shares our physics. His abstract allows very different universes.</td>
-<td>Vazza<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span></td>
-</tr>
-<tr>
-<td>&ldquo;If we&rsquo;re simulated, all of physics is worthless.&rdquo;</td>
-<td>Chalmers says a simulated world is still real, and Bostrom&rsquo;s FAQ gives a two-case argument that holds either way.</td>
-<td>Chalmers<span class="cs"><a class="c" href="#s6" aria-label="Source 6">6</a></span>; Bostrom<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span></td>
-</tr>
-<tr>
-<td>&ldquo;Kipping showed we&rsquo;re probably not in a simulation.&rdquo;</td>
-<td>He showed the chance is under 50% on his priors, tending towards 50% as simulations multiply. Bostrom calls the equal priors &ldquo;rather shaky&rdquo;.</td>
-<td>Kipping<span class="cs"><a class="c" href="#s4" aria-label="Source 4">4</a></span>; Ananthaswamy<span class="cs"><a class="c" href="#s5" aria-label="Source 5">5</a></span></td>
-</tr>
-<tr>
-<td>&ldquo;Occam&rsquo;s razor says the simplest answer wins, so no simulation.&rdquo;</td>
-<td>The razor in philosophy counts kinds of thing and is a rule of thumb, not a result.</td>
-<td>Stanford Encyclopedia<span class="cs"><a class="c" href="#s8" aria-label="Source 8">8</a></span></td>
-</tr>
-<tr>
-<td>&ldquo;Bostrom says there&rsquo;s a 50% chance.&rdquo;</td>
-<td>The FAQ declines a number.</td>
-<td>Bostrom<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span></td>
-</tr>
-<tr>
-<td>&ldquo;The argument depends on our physics being the host&rsquo;s.&rdquo;</td>
-<td>Bostrom says the host&rsquo;s physics may differ, and leaves it open.</td>
-<td>Bostrom<span class="cs"><a class="c" href="#s2" aria-label="Source 2">2</a><span class="c">, </span><a class="c" href="#s3" aria-label="Source 3">3</a></span></td>
-</tr>
-</tbody>
-</table></div></div></section><section id="people-and-story"><h2>People and story</h2><div class="b"><p>Franco Vazza is an astrophysicist at the University of Bologna, and his paper is in a physics journal. His title promises to show why it is &ldquo;(nearly) impossible&rdquo; that we live in a simulation.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span> The &ldquo;nearly&rdquo; is where the replies live.</p>
-<p>David Kipping, at Columbia University, split Bostrom&rsquo;s three options into two for his 2020 paper: simulations exist, or they don&rsquo;t. He used the word &ldquo;nulliparous&rdquo; (borrowed from the vocabulary of births) for a world that doesn&rsquo;t produce simulations of its own.<span class="cs"><a class="c" href="#s4" aria-label="Source 4">4</a><span class="c">, </span><a class="c" href="#s5" aria-label="Source 5">5</a></span> Bostrom&rsquo;s reply, quoted in Scientific American, is that the indifference step is shaky because the same step could give each of the original three options a third.<span class="cs"><a class="c" href="#s5" aria-label="Source 5">5</a></span></p>
-<p>Jonathan Birch published his critique in 2013, ten years after Bostrom&rsquo;s paper.<span class="cs"><a class="c" href="#s7" aria-label="Source 7">7</a></span> David Chalmers wrote his own take in 2003 for the philosophy section of the official Matrix website.<span class="cs"><a class="c" href="#s6" aria-label="Source 6">6</a></span></p></div></section><section id="existing-media"><h2>Existing media</h2><div class="b"><p>I haven&rsquo;t opened any film, video, podcast or magazine feature for this page, and what I know of them is second-hand.</p>
-<p>Vazza&rsquo;s paper points to the 2016 Isaac Asimov Memorial Debate, a panel of physicists on this question.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span> I didn&rsquo;t open it. The Scientific American piece I did read is an article, not media I&rsquo;d rate as evidence, and it quotes both Kipping and Bostrom on the priors.<span class="cs"><a class="c" href="#s5" aria-label="Source 5">5</a></span></p>
-<p>Overdone, in my view: &ldquo;a physicist proved we&rsquo;re not a simulation&rdquo; headlines. What I couldn&rsquo;t find is any piece that puts Vazza&rsquo;s &ldquo;very different universes&rdquo; line next to Bostrom&rsquo;s &ldquo;may or may not resemble&rdquo; line and asks what&rsquo;s left.</p></div></section><section id="what-would-prove-it-wrong"><h2>What would prove it wrong</h2><div class="b"><h3>Already tried</h3>
-<ul>
-<li>A direct calculation that a simulation of our universe is impossible in our physics. Vazza did it. It rules out hosts like ours and says nothing about others.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span></li>
-<li>A Bayesian test of &ldquo;simulations exist&rdquo; against &ldquo;they don&rsquo;t&rdquo;. Kipping did it, and the result is a near tie, with a slight lean to no simulations.<span class="cs"><a class="c" href="#s4" aria-label="Source 4">4</a></span></li>
-</ul>
-<h3>Not yet run</h3>
-<p>My suggestions, since none of these exists.</p>
-<ul>
-<li>A bounded version: name a host physics and compute what it would take. Vazza&rsquo;s Monte Carlo is a start. It assumes the same laws with different constants.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span></li>
-<li>A list of what any host must have in common with us for Bostrom&rsquo;s counting to work, written before looking at the data. If the list is empty, the argument has no content. If it isn&rsquo;t, each item is something to test.</li>
-<li>A prediction made in advance. Pick a quantity, such as a limit on computing or a statistic that a cheaper simulation would show, and publish what &ldquo;simulated&rdquo; and &ldquo;not simulated&rdquo; each predict. See <a href="phy-12-tests.md">PHY-12</a>.</li>
-<li>A prior for &ldquo;simulations are feasible&rdquo; set by people who disagree, as the ten-lab psychic-effects test was (<a href="gli-3-coincidence-and-psi.md">GLI-3</a>). Kipping&rsquo;s result moves with it.<span class="cs"><a class="c" href="#s4" aria-label="Source 4">4</a></span></li>
-</ul></div></section><section id="rabbit-holes"><h2>Rabbit holes</h2><div class="b"><ul>
-<li>Can any statement about the host survive &ldquo;unknown physics&rdquo;? Bostrom&rsquo;s own answer is that his focus on ancestor simulations is a bet on similarity, and he says the odds of similarity are unclear.<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span></li>
-<li>If simulated worlds can run simulations of their own, does Kipping&rsquo;s argument change? Bostrom says virtual machines can be stacked, and also that the cost of simulating even one posthuman civilisation may be too high.<span class="cs"><a class="c" href="#s2" aria-label="Source 2">2</a></span></li>
-<li>Does the self-undermining point apply to the rest of this site? Any page that uses physics to argue for or against is trusting it. See <a href="phl-1-bostrom-multiverse.md">PHL-1</a> for the argument itself and <a href="phy-12-tests.md">PHY-12</a> for the tests.</li>
-<li>Hypothesis A, a language model driving each organism: Bostrom&rsquo;s reply that simulators might use &ldquo;generative AI&rdquo; to build plausible experience is a cheaper simulation of the same kind. See <a href="../topics/hypothesis-a-llms-drive-organisms.md">hypothesis A</a>. The link is my speculation.<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span></li>
-</ul></div></section><section id="content-kit"><h2>Content kit</h2><div class="b"><h3>60-second script</h3>
-<p>Can you prove we&rsquo;re not in a simulation? A physicist tried. In 2025 Franco Vazza worked out the energy it would take.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span></p>
-<p>The answer was an absurd amount, unless the host runs on very different physics.<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span></p>
-<p>That&rsquo;s the catch. If their physics can be anything, nothing about our world rules them out. It also means nothing about our world rules them in.<span class="cs"><a class="c" href="#s2" aria-label="Source 2">2</a><span class="c">, </span><a class="c" href="#s3" aria-label="Source 3">3</a></span></p>
-<p>Then there&rsquo;s Occam&rsquo;s razor. Astronomer David Kipping ran the numbers and got under 50% for a simulation.<span class="cs"><a class="c" href="#s4" aria-label="Source 4">4</a></span> Bostrom calls the equal odds he started from &ldquo;rather shaky&rdquo;.<span class="cs"><a class="c" href="#s5" aria-label="Source 5">5</a></span></p>
-<p>So it&rsquo;s safe from being disproved, and for the same reason it can&rsquo;t be tested. That&rsquo;s my read, not a result.</p>
-<h3>Slide outline</h3>
-<ol>
-<li>Title over the two-bar picture</li>
-<li>Vazza&rsquo;s energy sums<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span></li>
-<li>&ldquo;Very different physics&rdquo;<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span></li>
-<li>Bostrom: &ldquo;may or may not resemble&rdquo;<span class="cs"><a class="c" href="#s2" aria-label="Source 2">2</a></span></li>
-<li>The locked box</li>
-<li>Fake data in a footnote<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span></li>
-<li>Chalmers: still chairs and tables<span class="cs"><a class="c" href="#s6" aria-label="Source 6">6</a></span></li>
-<li>Birch: selective scepticism<span class="cs"><a class="c" href="#s7" aria-label="Source 7">7</a></span></li>
-<li>Kipping&rsquo;s Bayes factor<span class="cs"><a class="c" href="#s4" aria-label="Source 4">4</a></span></li>
-<li>Occam: kinds against numbers<span class="cs"><a class="c" href="#s8" aria-label="Source 8">8</a></span></li>
-<li>Bostrom&rsquo;s FAQ replies<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span></li>
-<li>Rating: Speculation, simulation link None</li>
-</ol>
-<h3>Short quotes</h3>
-<p>Each is matched against its source by the page checker.</p>
-<blockquote>
-<p>&ldquo;may or may not resemble the physics of the world that we observe&rdquo;<span class="cs"><a class="c" href="#s2" aria-label="Source 2">2</a></span></p>
-<p>&ldquo;Only universes with very different physical properties can produce some version of this Universe as a simulation&rdquo;<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span></p>
-<p>&ldquo;the Matrix Hypothesis is not a skeptical hypothesis&rdquo;<span class="cs"><a class="c" href="#s6" aria-label="Source 6">6</a></span></p>
-<p>&ldquo;There is no good reason to uphold the selective scepticism the Simulation Argument presupposes&rdquo;<span class="cs"><a class="c" href="#s7" aria-label="Source 7">7</a></span></p>
-<p>&ldquo;The invocation of the principle of indifference here is rather shaky&rdquo;<span class="cs"><a class="c" href="#s5" aria-label="Source 5">5</a></span></p>
-<p>&ldquo;the most generous probability that can be assigned to the idea that we live inside a simulation is one half&rdquo;<span class="cs"><a class="c" href="#s4" aria-label="Source 4">4</a></span></p>
-<p>&ldquo;I recognize no presumption whatever in favour of quantitative parsimony&rdquo;<span class="cs"><a class="c" href="#s8" aria-label="Source 8">8</a></span></p>
-<p>&ldquo;simulators could run vastly more simplified simulations than fully comprehensive ones&rdquo;<span class="cs"><a class="c" href="#s3" aria-label="Source 3">3</a></span></p>
-</blockquote>
-<h3>Visual ideas</h3>
-<ul>
-<li>The two-bar picture at the top. Drawn for this project, so it&rsquo;s free to use.</li>
-<li>A locked box with the label &ldquo;anything&rdquo;. Needs drawing; no source.</li>
-<li>A dial of 1,000,000 random universes with the few that work highlighted. Needs drawing; uses<span class="cs"><a class="c" href="#s1" aria-label="Source 1">1</a></span>.</li>
-<li>A razor over two piles: kinds and copies. Needs drawing; uses<span class="cs"><a class="c" href="#s8" aria-label="Source 8">8</a></span>.</li>
-<li>Journal figures belong to their publishers. Ask before reusing.</li>
-</ul></div></section><section id="sources-and-gaps"><h2>Sources and gaps</h2><div class="b"><ol class="src"><li id="s1" value="1">Franco Vazza, <a href="https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2025.1561873/pdf">Astrophysical constraints on the simulation hypothesis for this Universe: why it is (nearly) impossible that we live in a simulation</a>, 2025 <em>(read in part)</em></li><li id="s2" value="2">Nick Bostrom, Philosophical Quarterly, <a href="https://simulation-argument.com/simulation.pdf">Are You Living in a Computer Simulation?</a>, 2003 <em>(read in part)</em></li><li id="s3" value="3">Nick Bostrom, <a href="https://simulation-argument.com/faq">The Simulation Argument FAQ, version 2.0</a>, 2025 <em>(read in part)</em></li><li id="s4" value="4">David Kipping, Universe, <a href="https://arxiv.org/pdf/2008.12254">A Bayesian Approach to the Simulation Argument</a>, 2020 <em>(read in part)</em></li><li id="s5" value="5">Anil Ananthaswamy, Scientific American, <a href="https://www.scientificamerican.com/article/do-we-live-in-a-simulation-chances-are-about-50-50/">Do We Live in a Simulation? Chances Are about 50-50</a>, 2020 <em>(read in part)</em></li><li id="s6" value="6">David Chalmers, <a href="https://consc.net/papers/matrix.html">The Matrix as Metaphysics</a>, 2003 <em>(read in part)</em></li><li id="s7" value="7">Jonathan Birch, Erkenntnis, <a href="https://simulation-argument.com/pdf/birch-on-the-simulation-argument-and-selective-skepticism.pdf">On the &#x27;Simulation Argument&#x27; and Selective Scepticism</a>, 2013 <em>(read in part)</em></li><li id="s8" value="8">Stanford Encyclopedia of Philosophy, <a href="https://plato.stanford.edu/entries/simplicity/">Simplicity</a> <em>(read in part)</em></li><li id="s9" value="9">Wikipedia, <a href="https://en.wikipedia.org/wiki/Occam%27s_razor">Occam&#x27;s razor</a> <em>(read in part)</em></li></ol><p>What I couldn&rsquo;t open or settle:</p>
-<ul>
-<li>I read Vazza, Bostrom 2003, Kipping and Birch as text extracted from the PDFs, in part. I didn&rsquo;t read every section. The Vazza pages I used are the abstract, the introduction, footnote 4 and section 4.5. Equations and figures didn&rsquo;t come through.</li>
-<li>The Vazza text has some words run together in the PDF extraction, so I quoted only the abstract and clean lines.</li>
-<li>The Scientific American article was read in the page text I fetched, which was around 16,000 characters. I didn&rsquo;t check whether anything was cut.</li>
-<li>Wikipedia&rsquo;s Occam&rsquo;s razor page carries a warning about original research in one section. I used only its note on the Bayesian basis (MacKay), and haven&rsquo;t opened MacKay&rsquo;s book.</li>
-<li>I didn&rsquo;t open any published reply to Vazza apart from Bostrom&rsquo;s FAQ, Bostrom&rsquo;s reply to Kipping beyond the Scientific American quote, or Chalmers&rsquo;s book <em>Reality+</em>.</li>
-<li>I opened no film, video, podcast or talk.</li>
-<li>Whether anyone has combined the three replies into one published argument: I found none, which could be a gap in my search.</li>
-</ul></div></section></main>
+<p>All of these are arguments or calculations. None is an experiment.</p></div></section><section id="sources"><h2>Sources</h2><div class="b"><ol class="src"><li id="s1" value="1">Franco Vazza, <a href="https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2025.1561873/pdf">Astrophysical constraints on the simulation hypothesis for this Universe: why it is (nearly) impossible that we live in a simulation</a>, 2025 <em>(read in part)</em></li><li id="s2" value="2">Nick Bostrom, Philosophical Quarterly, <a href="https://simulation-argument.com/simulation.pdf">Are You Living in a Computer Simulation?</a>, 2003 <em>(read in part)</em></li><li id="s3" value="3">Nick Bostrom, <a href="https://simulation-argument.com/faq">The Simulation Argument FAQ, version 2.0</a>, 2025 <em>(read in part)</em></li><li id="s4" value="4">David Kipping, Universe, <a href="https://arxiv.org/pdf/2008.12254">A Bayesian Approach to the Simulation Argument</a>, 2020 <em>(read in part)</em></li><li id="s5" value="5">Anil Ananthaswamy, Scientific American, <a href="https://www.scientificamerican.com/article/do-we-live-in-a-simulation-chances-are-about-50-50/">Do We Live in a Simulation? Chances Are about 50-50</a>, 2020 <em>(read in part)</em></li><li id="s6" value="6">David Chalmers, <a href="https://consc.net/papers/matrix.html">The Matrix as Metaphysics</a>, 2003 <em>(read in part)</em></li><li id="s7" value="7">Jonathan Birch, Erkenntnis, <a href="https://simulation-argument.com/pdf/birch-on-the-simulation-argument-and-selective-skepticism.pdf">On the &#x27;Simulation Argument&#x27; and Selective Scepticism</a>, 2013 <em>(read in part)</em></li><li id="s8" value="8">Stanford Encyclopedia of Philosophy, <a href="https://plato.stanford.edu/entries/simplicity/">Simplicity</a> <em>(read in part)</em></li><li id="s9" value="9">Wikipedia, <a href="https://en.wikipedia.org/wiki/Occam%27s_razor">Occam&#x27;s razor</a> <em>(read in part)</em></li></ol><p>Most of these sources were read only in part. They are arguments and calculations with no experimental data on whether we are simulated.</p></div></section></main>
+<footer style="max-width:76rem;margin:auto;padding:0 1.5rem 3rem;font-size:.95rem"><p>Researched and written with help from Claude, an AI model made by Anthropic. Every claim is cited; check the sources above before relying on one.</p></footer>
 </html>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 410" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes agn11od-b{0%,22%{opacity:0}28%,95%{opacity:1}100%{opacity:0}}
+@keyframes agn11od-c{0%,52%{opacity:0}58%,95%{opacity:1}100%{opacity:0}}
+@keyframes agn11od-a{0%{opacity:0}5%,95%{opacity:1}100%{opacity:0}}
+.agn11od-a{animation:agn11od-a 11s linear infinite}
+.agn11od-b{animation:agn11od-b 11s linear infinite}
+.agn11od-c{animation:agn11od-c 11s linear infinite}
+}</style>
+<g class="agn11od-a">
+<text x="40" y="30" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="start">1. Start even: 50% each</text>
+<rect x="40" y="45" width="360" height="70" rx="6" fill="#6f63cf"/>
+<rect x="400" y="45" width="360" height="70" rx="6" fill="none" stroke="#c4bdf3" style="stroke:#c4bdf3" stroke-width="2"/>
+<text x="220" y="76" fill="#fff" style="fill:#fff" text-anchor="middle">No one ever simulates</text>
+<text x="220" y="103" fill="#fff" style="fill:#fff" text-anchor="middle">we are original</text>
+<text x="580" y="88" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">Someone does</text>
+</g>
+<g class="agn11od-b">
+<text x="40" y="160" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="start">2. Cut the right half into 1 original and 9 simulated worlds</text>
+<rect x="40" y="175" width="360" height="70" rx="6" fill="#6f63cf"/>
+<text x="220" y="218" fill="#fff" style="fill:#fff" text-anchor="middle">50% original</text>
+<rect x="400" y="175" width="36" height="70" rx="6" fill="#6f63cf"/>
+<rect x="438" y="175" width="32" height="70" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<rect x="474" y="175" width="32" height="70" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<rect x="510" y="175" width="32" height="70" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<rect x="546" y="175" width="32" height="70" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<rect x="582" y="175" width="32" height="70" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<rect x="618" y="175" width="32" height="70" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<rect x="654" y="175" width="32" height="70" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<rect x="690" y="175" width="32" height="70" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<rect x="726" y="175" width="32" height="70" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="2"/>
+<text x="418" y="272" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="middle">5%</text>
+<text x="598" y="272" fill="var(--accent)" style="fill:var(--accent)" text-anchor="middle">nine slices, 5% each = 45%</text>
+</g>
+<g class="agn11od-c">
+<text x="40" y="320" fill="#c4bdf3" style="fill:#c4bdf3" text-anchor="start">3. Add up</text>
+<rect x="40" y="335" width="396" height="60" rx="6" fill="#6f63cf"/>
+<text x="238" y="373" fill="#fff" style="fill:#fff" text-anchor="middle">original: 55%</text>
+<rect x="440" y="335" width="320" height="60" rx="6" fill="none" stroke="var(--accent)" style="stroke:var(--accent)" stroke-width="3"/>
+<text x="600" y="373" fill="var(--accent)" style="fill:var(--accent)" text-anchor="middle">simulated: 45%</text>
+</g>
+</svg>

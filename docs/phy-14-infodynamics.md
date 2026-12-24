@@ -2,10 +2,10 @@
 id: phy-14
 title: Did a physicist find evidence of a simulation in the physics of information?
 covers: [phy-14, phy-13]
-updated: 2026-12-22
-phenomenon: {rating: Contested, reason: "Landauer's heat cost and the Bekenstein limit are well supported. Vopson's information mass and 'second law of infodynamics' rest on one author's papers and have no independent test."}
+updated: 2026-12-23
+phenomenon: {rating: Contested, reason: "Landauer's heat cost has been measured and the Bekenstein limit is well supported by theory. Vopson's information mass and 'second law of infodynamics' come from papers by Vopson and a co-author, and no independent experimental test has turned up."}
 link: {rating: None, reason: "The simulation step is an analogy to data compression. Nothing in the papers separates it from ordinary physics."}
-art: {file: phy-14.svg, alt: "Three boxes. Landauer, measured in four labs. Bekenstein, derived but not measured. Vopson, experiment proposed but not run.", caption: "How far each idea has got. Landauer and Bekenstein are the physics Vopson builds on. The third box is his own."}
+art: {file: phy-14-hero.svg, alt: "Three boxes joined by arrows. The first says wiping one bit of memory gives off a little heat, marked measured. The second asks whether a stored bit weighs something, marked proposed. The third asks whether the universe is compressing its data, marked proposed.", caption: "The chain of ideas. It starts with something measured in the lab and ends with two ideas that haven't been tested."}
 sources:
   1: {title: "Information and thermodynamics: Experimental verification of Landauer's erasure principle", who: "Antoine Bérut, Artyom Petrosyan and Sergio Ciliberto", year: 2015, url: "https://arxiv.org/pdf/1503.06537", read: part}
   2: {title: "Experimental test of Landauer's principle in single-bit operations on nanomagnetic memory bits", who: "Jeongmin Hong, Brian Lambson, Scott Dhuey and Jeffrey Bokor", year: 2016, url: "https://www.osti.gov/pages/servlets/purl/1530218", read: part}
@@ -24,7 +24,6 @@ sources:
   15: {title: "Could information be a fifth form of matter? Strange matter-antimatter experiment aims to find out", who: The Brighter Side of News, year: 2026, url: "https://www.thebrighterside.news/post/could-information-be-a-fifth-form-of-matter-strange-matter-antimatter-experiment-aims-to-find-out/", read: part}
   16: {title: "Is gravity evidence of a computational universe?", who: Melvin Vopson, year: 2025, url: "https://inspirehep.net/files/ef2d22874aeebf3ca6a8eeda1fe143d5", read: part}
   17: {title: "Response to Sabine Hossenfelder's Commentary on Vopson's Paper", who: Melvin Vopson, year: 2025, url: "https://ipipublishing.org/index.php/ipil/article/download/212/120/729", read: part}
-  18: {title: "The Information Catastrophe", who: Melvin Vopson, year: 2020, url: "https://arxiv.org/pdf/2009.01937", read: part}
   19: {title: "Amount of information in visible universe quantified", who: University of Portsmouth, year: 2021, url: "https://www.port.ac.uk/news-events-and-blogs/news/amount-of-information-in-visible-universe-quantified", read: part}
   20: {title: "On the Supposed Mass of Entropy and That of Information", who: Christian Lairez, year: 2024, url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11048803/", read: part}
   21: {title: "Is Information Physical and Does It Have Mass?", who: Mark Burgin and Rao Mikkilineni, year: 2022, url: "https://www.mdpi.com/2078-2489/13/11/540/htm", read: part}
@@ -34,283 +33,197 @@ sources:
 ---
 ## Hook
 
-Two real results sit under this story. Erasing a bit of information costs heat, and that has been measured. A patch of space can hold only so many bits, and that follows from black hole physics. Melvin Vopson, a physicist at the University of Portsmouth, builds three further claims on them: information has mass, information entropy only falls, and the falling looks like a simulation compressing its data. Those three come from his own papers. Nobody has tested them, and the one test he proposes hasn't been run. [1, 7, 12, 15]
+Wiping a single bit of computer memory gives off a tiny puff of heat, and one physicist thinks a trail that starts there leads to a simulated universe. A bit is the smallest piece of information, a single 0 or 1.
 
-## Verdict
+The physicist is Melvin Vopson of the University of Portsmouth. He argues that stored information has weight, and that the universe tends to tidy its information much as a computer compresses a file. [11, 13]
 
-The base is solid. The Landauer limit has been measured in four labs, from a bead in a trap to a cloud of ultracold atoms. [1, 2, 3, 4] The Bekenstein limit has no direct test, but Bekenstein himself walks through a list of purported counterexamples and says each one fails, and a 2008 derivation from relative entropy puts the bound on firmer footing. [7, 8]
+Some of the physics he starts from is solid. To see how far the rest goes, you need to know which step was measured in a lab, which was worked out on paper, and which is still only a proposal.
 
-Vopson's extension is a different kind of claim. His mass argument has two critical replies in journals. One says the energy tied to entropy can't be turned into mass, and the other says a bit has no mass of its own. [20, 21] His entropy law was shown on a computer simulation of magnetic bits and on virus genomes. [12] Another critic reads the same law as a rule about an observer's knowledge. [22] The step to "simulation" is Vopson's own, and the papers offer data compression as the only link. [13, 16]
+## Erasing information costs heat
 
-My rating: the topic is Contested because one half is established and the other half is speculation. The simulation link is None. A falling information entropy fits a compressing simulator, and it fits plain physics that the paper didn't rule out. That judgment is mine.
+Information is always stored in something physical: a switch, a magnet, the position of a tiny object. Picture a particle that can rest in one of two dips side by side. Call the left dip 0 and the right dip 1, and you have a one-bit memory. [1]
 
-## The theory
+Erasing that bit means putting the particle in the 0 dip no matter where it was before. Two possible starting points become one end point.
 
-### Landauer: forgetting costs heat
+![A particle in a two-sided dip. Before erasing it could be in the left dip, marked 0, or the right dip, marked 1. Erasing pushes it to 0 and heat leaves.](phy-14-erase.svg "Erasing a bit sends both possible starting states to the same end state, and heat goes into the surroundings. A simplified diagram.")
 
-In 1961 Rolf Landauer argued that wiping one bit of memory, so that it ends in a known state whatever it held before, has to release at least k·T·ln 2 of heat. At room temperature that is about 2.9 × 10⁻²¹ joules. Modern computers use roughly a billion times more per operation. [6]
+In 1961 Rolf Landauer, a researcher at IBM, argued that this squeeze can't be done for free. [6] Physicists use the word entropy for a measure of how many different arrangements a system could be in, and the total tends not to go down. If the memory loses a possibility, the surroundings have to gain at least as much, and they do it by warming up. [1]
 
-Bit erasure is many-to-one: two starting states end in one. The heat is the price of squeezing them together. The lost information doesn't vanish. It's paid for in the surroundings. [6]
+The minimum is tiny. At room temperature it's about 2.9 × 10⁻²¹ joules per bit, a few thousandths of a billionth of a billionth of a joule. As of 2012, ordinary computers used about a billion times more than that for each operation. [6] The rule is called Landauer's principle. The minimum applies to erasing done extremely slowly, and how much heat a real device gives off depends on how it's built. [6]
 
-### Bekenstein: space holds a limited number of bits
+### What the experiments measured
 
-Jacob Bekenstein worked out in 1981 that a system with total energy E that fits in a sphere of radius R can't have more entropy than 2π E R / ħc. [7] Entropy here counts the possible internal states, so the bound also caps the information the system can hold. The argument runs through a thought experiment: lower an object into a black hole and, if the object had too much entropy, the second law of thermodynamics would break. [7, 10]
-
-Seth Lloyd used this kind of limit to price an "ultimate laptop", one kilogram in a litre of space. It could hold about 10³¹ bits and do about 10⁵¹ operations per second. [9]
-
-### Vopson: information has mass
-
-Vopson's 2019 paper joins Landauer to Einstein. If information is tied to energy (Landauer) and energy to mass (E = mc²), then a stored bit should have a tiny mass. He puts it at 3.19 × 10⁻³⁸ kg at 300 K, and predicts a full 1 Tb drive weighs about 2.5 × 10⁻²⁵ kg more than an empty one. [11] He later calls information a "fifth state of matter" beside solid, liquid, gas and plasma. [14, 15]
-
-In 2021 he estimated that each elementary particle carries about 1.509 bits, giving roughly 6 × 10⁸⁰ bits in the visible matter of the universe. [15, 19] In 2022 he proposed an experiment that could test this, covered below. [14]
-
-### Vopson: the second law of infodynamics
-
-The second law of thermodynamics says physical entropy never falls in an isolated system. Vopson and S. Lepadatu proposed in 2022 that the entropy of the information-bearing part of a system stays constant or falls, the opposite way. [12] They support this with a simulation of a magnetic recording film, where stored bits drift away over time, and with the RNA sequences of SARS-CoV-2 variants. [12]
-
-### Vopson: why a simulation
-
-In 2023 Vopson argued that a universe whose information entropy only falls looks like one that compresses and optimises its data, as a programmer would for a very large simulation. [13] The 2025 paper extends this to gravity: matter clumping reduces the number of occupied cells, so gravity is "an entropic information force". [16, 17] He sums up:
-
-> "supports the possibility of a simulated or computational universe" [16]
-
-## In plain words
-
-Think of a library. Throwing out a book makes the shelf tidier, but the librarian pays for it somewhere: the shredder runs hot, and the room gets a bit messier. Landauer says the heat is unavoidable. Bekenstein says a library of a given size and energy can't hold more than a maximum number of books.
-
-Vopson's step is to say books have weight, and that over time the library's catalogue keeps getting shorter, as if someone were compressing it. The analogy breaks at the catalogue. In a real library, a shorter catalogue is a choice by someone. Nothing in the papers shows that a falling entropy needs a chooser, as opposed to a rule about how ordinary systems relax.
-
-## Evidence for
-
-The first three items are about the physics under the claim. The last two are the best things I can say for Vopson's own ideas.
-
-### Landauer's heat cost has been measured
-
-In 2012 Bérut and colleagues trapped one colloidal particle in a double well, a bit with two states, and measured the heat from erasing it. Slow erasure approaches the Landauer bound:
+In 2012 a team including Antoine Bérut and Sergio Ciliberto built the two-dip memory for real. They used a laser to make the two dips, held one microscopic bead in them, erased the bit many times and measured the heat. [1, 15] The slower they erased, the less heat came out, until it leveled off at Landauer's minimum:
 
 > "the mean dissipated heat saturates at the Landauer bound" [1]
 
-Hong's group at Berkeley found the same for nanomagnet memory bits, the most widely used storage technology:
+A bead in a trap isn't how computers store data, so in 2016 Jeongmin Hong and colleagues repeated the test on tiny magnets, the most common kind of digital storage. The energy they measured was "consistent (within 2 SDs of experimental uncertainty) with the Landauer limit", meaning it matched within the margin of error. [2]
 
-> "consistent (within 2 SDs of experimental uncertainty) with the Landauer limit" [2]
+Two later experiments looked at wider, quantum forms of the principle. In 2018 a team used a single trapped ion (an electrically charged atom) to test a quantum version of the erasure rule. [3] A second team followed a cloud of ultracold atoms after a sudden change and tracked the balance between entropy and energy that Landauer's idea describes in general. That work didn't erase a bit, and its results matched theoretical calculations. [4]
 
-A trapped ion tested a quantum version in 2018, and a cloud of ultracold atoms tested a many-body version, published in Nature Physics in 2025. [3, 4, 15] Those are different systems and labs, which is why I call it well tested. [1, 2, 3, 4]
+So the heat cost of erasing a bit has support from the lab. The reason for it is still argued over. The philosopher of science John Norton wrote in 2025 that erasing in a way that works from either starting state can't be free, but that at the scale of molecules most of the cost comes from holding back random jiggling. Norton argues that the usual explanation, based on information, is mistaken. [5]
 
-### The Bekenstein bound survives scrutiny
+The accepted account also has a detail that matters later. Charles Bennett's version of the principle puts the added entropy in the machine and its surroundings, and not in the bit as an abstract 0 or 1. [6]
 
-Bekenstein's 2004 paper goes through several purported counterexamples, from systems with many nearly massless species to ones with degenerate ground states. He says each avoids breaking the bound for a specific reason. [7] Casini showed in 2008 that the bound follows from the positivity of relative entropy, and that it doesn't suffer the species problem. [8] Black holes fit the formula exactly. [10] I found no counterexample published since. That's a search result, not proof that none exists.
+## A patch of space can hold only so many bits
 
-### A finite bit count fits a computer
+Landauer's principle is about the price of erasing. A second idea concerns how much can be stored at all.
 
-Lloyd's ultimate laptop is a reminder that physics puts a number on how much a given amount of matter can store and compute. [9] If our world did run on a computer, it would be bound by the same numbers. That's my reasoning. It doesn't distinguish a computer from a universe that obeys the same limits for its own reasons.
+In 1981 the physicist Jacob Bekenstein proposed a ceiling. Take any object that fits inside a sphere, and count its total energy, including the energy locked up in its mass. The object's entropy can't exceed a number fixed by that size and that energy. [7] Entropy counts possible arrangements, so a ceiling on entropy is also a ceiling on how many bits the object could hold. [10]
 
-### The infodynamics law fits the systems Vopson tried
+Bekenstein reached the idea with a thought experiment about black holes. If an object could carry more entropy than the ceiling allows, then lowering it into a black hole would seem to reduce the world's total entropy, which shouldn't happen. [7, 10]
 
-In his simulation, the magnetic bits fade away over time as thermal noise flips them, so the information entropy falls while the total entropy rises. [12] In the virus data the number of mutations rises over time while his computed information entropy falls. [12] The arithmetic in those examples is reproducible, since the SARS-CoV-2 sequences come from public databases. [12]
+This ceiling hasn't been measured. Its support is theoretical. In 2004 Bekenstein went through several proposed counterexamples and showed why each one fails to break it. [7] In 2008 Horacio Casini gave a precise version of the bound that holds automatically within quantum field theory, the framework physicists use for particles. [8] Black holes reach the limit exactly. [10]
 
-### He proposed a test and said so
+The bound comes with conditions. It's meant for complete, isolated objects whose own gravity is weak, and Bekenstein noted that it doesn't apply in violently changing places such as the inside of a black hole. [7]
 
-Vopson's 2022 protocol names a specific prediction: electron-positron annihilation should produce two extra infrared photons of about 50 micrometres, shifting with temperature. [14, 15] A claim that says exactly what to look for can fail, which is more than many simulation arguments offer. The same article says that failing to see them wouldn't kill every version of the idea. [15]
+Limits like this tell you the most any computer could ever do. In 2000 Seth Lloyd worked out an "ultimate laptop": one kilogram of matter in one liter of space, pushed to the edge of physics. It could hold about 10³¹ bits (a 1 followed by 31 zeros) and do about 10⁵¹ operations a second. [9]
 
-## Evidence against
+Landauer and Bekenstein are the groundwork. Neither one says anything about a simulation. Vopson's two new claims are built on top.
 
-### The mass step is disputed, and the test hasn't been run
+## The first new claim: a stored bit has weight
 
-Christian Lairez argued in *Entropy* in 2024 that the heat or energy tied to an entropy change doesn't change a system's mass:
+Vopson's argument, published in 2019, runs like this. Erasing a bit releases a little energy as heat. A stored bit can sit for a very long time without using any energy. Vopson proposes that the energy is held in the bit the whole while, as extra mass, and comes back out as heat when the bit is erased. [11]
 
-> "cannot be associated to a corresponding variation in mass of the system" [20]
+The bridge from energy to mass is Einstein's E = mc², which says that energy and mass are two forms of the same thing. [11, 12]
 
-Mark Burgin and Rao Mikkilineni argue in *Information* that a bit has no mass of its own, and that what has mass is the physical thing storing it:
+The mass would be extraordinarily small: 3.19 × 10⁻³⁸ kilograms per bit at room temperature, roughly 29 million times lighter than an electron. A full one-terabyte drive would be heavier than an erased one by about 2.5 × 10⁻²⁵ kilograms. [11] No scale can detect that.
 
-> "information is not physical by itself, although it can have physical and/or mental representations" [21]
+Vopson calls the idea the mass-energy-information equivalence principle. The same paper suggests information could count as a fifth state of matter, alongside solid, liquid, gas and plasma, and describes the whole proposal as having "some speculative aspects". [11]
 
-They say their argument isn't against Landauer's principle. It is about what Vopson's results mean. [21]
+In 2021 he went further and estimated that every elementary particle, such as an electron, carries about 1.509 bits of information about itself. That gives roughly 6 × 10⁸⁰ bits for all the visible matter in the universe. [15, 19] The figure is a calculation resting on his assumptions. Nobody has read those bits.
 
-The numbers show how hard the test is. Vopson's bit mass is 3.19 × 10⁻³⁸ kg, about 3.5 parts in 100 million of an electron's mass, by my arithmetic with the standard electron mass. [11] A terabyte drive changes by about 10⁻²⁵ kg, far below any scale. [11, 15] The annihilation experiment is meant to avoid weighing, but it hasn't been done. In 2023 Vopson wrote:
+## How the mass claim could be checked
+
+Since weighing a drive is hopeless, Vopson proposed a different experiment in 2022. It uses the positron, the antimatter partner of the electron. When the two meet, both vanish and their mass turns into light, normally two very energetic flashes called gamma rays. [15]
+
+![An electron and a positron approach each other, vanish, and send out two gamma rays in opposite directions.](phy-14-step-standard.svg "The ordinary event: the two particles turn into two gamma rays. A simplified diagram.")
+
+If each particle also carries information with its own small mass, then destroying the particle erases that information, and its energy has to go somewhere. Vopson predicts two extra flashes of much weaker infrared light, the kind of light that warm objects give off. [14, 15]
+
+![The same collision, with two gamma rays and also two extra, longer waves of infrared light.](phy-14-step-predicted.svg "Vopson's prediction: the same two gamma rays plus two faint infrared flashes. No experiment has shown this.")
+
+At room temperature the infrared light should have a wavelength of about 50 millionths of a meter, and the wavelength should change if the temperature of the particles changes. [14, 15] That's a specific prediction, so the experiment could come out against it. A signal of that wavelength that also shifted with temperature would be hard to dismiss. [15]
+
+A failure to see it would be less decisive. The prediction assumes the information's energy leaves as separate infrared light, and it could instead be carried off by the gamma rays. An empty result would not rule out every version of the idea. [15]
+
+The experiment hasn't been done. Vopson wrote in 2023:
 
 > "I proposed a possible experiment, but it remains untested today." [13]
 
-I found no report of a run as of this month, and the 2026 article describing it calls it a proposal. [15]
-
-### The infodynamics law rests on a simulation and a virus
-
-Both examples in the 2022 paper are narrow. One is a computer model of a magnetic film. The other is a count over virus variants. [12] The authors say they don't address how the law fits relaxation times, or the evolution of information in the universe as a whole. [12] A law claimed for the cosmos has been shown for two small systems, and the authors list what they didn't cover. [12]
-
-### What is "information entropy" here?
-
-Harrison Crecraft, writing in *Entropy* in 2025, says Vopson and Lepadatu "leave many key questions unanswered". He rebuilds the law on a different footing, where it describes an observer closing an information gap, not the universe compressing itself. [22] That is a reformulation, not a refutation, but it takes away the compression reading. That judgment is mine.
-
-### Gravity: published, then criticised
-
-Sabine Hossenfelder, a physicist who writes and makes videos on physics, criticised the 2025 gravity paper in a video. The only text of it I read is a transcript printed in Vopson's reply, so I'm relying on his copy. She says:
-
-> "makes no sense at all" [17]
-
-Her reasons, as printed, are that swapping the ones and zeros gives the same entropy, and that entropy is highest when ones and zeros are balanced. She says the paper "shouldn't have been published". [17] Vopson answers that she names no specific equation, and that he measures information entropy as the cost of storing the state, not as randomness. [17] I can't settle who is right from the replies.
-
-### The simulation link is an analogy
-
-A falling information entropy could mean compression. It could also mean ordinary systems relaxing toward a state that takes fewer bits to describe, as in a cooling cup. Vopson's own account of the cup of coffee describes it that way, with no one doing the compressing. [13] The simulation reading adds a programmer to a pattern that physics already explains. That's my reading. Hackaday also raised a molecule from 2004 that doesn't follow Hund's rule, a pattern the law uses; I couldn't check that against the original chemistry paper. [23]
-
-## Existing studies
-
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Bérut and others [1, 15] | 2012 | One colloidal particle as a one-bit memory | One bit, many erasure cycles | Heat approaches kT ln 2 for slow erasure | Same limit seen in other systems [2, 3, 4] |
-| Hong and others [2] | 2016 | Nanomagnet bit reset, magnetometry | Single bits | Within 2 SD of the limit | Same limit seen in other systems |
-| Yan and others [3] | 2018 | Trapped ion, quantum version | One ion | Quantum form of the relation holds | Same limit seen in other systems |
-| Aimet and others [4, 15] | 2024 (Nature Physics 2025) | Ultracold Bose gas, many-body | A quantum gas | Matches field theory calculation | Not yet |
-| Bekenstein [7] | 2004 | Theory, tested against counterexamples | No data | Each counterexample avoided the bound | Casini derived it separately [8] |
-| Vopson [11] | 2019 | Theory, bit mass | No data | 3.19 × 10⁻³⁸ kg per bit | No test, by the author's own account [12] |
-| Vopson [14] | 2022 | Proposed annihilation experiment | Not run | Predicts two infrared photons near 50 µm | Not run [13, 15] |
-| Vopson and Lepadatu [12] | 2022 | Monte Carlo model of magnetic film; RNA of SARS-CoV-2 variants | One simulated film, a set of virus variants | Information entropy falls | No independent check found |
-| Vopson [16] | 2025 | Derivation of Newton's gravity | No data | Gravity as information compression | One published critic, in video [17] |
-| Lairez [20] | 2024 | Theory, comment | No data | Entropy change can't carry mass | None |
-| Burgin and Mikkilineni [21] | 2022 | Theory, general theory of information | No data | A bit has no mass of its own | None |
-| Crecraft [22] | 2025 | Theory, reformulation | No data | Law recast as an observer's information gap | None |
-
-Norton's 2025 paper in *Philosophy of Physics* is the strongest published case against the Landauer limit itself. His abstract says purely thermodynamic arguments show that strong erasure can't be dissipationless, but that the main entropy at molecular scales is the entropy needed to suppress noise. [5] He argues the information-based cost has been misderived. [5] That's a dispute over why the cost arises, with four experiments agreeing on its size. [1, 2, 3, 4, 5]
-
-### Where the papers appeared
-
-AIP Advances, a peer-reviewed open-access journal of the American Institute of Physics, published the 2019, 2022, 2023 and 2025 papers. [11, 12, 16, 24] The 2022 paper was submitted on 23 May and accepted on 10 June, about 18 days. [12] The 2025 gravity paper was submitted 12 February and accepted 28 March. [16] Vopson's reply to Hossenfelder appeared in IPI Letters, received 28 May and accepted 29 May 2025, and he lists the Information Physics Institute as an affiliation. [17] I didn't check how that journal and institute relate.
-
-I found no paper in a journal I could open that tests or reproduces the infodynamics law. The 2023 paper on the simulated universe wouldn't open, so I know it from its title, the 2025 paper's reference list and secondary coverage. [16, 24]
-
-## What people get wrong
-
-### "Information has been shown to have mass"
-
-The mass claim has never been tested. Vopson's own 2022 paper says it "still awaits an experimental confirmation". [12]
+A report from August 2026 still described it as a proposal. [15] So when a headline says information has been shown to have mass, it's wrong. Vopson's own 2022 paper says the principle
 
 > "still awaits an experimental confirmation" [12]
 
-### "A physicist found evidence that we live in a simulation"
+## Why some researchers say a bit has no mass
 
-His paper says the law "supports the possibility" of a simulation. [16] Coverage runs from careful to loud. One page calls it a "falsifiable law" that "cleared review at a real physics journal" and sets it against philosophy. [24] Passing peer review at AIP Advances shows the paper met that journal's bar. It doesn't show the law holds, and the other critics I found published in other journals. [20, 21, 22]
-
-### "The experiment would prove or disprove it"
-
-A report on the proposal says it assumes the information would come out as two infrared photons, and that missing them wouldn't kill every version. [15] The same coverage that calls the test falsifiable skips that. [15, 24]
-
-### "Landauer's principle is proven"
-
-The experiments agree on the size of the limit. Norton disputes the usual explanation. [1, 2, 3, 4, 5] Wikipedia notes the heat actually released depends on the physical device. [6]
-
-### "The Bekenstein bound means space is pixelated"
-
-The bound caps information in a region. It says nothing about a grid. Casini found that for ordinary quantum fields it adds no new constraint beyond the ones already known:
-
-> "it does not introduce new physical constraints semiclassically" [8]
-
-### "Gravity is evidence we're in a computer"
-
-That is one paper's derivation, and its first public critic says the entropy is miscounted. [16, 17]
-
-## People and story
-
-Rolf Landauer proposed his principle in 1961 while working at IBM. [6] Charles Bennett later recast it, locating the entropy in the machine and its surroundings, not in the bit. [6] Jacob Bekenstein derived the bound in 1981 from a black hole thought experiment. [7, 10] The physicist John Wheeler enters through his "it from bit" slogan, which Vopson cites. [12]
-
-Vopson's 2019 paper lists him as "formerly known as Vopsaroiu". [11] He is a Senior Lecturer in the School of Mathematics and Physics at Portsmouth and, by 2025, also lists an Information Physics Institute in Gosport. [13, 16]
-
-The turn in the story is 2019 to 2022: a thought about mass, then a protocol, then a new law in a field he had moved into. [11, 12, 14] The gravity paper in 2025 is where physicists outside the field started to answer in public. [16, 17] His reply in IPI Letters reprinted the video transcript as an appendix. [17]
-
-In 2020 he used the mass rule to project that, with digital data growing 20% a year, stored bits would account for more than half of Earth's mass in about 500 years. [18] Dark matter is a side story. The 2019 paper says that if all the missing dark matter were information mass, about 10⁹³ bits would be enough, and calls this a first estimate to be reported elsewhere. [11]
-
-## Existing media
-
-I haven't watched or listened to any of these.
-
-- Vopson's article in The Conversation, republished by Portsmouth, is the best short version of his case. [13]
-- Hossenfelder's May 2025 video on the gravity paper is the main public critique. I read it only as printed in Vopson's reply. [17]
-- *Reality Reloaded: The Scientific Case for a Simulated Universe*, Vopson's book, appears in the 2025 paper's reference list. I haven't read it. [16]
-- The In Vivo podcast episode with Vopson is linked from one write-up. [24]
-- Hackaday's piece is a good sceptic's tour of the topic. [23]
-
-Overdone: "physicist finds evidence for the Matrix". Little covered: the measured Landauer result in four labs, which is a good story on its own, and the Norton dispute over why it holds.
-
-## What would prove it wrong
-
-### Already tried
-
-- Landauer's limit has been tested and passed, in four different kinds of system. [1, 2, 3, 4]
-- No attempt to weigh stored information exists, and Vopson says it is out of reach. [11, 15]
-
-### Could still be done
-
-- Run the electron-positron experiment. A clean null would remove the infrared-photon version of the mass claim, but not every version. [14, 15]
-- Run the infodynamics law on systems Vopson didn't pick. Systems where the answer isn't known in advance, such as other genomes or other kinds of storage, would show whether the fall is general. That's my suggestion, not his.
-- A mathematical check on the gravity derivation. Hossenfelder and Vopson disagree on a counting question in it, which a third party could settle with a worked example. [17]
-- Tests of the Bekenstein bound where gravity is strong. It's stated for weakly self-gravitating systems, and Bekenstein notes it isn't expected to apply in wildly dynamic situations such as inside black holes. [7]
-
-### Could any of them say yes?
-
-Yes for mass: a signal at 50 micrometres, shifting with temperature, would be hard to dismiss. [15] For simulation: no result of this kind would show it. Even a confirmed information mass would be a new fact in physics. Reading it as a sign of a programmer is a further step that nothing here tests. That's my reasoning.
-
-## Rabbit holes
-
-- How much computing a universe-sized simulation would take. See [AGN-2](../topics/case-against.md#agn-2) and [AGN-8](../topics/case-against.md#agn-8).
-- Tests that aren't about information: [Could we test whether we're in a simulation?](phy-12-tests.md) That page already carries Vopson's proposed annihilation experiment in its table.
-- The argument that doesn't need physics: [Are we living in a simulation?](phl-1-bostrom-multiverse.md)
-- Whether information is physical at all. Burgin and Mikkilineni say no, and the dispute is about meaning more than measurement. [21]
-- Entropic gravity, the idea Vopson extends, comes from Erik Verlinde in 2011. Hossenfelder says she thought it mathematically sound. [17]
-- Landauer in the real world: modern chips run at about a billion times the limit, so it matters mainly for the far future of computing. [6]
-- For your two hypotheses: a falling information entropy says nothing about who or what does the thinking. I don't see a link to hypothesis A or B. That's my read.
-
-## Content kit
-
-### 60-second script
-
-Erasing a bit of memory costs heat. Rolf Landauer said so in 1961, and labs have now measured it: a bead in a trap, tiny magnets, a single ion, a cloud of cold atoms. [1, 2, 3, 4]
-
-A physicist at Portsmouth, Melvin Vopson, took that further. If information has energy, he says, it has mass. A full hard drive should weigh a little more than an empty one, by about a quarter of a trillionth of a trillionth of a kilogram. [11] Nobody can weigh that. His proposed experiment looks for two infrared photons when an electron meets a positron. It hasn't been run. [14, 15]
-
-His second claim is that information entropy only goes down. He showed it on a computer model of magnetic bits and on virus genomes. He says it looks like a simulation compressing its data. [12, 13]
-
-Critics say the mass step doesn't follow, and that a bit has no mass of its own. [20, 21] The law has had one published reformulation and one video takedown. [17, 22]
-
-Is a falling number a sign of a programmer? Or just a cup of coffee cooling down?
-
-### Slide outline
-
-1. Title over the three boxes
-2. Landauer: forgetting costs heat
-3. Four labs measured it
-4. Bekenstein: a patch of space holds finite bits
-5. Vopson step one: information has mass
-6. The test nobody has run
-7. Vopson step two: information entropy only falls
-8. Why he links it to a simulation
-9. What critics say
-10. Viral headline against the paper's wording
-11. Close: compression or cooling coffee?
-
-### Short quotes
-
-> "the mean dissipated heat saturates at the Landauer bound" [1]
-
-> "consistent (within 2 SDs of experimental uncertainty) with the Landauer limit" [2]
+The physicist Christian Lairez objected to the argument itself in 2024. Heat tied to a change in entropy, Lairez argues, isn't energy that had been stored inside the system like a wound spring. For the simple kind of system Lairez analyzes, the internal energy stays the same at a steady temperature, so the energy in question
 
 > "cannot be associated to a corresponding variation in mass of the system" [20]
 
-> "I proposed a possible experiment, but it remains untested today." [13]
+Mark Burgin and Rao Mikkilineni came at it from another side in 2022. A message can be written in ink, held in a circuit or sent as a pulse, and those carriers have different masses although the message is the same. In their account, the carrier is what has mass, and
 
-### Visual ideas
+> "information is not physical by itself, although it can have physical and/or mental representations" [21]
 
-- The three-box picture at the top. It's drawn for this page.
-- A hard drive on a scale with a tiny weight beside it, labelled as imaginary. Needs drawing.
-- A magnetic grid fading to grey over time, after Fig. 2 of the 2022 paper. That paper carries a CC BY licence, so the figure could be reused with credit. [12]
-- Photos in news coverage belong to the publishers. [15]
+They say they aren't disputing Landauer's principle or Vopson's measured and computed results, only what the results mean. [21]
 
-## Sources and gaps
+## The second new claim: information entropy never rises
 
-What I couldn't find, open or settle:
+Vopson's second idea needs a different kind of entropy, one that measures a string of symbols. Look at a row of 0s and 1s and count how often each one turns up. If every symbol is a 0, the next one holds no surprise. If 0s and 1s are equally common, each symbol takes a full bit to record. [12]
 
-- The AIP Advances page for each Vopson paper returned an error (403). I read the 2022 paper from the Portsmouth repository, the 2019 paper from a Semantic Scholar copy and the 2025 paper from a copy on INSPIRE. [11, 12, 16]
-- I couldn't open the 2023 paper "The second law of infodynamics and its implications for the simulated universe hypothesis" or the 2022 annihilation protocol. For the protocol I used AIP's news summary and a 2026 article. [14, 15]
-- I read the Landauer, Hong, Yan and Aimet papers only in part, mostly their abstracts and introductions. I didn't check their error bars myself. The Nature 2012 version of Bérut's result wasn't opened, only the longer arXiv write-up. [1]
-- Hossenfelder's video wasn't watched. I read its transcript as reprinted by Vopson, who is a party to the dispute. [17]
-- I found no independent test of the infodynamics law, but a search can't prove none exists. Norton's 2025 paper isn't about Vopson. I cite it for the debate about Landauer. [5]
-- I didn't verify the Hund's-rule objection against the chemistry paper. It comes from Hackaday. [23]
-- I haven't checked whether IPI Letters and the Information Physics Institute are connected, or what review the letter received before acceptance in a day. [17]
-- Nothing opened for an experiment to measure information mass in 2026, beyond the proposal write-up. [15]
+This score is called Shannon entropy, or information entropy, after Claude Shannon, who founded the mathematics of information. [12]
+
+![Three rows of eight 0s and 1s. All 0s scores 0 bits per symbol, a single 1 scores 0.54, and four of each scores 1.](phy-14-entropy.svg "The more evenly mixed the symbols, the higher the information entropy. The score depends only on how often each symbol appears.")
+
+The familiar second law of thermodynamics says that the entropy of an isolated system stays the same or rises. In 2022 Vopson and S. Lepadatu proposed that the information-carrying part of a system does the opposite: its information entropy stays the same or falls. [12] They named this the second law of infodynamics, and offered two examples.
+
+### A magnetic memory that forgets
+
+The first was a computer simulation of a thin magnetic film. The word INFORMATION was written onto it as 88 magnetic bits, and the program then let random heat motion act on them. Little by little the magnets lost their settings until no bits could be read. [12]
+
+![Two grids of 88 bits. The left one spells a word. In the right one the bits disappear a few at a time until the grid is empty.](phy-14-film.svg "What the simulation showed, sketched: stored bits become unreadable over time. The pattern of disappearance here is illustrative.")
+
+With fewer readable bits, the total information entropy of the memory falls. The physical entropy rises by enough that the ordinary second law still holds. [12] The simulated magnets were also chosen to forget far faster than real storage, to save computing time. [12]
+
+### A virus that mutates
+
+The second example used the genetic code of SARS-CoV-2, the virus behind COVID-19. Its genes are a string of 29,903 chemical "letters" of four kinds. The authors compared the original sequence with later variants of the same length, some letters having changed, over 22 months. They say they carefully selected variants whose number of changes grew with time. [12]
+
+![A chart of information entropy for ten virus samples over 22 months. The values drift downward, with a small rise between months 3 and 7.](phy-14-virus.svg "The ten values published in the 2022 paper. The overall direction is down. The change is very small.")
+
+The number of mutations rose steadily, and the information entropy of the sequences went down, from about 1.9570 bits per letter to about 1.9563. [12] The values don't fall at every step: between months 3 and 7 they creep up slightly before dropping again. The sequences are public, so anyone can redo the sums. [12]
+
+The authors conclude that the law applies to any system carrying information, and suggest that mutations may not be purely random and might one day be predicted. [12]
+
+## Reasons to doubt the new law
+
+Two examples are a narrow base for a law meant to cover the universe. One is a model of a magnetic film, and the other is a small, selected set of virus samples. The authors themselves say they didn't address how the law applies to information in the universe as a whole, how it relates to the time bits take to decay, or whether it has fluctuations. [12] No independent experimental test of the law has turned up.
+
+The first example also has a plain explanation. Magnets that are jostled by heat lose their settings, which physics already describes. A new law would have to say something that this ordinary account doesn't.
+
+Harrison Crecraft, writing in *Entropy* at the end of 2024, said Vopson and Lepadatu "leave many key questions unanswered". Crecraft rebuilt the law on a different footing, where it describes an agent, such as a living thing, narrowing the gap in what it knows about a source of usable energy. [22] That version keeps a form of the law without any universe compressing itself.
+
+The law has also been applied to atoms, to the way electrons fill up the slots around a nucleus. Chemists have a guideline for this called Hund's rule, and Vopson argues that the rule keeps information entropy low. The science site Hackaday pointed to a molecule, reported in 2004, that breaks Hund's rule and so seems to cut against the argument. [13, 16, 23]
+
+## From a falling number to a simulated universe
+
+The simulation hypothesis is the idea that our world, including us, is a computer simulation run by someone else. ([Nick Bostrom's argument](phl-1-bostrom-multiverse.md) about it is a separate, philosophical route that doesn't depend on any of this physics.)
+
+Vopson's link is compression. A programmer running a huge simulation would want to store it as compactly as possible. If information entropy tends to fall, the universe behaves as though it's trimming its own files, which Vopson calls "the most effective data compression". [13] He also points to the frequency of symmetry in nature, since a symmetrical shape takes less information to describe. [13, 16]
+
+### The gravity paper
+
+In 2025 Vopson applied the idea to gravity. The paper starts by assuming that space is divided into tiny cells, each holding a 1 if there's matter in it and a 0 if it's empty. When separate lumps of matter come together, fewer cells read 1, and the information entropy drops. [16]
+
+![Two identical grids. On the left, four cells are filled. On the right, the four have moved together into one filled cell.](phy-14-gravity.svg "The argument in one picture: matter clumping leaves fewer 1s to record. The cells are an assumption of the paper, not something observed.")
+
+From this, with the bit-has-mass principle as another ingredient, the paper derives Newton's formula for gravity. It concludes that things attract each other because the universe is compressing information. [16] The summary says this
+
+> "supports the possibility of a simulated or computational universe" [16]
+
+The same paper also says that whether the universe is a computer "remains an open question". The idea that gravity comes out of entropy isn't new: Erik Verlinde proposed a version in 2011, though with entropy rising instead of falling. [16]
+
+The physicist Sabine Hossenfelder criticized the paper in a video, saying its counting argument "makes no sense at all". Information entropy treats 0s and 1s alike: a grid that's almost all full scores just as low as one that's almost all empty. So, Hossenfelder argues, the same reasoning could say that matter wants to spread out. Hossenfelder also notes that physicists already explain why clumping looks like falling entropy, by counting entropy that belongs to gravity itself. [17]
+
+Vopson replies that once you've fixed what 0 and 1 stand for, they can't be swapped, and that Hossenfelder names no equation as wrong. He also grants that the bit-has-mass principle, one of the paper's ingredients, has no experimental support yet. [17] The exchange doesn't settle the dispute, and Hossenfelder's words are quoted here from the transcript Vopson printed in his reply. [17]
+
+### What the published label does and doesn't mean
+
+The main infodynamics papers appeared in *AIP Advances*, a peer-reviewed journal from the American Institute of Physics. [11, 12, 16, 24] One website stresses this, calling the idea a "falsifiable law" that "cleared review at a real physics journal". [24] Peer review means a paper met a journal's bar for publication. It doesn't show that the law is true. The same site presents the infrared experiment as a way to disprove the idea, without mentioning that an empty result wouldn't settle it. [15, 24]
+
+## The main studies, in order
+
+| Year | Who | What they did | What they found or argued |
+|---|---|---|---|
+| 2000 | Seth Lloyd [9] | Theory: the limits of computing | A 1 kg "ultimate laptop" holds about 10³¹ bits |
+| 2004 | Bekenstein [7] | Theory: checked counterexamples to the bound | None of those examined broke it |
+| 2008 | Casini [8] | Theory: precise form of the bound | It holds automatically in quantum field theory |
+| 2012 | Bérut and others [1, 15] | Experiment: erased a bead memory | Heat reaches Landauer's minimum when slow |
+| 2016 | Hong and others [2] | Experiment: reset tiny magnets | Matches the minimum within error |
+| 2018 | Yan and others [3] | Experiment: one trapped ion | A quantum version of the rule holds |
+| 2019 | Vopson [11] | Theory: mass of a bit | Predicts a very small mass, untested |
+| 2022 | Burgin and Mikkilineni [21] | Theory | The carrier has mass, not the information |
+| 2022 | Vopson and Lepadatu [12] | Computer model and virus sequences | Information entropy falls in both |
+| 2022 | Vopson [14, 15] | Proposed an annihilation experiment | Predicts two infrared flashes; not run |
+| 2024 (journal 2025) | Aimet and others [4, 15] | Experiment: ultracold atoms, a broader form of Landauer | Matches calculations |
+| 2024 | Lairez [20] | Theory | This entropy energy can't be counted as mass |
+| 2024 | Crecraft [22] | Theory: rebuilt the second law of infodynamics | Recasts it as closing a gap in knowledge |
+| 2025 | Norton [5] | Theory | Disputes the information explanation of erasure's cost |
+| 2025 | Vopson [16] | Theory: gravity | Derives Newton's law from compression |
+| 2025 | Hossenfelder and Vopson [17] | Video critique and written reply | Dispute over how the entropy is counted |
+
+## What this tells us about a simulation
+
+Two of these ideas stand on solid ground, though not equally. Erasing information has a heat cost that laboratories have measured, even while its explanation is argued over. A limit on the information in a region has strong theoretical support and no direct measurement.
+
+The mass of a bit and the falling of information entropy are open claims. They come from Vopson and a co-author, critics have challenged both, and neither has been confirmed by others.
+
+The best case for a link goes something like this. Physics does put a ceiling on information, and a computer would have ceilings too. A law that pushed information toward compact forms everywhere would be surprising and worth explaining. The trouble is that a ceiling on information follows from physics whether or not anything is computing the world. It also isn't evidence that space is made of pixels: Casini found that the bound "does not introduce new physical constraints semiclassically", which roughly means it asks nothing extra of ordinary quantum physics. [8]
+
+Compression is a comparison. A hot cup of coffee settles to room temperature, and Vopson's own article uses it to illustrate falling information entropy. [13] Nothing in that description needs anyone to be saving disk space. In the magnet example, the total entropy still goes up, so the lost bits haven't made the whole system any simpler to describe. To turn the comparison into evidence, someone would have to say what a simulator would save, how, and what we'd see that ordinary physics wouldn't produce. Vopson's papers don't say. For a wider look at what a simulation would cost, see [whether any computer could simulate the universe](agn-2-can-a-computer-simulate-physics.md).
+
+Some parts can still be tested. The infrared experiment, one of several [proposed tests](phy-12-tests.md) related to simulation ideas, could support the mass claim or count against one version of it. The entropy law could be tried on data chosen before anyone knows the answer, such as a full set of genomes with no hand-picking, or other kinds of storage. A third party could also work through the gravity paper's counting. These would be real advances in physics if they came out Vopson's way. Even then, a bit with mass would be a fact about our universe, and reading it as the mark of a programmer would be one more step that none of these tests takes.
+
+## Sources
+
+Most of the technical papers were read in part. The 2023 paper that applies the new law to the simulation question could not be opened, so it is described here from Vopson's article about it, his 2025 paper and outside coverage. The 2022 experimental proposal is described from two news accounts.

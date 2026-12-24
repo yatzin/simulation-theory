@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 466" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes hyb-10-cot-0{0%,8%{opacity:0}12%,96%{opacity:1}100%{opacity:0}}
+.hyb-10-cot-0{animation:hyb-10-cot-0 9s linear infinite}
+@keyframes hyb-10-cot-1{0%,24%{opacity:0}28%,96%{opacity:1}100%{opacity:0}}
+.hyb-10-cot-1{animation:hyb-10-cot-1 9s linear infinite}
+@keyframes hyb-10-cot-2{0%,40%{opacity:0}44%,96%{opacity:1}100%{opacity:0}}
+.hyb-10-cot-2{animation:hyb-10-cot-2 9s linear infinite}
+@keyframes hyb-10-cot-3{0%,58%{opacity:0}62%,96%{opacity:1}100%{opacity:0}}
+.hyb-10-cot-3{animation:hyb-10-cot-3 9s linear infinite}
+}</style>
+<text x="20" y="30" style="fill:#ffffff" text-anchor="start" font-weight="bold">A model that writes out its working</text><rect x="20" y="55" width="860" height="70" rx="12" style="fill:none;stroke:#6f63cf" stroke-width="2"/><text x="40" y="85" style="fill:#c4bdf3" text-anchor="start" font-size="18">Question</text><text x="40" y="112" style="fill:#ffffff" text-anchor="start">3 boxes hold 12 eggs each. 5 eggs break. How many are left?</text><path d="M450 129L450 157" style="stroke:#c4bdf3;fill:none" stroke-width="3"/><path d="M450 157L445 147L455 147Z" style="fill:#c4bdf3"/><rect x="20" y="162" width="860" height="160" rx="12" style="fill:none;stroke:#c4bdf3" stroke-width="2" stroke-dasharray="7 6"/><text x="40" y="192" style="fill:#c4bdf3" text-anchor="start" font-size="18">Written reasoning (the chain of thought), produced a few letters at a time</text><g class="hyb-10-cot-0"><text x="70" y="228" style="fill:#ffffff" text-anchor="start">3 boxes of 12 eggs is 36 eggs.</text></g><g class="hyb-10-cot-1"><text x="70" y="264" style="fill:#ffffff" text-anchor="start">5 broke, so take 5 away.</text></g><g class="hyb-10-cot-2"><text x="70" y="300" style="fill:#ffffff" text-anchor="start">36 minus 5 is 31.</text></g><g class="hyb-10-cot-3"><path d="M450 326L450 354" style="stroke:#c4bdf3;fill:none" stroke-width="3"/><path d="M450 354L445 344L455 344Z" style="fill:#c4bdf3"/><rect x="20" y="359" width="860" height="62" rx="12" style="fill:var(--accent);stroke:var(--accent)" stroke-width="2"/><text x="40" y="398" style="fill:#1b1830" text-anchor="start" font-weight="bold">Answer: 31 eggs</text></g><text x="20" y="452" style="fill:#c4bdf3" text-anchor="start" font-size="17">An invented example, to show the order of events.</text>
+</svg>

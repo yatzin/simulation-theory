@@ -2,10 +2,10 @@
 id: agn-2
 title: Could any computer simulate the whole universe?
 covers: [agn-2, agn-3, agn-8]
-updated: 2026-12-22
+updated: 2026-12-23
 phenomenon: {rating: Contested, reason: "Lloyd's count of what the universe holds is standard-physics arithmetic. The claim that classical computers can't handle quantum systems is, in Preskill's words, widely believed but unproven."}
-link: {rating: None, reason: "These papers say what a host computer would need. They don't show that a host exists, and none of them rules one out."}
-art: {file: agn-2.svg, alt: "Two horizontal bars on a scale where each step is ten times more. A short pale bar for all human computers up to 2001 reaches 10^31 operations. A long yellow bar for the most the universe can have done since the big bang reaches 10^120. A bracket under both reads 89 powers of ten apart.", caption: "Seth Lloyd's counts, drawn on a scale where each step right is ten times more. Human computers up to 2001 are his deliberately high estimate."}
+link: {rating: None, reason: "These papers say what certain host computers would need. They don't show that any host exists, and the limits they set don't reach every kind of host."}
+art: {file: agn-2-hero.svg, alt: "A large box labeled our universe, full of dots, with a small box inside it labeled a computer built inside it, asking whether it can copy everything. Outside stands a dashed box labeled a computer outside, maybe with different physics, with a question mark.", caption: "Two different questions: whether a computer inside the universe could copy it, and whether a computer outside it could."}
 sources:
   1: {title: "Computational capacity of the universe", who: "Seth Lloyd, Physical Review Letters (arXiv v1 read)", year: 2002, url: "https://arxiv.org/pdf/quant-ph/0110141", read: part}
   2: {title: "Ultimate physical limits to computation (abstract page)", who: "Seth Lloyd, Nature", year: 2000, url: "https://arxiv.org/abs/quant-ph/9908043", read: abstract}
@@ -19,228 +19,172 @@ sources:
   10: {title: "Quantum supremacy", who: "Wikipedia", url: "https://en.wikipedia.org/wiki/Quantum_supremacy", read: part}
   11: {title: "Programming the Universe", who: "Wikipedia", url: "https://en.wikipedia.org/wiki/Programming_the_Universe", read: part}
   12: {title: "Seth Lloyd", who: "Wikipedia", url: "https://en.wikipedia.org/wiki/Seth_Lloyd", read: part}
+  13: {title: "Are you living in a computer simulation?", who: "Nick Bostrom, Philosophical Quarterly (author's copy)", year: 2003, url: "https://simulation-argument.com/simulation.pdf", read: part}
 ---
 ## Hook
 
-Because the count is enormous and it still settles less than it seems to. In 2002 the MIT physicist Seth Lloyd worked out that the universe can have done at most 10^120 operations on 10^90 bits since the big bang. [1] All human computers up to 2001, on his deliberately high estimate, managed about 10^31 operations. [1] A computer built inside a universe like ours can't hold a full-detail copy of it. The papers don't show that a quantum host, or a host with different physics, couldn't. [1, 6, 7]
+In 2002 a physicist at MIT worked out the most computing the entire universe could have done since the big bang. The answer is a number so large that it seems to settle whether anyone could run a universe like ours on a computer.
 
-## Verdict
+It settles less than you'd think. It depends on where that computer is, what kind of computer it is, and how much of the universe it has to get right.
 
-The arithmetic is solid. Lloyd's bounds follow from the speed limit that energy sets on any operation, the entropy limit on memory, and the standard big-bang model. [1] What's open is the claim behind AGN-8: that classical computers can't efficiently follow a highly entangled quantum system. Preskill calls that "widely believed but unproven". [6] The 2017 paper by Ringel and Kovrizhin (AGN-3) is a narrow result about one family of methods. It doesn't say the universe can't be simulated. [4, 5]
+## What a full copy would have to do
 
-My read: the cost argument works against a classical computer made of our physics, and says little against a quantum computer or a host with different rules. Lloyd himself wrote that quantum computers can simulate any physical system that evolves by local interactions, so the same paper that sets the price also names the machine that could pay it. [1]
+The simulation hypothesis is the idea that our world, including us, is a computer simulation run by someone else. Whatever that computer is like, running a world takes two things. It has to remember the state of everything in it, and it has to keep updating that memory as things change.
 
-The simulation link is None. A price list for a hypothetical host isn't evidence for or against the host.
+Memory is counted in bits. One bit is a single switch that's either on or off. Two switches can be set four ways and three switches eight ways, so the more distinct arrangements a thing can be in, the more bits it takes to say which one it's in.
 
-As of late 2026 I found no paper that costs a simulation which tracks only what observers measure. The 10^120 count is for tracking everything. [1]
+The work of updating is counted in operations. An operation is one elementary step, such as flipping one of those switches.
 
-## The theory
+So the price of a universe comes down to two numbers: how many bits, and how many operations. You might think nobody could estimate them. Seth Lloyd, a professor of mechanical engineering at MIT known for designs for quantum computers, did it from basic physics. [1, 12]
 
-Lloyd's idea is that every physical system stores information and changes it as it evolves, so physics sets how much it can store and how fast it can process. [1] Two limits do the work. Speed: the number of operations per second is at most about 2E divided by pi times h-bar, where E is the system's energy above its lowest state (the Margolus-Levitin theorem). [1] Memory: the number of bits is at most the system's entropy divided by Boltzmann's constant and the natural log of 2. [1]
+## How physics puts a ceiling on computing
 
-Apply both to the whole universe with the standard big-bang model and you get roughly 10^120 operations on 10^90 bits using matter alone. [1] Add gravity, with the holographic principle, and the bit count rises to about 10^120 too. [1] Lloyd says the numbers can be read three ways: as an upper bound on all computation the universe has done, as a lower bound on what a quantum computer needs to simulate it, or, more controversially, as the size of the computation the universe itself is performing. [1]
+Lloyd starts from the fact that information always lives in something physical, such as an atom or a particle of light. [1] That means the laws of physics limit how much any object can remember and how fast it can change.
 
-Quantum complexity is the second layer. Quantum computers are believed to solve some problems that classical ones can't solve in reasonable time, though that is unproven. [6] If so, a classical machine copying nature's quantum states would need resources that grow exponentially. [6] The sign problem is where this shows up in practice. Quantum Monte Carlo, a standard classical method, produces negative or complex weights for many systems, and the sampling stops working. [4, 9] For fermions, Troyer and Wiese proved that a generic fix would solve every problem in the class NP, which makes one unlikely. [3] Ringel and Kovrizhin looked at bosons, so the trouble can't be blamed on the swapping of fermions. [4] In their systems with quantized gravitational responses such as thermal Hall conductance, no local change of variables removes the sign problem. [4, 5]
+The first limit is on speed, and it comes from energy. Changing a system from one state to a clearly different one takes a minimum time, and more energy makes that time shorter. A theorem by Margolus and Levitin turns this into a ceiling: the number of operations per second can't exceed about twice the system's energy divided by pi times Planck's constant, a tiny number that sets the scale of quantum effects. [1]
 
-Fans of the simulation idea take the costs as a spec sheet: a universe that behaves like a quantum computer suggests a quantum-computer host. Lloyd's 2006 book Programming the Universe proposes that the universe is a quantum computer, and that it could be fully simulated on one once a theory of quantum gravity exists. [11] The summary I read doesn't say he argued that we are simulated, and I haven't read the book, so I treat the spec-sheet reading as the fans' step.
+The second limit is on memory, and it comes from entropy. Entropy is a physicist's measure of how many distinct arrangements a system could be in, given its size and energy. As with the switches, that count fixes how many bits the system can hold. [1]
 
-## In plain words
+Lloyd had first applied limits like these to an imagined "ultimate laptop" weighing one kilogram and filling one liter. [2] Then he applied them to everything. [1]
 
-Think of a map that has to be as detailed as the land. A map of a country can be drawn at 1:1 only if you have a second country the same size to draw it on. That's the Lloyd bound. A universe-sized copy needs at least as many memory cells as the universe has, and a copy inside the original runs out of room.
+To do that he used the standard big-bang model, which gives the age of the universe and how much matter is in the part we could ever have received signals from. The matter's energy sets how many operations per second are possible, and the age says for how long. The result is that the universe can have performed no more than about 10¹²⁰ operations since it began. [1]
 
-Quantum complexity is a different problem. Imagine the land is a maze whose walls move to match what you do. A pen-and-paper mapmaker gets nowhere, because every step changes the maze. A mapmaker who is allowed to build with the same moving walls has no such trouble. A classical computer is the pen and paper, and a quantum computer is the moving walls.
+The notation 10¹²⁰ means a 1 followed by 120 zeros. For memory, the matter in the universe could register about 10⁹⁰ bits, and doing so would use every property of every particle. [1]
 
-The picture breaks in two places. A real simulation could be a rough map that only fills in detail where someone looks, and nobody has costed that. And "same-sized country" assumes the host has our physics. A host with a bigger or differently built universe isn't bound by Lloyd's numbers.
+Gravity may offer more room. A principle from theoretical physics called the holographic principle limits the information in a region by the area of its surface, and applied to the universe it gives about 10¹²⁰ bits. [1] Lloyd notes that a firm account of this needs a theory of quantum gravity, which doesn't exist yet. [1] The [holographic principle](phy-6-holographic-principle.md) has its own story.
 
-## Evidence for
+These are rough figures. Lloyd deliberately ignores small factors that could shift a result by about a power of ten. [1] At this size, that changes nothing that follows.
 
-This is the best case that a full simulation of our universe can't be run. It is a case about the cost, and it applies to a host with our physics.
+## Why a computer inside the universe can't hold a copy
 
-### The memory count has no slack
+Lloyd says his two numbers can be read three ways. [1] The first is as a cap: even if all the matter in the universe were organized into one computer, it couldn't store more bits or perform more operations than this. [1] The second is as a price: a quantum computer that directly simulates the universe needs at least this many bits and operations. [1] The third, that the universe is itself performing this computation, he calls more controversial. [1]
 
-Lloyd's 10^90 bits is every degree of freedom of every particle in the universe, used as memory. [1] A simulation that tracks everything needs at least that many bits. [1] If gravity is counted with the holographic principle, the figure is about 10^120 bits. [1] My reasoning: a universe like ours can't contain a computer with more memory than the universe has, so it can't hold a full-detail copy of itself.
+Put the first two together. A full, direct copy of the universe needs at least as much as the whole universe has, and any computer built inside the universe is only a small part of it. It's like trying to draw a full-size, completely detailed map of a country on a desk inside that country. The comparison stops working if the map is allowed to be rough, or if the desk is in some other country.
 
-### The operations gap is 89 powers of ten
+Our own machines show how far short we are. Lloyd estimated that all the computers humans had built performed no more than about 10³¹ operations in the two years before he wrote, and about twice that in all of history, "erring on the high side". [1] The picture compares that with the universe's ceiling.
 
-Lloyd's upper limit on operations is about 10^120 since the big bang. [1] He estimated that all man-made computers had done no more than about 10^31 operations over the previous two years, and about twice that in all of history. [1] That's a gap of roughly 89 powers of ten, and Lloyd says he erred "on the high side". [1]
+![Two bars on a scale where each step is ten times more. The bar for all human computers over two years reaches 10 to the 31. The bar for the universe's ceiling reaches 10 to the 120.](agn-2-ops.svg "Lloyd's two figures. Because each step to the right multiplies by ten, the short-looking gap is a factor of 10 to the 89.")
 
-### The energy bill
+In 2025 the astrophysicist Franco Vazza asked a related question about energy. Erasing or writing information has a minimum cost in energy, and Vazza used that to price a simulation of the visible universe. He got about 3.5 x 10¹²⁴ bits, which would take about 8.9 x 10¹⁰⁸ ergs (a small unit of energy) just to set up. [7] The visible universe contains about 2.7 x 10⁷⁸ ergs, so the setup alone would need roughly 3 x 10³⁰ times all the energy there is. [7]
 
-Vazza uses a related information bound plus the minimum heat cost of erasing a bit. For the visible universe he gets about 3.5 x 10^124 bits and about 8.9 x 10^108 erg to encode them, against about 2.7 x 10^78 erg of energy in the universe itself. [7] That is AGN-1, and [the case-against file](../topics/case-against.md) holds the critics' replies. I don't repeat them here. The point for this page: Vazza builds on Lloyd's black-hole computing limits. [7] My reading is that the two papers aren't fully independent checks.
+Vazza's work isn't a fully separate check on Lloyd's, since it draws on Lloyd's calculations of how fast a computer can possibly run. [7] His choice of what to price has been disputed too, by people who argue that a simulator would only need [a much cheaper universe](opn-5-learned-worlds.md).
 
-### The sign problem is a proven wall for one method
+The conclusion applies to a host that shares our physics. Vazza says so himself: it may be impossible for a universe "sharing the same properties", while "universes with very different physical properties" could manage it. [7] A computer outside our universe, running on other laws, isn't bound by any of these numbers. Nothing tells us whether such a place exists.
 
-Troyer and Wiese proved that the sign problem in fermionic quantum Monte Carlo is NP-hard, so a generic fix would also solve every problem in NP. [3] The numerical sign problem is listed as one of the major unsolved problems in many-particle physics, and it blocks calculations in condensed matter, nuclear and field theory. [9] Ringel and Kovrizhin found the same wall for bosons with quantized gravitational responses, and note that tensor-network methods, which avoid the sign problem by design, also struggle with the same quantum Hall states. [4]
+## Why quantum systems are a second problem
 
-### Nature seems to solve problems we can't
+Size isn't the only difficulty. The world runs on quantum physics, and quantum systems are unusually awkward for ordinary computers, which physicists call classical computers.
 
-Preskill asks whether Nature already does tasks "beyond what can be simulated efficiently by classical computers". [6] He points to strongly correlated materials and complex molecules, where there are many mathematical questions we can't answer, "yet Nature provides answers". [6]
+A quantum particle can be in a combination of possibilities at once. Take particles that each have two options, like a switch that can be on, off, or a blend. For a group of them, quantum physics doesn't let you describe each one separately. In general you need a number for every possible arrangement of the whole group, and the list doubles with each particle added.
 
-## Evidence against
+![Rows of cells for one to five particles. The number of cells doubles from 2 to 4, 8, 16 and 32.](agn-2-doubling.svg "Writing down a general quantum state takes a list that doubles with every particle. This doubling is called exponential growth.")
 
-This is why the cost case is weaker than it looks, strongest first.
+At 60 particles the list has about a billion billion entries. When particles are linked so that the information sits in the relationships between them and can't be read from any one alone, they're called entangled. The physicist John Preskill compares a highly entangled state to a book whose individual pages tell you almost nothing, because the content is in how the pages relate. [6]
 
-### The same papers name a machine that can do it
+A long list doesn't prove the job is hard, because there might be a clever shortcut. Sometimes there is. Systems with only a little entanglement can be simulated efficiently on an ordinary computer, and so can certain special kinds of particle system. [6] Preskill also points out that most of the states on that enormous list could never be produced in nature. [6]
 
-Lloyd says quantum computers can simulate any physical system with local interactions using the same number of degrees of freedom, with operations that grow in proportion to the time simulated. [1] He calls the lower-bound reading of his numbers uncontroversial and adds that quantum computers' ability to simulate local theories is "a strong indication" that quantum gravity can be simulated too. [1] Preskill agrees that even quantum gravity "may be governed by a local Hamiltonian", and so allow efficient simulation by a quantum computer. [6] Both statements are expectations. Neither author had a finished theory of quantum gravity. [1, 6]
+Still, physicists expect that for highly entangled systems in general no shortcut exists. Preskill's words for this are that it is "widely believed but unproven". [6] He points to complex molecules and certain materials, where there are questions our mathematics can't answer "yet Nature provides answers", and asks whether that's because the problems are hard for classical computers or because we haven't been clever enough. [6]
 
-### The hardness is believed, not proven
+Cleverness does keep turning up. In 2019 Google said its 53-qubit quantum processor (a qubit is the quantum version of a bit) had finished in 200 seconds a task that would take a supercomputer about 10,000 years. [10] IBM, a competitor, replied that with a better method its supercomputer could do it in two and a half days. [10] In 2024 Google's own team estimated that improved classical methods would need about six seconds on a newer machine called Frontier. [10] That was one particular task, and other quantum computing claims have followed it, but it shows how an estimate of "practically impossible" can shrink.
 
-Preskill's own wording is that the hardness of simulating entangled systems is "widely believed but unproven". [6] He lists special cases where classical simulation is known to be easy, such as free fermions. [6] Estimates also move. Google's 2019 claim that a 53-qubit run would take a supercomputer 10,000 years was answered by IBM, which said 2.5 days on its own machine, and Google's team later estimated six seconds on the Frontier supercomputer using better tensor-network methods. [10] That page is secondary, but it shows how quickly "classically impossible" can shrink.
+## What a quantum computer would change
 
-### The 2017 paper is narrower than its headlines
+The natural way around the doubling list is to use a machine that is itself quantum. A quantum computer doesn't write the list out. Its own parts are in combinations and entangled, so it can behave like the system it's copying.
 
-Ringel and Kovrizhin study one framework, local sign-free quantum Monte Carlo, and say they don't address non-local methods such as determinant QMC or cluster algorithms. [4] Their abstract says that whether a fundamental obstruction exists in generic quantum systems "remains unclear". [4, 5] They also write that establishing an obstruction to classical simulation "is a rather ill-defined task". [4] Nothing in the paper mentions a simulated universe. [4, 5]
+Lloyd wrote that quantum computers can simulate any physical system whose parts interact locally (each with its neighbors), using as many building blocks as the original has and a number of operations that grows in step with the time simulated. [1] No doubling list appears.
 
-### The numbers assume full detail and our physics
+Whether that covers our whole universe depends on gravity, for which there's no finished quantum theory. Lloyd called the existing results "a strong indication" that it can be simulated too, and Preskill wrote that quantum gravity "may be governed by a local Hamiltonian" (a description built from local interactions) and so allow efficient simulation. [1, 6] Both are expectations.
 
-My reasoning: Lloyd's count is for a machine that follows the exact time evolution of everything. [1] I found no paper that applies his method to a rougher simulation that only fills in what observers measure, so the number for that case is unknown, and it's the number that matters for the simulation idea. Vazza's lowest-resolution Earth case is the nearest attempt, and it is also AGN-1 territory. [7]
+A quantum host removes the doubling, and nothing else. It still needs at least as many bits and operations as Lloyd counted if it copies everything, and Vazza argues that his information limits hold whatever technique is used. [1, 7] So a quantum computer inside our universe is still too small.
 
-The bound also assumes our physics. Vazza's abstract limits its claim to a host that shares our properties, and says "universes with very different physical properties" could do it. [7] Lloyd's numbers don't bind a host with different laws.
+Some readers take all this as a hint: our universe behaves like a quantum computer, so perhaps it is running on one. Lloyd's 2006 book *Programming the Universe* proposes that the universe is a quantum computer and could be fully simulated by one, once there's a theory of quantum gravity. [11] That doesn't make us simulated. A system that processes information can be a natural one, and Lloyd's paper says the universe "is certainly not a digital computer running Linux or Windows". [1] Whether physics is [made of information](phy-10-digital-physics.md) is a separate dispute.
 
-### Lloyd's third reading is his own caveat
+## The sign problem, where one shortcut breaks
 
-Lloyd says the idea that the universe actually performs these operations is "more controversial". [1] He writes that the universe "is certainly not a digital computer running Linux or Windows", though it does process information in a systematic way. [1] The bound on what's possible stands on firmer ground than any claim about what's running.
+One classical shortcut has been studied closely. It's called quantum Monte Carlo, and it works a bit like an opinion poll. Instead of adding up every one of an astronomical number of arrangements, the computer picks a random sample, favoring the arrangements that count for more.
 
-## Existing studies
+This works when each arrangement has a positive weight, which can be treated like a probability. For many quantum systems some weights come out negative, or as complex numbers (numbers involving the square root of minus one). [4, 9] Quantum possibilities can cancel each other, much as waves do in the [double-slit experiment](phy-1-double-slit.md), and a probability can't.
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Lloyd [2] | 2000 | Bounds on speed and memory from energy and entropy | A 1 kg, 1 litre "ultimate laptop" | Limits set by the speed of light, the quantum scale and gravity | Not applicable: a calculation |
-| Lloyd [1] | 2002 | The same bounds applied to the universe, using the standard big-bang model | The whole universe | No more than about 10^120 operations on about 10^90 bits | Not applicable. Vazza reuses Lloyd's black-hole limits [7] |
-| Troyer and Wiese [3] | 2005 | Proof of computational hardness | Fermionic quantum Monte Carlo | Sign problem is NP-hard, so a generic fix is "almost certainly unattainable" | Not applicable: a proof |
-| Preskill [6] | 2012 | Review of what's believed about classical and quantum complexity | A survey talk | Hardness "widely believed but unproven" | Not applicable |
-| Ringel and Kovrizhin [4, 5] | 2017 | Arguments in physics: quantized gravitational responses and sign-free QMC | Bosonic systems, local QMC | Obstruction to local sign-free QMC; generic case "unclear" | Not applicable. I didn't look for follow-ups |
-| Google, IBM and others [10] | 2019 to 2024 | Quantum supremacy claims and classical rebuttals | 53 qubits and later | Classical cost estimates fell from 10,000 years to days to seconds | Contested, per the Wikipedia summary |
-| Vazza [7] | 2025 | Information bounds plus the heat cost of erasing bits | Universe, Earth, low-detail Earth | About 3.5 x 10^124 bits for the full universe | Critique posted; see the case-against file |
+The sampled terms then largely cancel, and the answer is the small amount left over. The picture shows why that's a disaster for a method that works by estimating.
 
-None of the rows is an experiment on a simulation. They are calculations and proofs about what a host would need.
+![A long bar of positive terms totaling 1,000 and an almost equally long bar of negative terms totaling 998 leave an answer of 2, smaller than the error in either total.](agn-2-sign.svg "The sign problem: the answer is the tiny difference between two large totals, so a small error in either one swamps it.")
 
-## What people get wrong
+To get the difference right, each total has to be computed to very high precision. [9] This is called the sign problem, and it blocks important calculations about materials, atomic nuclei and dense matter. It's one of the major unsolved problems in the physics of many particles. [9]
 
-The popular version on the left, and what the sources I opened say.
+Could someone find a general cure? In 2005 Matthias Troyer and Uwe-Jens Wiese answered for one large family of particles, the fermions, which includes electrons. [3] For these, the computing time can grow exponentially with the number of particles. [3]
 
-| The claim | What the source shows | Source |
+Troyer and Wiese proved the sign problem "NP-hard". [3] NP is a large class of puzzles where a proposed answer is quick to check. For the hardest of them, nobody knows a quick way to find the answer. A cure that worked for every fermion system would also crack every puzzle in that class quickly, so they concluded that such a cure is "almost certainly unattainable". [3] Cures for particular cases are still possible. [9]
+
+Fermions have a built-in source of minus signs: swapping two of them flips the sign of their quantum description. [9] The other family, bosons, which includes particles of light, has no such flip. In 2017 Zohar Ringel and Dmitry Kovrizhin asked whether bosons could still get stuck. [4]
+
+They argued that some can. Certain exotic states of matter, confined to thin layers, carry heat sideways in fixed steps when one side is warmer than the other. Physicists call this a quantized gravitational response. Ringel and Kovrizhin argued that in such systems no rewriting of the problem that only mixes nearby parts can get rid of the negative weights. [4, 5]
+
+## Did 2017 prove we aren't in a simulation?
+
+The Ringel and Kovrizhin paper produced a wave of articles. One was headlined "Researchers claim to have found proof we are NOT living in a simulation". [8] The paper itself says something much narrower, and neither version of it mentions a simulated universe. [4, 5] Its summary puts the big question this way:
+
+> The answer to the question—whether there is a fundamental obstruction to such a sign-free representation in generic quantum systems—remains unclear. [5]
+
+The computer scientist Scott Aaronson, who studies the theory of what computers can and can't do, wrote that to get from the paper to the headline you would have to cross four gaps, and that any one of them is fatal. [8]
+
+The first is that the paper is about one family of methods, and within it only rewritings that mix nearby parts. [8] The authors say they don't address other approaches. [4] A method that failed doesn't show that every method fails.
+
+The second is that nobody can yet prove quantum systems are hard for classical computers at all. Aaronson says there's no hope of an unconditional proof until a famous open problem about kinds of computation (known as P versus PSPACE) is solved. [8] The authors themselves wrote that establishing an obstacle to classical simulation "is a rather ill-defined task". [4] Aaronson's answer is that it's well defined, only extremely hard. [8]
+
+The third gap is the one many readers spot first. Even with such a proof, the host could use a quantum computer. [8]
+
+The fourth is that even a classical host could simply take longer. Exponentially more work means a very long wait on the host's clock, which needn't be our clock. Aaronson imagines a being spending a trillion years to produce one second as we experience it. [8]
+
+## What if the host only computes what gets noticed?
+
+All the large numbers so far assume the computer follows everything, everywhere, in full detail. The best-known case for taking the simulation idea seriously never assumed that.
+
+Nick Bostrom's [simulation argument](phl-1-bostrom-multiverse.md) of 2003 says that at least one of three things is true: almost no civilizations like ours reach a far more advanced stage; almost none that do run many simulations of their ancestors; or we are almost certainly living in one. [13] It doesn't claim we are simulated. On cost, Bostrom granted the point about the full version:
+
+> Simulating the entire universe down to the quantum level is obviously infeasible, unless radically new physics is discovered. [13]
+
+His proposal was that a simulator needs only enough detail that the people inside don't notice anything wrong. The inside of the Earth could be left out, distant galaxies could be roughly sketched, and microscopic detail could be filled in when someone is about to look. [13] On that basis he guessed that simulating all of human history would take somewhere around 10³³ to 10³⁶ operations, mostly spent on the human brains. [13] That is nowhere near 10¹²⁰.
+
+The saving depends on an assumption, that keeping the surroundings convincing is cheap compared with the brains. [13] Every measurement anyone makes would have to agree with every other, including with records of the distant past, and Bostrom's estimate doesn't work out from physics what that bookkeeping costs. Vazza did price a low-detail Earth, detailed only finely enough to stay consistent with the high-energy neutrinos we observe, and concluded it was still impossible for a host with our physics. [7] The two disagree about what has to be computed, which is why their answers are so far apart.
+
+Bostrom noted one exception to his shortcut: devices we deliberately build so that unobserved microscopic events produce results we can check. His example was an ordinary computer, which the simulator might have to follow component by component. [13] He didn't think that was a problem, since our computing power is tiny by the standards of the civilization he imagined. [13] A large working quantum computer would be a far more demanding device of this kind. Whether building one would strain a host depends on what the host is, and no one knows that.
+
+"What gets noticed" also needs care. In quantum physics, a measurement is any physical interaction that leaves a record, and it doesn't require a person looking, as the [double-slit experiment](phy-1-double-slit.md) shows. A shortcut tied to human attention and one tied to physical records are different proposals with different costs.
+
+## The main studies in order
+
+None of these is an experiment on a simulation. They're calculations, proofs, arguments and computing results.
+
+| Who | Year | What they did | What they found |
+|---|---|---|---|
+| Lloyd [2] | 2000 | Calculated the limits on an "ultimate laptop" | Physics caps speed and memory |
+| Lloyd [1] | 2002 | Applied those limits to the universe | At most about 10¹²⁰ operations on 10⁹⁰ bits |
+| Bostrom [13] | 2003 | Argued about simulated minds and estimated their cost | A rough, observer-focused history needs about 10³³ to 10³⁶ operations |
+| Troyer and Wiese [3] | 2005 | Mathematical proof about quantum Monte Carlo | A general cure for the fermion sign problem is very unlikely |
+| Preskill [6] | 2012 | Reviewed quantum and classical computing | Classical hardness is widely believed, unproven |
+| Ringel and Kovrizhin [4, 5] | 2017 | Physics argument about certain boson systems | One family of methods can't avoid negative weights there |
+| Google and IBM [10] | 2019 to 2024 | Quantum processor run and classical replies | Estimated classical time fell from 10,000 years to seconds |
+| Vazza [7] | 2025 | Priced simulations in information and energy | Out of reach for a host with our physics |
+
+## What this settles and what it leaves open
+
+A computer built inside a universe like ours can't hold a full, direct copy of it. That follows from standard physics, within the rough precision of the estimates. [1]
+
+The claim that ordinary computers can't efficiently follow complex quantum systems is weaker. It's widely believed and unproven. [6] The proofs and arguments about the sign problem show where particular methods break down, not what nature or every computer can do. [3, 4]
+
+How far each obstacle reaches depends on which host you imagine.
+
+| Imagined host | Lloyd's size limits | The quantum difficulty |
 |---|---|---|
-| "Physicists proved in 2017 that we aren't in a simulation." | The abstract is about one family of methods and says the generic question "remains unclear". A computer scientist's reply the same year quotes one such headline and says the paper doesn't claim it. | Ringel and Kovrizhin [4, 5]; Aaronson [8] |
-| "10^120 is what it costs to simulate the universe." | It's a lower bound for a full-detail quantum simulation. Nobody I found has worked out the cost of an approximate one. | Lloyd [1] |
-| "Classical computers provably can't simulate quantum systems." | Preskill calls it widely believed but unproven, and some quantum-supremacy cost estimates have dropped sharply. | Preskill [6]; Wikipedia [10] |
-| "The sign problem shows nature can't be computed." | It's a proven hardness for one method on fermions, and the general problem has no known fix, but there are solutions "in specific cases". It says nothing about nature doing the impossible. | Troyer and Wiese [3]; Wikipedia [9] |
-| "Lloyd says the universe is a simulation." | His paper says the universe is a physical system with a computational capacity, and calls the reading that it is a computer "more controversial". | Lloyd [1] |
-| "A quantum host removes the problem." | It removes the exponential scaling. It doesn't remove the memory and energy bounds, which Vazza says hold "regardless of the actual technique" used. | Lloyd [1]; Vazza [7] |
+| Classical computer with our physics | Rules out a full copy from inside | Probably a severe further obstacle |
+| Quantum computer with our physics | Still rules out a full copy from inside | Largely removed, if gravity behaves as expected |
+| A computer with different physics | Don't apply | Unknown |
+| Any host computing only part of the detail | Don't say what it would need | Unknown |
 
-## People and story
+Some of the open questions could be worked on. Lloyd said the overhead of simulating the known particles on a quantum computer could be studied with existing techniques, while gravity has to wait for a theory. [1] Someone could also take his method and count what it takes to keep only the things observers can measure consistent. None of the work above does that calculation from physics.
 
-Seth Lloyd is a professor of mechanical engineering at MIT. [12] He took a physics PhD at Rockefeller University in 1988 under Heinz Pagels, did postdoctoral work with Murray Gell-Mann at Caltech, then worked on quantum computation at Los Alamos before joining MIT in 1994. [12] He's known for work on designs for quantum computers and on quantum error correction. [12] His 1999 paper on the limits of an "ultimate laptop" came first, and the universe-sized version followed in 2001. [1, 2]
+As evidence about whether we're simulated, all of this counts for nothing in either direction. These results say what certain hosts would need. They don't show that any host exists, and each version they rule out leaves others that predict nothing different from ordinary physics. A possibility that survives isn't thereby supported.
 
-The sign problem has a longer history than the simulation debate. Troyer and Wiese's 2004 proof was a computer-science result placed inside a physics problem: it showed that a method physicists had used for decades couldn't be fixed in general unless NP problems are easy. [3] Ringel and Kovrizhin, at Oxford's Rudolf Peierls Centre when they wrote it, tied that wall to a property of matter, the thermal Hall response. [4] The journal version carries the longer title with "and quantum complexity". [5]
+## Sources
 
-John Preskill's 2012 review began as a rapporteur talk at the 25th Solvay Conference on Physics, held in October 2011. [6] It's the source for the phrase "widely believed but unproven". [6]
-
-In October 2017 the computer scientist Scott Aaronson wrote that a rash of popular articles had followed the Science Advances paper, one headed "Researchers claim to have found proof we are NOT living in a simulation". [8] He pasted the abstract and asked readers to judge for themselves. [8] I didn't open the article he quotes, so what any outlet said beyond that headline is unchecked.
-
-## Existing media
-
-I haven't watched or read any of these in full. What I know of each comes from the pages I opened, and none of it is evidence.
-
-Programming the Universe (2006) is Lloyd's popular book. [11] Wikipedia says it proposes that the universe is a quantum computer and that entropy can be seen as a phenomenon of information. [11] I read about the book, not the book.
-
-Scott Aaronson's blog post "Because you asked: the Simulation Hypothesis has not been falsified; remains unfalsifiable" (2017) is the closest thing I found to a reply to the "proved we're not simulated" headlines. [8] It's an expert's opinion piece. He gives four separate reasons the paper can't carry that conclusion, each fatal alone, and I use it here as a guide to the arguments, not as data. [8]
-
-Overdone, in my view: the "scientists prove we aren't in a simulation" headline. Aaronson quotes one for the 2017 paper, and Vazza's 2025 title says "nearly" impossible. [7, 8] What I couldn't find is a piece that lays Lloyd's count, the sign-problem proofs and the supremacy cost revisions side by side and says which one limits which kind of host. I haven't searched video sites or podcasts, and I opened none.
-
-## What would prove it wrong
-
-### Already tried
-
-- Look for a general fix to the sign problem in fermionic Monte Carlo. Troyer and Wiese showed any generic fix would solve NP, so none is expected. [3]
-- Look for a sign-free local formulation of bosonic quantum Hall systems. Ringel and Kovrizhin showed a local change of variables can't do it when the thermal Hall response is quantized. [4, 5]
-- Test the idea that quantum machines beat classical ones on a defined task. The supremacy claims since 2019 have been challenged with better classical methods, so the question is still open. [10]
-
-### Not yet run
-
-- Cost an approximate simulation. Take Lloyd's method and count only the operations needed to reproduce what a given set of observers can measure, then compare with 10^120. [My suggestion. No such study found.]
-- Settle the quantum-versus-classical question itself. Aaronson says an unconditional proof that quantum computers can't be simulated classically has no hope until a famous open problem about complexity classes (P versus PSPACE) is solved. [8]
-- Work out the overhead of simulating the Standard Model on a quantum computer. Lloyd says this "could be answered using current techniques" and that quantum gravity must wait for a theory. [1]
-- Check whether the sign-problem wall holds for non-local algorithms, which Ringel and Kovrizhin leave open. [4]
-
-## Rabbit holes
-
-- If the universe is information, what's the unit? See [PHY-10](phy-10-digital-physics.md) for digital physics and whether any version has made a prediction.
-- Lloyd's bit counts and Vazza's both rest on the idea that information has an energy cost. [PHY-14](phy-14-infodynamics.md) covers Landauer's heat cost and the claims built on it. Compare also [PHY-6](phy-6-holographic-principle.md) on the holographic bound, which sets Lloyd's 10^120 bit figure. [1]
-- The energy bill for a universe-sized run is AGN-1, in [the case-against file](../topics/case-against.md). A different kind of limit, from logic and not from physics, is in [AGN-4](agn-4-godel-proof.md).
-- Lloyd's bound is on a machine that tracks everything. Is there a lower bound for tracking only what observers measure? My speculation: it depends on how much of the world's state must stay consistent when nobody is looking, and I found no one who has worked this out.
-- The sign problem and the gravitational response share a mathematical language, and Ringel and Kovrizhin call the link "intriguing". [4] Whether it points to anything about nature's own computation is open.
-- Hypothesis [A](../topics/hypothesis-a-llms-drive-organisms.md) (language models drive organisms) and [B](../topics/hypothesis-b-thinking-in-words.md) (thinking in words) don't change these numbers. Whatever runs them still sits on the host's hardware. That's my view.
-
-## Content kit
-
-### 60-second script
-
-Could a computer simulate the whole universe? One MIT physicist put a number on it.
-
-In 2002 Seth Lloyd worked out that the universe can have done at most 10^120 operations on 10^90 bits. [1] Every computer humans built up to 2001 did about 10^31, on his high estimate. [1] That's 89 powers of ten short.
-
-Then in 2017 came headlines saying physicists had proved we aren't in a simulation. [8] The paper studied one method for simulating quantum matter and said the general question "remains unclear". [5]
-
-The real catch is quantum. Classical computers are widely believed to struggle with entangled systems, but nobody has proved it. [6] A quantum computer, Lloyd says, can simulate any local system. [1]
-
-So the bill is huge, the host would need quantum hardware, and nobody has costed a rough-detail version. That's an open question, not a verdict.
-
-### Slide outline
-
-1. Title over the two-bar chart
-2. Lloyd's two limits: energy sets speed, entropy sets memory [1]
-3. 10^120 operations, 10^90 bits [1]
-4. 10^31: every human computer to 2001 [1]
-5. What "sign problem" means [4, 9]
-6. Troyer and Wiese: NP-hard [3]
-7. Ringel and Kovrizhin 2017: the real claim [4, 5]
-8. The headline and the reply [8]
-9. Classical cost estimates that shrank [10]
-10. What a quantum host fixes, and what it doesn't [1, 7]
-11. The missing number: cost of an approximate run
-12. Rating: Contested, simulation link None
-
-### Short quotes
-
-Each is matched against its source by the page checker.
-
-> "widely believed but unproven" [6]
-
-> "almost certainly unattainable" [3]
-
-> "remains unclear" [5]
-
-> "a strong indication" [1]
-
-> "is certainly not a digital computer running Linux or Windows" [1]
-
-> "yet Nature provides answers" [6]
-
-> "universes with very different physical properties" [7]
-
-> "it's not ill-defined; it's just ridiculously hard!" [8]
-
-### Visual ideas
-
-- The two-bar chart at the top. Drawn for this project, so it's free to use.
-- A zoom ladder from one bit to 10^90 bits, one rung per ten powers. Needs drawing; uses [1].
-- A negative-sign cancellation sketch: many positive and negative terms nearly cancelling to leave a small answer. Needs drawing; uses [9].
-- A timeline of the supremacy cost estimates from 10,000 years to seconds. Needs drawing; uses [10].
-- Journal figures belong to their publishers. Ask before reusing.
-
-## Sources and gaps
-
-What I couldn't open or settle:
-
-- Lloyd's paper was read from the arXiv version (v1, October 2001), not the Physical Review Letters text, and I stopped before its last pages. Whether the published numbers differ is unchecked. His 1999 paper was read as an abstract only.
-- Troyer and Wiese were read as an abstract. I didn't read the proof.
-- Ringel and Kovrizhin were read in the arXiv PDF in part, up to the discussion section. The journal version was read as its abstract in the Europe PMC feed. The Science website and the PMC page itself didn't open.
-- Preskill's talk was read in part. Feynman's 1982 paper, which the topic entry mentions, didn't open (Springer returned a challenge page), so I haven't checked what it says.
-- The supremacy figures come from Wikipedia, which cites sources I didn't open. I haven't read the Google or IBM papers.
-- The article that Aaronson quotes for the "proof we are NOT living in a simulation" headline wasn't opened, so I can't say which outlets ran it.
-- Vazza's paper was read in part. His table lists the system size of the full universe as 4.47 x 10^31 cm, while the text gives the observable radius as 14.3 Gpc, which is about 4.4 x 10^28 cm. That looks like a typo in the table, and I didn't trace its effect on the bit count. His 3.5 x 10^124 bits and Lloyd's 10^120 differ by about four powers of ten. Lloyd says he ignores factors such as 2 pi and uses a rough age of 10^10 years, but I didn't trace the whole gap.
-- I haven't read the Edge and Brown commentary on Vazza, so the reply to Vazza is not covered here.
-- Status for 2026: I found no new paper on the cost of an approximate simulation. That could be a gap in my search.
-- I haven't read Programming the Universe, and I opened no film, video or podcast.
+Most of these sources were read in part, and two papers, including Troyer and Wiese's proof, only as summaries. Lloyd's figures come from the preprint version of his paper, and the Google and IBM estimates come from Wikipedia rather than the original announcements.

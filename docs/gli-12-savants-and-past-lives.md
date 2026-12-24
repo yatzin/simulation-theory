@@ -2,10 +2,10 @@
 id: gli-12
 title: "Skills and memories with no obvious source: savants, and children who say they had a past life"
 covers: [gli-12, gli-13]
-updated: 2026-12-22
+updated: 2026-12-23
 phenomenon: {rating: Contested, reason: "Acquired savants are documented, so that half is Established, though the brain mechanism is still a model. Children's past-life reports are real as reports, but whether any case needs more than ordinary explanations rests mostly on one research group."}
-link: {rating: Weak, reason: "A preloaded-data story fits both, but for savants it only restates 'the brain has latent capacity', and for past lives it needs cases that held up under checks that critics say were rarely run."}
-art: {file: gli-12.svg, alt: "A central dot labelled no obvious source with two lines running from it. The left line ends at a label saying skills appear after injury, 91 acquired cases, Established. The right line ends at a label saying a child names a dead stranger, 2,500 cases, Contested.", caption: "Two kinds of 'no obvious source'. The savant side has documented cases and a brain-based model. The past-life side has a large case file and a long fight over how to read it."}
+link: {rating: Weak, reason: "A preloaded-data story fits both, but for savants it only restates 'the brain has latent capacity', and for past lives it needs cases that held up under checks, such as notes made before the search, and such cases are rare. One could argue for None, since the comparison predicts nothing new so far, but it stays Weak because a version of it could be checked, for instance by asking whether cases follow the same rules everywhere."}
+art: {file: gli-12-hero.svg, alt: "Two cases side by side. On the left, a person who has had a knock on the head sits at a piano, with a question mark over where the skill came from. On the right, a small child says When I was big, with a question mark over where the memory came from.", caption: "Two puzzles of the same shape: a skill nobody taught and a memory nobody passed on. The question for both is whether there really was no source."}
 sources:
   1: {title: "Accidental Genius", who: "Darold Treffert, Scientific American", year: 2015, url: "https://www.scientificamerican.com/article/accidental-genius/", read: part}
   2: {title: "Savant syndrome", who: "Wikipedia", url: "https://en.wikipedia.org/wiki/Savant_syndrome", read: part}
@@ -25,232 +25,179 @@ sources:
 ---
 ## Hook
 
-Where does a skill come from when nothing in a person's life taught it, or a memory when nobody told it? Two odd groups raise that question. After a head injury or dementia, a few people suddenly paint, compose or sculpt, and Darold Treffert's registry held 91 such cases by 2018. [1] And thousands of young children say they remember being someone else, which the University of Virginia group has filed as more than 2,500 cases. [7] The first group has a brain-based model. The second is still a fight over how to read the evidence.
+A man who had never touched a piano hits his head in a swimming pool, and afterwards he can't stay away from one and starts composing. [1] Elsewhere, some small children keep telling their families about a job, a home or a death that belonged to someone else. [7]
 
-## Verdict
+Both look like something arriving from nowhere: a skill nobody taught, or a memory nobody passed on. If our world were a computer simulation, you might guess that the information was loaded in from outside and has slipped into view.
 
-Acquired savants are documented. Miller's 1998 paper found five of 69 frontotemporal dementia patients who became visual artists. [3] The cause is a model, not a settled fact: Treffert's own account is that damage releases skill by lowering inhibition and rewiring other areas. [1]
+Before believing that, you have to ask whether there really was no source. For the skills, scientists have a partial answer inside the brain. For the memories, people who have studied the same cases still disagree about what they show.
 
-Past-life reports are a different grade. Children do say these things, and UVA reports that about 30% of its cases include a birthmark or birth defect. [7] But the strongest cases come from the group that collects them, and critics say few were recorded before anyone checked the facts. [8] The one count I found: 32 published cases with written records made before verification. [8]
+## Skills that appear after a brain injury
 
-My read: the savant half is real and interesting, and the "hidden capacity" idea in it is already ordinary neuroscience. The past-life half is open, with ordinary explanations (suggestion, chance matching, memory errors) not yet ruled out for the best cases.
+Orlando Serrell was 10 years old when a baseball knocked him out. Afterwards he found that he could name the day of the week for any date since the accident, and remember what the weather had been on each of those days. [1]
 
-The simulation link is Weak. A "preloaded data" reading fits both stories, but it adds a name to what is observed and predicts nothing the ordinary account doesn't. Neither simulation essay I read mentions savants or past lives. [14, 15]
+Alonzo Clemons suffered a brain injury in a fall at about age three, which left him with a serious intellectual disability. He went on to show a spectacular talent for sculpting animals. He could look at a magazine photograph of a horse and model it in three dimensions in under half an hour, with every muscle and tendon in place. [1]
 
-## The theory
+Adults have had similar experiences. A builder in Liverpool with no particular interest in poetry or painting had bleeding around his brain in 2001, and began filling notebooks with poems and spending much of his time painting. A man named Jason Padgett got a concussion in a mugging in 2002 and soon started drawing intricate repeating patterns called fractals. [1]
 
-Start with savant syndrome. A person has a narrow, extraordinary skill (music, art, calendar sums, memory) often with other impairments. Wikipedia gives it as about one in a million, with roughly half the cases linked to autism and the rest to some injury or disease of the nervous system. [2] In the acquired form the skill shows up after the injury. Treffert describes a boy who could name the weather on every day since a baseball hit him, a builder who started writing poems after a brain bleed, and a man who began drawing fractals after a mugging. [1]
+A narrow but remarkable ability in someone who also has a disability or impairment is called savant syndrome. Some people have it from early childhood, and about half of all cases are linked to autism. [2] When the ability shows up after an injury or a brain disease, as in these examples, it's called acquired savant syndrome. [1]
 
-Treffert's explanation has three steps he calls the three Rs: recruitment of intact tissue, rewiring, then release of dormant capacity. [1] He says these skills "know things" innately that the person was never taught, and suggests the brain may arrive with inherited predispositions for the rules of music, art and maths. [1] He also floats an "inner savant" in everyone. [1]
+It's rare. The psychiatrist Darold Treffert, who spent much of his career on savants, kept a worldwide registry of them. By 2010 it held 319 people, and only 32 had the acquired form. He counted 91 recorded acquired cases as of 2018. [1] A blow to the head does not usually improve anyone's abilities, and Treffert said so plainly: "a concussion or stroke does not usually enhance cognitive or creative capacity." [1]
 
-Now the past-life side. Young children, usually 2 to 5, speak about a life they say they lived, and sometimes show phobias or preferences their family can't account for. [7] In some cases the statements match a real dead person, and some children have birthmarks said to match that person's wounds. [7] The memories usually fade around age seven. [7] Ian Stevenson began the work at Virginia and Jim Tucker took it over in 2002. [9, 11] Tucker says he is sceptical about reincarnation but sees it as the best explanation for the strongest cases. [11]
+So these are real people with real changes. The puzzle is how losing part of a brain could ever add something.
 
-The simulation reading (mine, since neither essay I found makes it): everything about a person is data loaded into a running instance. Savant skills are data that was always there and is normally blocked, so injury removes the block. Past-life statements are a stored persona and its memories reattached to a new body. I'll call this the preloaded-data story. The project notes tie it to hypothesis A, a language model driving a persona with a memory file. See [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md).
+## How damage might release a skill
 
-## In plain words
+One clue comes from a disease called frontotemporal dementia, which slowly damages parts of the front and sides of the brain. In 1998 the neurologist Bruce Miller and his colleagues reported that they had interviewed 69 people with the disease about their visual abilities. Five had become artists in its early stages. [3]
 
-Think of a laptop with a locked folder. Someone drops it, the lock breaks, and files nobody knew about open. That is the savant case: the files were stored, the lock failed. The odd part is only that the files were good.
+The doctors then looked at where the damage was, using brain scans or examination of the tissue. In four of the five, the disease had hit the anterior temporal lobes, the front tips of the brain's two side sections, roughly behind your temples. An area higher up at the front, involved in planning and control, had been spared. Their sight-related skills were intact, while their language and social skills were badly damaged. [3]
 
-Past lives are a different picture. It's a laptop that boots with someone else's documents already on it. To believe that, you want to know the documents weren't copied on over a network first: from a relative's chat, a TV programme, a village rumour. The question is whether anyone checked.
+Miller's team concluded cautiously that loss of function in those front tips "may lead to" the facilitation of artistic skills. [3]
 
-The picture breaks in two places. The savant "lock" is nerves and circuits, not software, and the brain's stored skill may be built from inherited wiring, not loaded from outside. In the past-life case, "documents" can also be made up by the child and then matched by adults to a real person afterwards, which no laptop does.
+Why would losing something help? Parts of the front of the brain normally hold back activity in the visual system at the back. [1] Think of it as a brake. When disease damages the braking region, the brake comes off. In Treffert's words, "The releasing of the brakes allows the brain to process sight and sound in new ways." [1]
 
-| What shows up | Preloaded-data reading | Ordinary explanation | What would tell them apart |
-|---|---|---|---|
-| New art or music after dementia | Hidden data, gate removed | Release of inhibition in the front of the brain, which normally damps the visual system [1, 3] | The two give the same prediction. Brain stimulation studies are the only direct test [4, 5, 6] |
-| A skill the person was never taught | Preloaded | Inherited predispositions, as Treffert suggests [1] | Neither can be tested from the case alone |
-| A child names real facts of a dead stranger's life | Persona and memory reattached | Heard it somewhere, adults shaped the story, chance, or a guess later matched to a person [8] | Records written before anyone checks, and a count of how often chance would match [8] |
-| A birthmark matching a wound | Copied across with the persona | Chance, or a selected match found after the fact (my reasoning) [8] | Photographs and written notes made before the previous person is identified |
+![Two side views of a brain. In the first, a front region presses a brake on the visual area at the back. In the second, the front region is damaged, the brake is gone and the visual area is more active.](gli-12-brake.svg "The brake idea. A healthy front region holds back the visual area; when disease damages it, that activity is freed. A simplified diagram, not measured data.")
 
-## Evidence for
+Treffert proposed that more happens after the brake comes off, in three stages he called the three Rs. First comes recruitment: healthy tissue elsewhere, often on the right side of the brain, becomes more active. Then rewiring: new connections form between areas that weren't linked before. Finally release: abilities that had been lying unused become available. [1]
 
-Strongest first, split by half. None of it is proof of a designed world.
+![Four panels of the same brain. One: an area on one side is damaged. Two: intact tissue becomes more active. Three: new connections form. Four: a skill that was dormant appears.](gli-12-three-rs.svg "Treffert's three Rs: recruitment, rewiring and release. This is a proposed sequence, drawn in simplified form, not measured data.")
 
-### Acquired savants are documented, with a plausible mechanism
+This is a model, meaning a reasonable account that fits the cases and hasn't been proven step by step. It does explain how damage could add a skill without adding anything from outside. The damage changes what the brain can get at.
 
-Treffert assembled a registry of 319 known savants by 2010, of whom 32 were the acquired form, and 91 acquired cases as of 2018. [1] Miller's team interviewed 69 frontotemporal dementia patients about visual abilities, and five became artists early in the disease. [3] Four of the five had the temporal variant, with the anterior temporal lobes involved and the dorsolateral frontal cortex spared, and the authors suggest that loss of function there "may lead to" facilitated artistic skill. [3]
+## Switching it on in a healthy brain
 
-Treffert adds that the front areas normally inhibit the visual system, so "the releasing of the brakes allows the brain to process sight and sound in new ways". [1]
+If the brain model is right, you might be able to release something by quieting the same region for a few minutes in a healthy person. Researchers can do that, roughly, by placing a device against the scalp that nudges brain activity down or up without surgery.
 
-### Switching the same region down changed performance in healthy people
+Allan Snyder's group in Sydney tried it in 2003, using pulses from a magnetic coil over the front and side of the left half of the brain. They had 11 male university students draw before, during and after. Four showed significant changes in drawing style, and some of those four also got better at proofreading. Eight of the 11 also went through a fake version of the stimulation for comparison. [4]
 
-Snyder's group used low-frequency magnetic pulses on the left fronto-temporal lobe in 11 healthy men, and four showed significant changes in drawing style, some also better at proofreading. [4] In 2011 Chi and Snyder gave 60 people a hard insight puzzle with stimulation of the anterior temporal lobes. Only 20% solved it with sham stimulation, and three times as many did with the left side damped and the right side raised. [5] A separate group in Texas found stimulation of the right anterior temporal lobe helped insight problem-solving, against sham and a control site. [6]
+In 2011 Richard Chi and Snyder turned to problem solving, this time using a weak electric current. They gave 60 people a problem that needs a flash of insight, where the habit of solving things one way gets in your way. With fake stimulation, 20% solved it. With the left anterior temporal lobe turned down and the right one turned up, three times as many did. Reversing the two sides didn't help. [5]
 
-### Children's statements sometimes match a real, dead person
+A separate group reported in 2020 that stimulating the right anterior temporal lobe helped people solve word puzzles, especially by sudden insight. In this kind of puzzle you are given three words and must find a fourth that links them all. They compared the result with fake stimulation and with stimulation somewhere else on the head. [6]
 
-UVA says that in many cases the child's statements correspond accurately to the life and death of a deceased person, and that about 30% of its cases include a birthmark or birth defect. [7] Stevenson's 1997 book looked at 200 cases of birthmarks or defects, including a boy with marks resembling entrance and exit wounds who said he recalled a man who had been shot. [9] In a 2024 Brazilian case, a child made 13 statements about a dead granduncle. Nine were correct and four undetermined. The child also had a rare skull dent compatible with the fatal gunshot. [12]
+These results support one piece of the story: changing activity in this part of the brain can change how people think. But nobody in these studies started composing or sculpting. Snyder's study was very small, and the later work measured puzzle solving, which is not a savant skill. [4, 5, 6] Treffert read the evidence hopefully, and still described tapping your "inner savant" as a challenge that lay ahead. [1]
 
-### Some critics concede part of it
+## Where would the knowledge come from?
 
-The Psi Encyclopedia (a pro-research source) quotes Ian Wilson, a sceptic, admitting there are "considerable numbers of his cases where such an interpretation cannot be justified". [8] Carl Sagan, who thought the claims unlikely, still wrote that they deserved further research. [10] The psychiatrist Harold Lief wrote that either Stevenson "is making a colossal mistake" or will be known as "the Galileo of the 20th century". [9]
+Releasing a brake explains how a skill gets out. It doesn't explain why there was a skill in there. Clemons had no formal art training, yet he knew how to build the inner wire frame that lets a sculpted horse be posed in motion. Treffert's phrase for this is that savants "know things" they were never taught. [1]
 
-### The children grow up normal
+His suggested explanation is inheritance. The brain may arrive with built-in tendencies for handling what it sees and for picking up the rules of music, art or mathematics, and savants may be able to tap them unusually well. [1] In that view, evolution and development did the preloading, through genes, and a lifetime of seeing and hearing added the rest.
 
-A 2024 follow-up of 23 American adults who had made these claims as children found normal, productive lives, high education and only slightly elevated dissociation and fantasy proneness. [13] That's evidence against a picture of troubled fantasisers, though the authors note the sample is small and self-selected. [13]
+Treffert offered this as one plausible explanation, [1] so the deepest part of the savant puzzle is still open. It's open in the way much of brain science is open, though. Nothing in these cases shows a skill that no brain process could have built.
 
-## Evidence against
+The second puzzle is harder, because it involves facts. A sense for shape or rhythm could be built in. The name of a stranger's home town could not.
 
-### The plain explanation for savants is already ordinary neuroscience
+## Children who say they lived before
 
-The savant model needs no data from outside. Damage lowers the brakes on visual and musical circuits that were already there, and Treffert says the skills may rest on inherited predispositions. [1, 3] That is a "preloaded" story in the way every brain is: genes and experience supply the circuits. The simulation reading adds nothing the brain model doesn't already say.
+Some young children, usually between 2 and 5, talk about a life they say they lived before. They may say "You're not my mommy" or "When I was big, I used to..." Some also have fears or strong preferences that seem odd in their family. The memories generally seem to fade around age seven. [7]
 
-### The brain-stimulation results are small and not savant skills
+A researcher who hears about such a child interviews the family and writes down what the child has said and done. Then comes the search for a dead person whose life fits. In many cases, according to the University of Virginia's Division of Perceptual Studies, the child's statements match such a person accurately. [7]
 
-Snyder's 2003 study had 11 participants, four of whom showed change. [4] The later results are about insight puzzles, not painting or calendar sums. [5, 6] I found no direct replication of the 2003 result, and the two tDCS papers use different tasks. Treffert frames tapping an inner savant as a challenge still to be met, not a result. [1]
+That division is the main home of this research. It was founded by Ian Stevenson (1918 to 2007), a Canadian-born psychiatrist who had chaired the university's psychiatry department. [9] On a research trip to Asia in 1961 he found children who did more than report memories: many also behaved unusually, or had distinctive marks on their bodies. [8] His colleague Jim Tucker took over when Stevenson retired in 2002. [11]
 
-### Cases are rare and picked
+Over about 50 years the division has collected more than 2,500 cases, most from outside the United States. About 30% involve a birthmark or birth defect. [7] In some, the mark is said to correspond to a wound on the dead person, and post-mortem reports have been used to confirm it. [7]
 
-Wikipedia gives about one in a million for savant syndrome. [2] Registry cases come from people and clinicians who report them, so what you see is selected (my reasoning). Many accounts rest on self-report and press stories, which I haven't checked.
+Stevenson's 1997 book on this examined 200 cases, among them a boy whose birthmarks looked like the entry and exit wounds of a bullet, and who said he remembered the life of a man who had been shot. [9]
 
-### Past-life cases come mostly from the group that collects them
+A 2024 report from Brazil shows what a single case looks like. A team that included Tucker studied a boy who made 13 statements about the life of a dead granduncle. Nine were correct, including how the man died and a toy he had owned. The other four couldn't be checked. The boy also had a rare hollow in the back of his skull that was compatible with the gunshot that killed the man. [12]
 
-UVA's own page is the source for the headline numbers, and I found no outside count of how many cases there are. [7] The Psi Encyclopedia page I used for the critics is itself written from the researchers' side, and says critics often cite each other and overgeneralise. [8] So both sides of my sources lean one way. I'd want a sceptic's full critique, which I couldn't open (see Sources and gaps).
+What becomes of such children? A 2024 follow-up traced 23 American adults who had been interviewed as children. They seemed to be leading normal, productive lives and were well educated. They scored slightly higher than usual on fantasy proneness and on dissociation, a tendency to feel detached from what's going on, though not at levels that signal illness. The group was small, and people with good experiences may have been more willing to take part. [13] It tells us the children were not obviously troubled, and nothing about whether their memories were real.
 
-### Ordinary routes for the facts
+Tucker says he is skeptical about reincarnation but sees it as the best explanation for the strongest cases. [11] To judge that, you need to know what else could produce a match.
 
-The critics' main ones, as the Psi Encyclopedia lists them: chance matching, cryptomnesia (forgotten exposure), social construction, parental guidance and childhood fantasy. [8] The philosopher Paul Edwards, Stevenson's chief critic, said the stories came from selective thinking, suggestion and false memories shaped by the family's or the researcher's beliefs. [9, 10] Champe Ransom, whom Stevenson hired as an assistant, wrote an unpublished report that Edwards summarises as saying leading questions were asked, gaps were filled and interviews were short. [9] Keith Augustine points out that "the vast majority of Stevenson's cases come from countries where a religious belief in reincarnation is strong". [10]
+## Ways a match could happen without a past life
 
-The defenders reply to each. Interviews were a day and a half to four days per visit, but with years of follow-up. [8] They say there is "little direct evidence" of leading questions. [8] A comparison with an earlier Sri Lankan team's report found no misunderstanding from interpreters. [8] In the Rakesh Gaur case the two investigators disagreed: one thought the identification was by chance, the other pointed out that every informant agreed on three statements before the families met. [8]
+Critics of this research point to several ordinary routes. [8] Each is something that happens to people all the time.
 
-### Cases with records before checking are rare
+The first is chance. A child says several things, some of them general. Among all the people who have died, someone is likely to fit a fair number of them, and people are very good at seeing patterns in coincidences. [8]
 
-A reading of the case is only strong if what the child said was written down before anyone traced the dead person. The Psi Encyclopedia puts the number of published cases with such prior written records at 32. [8] That is a small slice of more than 2,500. [7] For the rest, the match was made after the fact, which is where a flexible reading can creep in (my reasoning).
+The second is forgotten exposure, which psychologists call cryptomnesia. You hear something, forget that you heard it, and later it surfaces feeling like your own memory. [8] A child might overhear adults talking about an accident and keep the details but not the source.
 
-### Mechanism and incentive
+The third and fourth involve the adults. Parents who believe in reincarnation may encourage and shape what a child says. A wider circle of family and neighbors can also adjust its memories, without meaning to, so that the story fits the person they've settled on. Researchers call these parental guidance and social construction. [8]
 
-Tucker has suggested quantum mechanics may provide a mechanism, and physicists have rejected that. [11] Wilson noted that many children recalled richer lives, and in some societies claims have been used to get money from the wealthier family. [10] The Psi Encyclopedia also notes that some parapsychologist critics prefer "super-psi" from living people, which can't be tested. [8]
+The last is plain childhood fantasy. [8] Confident, detailed [memories of things that never happened](gli-1-mandela-effect.md) are a well-documented part of how people remember.
 
-### What the data can't say
+Look again at the Brazilian boy through these routes. The man he described was his own granduncle. [12] Relatives who knew the facts were all around him, so forgotten exposure and family shaping are hard to rule out. A birth defect is a different matter, since no amount of talk can produce one, but one unusual feature in one child could also be coincidence.
 
-My reasoning: the past-life file has no base rate. If I told you a child's list of 13 statements and 9 matched a deceased relative, how often would 9 of 13 match a random family member by chance? That number, from a pre-set method, is what the field lacks in the sources I opened. [12]
+The same problem applies to his score. Nine correct statements out of 13 sounds impressive. [12] What you'd need to know is how many would come out "correct" for some other dead relative picked at random. Without that comparison, the number can't be weighed.
 
-## Existing studies
+## Why it matters what was written down first
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Miller and others [3] | 1998 | Interviews, brain scans and pathology of frontotemporal dementia patients | 69 patients, 5 became artists | Anterior temporal loss may "facilitate" art | Treffert says Miller compiled 12 such cases [1] |
-| Snyder and others [4] | 2003 | Low-frequency magnetic pulses to the left fronto-temporal lobe | 11 men | 4 changed drawing style, some better proofreading | No direct replication found |
-| Chi and Snyder [5] | 2011 | Brain stimulation (tDCS) during an insight puzzle, sham control | 60 people | Sham 20%; left down plus right up, about three times as many solved | Related result in [6] |
-| Salvi and others [6] | 2020 | HD-tDCS to right anterior temporal lobe, sham and control site | Three groups | More problems solved by insight | Different task and site from [5] |
-| Treffert registry [1] | 2010, 2018 | Collected case reports | 319 savants, 32 acquired (2010); 91 acquired (2018) | Cases exist worldwide | Not a test |
-| Stevenson and UVA [7, 9] | 1960s onward | Field case studies: interviews, records, birthmark comparisons | More than 2,500 cases; 200 birthmark or defect cases in a 1997 book | Many cases said to match a dead person | Not independently replicated in sources I opened |
-| Moraes and others [12] | 2024 | One case: interviews, documents, CT scan | 1 child | 9 of 13 statements correct, 4 undetermined, rare skull dent | Single case, same method |
-| Pehlivanova, Cozzolino and Tucker [13] | 2024 | Surveys and phone interviews of adults who made childhood claims | 23 adults | Normal lives; dissociation and fantasy proneness slightly raised | First follow-up of its kind, small and self-selected |
+Most of these routes need one thing: a chance for the child's account to change, or to be remembered differently, after people have a particular dead person in mind.
 
-Nothing here tests the preloaded-data reading. A real test would use records fixed before the check (see What would prove it wrong).
+Suppose a researcher arrives after the two families have already met. Everyone now knows the dead man was a carpenter. When a relative recalls that the child "talked about working with wood" months ago, there's no way to tell whether that is what was said then. Now suppose someone wrote down "I was a carpenter" before anyone had gone looking. That sentence can't drift.
 
-## What people get wrong
+![Two timelines. In the first, the child speaks, the families meet, and only then are notes made, so memories can shift in between. In the second, the notes are made before the search, so the statements are fixed before anyone knows the answer.](gli-12-record-order.svg "The order of events decides how much a case can show. Notes made before the search fix what the child said; notes made afterwards can't.")
 
-| The claim | What the source shows | Source |
-|---|---|---|
-| "A knock on the head can turn anyone into a genius." | Treffert's own count is 91 acquired cases worldwide, and he says a concussion or stroke does not usually enhance cognitive or creative capacity. | [1] |
-| "Savants are brain superheroes." | Savant skill comes with impairment by definition. In Miller's patients visual skills were spared while language and social skills were devastated. | [2, 3] |
-| "Brain stimulation can switch on savant skills." | One small 2003 study saw drawing-style changes in four of 11 men. Later studies improved insight puzzles, which is not painting or sculpting. | [4, 5, 6] |
-| "Scientists proved children remember past lives." | UVA itself says some cases are more compelling than others. Critics list five ordinary routes (chance, cryptomnesia, social construction, parental guidance, fantasy) and the strongest-case claims come mostly from the group that collects them. | [7, 8] |
-| "Sceptics showed the cases are all hoaxes or fantasy." | The pro-research Psi Encyclopedia says some charges grew by repetition: Ransom's hedged "may have been used" turned into "were asked", and Wilson admitted many cases can't be explained that way. I have not seen the originals. | [8] |
-| "Children keep these memories for life." | UVA says they generally fade around age seven. A small follow-up of 23 American adults found some still reported an impact. | [7, 13] |
-| "Simulation writers say savants and past lives are glitches." | The two simulation essays I read don't mention either. The link in this page is mine. | [14, 15] |
+Cases with that kind of early record are rare. A reference article on the criticisms, written by James Matlock, a researcher who defends this work, puts the number of published ones at 32. [8] That figure counts published cases, while the 2,500 counts everything the university has collected, [7, 8] so the two don't make an exact fraction. Still, 32 is very small beside 2,500.
 
-## People and story
+The early-record cases are the ones to take most seriously. In one from Turkey, the researcher Jürgen Keil made written notes of a boy's memories before working out whom they referred to, and even a critic of Keil's methods conceded that the case was strong. [8] In a Sri Lankan case investigated by Stevenson, 16 statements were written down before being checked, although a philosopher has argued that social construction could still account for it. [8]
 
-Darold Treffert spent much of a career on savants. He had assumed the condition was present from birth until the mid-1980s, when he saw an exhibition of sculptures by Alonzo Clemons, who had been injured at about age three. [1] After that he built a registry. [1] Bruce Miller, now at UCSF, began compiling the dementia cases in 1996. [1] Allan Snyder and Richard Chi worked at the Centre for the Mind in Sydney. [4, 5]
+A written record stops the statements from shifting afterwards. It doesn't, by itself, rule out that the child had already heard the facts, or that the match is luck.
 
-Ian Stevenson (1918 to 2007) was a Canadian-born psychiatrist who chaired psychiatry at Virginia from 1957 to 1967 and founded the Division of Perceptual Studies. [9] On a first trip to Asia in 1961 he found cases that were more than memory claims, according to the Psi Encyclopedia. [8] Jim Tucker worked with him, took over after his 2002 retirement, and built the Strength of Case Scale. [11] Tucker says he is sceptical about reincarnation but sees it as the best explanation for the strongest cases. [11]
+## The argument over the cases
 
-The critics are a mixed group. Paul Edwards, an encyclopaedia editor, called the work "absurd nonsense". [9] Parapsychologists such as CTK Chari and Stephen Braude criticised it too, and some of them prefer a "super-psi" account in which living people pick up the facts by extrasensory means. [8] Even among Stevenson's own colleagues the case of Rakesh Gaur split two investigators, Satwant Pasricha and David Barker. [8]
+Stevenson's chief critic was the philosopher Paul Edwards, who called the views "absurd nonsense". [9] He argued that the stories came from selective thinking, suggestion and false memories shaped by the beliefs of the family or the researcher. [10] Edwards also wrote that he had the highest regard for Stevenson's honesty, noting that the case reports include the very details a critic can use against them. [9]
 
-## Existing media
+A sharper complaint came from Champe Ransom, whom Stevenson had hired as an assistant. In an unpublished report, as Edwards summarizes it, Ransom said that witnesses were asked leading questions, gaps in stories were filled in, interviews were short, and often years had passed since the child first spoke. He also found that in only 11 of 1,111 cases had the two families had no contact before the interview, and he judged seven of those 11 seriously flawed. [9]
 
-I haven't watched or listened to any film, podcast or video on this. The UVA page lists podcasts, radio interviews and magazine articles, and I opened none of them. [7]
+Defenders answer that Ransom's original wording was that leading questions "may have been used", which became "were asked" in the summary, and that there is little direct evidence of such questions. [8] Visits were typically short, a day and a half to four days, but Stevenson worked with local helpers and returned to cases over several years. [8] When Matlock and colleagues compared one of Stevenson's Sri Lankan investigations with an earlier one by a local team, they found that he had missed a good deal but got nothing wrong. [8] That checks a single case.
 
-The pieces I did open are written, not filmed. Treffert's Scientific American article is the plainest account of acquired savants, with case stories and the three Rs. [1] The Psi Encyclopedia page is the fullest list of criticisms and replies, written from the researchers' side. [8] The two simulation essays discuss glitches and code but not these cases. [14, 15]
+Some disagreements sit inside one investigation. In the case of an Indian boy named Rakesh Gaur, two researchers worked together and parted ways. One, David Barker, thought the dead man had been picked out by chance and that witnesses' memories then changed to fit. The other, Satwant Pasricha, pointed out that before the families made contact, every informant agreed the boy had named a town and said he had been a carpenter and had been electrocuted, which was enough to identify the man. [8]
 
-Overdone, in my view: "a blow to the head unlocks a genius" as a feel-good story, with no counts of how rare it is. [1] Missing, as far as I could tell: a piece that puts the savant release model and the past-life case file in one frame and asks the same question of both: what would an ordinary source look like, and was it checked? I haven't searched video sites.
+Culture is another line of attack. The philosopher Keith Augustine wrote that "the vast majority of Stevenson's cases come from countries where a religious belief in reincarnation is strong", which suggests that belief produces the stories. [10] Defenders reply that such societies are simply the ones that listen to children who say these things, while others dismiss them. [9] A 1974 count by a colleague of Stevenson's also found that the United States had the most cases in Stevenson's files at that time, 324 of 1,339. [9]
 
-## What would prove it wrong
+There are other complaints. In some places, claims of a past life have been used to get money from a richer family, and many children recalled a wealthier or higher-status life than their own. [10] On birthmarks, critics argue that investigators work backwards from a mark to a wound that roughly fits, while defenders say a match between two bodies of different sizes can only be approximate. [8] Tucker has also suggested that quantum physics might explain how memories could carry over, an idea physicists have rejected. [11]
 
-### Already tried
+One rival explanation accepts the facts and rejects reincarnation. Some researchers interested in psychic phenomena suggest the children pick up information from living people by extrasensory means, an idea called super-psi. It can stretch to cover any result, so no test could rule it out. [8]
 
-- Stimulate the left anterior temporal lobe in healthy people and see if skills appear. Small effects on drawing and on puzzles. [4, 5, 6]
-- Compare Stevenson's work with an earlier local investigation of the same child. The Psi Encyclopedia reports Stevenson missed things but got nothing wrong, which only one case tested. [8]
-- Follow up cases as adults. 23 American adults, no sign of trouble. [13]
+The critics haven't dismissed everything. Ian Wilson suspected that Stevenson had been fooled by the people interviewed, yet admitted there were "considerable numbers of his cases where such an interpretation cannot be justified". [8] Carl Sagan thought reincarnation unlikely and still wrote that these reports deserved more research. [10] A psychiatrist, Harold Lief, described Stevenson as a methodical investigator and said that either Stevenson was "making a colossal mistake" or would be known as "the Galileo of the 20th century". [9]
 
-### Not yet run (my suggestions)
+## Does either one point to a simulation?
 
-- Prospective savant tracking: record skills before and after brain injury in a large group of patients, so "new skill" can be separated from "skill that was overlooked or newly noticed".
-- A direct replication of Snyder's 2003 magnetic-pulse drawing study, preregistered and with more than 11 people.
-- A preregistered past-life protocol: a written list of the child's claims, filed with a third party before any attempt to find a dead person. Then blind judges try to match the list against several real people, one of them the proposed match. The hit rate gets compared with chance.
-- A "no living witness" test: look for details in a child's account that appear only in sealed records, and that no living person could have known. Cases like that would favour a stored-data story or super-psi over a heard-it-somewhere story. They would not separate those two.
-- A simulation-specific test: if persona data is reloaded, the data should be consistent across cases (for instance in time between lives or place), where invention would drift with each family's culture. Tucker reports about 16 months on average between death and birth and about 70% unnatural deaths. [11] Culture-wise the cases cluster where reincarnation belief is strong. [10]
+The [simulation hypothesis](phl-1-bostrom-multiverse.md) is the idea that our world, including us, is a computer simulation run by someone else. A version of it could cover both puzzles. Call it the preloaded-data story: each person is a set of data loaded into the simulation. A savant skill was in the data all along, blocked until damage removed the block. A past-life memory is data left over from an earlier character, attached to a new one.
 
-## Rabbit holes
+This is an idea you can build for these cases more than a tradition you can point to. Two popular essays on simulation "glitches" don't mention savants or past lives at all. [14, 15]
 
-- If savant skills come from preloaded data, why is it narrow? A language model with a gate removed would be expected to open many abilities, not one. The injury cases open one at a time (music, drawing, calendar). That fits a brain with shared circuits better than a store of separate files (my reasoning).
-- Terminal lucidity, where dementia patients briefly become clear before death, makes the same "hidden capacity" claim from the other direction. See [MND-8](mnd-8-near-death.md).
-- Past-life stories mix in false memory. [GLI-1](gli-1-mandela-effect.md) covers how shared, confident memories can be wrong, which is the ordinary route critics point to.
-- If a persona and its memory file are reattached to a new body, why do the memories fade by seven? Ordinary account: imaginative play and language growth. Preloaded account: nothing in the data says. Both are open (my reasoning).
-- Hypothesis A, a language model driving a persona with a memory file, would predict persona transfer as a feature. See [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md). The link is my speculation.
-- Super-psi sits between the two readings: the child gets facts from living minds, with no stored persona. It predicts the same matches and can't be tested. [8]
+For savants, the story adds very little. The brain account already says the ability was latent and damage let it out. Renaming the brain's wiring "stored data" predicts nothing new. It also doesn't say why each person tends to get a narrow skill in one area and not a whole library at once, whereas damage to particular brain regions at least offers a reason.
 
-## Content kit
+For past lives, the story would matter a great deal if the facts were solid, because accurate knowledge with no normal route would need some other route. That "if" is the whole difficulty. A simulation can't be used to explain information until you've shown that the child had no ordinary way to get it.
 
-### 60-second script
+A serious version would also have to answer some questions. What gets carried over, and why does it include birthmarks in some cases and only stories in others? What decides who receives it, and why do the memories fade? Nobody knows, and a story that can answer any of these however it likes can't be tested by them.
 
-A man gets mugged in 2002. After, he starts drawing fractals he had never seen. [1]
+A related idea compares people to [AI language models playing a character with a memory file](hya-1-dna-instinct-memory.md), where moving a memory from one character to another would be easy. It's a helpful picture of what "reattached memory" might mean. It isn't evidence that anything of the kind happens to people.
 
-That is acquired savant syndrome. A psychiatrist's registry has 91 cases. [1] The leading idea: damage lowers the brakes on parts of the brain that were already there. [1, 3]
+## What would settle it
 
-Now the odd twist. UVA has more than 2,500 cases of small children who say they lived before. [7] About 30% have a birthmark said to match a wound. [7] Critics say suggestion, chance and memory errors can explain it, and only 32 published cases had notes written before anyone checked. [8]
+Some checks have been tried. Quieting or boosting parts of healthy brains has produced modest changes in drawing and puzzle solving. [4, 5, 6] One of Stevenson's investigations has been compared with an earlier local one. [8] Children who made these claims have been followed into adulthood. [13]
 
-A simulation fan says both are stored data coming back. I think the first is just a brain with the brakes off, and the second needs tests nobody has run. Checked before it's claimed: that's the whole question.
+Stronger tests are still waiting. For savants, you would record what a large group of patients can do before and after brain injury or disease. That would separate a new skill from one that was already there and only now got noticed. Snyder's drawing study could also be repeated with many more people, with the plan and the measure of success published in advance.
 
-### Slide outline
+For past lives, the key is to fix the claims before anyone searches. A child's statements would be written down and filed with an outside party. Judges who don't know which dead person has been proposed would then score the statements against several real people, including that one. If the proposed match does no better than the others, chance explains it.
 
-1. Title over the two-branch picture
-2. Orlando Serrell and the baseball [1]
-3. Alonzo Clemons and the horses [1]
-4. Miller's five of 69 [3]
-5. The three Rs [1]
-6. Snyder's brain stimulation, 4 of 11 [4]
-7. What UVA collects: 2,500 cases [7]
-8. A typical case: 9 of 13 statements right [12]
-9. Five ordinary explanations [8]
-10. 32 cases with early records [8]
-11. Preloaded data against the ordinary reading (the table)
-12. Rating: Contested, simulation link Weak
+A harder test would look for details that appear only in sealed records, which no living person could have told the child. Success there would be difficult to explain by overhearing. It still couldn't separate stored data from super-psi.
 
-### Short quotes
+A simulation version could stick its neck out too. If memories are being reloaded by one system, the cases might follow the same rules everywhere, whereas invented stories should vary with local belief. Tucker reports that the deaths recalled were unnatural in about 70% of cases and that the gap between death and birth averages about 16 months. [11] Patterns like these would be interesting if independent teams found them unchanged across very different cultures, using records made early. Even then, they would show that something needs explaining without saying what.
 
-> "the releasing of the brakes allows the brain to process sight and sound in new ways" [1]
+## The main studies
 
-> "a concussion or stroke does not usually enhance cognitive or creative capacity" [1]
+| Year | Who | What they did | What they found | Original or repeat |
+|---|---|---|---|---|
+| 1961 onward | Stevenson, then the University of Virginia group [7, 8] | Field studies of children: interviews, records, birthmarks | More than 2,500 cases collected | Original case collection, mainly by one research group |
+| 1998 | Miller and others [3] | Interviewed 69 dementia patients and examined their brains | Five became artists | Original |
+| 2003 | Snyder and others [4] | Magnetic pulses to the left side of 11 men's brains | Four changed drawing style | Original; no direct repeat known |
+| 2010 and 2018 | Treffert [1] | Collected reports of savants | 32 acquired cases by 2010; 91 recorded by 2018 | A collection of reports, not a test |
+| 2011 | Chi and Snyder [5] | Electric current during an insight problem | Three times as many solved it as with fake stimulation | Original |
+| 2020 | Salvi and others [6] | Electric current during word puzzles | More solved, especially by insight | Related study with a different task, not a repeat |
+| 2024 | Moraes and others, including Tucker [12] | One child: interviews, documents, skull scan | 9 of 13 statements correct, 4 uncheckable | Single case |
+| 2024 | Pehlivanova, Cozzolino and Tucker [13] | Followed up 23 adults | Generally normal lives | First such follow-up of American cases |
 
-> "Loss of function in the anterior temporal lobes may lead to" [3]
+## What we know and don't
 
-> "they generally seem to fade around the age of seven" [7]
+Acquired savant syndrome is real and rare. Some people with brain injury or dementia do show abilities that weren't evident before. [1, 3] The best account is that damage frees and reorganizes what the brain already has. The details of that account, and the origin of the knowledge savants seem to draw on, are still unsettled.
 
-> "there is little direct evidence of this" [8]
+The children's reports are also real, in the sense that children say these things and careful people have recorded them. What is disputed is whether any case needs more than chance, forgotten exposure, adult influence and imagination. Cases with notes made before the search are rare [8], much of the research comes from one group and its allies. Defenders complain in turn that critics often repeat one another's charges without mentioning the replies. [8] It would be wrong to call the cases proven, and also wrong to say they've all been explained.
 
-> "absurd nonsense" [9]
+The link to a simulation is weak. For savants, the preloaded-data story restates what brain science already says in computer language. For past lives, it has nothing firm to stand on until a case survives a test that shuts out the ordinary routes, and even then reincarnation, psychic transfer and simulation would still be competing to explain it.
 
-### Visual ideas
+## Sources
 
-- The two-branch picture at the top. Drawn for this project, so it's free to use.
-- A strip of the five-step brain release model (brakes off, recruit, rewire, release). Needs drawing; uses [1].
-- A funnel from 2,500 cases down to 32 with early records. Needs drawing; uses [7, 8].
-- Photos of the sculptures, drawings and the children belong to their owners. Ask before reusing.
-
-## Sources and gaps
-
-What I couldn't open or settle:
-
-- Treffert's 2009 review (Philosophical Transactions) returned an error, so I used his Scientific American article, which is a popular piece. It says "as of 2018" in an article dated 2015, so the 91-case figure is from a later update I haven't seen.
-- The article says 14 of 33 solved the puzzle with stimulation and 29 got sham, while the 2011 abstract says 60 participants and 20% sham. These don't agree and I didn't read the full paper.
-- Miller 1998, Snyder 2003, Chi and Snyder 2011, Salvi 2020 and Moraes 2024 were read as abstracts only, through Europe PMC's search tool. The Snyder 2003 abstract's wording on who got placebo is unclear, so I report only the 4 of 11.
-- The Pehlivanova paper was read in the full-text feed, in part.
-- I opened no book by Stevenson or Tucker, no skeptical full critique (Edwards, Ransom's report, Augustine), and no paper on cryptomnesia in these cases. Critics' views come from the Psi Encyclopedia, which I flagged as written from the researchers' side, and from Wikipedia.
-- The UVA numbers (2,500 cases, about 30% birthmarks) come from UVA's own page. I found no outside count.
-- "About one in a million" for savant syndrome is from Wikipedia's infobox, which cites a source I didn't open.
-- The Wikipedia link under "Reincarnation" is the section on past-life claims; its URL (reincarnation_research) opened as the general Reincarnation article.
-- Neither simulation essay mentions savants or past lives. The preloaded-data reading is mine, drawn from the project's own topic notes.
-- I opened no film, book, podcast or video. I did not search for work newer than 2024 on either half.
+Several of the brain studies, and the Brazilian case, are cited from their short published summaries only. Most critics of the past-life research are quoted second-hand, through a reference article by a researcher who defends the work [8] and through Wikipedia. [9, 10]

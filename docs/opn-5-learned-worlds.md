@@ -2,10 +2,10 @@
 id: opn-5
 title: Could a universe be cheap enough to simulate?
 covers: [opn-5, agn-1]
-updated: 2026-12-21
-phenomenon: {rating: Established, reason: "AI models trained only on sequences or video do build internal world models and run as interactive worlds for a minute or two, and they fail in measured ways. The cost estimate for a full-detail universe is solid physics, but whether that is the right thing to price is disputed."}
-link: {rating: Weak, reason: "Learned, render-on-demand worlds take the sting out of the 'too expensive' objection, but they show only that a cheap fake can exist, not that ours is one. Nothing here is more likely in a simulation than outside one."}
-art: {file: opn-5.svg, alt: "A wide field of faint hollow violet dots filling the whole picture, with a yellow dot on the left. A yellow cone runs from it to a yellow-outlined rectangle on the right where the dots are solid", caption: "Full detail everywhere (hollow dots) against detail only inside what an observer looks at (solid dots, yellow frame). Drawn to show the idea, not to scale."}
+updated: 2026-12-23
+phenomenon: {rating: Established, reason: "AI models trained on game moves or recorded play can build internal maps and imitate games, the best interactive worlds stay consistent for only a few minutes, and they fail in measured ways. The cost estimate for a full-detail universe is peer-reviewed physics, but whether that is the right thing to price is disputed."}
+link: {rating: Weak, reason: "Rendering only what people observe would avoid the biggest cost estimates, and AI-built worlds show that short, imperfect fakes can be made without storing a whole world. Neither shows that ours is one, and nothing here is more likely in a simulation than outside one."}
+art: {file: opn-5.svg, alt: "A wide field of faint hollow violet dots filling the whole picture, with a yellow dot on the left. A yellow cone runs from it to a yellow-outlined rectangle on the right where the dots are solid", caption: "Full detail everywhere (hollow dots) against detail only inside what an observer looks at (solid dots, yellow frame). A simplified diagram, not to scale."}
 sources:
   1: {title: "Astrophysical constraints on the simulation hypothesis for this Universe: why it is (nearly) impossible that we live in a simulation", who: Franco Vazza, year: 2025, url: "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2025.1561873/pdf", read: full}
   2: {title: "The same paper, arXiv preprint (abstract page)", who: Franco Vazza, year: 2025, url: "https://arxiv.org/abs/2504.08461", read: abstract}
@@ -25,7 +25,7 @@ sources:
   16: {title: "Evaluating the World Model Implicit in a Generative Model", who: "Keyon Vafa and others", year: 2024, url: "https://arxiv.org/pdf/2406.03689", read: part}
   17: {title: "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence", who: "Juanxi Tian and others", year: 2026, url: "https://arxiv.org/abs/2612.29238", read: abstract}
   18: {title: "PhysQ2QBench: Trustworthy Evaluation of Physical Consistency in Video Generation from Qualitative to Quantitative", who: "Yakun Cui and others", year: 2026, url: "https://arxiv.org/abs/2611.40807", read: abstract}
-  19: {title: "Physical Laws without Physics Loss? Probing Learned Dynamics in Video World Models through Forced Response", who: arXiv authors, year: 2026, url: "https://arxiv.org/abs/2611.25626", read: abstract}
+  19: {title: "Physical Laws without Physics Loss? Probing Learned Dynamics in Video World Models through Forced Response", who: "Yutao Li, Chen Wang, Wangmeng Zuo and Hui Li", year: 2026, url: "https://arxiv.org/abs/2611.25626", read: abstract}
   20: {title: "From States to Dynamics: Detecting Rule Violations in OthelloGPT", who: "David Cao, Sai Hindupur and Demba Ba", year: 2026, url: "https://arxiv.org/abs/2611.29715", read: abstract}
   21: {title: "Understanding the Emergence of Seemingly Useless Features in Next-Token Predictors", who: "Mark Rofin, Jalal Naghiyev and Michael Hahn", year: 2026, url: "https://arxiv.org/abs/2603.14087", read: abstract}
   22: {title: "PersistentMem: Continual 3D Memory for Long-Horizon Video World Models", who: "Jiaxing Yu and others", year: 2026, url: "https://arxiv.org/abs/2612.16990", read: abstract}
@@ -33,222 +33,182 @@ sources:
 ---
 ## Hook
 
-Not if every atom has to be computed. An astrophysicist's 2025 estimate says even a low-resolution Earth is out of reach for a universe like ours. [1] But AI now builds small worlds that compute only what a viewer sees, and those need far less than that. [12, 14] They also drift after a minute or two and break physics in ways a careful look catches. [13, 15] Whether a universe could be cheap enough depends on how much of the cheat has to hold up.
+Simulating our universe atom by atom looks impossible, so anyone who thinks we live in a computer simulation has to explain how it could be done cheaply. An astrophysicist's 2025 estimate says that even a coarse copy of Earth is out of reach for a computer in a universe like ours. [1]
 
-## Verdict
+There may be a shortcut. A simulation might only need to produce what the people inside it actually see, and AI systems now build small, playable worlds roughly that way, one picture at a time. [12, 14] Those worlds also forget things and get physics wrong. [13, 15] How cheap a universe could be depends on how good the fake has to be.
 
-The AI part is solid. A small model trained on Othello moves alone built an internal board it could be steered through. [9] Genie 3 let people walk through generated worlds at 24 frames per second, consistent for a few minutes. [12] Genie 4, reported in October 2026, doubles that to about two minutes. [13] The same work shows the limits: drifting detail, wrong physics, and maps that look right until you take a detour. [13, 15, 16]
+## What a computer has to pay
 
-The cost part is split. Vazza's arithmetic is standard physics and nobody in these sources disputes it for a full-detail run on hardware obeying our laws. [1, 3] What's disputed is whether that's the thing anyone needs to simulate. Bostrom says it isn't. [5, 6]
+A simulation is a program that keeps track of a world and updates it step by step. To do that it needs two things: memory to hold the current state of the world, and work to move that state forward.
 
-So the simulation link is Weak. Learned worlds show that a cheap, observer-only fake exists in principle, which removes one of the strongest "no way" arguments. They give no sign that ours is one, and none of the fakes so far would survive a physicist's scrutiny for long. [My reasoning.]
+Memory is counted in bits, and one bit is a single yes-or-no value. Work is counted in operations, such as flipping a bit from 0 to 1. The numbers involved here get so large that they're written as powers of ten: 10⁵¹ means a 1 followed by 51 zeros.
 
-## The theory
+Neither is free. A computer is a physical object, and physics sets a minimum energy for flipping or erasing a bit, as well as a top speed at which it can be done. [1] So you can ask of any proposed simulation how much memory, energy and time it would need, and compare that with what a universe has to offer.
 
-Bostrom's 2003 argument never needed a universe run in full detail. It says "simulating the entire universe down to the quantum level is obviously infeasible" and that only enough is needed for the simulated people not to "notice any irregularities". [6] His own FAQ, updated in 2025, adds that details "could be filled in only when somebody is looking at them or performing relevant experiments", like a game engine that draws only what the player sees. [5]
+The finer the detail, the bigger the bill. Halve the size of the smallest thing your program tracks and there are several times more things to store. The time steps usually have to shrink too, so there are more of them to compute.
 
-Learned world models make that picture concrete. Train a network on recordings of a world and it can generate the next frame from the last few frames and the player's input. It doesn't store a planet. It produces what the camera would show. [12, 14] Stated fairly, the case is: if humans can already build short, playable fakes that most people can't tell from the real thing for a few seconds, a civilisation with vastly more compute might build one that lasts, and then the energy bill Vazza computes belongs to a different, much bigger project. [14]
+## The price of computing everything
 
-## In plain words
+In April 2025 the astrophysicist Franco Vazza ran that calculation for our own universe in the journal *Frontiers in Physics*. [1, 2] He used a principle from black hole physics, called the [holographic principle](phy-6-holographic-principle.md), which caps how much information a region of space can hold. [1] He then assumed the simulating computer lives in a universe with the same physics as ours, and gave it every advantage, up to using a black hole as the fastest possible processor. [1]
 
-Think of a film set. A street built for the camera is a front with scaffolding behind it. It costs a fraction of a real street, and from the camera's angle it's indistinguishable.
+He priced three versions, shown here from the most ambitious to the least.
 
-The picture holds for the main point: you pay for what's filmed. It breaks in three places. A set is built by people who know what a real street looks like, and a learned model needs recordings of one. Film crews also shoot from a few angles, while a world's inhabitants walk behind the set, take it apart and measure the bricks. And the film is cut together, so mistakes get fixed after the fact. A live world can't be re-cut. [My reasoning.]
+![Three rows comparing Vazza's cases. The whole visible universe at finest detail needs 3.5 times ten to the 124 bits, and storing it takes far more energy than the universe holds. Earth alone at finest detail needs 9.8 times ten to the 74 bits, and starting it takes a star cluster's mass turned into energy. Earth at coarser detail needs 1.65 times ten to the 51 bits; storage is within reach but one second takes millions of years.](opn-5-prices.svg "Vazza's three cases. Each is smaller or coarser than the one above, and each still fails. A summary of one author's estimates.")
 
-## Evidence for
+The first case is the whole visible universe, down to the smallest length that known physics can describe. Just holding it in memory would take vastly more energy than the universe contains. [1]
 
-This panel holds the best case that an observer-only, learned world could be cheap enough.
+The second case shrinks the job to planet Earth at the same fine detail. Merely setting it up would take the energy you'd get by converting an entire star cluster, hundreds of thousands of Suns, completely into energy. [1] A similar amount would be spent again at every time step. [1]
 
-### Vazza's own paper leaves the door open
+The third case is the interesting one, because it makes the detail as coarse as Vazza thinks anyone could get away with. The limit comes from neutrinos, ghostly particles that can pass right through the planet and that physicists detect with very high energies. [1] In quantum physics, higher energy goes with finer detail, so a world that produces those neutrinos correctly has to be tracked at about 10⁻²¹ centimeters. [1] That's still trillions of times smaller than an atom.
 
-Vazza says "only universes with very different physical properties can produce some version of this Universe as a simulation", and the abstract's final claim is limited to a universe "sharing the same properties". [1] His own footnote concedes that a skilled simulator could add "fake data to constantly keep astrophysicists and cosmologists busy" for modest extra cost. [1] He adds that a version simulating only one person's brain "does not pose obvious constraints on computing". [1]
+Storing this coarser Earth turns out to be affordable for an advanced civilization. [1] Running it is the problem. Each simulated second needs about 10³¹ operations on every single bit, and even the black hole computer would take between roughly 14 million and 100 million years to get through it. [1] Splitting the job among many processors doesn't help, because they share the same energy and each one runs more slowly. [1]
 
-### Bostrom said so first, and still says so
+Vazza also tried being much more generous, with time steps as long as the shortest interval people had directly measured in a lab. The simulation was still far slower than real time, and it needed power on the scale of the most violent events astronomers see, such as colliding clusters of galaxies. [1]
 
-The 2003 paper puts the budget on what observers can check. Distant objects get "highly compressed representations", and the inside of the Earth "can be safely omitted". [6] The 2025 FAQ answers Vazza directly: "Critiques based on the assumption that a simulation would have to be fully comprehensive (e.g. Vazza (2025)) thus miss the point." [5] The Frontiers commentary on Vazza's paper makes the same case and says it addresses "the conceptual scope of what resource-based refutations target", not the numbers. [3]
+Couldn't the data be compressed? Vazza's own earlier work found that the large-scale history of the "cosmic web", the pattern that galaxies form, can be summarized in about 10¹⁶ bits. [1] He argues that this trick describes broad patterns only, and that an error-free simulation with detail on every scale couldn't shrink its budget by much. [1]
 
-### AI models do pick up a model of the world from a stream of events
+His verdict is that this universe can't be simulated by one that shares its physics, however advanced the technology becomes. [1, 2] He leaves room for hosts unlike ours. If the simulating universe has different values for basic constants, such as the strength of gravity, his computer trials found combinations that would make the coarse Earth possible. [1] And if it runs on entirely different laws or dimensions, the question seems to him "outside of what is scientifically testable, even in theory". [1]
 
-Li and colleagues trained a GPT-style network only on Othello moves. It was never told the rules, and it still predicted legal moves with an error rate of 0.01% when trained on synthetic games. [9] The authors found an "emergent nonlinear internal representation of the board state" and showed that editing it changed what the network played next. [9] A follow-up found the board is stored linearly once it is written as "mine" versus "the opponent's" rather than black versus white, which allowed control by simple vector arithmetic. [10] A 2026 preprint asks why such features appear at all, since they look redundant for predicting the next token, and uses the Othello model as one of its test cases. [21]
+## Simulating only what someone sees
 
-DreamerV3 learns a model of its environment and "improves its behavior by imagining future scenarios". It collected diamonds in Minecraft from scratch with no human data. [11] The model sits inside the agent in that case. It isn't a world anyone walks through, but it is a learned model carrying real planning work.
+Vazza's three cases all assume that the world is computed whether or not anyone is looking. The best-known version of the simulation idea never assumed that.
 
-### Learned worlds are playable and cheap per frame
+It comes from the philosopher Nick Bostrom, whose 2003 paper argued that [at least one of three surprising things is true](phl-1-bostrom-multiverse.md), one of them being that we're almost certainly in a simulation. [6] Bostrom didn't claim to know which. On cost, the paper was blunt: "Simulating the entire universe down to the quantum level is obviously infeasible, unless radically new physics is discovered." [6]
 
-GameNGen, a diffusion model trained on DOOM, runs at 20 frames per second on one TPU, and human raters were "only slightly better than random chance" at telling short clips from the real game. [14] Genie 3 generates navigable worlds from a text prompt at 24 frames per second, with consistency "for a few minutes at a resolution of 720p". [12] Genie 4 adds audio and mid-run edits to weather and camera. [13]
+What Bostrom proposed instead was to simulate human experience. The program only has to make sure the simulated people "don’t notice any irregularities". [6] The fine structure deep inside the Earth can be left out, distant stars and galaxies can be stored in a highly compressed form, and microscopic detail can be filled in when someone is about to look. [6] Here an "observer" means a person inside the simulation. That's different from the meaning in [quantum physics](phy-1-double-slit.md), where any physical record counts.
 
-### What the numbers look like when only observers are served (my arithmetic)
+A film set gives the flavor. A street built for the camera is mostly house fronts, and it costs far less than a real street. The comparison only goes so far, because the people in this set can walk behind the walls, take a brick to a laboratory and measure it.
 
-Vazza's cheapest case, a low-resolution Earth, holds 1.65 × 10^51 bits and needs about 10^31 operations on every bit to cover one second. [1] That's roughly 1.65 × 10^82 bit-operations for one simulated second (my multiplication of his two figures).
+Bostrom's answer is that detail gets supplied when they do. His FAQ, updated in 2025, compares it to video games that draw only what a player can see, and adds that a very capable simulator could invent details as needed and patch up inconsistencies. [5] One thing would need tracking all the time: computers built by the simulated people, because those deliberately depend on tiny hidden events and their results can be checked. [6]
 
-A viewer's display at Genie 3's settings is 1280 × 720 pixels at 24 frames per second. Assuming 24 bits per pixel uncompressed, that's about 5.3 × 10^8 bits per second. [12; my arithmetic and assumption] For eight billion viewers at once (my round figure) that's about 4 × 10^18 bits per second. The gap is about 10^63.
+Filling in on demand has one condition, shown in the three steps below: whatever has been seen must still be there when someone looks again.
 
-That comparison is a floor on what has to be produced, not a compute cost. I found no published compute figure for Genie 3 in the post I read, and the real cost of a world consistent among billions of viewers is the unknown. [12; My reasoning.] Still, 63 orders of magnitude is a large margin for the argument to spend.
+![Three steps. First a viewer looks left and the left side is drawn in detail, with a square in it. Then the viewer looks right, the left side is no longer drawn, and a note records that a square is on the left. Finally the viewer looks back and the same square is in the same place.](opn-5-view.svg "Detail is produced where someone looks, and a note of what was seen is kept. A simplified diagram of the idea.")
 
-## Evidence against
+On this account the main expense is brains. Bostrom guessed that simulating the whole of human mental history would take roughly 10³³ to 10³⁶ operations. [6] That's an estimate for all of history, and it's dozens of orders of magnitude below what Vazza needs for a single second of his coarse Earth. (An order of magnitude is a factor of ten.)
 
-This panel holds the best case that a learned, observer-only world doesn't make the cost objection go away.
+The two men are pricing different things, and Bostrom says so: "Critiques based on the assumption that a simulation would have to be fully comprehensive (e.g. Vazza (2025)) thus miss the point." [5] In April 2026 Eliott Edge and Chad Ashton Brown made the same case in a short commentary in Vazza's journal. [3] They didn't dispute the numbers. Their point was that the strongest conclusions apply to a shared, planet-wide, physics-respecting world, which is more than Bostrom's idea requires. [3] In a blog post they added that the three conclusions "are likely correct". [4]
 
-### The AI worlds drift and break physics
+Vazza had partly seen this coming. He conceded that a simulation of just one person's brain, with everything else a detailed hallucination, "does not pose obvious constraints on computing". [1] He thought that stops working once many people have to share one world. [1]
 
-Genie 3's own post warns that "inaccuracies tend to accumulate over time" and lists a few minutes of interaction as a limit. [12] Genie 4's team says "details and objects can drift the longer a simulation runs". [13] A 2026 benchmark of 44 models found a recurring tension between how good frames look and how consistent the world is. Among 19 models tested at 30 and 60 seconds, action accuracy fell for 18 and the ability to recover a scene for 17. [17] Two December 2026 preprints propose memory mechanisms for exactly this problem, and one says earlier fixes lose effect as generation extends. [22, 23]
+Whether a world can be produced on demand is partly a practical question, and AI research has started to build small examples.
 
-On physics, a 2026 benchmark opens with "a falling ball can look convincing even when it accelerates at the wrong rate". [18] A 2024 test trained video models on simple object motion governed by known laws. It found perfect results inside the training distribution but failure outside it, with models "mimicking the closest training example". [15] A more favourable 2026 study found a video model could reproduce a nonlinear swing it had barely seen, but noted the learned dynamics can fail when state estimation goes wrong. [19]
+## Can a machine learn a world just by watching it?
 
-### A model that looks right can hold a wrong world
+The first example is a board game. In Othello, two players take turns placing discs on a grid, and a move is legal only if it traps some of the opponent's discs, which then flip color.
 
-Vafa and colleagues trained models on New York taxi routes. The models made valid turns almost every time, but the street map recovered from inside them showed "impossible physical orientations and flyovers above other streets", and route planning broke when detours were added. [16] Their summary: the world models are "far less coherent than they appear". [16] A real physicist runs the equivalent of a detour for a living.
+In 2022 Kenneth Li and colleagues trained a network, a smaller relative of the ones behind chatbots, on nothing but lists of moves. [9] It saw strings of square names and learned to predict the next one. It was never shown a board or told the rules. [9]
 
-### The cheat needs a teacher
+![A left-to-right diagram. A list of move names goes into a trained network. Inside, researchers found a map of the board. Out comes the next legal move.](opn-5-othello.svg "The network was given only move lists, yet researchers could read a board out of its internal signals. A simplified diagram.")
 
-GameNGen was trained on recordings of an agent playing the real DOOM engine. [14] Genie-style models learn from existing footage. A learned model compresses a richer source that already exists. In a simulated universe the source would be either a full-detail run somewhere, or a real world to copy. Either way, Vazza's full-detail bill still gets paid, once, by someone. [My reasoning.]
+Trained on 20 million computer-generated games, it picked an illegal move only 0.01% of the time. [9] Trained on a much smaller set of real tournament games it did worse, at 5.17%. [9]
 
-### Consistency across observers and time is the real expense
+The more surprising finding was inside. By examining the network's internal signals, the researchers could work out which disc sat on which square. [9] When they altered those signals, as if flipping a disc in the network's head, its next move changed to match the altered board. [9] So it wasn't only reciting familiar sequences. It had built something that stands in for the board, which researchers call a **world model**.
 
-Vazza's own reply to the observer-only idea is short: "a shared and consistent experience of reality requires a consistent simulated model of the world, which quickly escalates". [1] Edge and Brown call that an assertion, not an argument. [3, 4] I agree it isn't proved. It's also the point where the numbers above stop being a floor: every measurement anyone ever makes has to agree with every other, including a collider in Switzerland and a neutrino telescope at the South Pole that are only linked through the physics. Storing enough to keep all of them jointly consistent, forever, may cost far more than any single viewer's stream. [My reasoning.]
+A 2023 follow-up by Neel Nanda, Andrew Lee and Martin Wattenberg found that this board is stored in a very simple form, as "mine" or "yours" instead of black or white, and that simple arithmetic on the signals could steer it. [10] Why a network should build a board at all, when its only task is the next move, is still being studied. [21]
 
-### The plain explanation
+World models can also be put to work. In 2023 a system called DreamerV3 learned a model of its surroundings and practiced inside it, by "imagining future scenarios". [11] It became the first program to collect diamonds in the video game Minecraft starting from nothing, with no examples from human players. [11] Its model served the program itself, though. No person could step into it.
 
-The AI results show that learned models are good at looking right on the cases they've seen. They say nothing about whether any universe is built that way. Physics may simply be what it looks like.
+## Worlds you can walk through
 
-## Existing studies
+The next step is a model whose guesses are the world you see. You show a network a great deal of recorded play, until it can take the last few pictures plus your button press and produce the next picture. Then you feed that picture back in and ask again.
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Vazza [1] | 2025 | Holographic bound plus the minimum energy to flip a bit | Three cases: universe, Earth, low-resolution Earth | Even the cheapest case needs about 10^31 operations per bit per simulated second | One author. A commentary disputes the scope, not the arithmetic [3] |
-| Li and others [9] | 2022 (ICLR 2023) | GPT trained on Othello moves, probes and interventions | 20 million synthetic games | Internal board state, usable to steer output | Extended by Nanda and others [10] |
-| Nanda, Lee, Wattenberg [10] | 2023 | Linear probes on the same model | One model | Board stored as mine versus the opponent's | Builds on [9] |
-| Hafner and others [11] | 2023 | DreamerV3 on over 150 tasks | One configuration | First to get Minecraft diamonds from scratch | Not checked |
-| Valevski and others [14] | 2024 | Diffusion model trained on DOOM | 20 FPS on one TPU | Human raters near chance on short clips | Not checked |
-| Kang and others [15] | 2024 | Video models on simulated object motion | Three generalisation settings | Perfect in-distribution, fails out of it | Not checked |
-| Vafa and others [16] | 2024 | Sequence models on taxi routes, Othello, logic | Manhattan taxi data | Valid moves, incoherent maps, detours fail | Not checked |
-| DeepMind [12, 13] | 2025, 2026 | Interactive world models | Not published in what I read | A few minutes of consistency, then about two | Company reports, not peer reviewed |
-| WorldAtlas [17] | 2026 | Benchmark of world generators | 44 models and variants | Consistency drops from 30 to 60 seconds for most | Preprint |
+![A loop. The last few frames and the player's button press go into a trained network, which guesses the next frame. That guess becomes part of the next input. Highlights move around the loop step by step.](opn-5-loop.svg "How a learned world runs. There is no stored map of the level, only recent pictures and a network trained to continue them. A simplified diagram.")
 
-The newest items are preprints I read as abstracts.
+In 2024 Dani Valevski and colleagues did this with the classic shooting game DOOM. A computer program played the real game, the sessions were recorded, and a network learned from the recordings. [14] The result, called GameNGen, is playable at 20 pictures per second on a single AI chip. [14]
 
-## What people get wrong
+Ten people were then shown short clips of the real game and the imitation side by side. They picked the real one 58 to 60 percent of the time, where pure guessing would give 50. [14]
 
-### "Science has proved we're not in a simulation"
+It has an odd memory. The network can only look back a little over three seconds, yet much of the game's logic holds up for far longer, partly because things like the ammunition count are visible on screen. [14] Its makers call the short memory an important limitation. [14]
 
-Vazza's title says "nearly impossible", and his abstract limits the claim to a host with the same physics. [1] The conclusion says the question for hosts with different physics is "outside of what is scientifically testable, even in theory". [1]
+In August 2025 Google DeepMind announced Genie 3, which builds a world from a written description. [12] You can move around in it at 24 pictures per second, and it stays consistent for a few minutes, remembering what it showed up to about a minute earlier. [12] It was released only to a small group of academics and creators. [12]
 
-### "Vazza's paper is wrong"
+Its successor, Genie 4, appeared in research preview in October 2026. It adds sound and allows freer changes while you're inside, such as new weather or new characters. [13] A news report says it can keep a scene consistent for up to two minutes, double the limit of Genie 3. [13] That doesn't match neatly with Google's "few minutes" for the older model, so treat both figures as rough.
 
-Nobody in the sources I opened disputes his arithmetic. The commentary says it doesn't assess "the numerical results or physical constraints themselves". [3] The dispute is over which simulation he priced. [3, 5]
+In none of these does the computer first build a planet. It produces what the screen needs next. That is the shortcut Bostrom described, in a very small form.
 
-### "Genie 3 shows the universe could be a generated world"
+## Where the learned worlds go wrong
 
-Genie 3 holds together for a few minutes, and the maker lists that as a limit. [12] It can't pass a physics lab, which is the test that matters here. [15, 18]
+The first problem is drift. Because each picture is built on earlier guesses, small errors pile up. [12] A news report on Genie 4 says its team acknowledges that "details and objects can drift the longer a simulation runs". [13]
 
-### "Othello-GPT learned the rules, so models understand the world"
+A December 2026 study compared many world-generating systems, 44 models and variants in all, and found that good-looking pictures often came with weak control or impossible motion. [17] Of 19 models tested at both 30 and 60 seconds, 18 got worse at doing what the controls asked and 17 got worse at recovering a scene they had shown before. [17] Researchers are trying to give these models better memory, and one group notes that earlier fixes lose their effect as the run gets longer. [22, 23]
 
-The network does hold a board state. [9] The later NYC-map work shows that valid-looking output can sit on top of a wrong internal map. [16] A 2026 paper finds the Othello model follows the game's rules "to a large extent", not completely. [20]
+The second problem is physics. In 2024 Bingyi Kang and colleagues trained video models on simple moving shapes that obey known laws of motion. [15] On situations like the training videos, the predictions were essentially perfect. On situations outside that range, they failed. [15]
 
-### "A render-on-demand universe would be free"
+The models appeared to copy the closest example they had seen, and weren't applying a rule. [15] In one case, a model trained on blue balls and red squares was shown a moving blue ball, and the ball turned into a blue square. [15]
 
-It saves state and per-step work. It doesn't save the consistency cost or the cost of building the thing to copy. [My reasoning.]
+The errors can be hard to spot by eye. As the authors of a 2026 physics test put it, "a falling ball can look convincing even when it accelerates at the wrong rate". [18]
 
-## People and story
+The evidence isn't all one way. Another 2026 study found that a video model could reproduce the motion of a shaken, swinging object, including a subtle effect that barely appeared in its training data. [19] The same authors warn that the learned physics can fail to show up when the model misjudges the object's current state. [19]
 
-Nick Bostrom's 2003 paper priced the simulation as an experience, not a universe. [6] Seth Lloyd's 2001 paper put a ceiling on the real universe at no more than 10^120 operations on 10^90 bits. [7] In 2012 Beane, Davoudi and Savage asked what a grid-based simulation would show and bounded its spacing from the cosmic-ray cut-off. [8]
+The third problem is subtler: a model can behave correctly and still have the wrong world inside. In 2024 Keyon Vafa and colleagues trained networks on turn-by-turn records of New York taxi rides. [16] Almost every turn the networks suggested was a real, allowed turn. [16]
 
-Kenneth Li's group trained Othello-GPT in 2022, and Neel Nanda's follow-up in 2023 showed the board was linear once recast. [9, 10] The first Genie came from DeepMind, and Genie 3 went to a small group of academics and creators in August 2025. [12] Franco Vazza's paper appeared in April 2025. [1]
+The researchers then reconstructed the street map each network was implicitly using. It bore little resemblance to Manhattan, with streets pointing in impossible directions and flyovers that don't exist. [16] When detours forced the networks off familiar routes, their route planning broke down. [16] The authors concluded that such world models are "far less coherent than they appear". [16]
 
-In April 2026 Eliott Edge and Chad Ashton Brown published a commentary in the same journal. [3] They paid the publication fees from a public crowdfunding campaign, and a reviewer was Christian Wüthrich. [3] The commentary is short. It makes one point, about scope, and takes no side on the physics. [3] On Substack the same authors went further and called Vazza's refutation the wrong target. [4] My read of the turn: the argument moved from "is it computable?" to "what exactly is being computed?", and AI world models now supply the nearest working example. [My reasoning.]
+The Othello network gets a similar caution. A 2026 study found that it follows the game's rules "to a large extent", which is less than completely. [20]
 
-## Existing media
+## What a cheap fake still has to pay for
 
-I opened no books, films or videos for this page. Genie 3 has demo videos on its post, which I didn't watch. [12] I haven't looked for popular coverage of Vazza's paper beyond finding that it exists. The gap I'd expect is a plain-language piece that puts a world model's observer-only budget next to Vazza's numbers, and I didn't find one.
+Today's flaws might shrink with better technology. Two costs are harder to wave away, and the first appears as soon as there's more than one viewer.
 
-## What would prove it wrong
+Suppose you and a friend look at the same door at different times. If each view is invented fresh, one of you may see it open and the other closed with nobody having touched it. To avoid that, the simulator has to record the door's state and use the record for both of you.
 
-### Already tried
+![Two panels. On the left, pictures made separately show viewer A an open door and viewer B a closed one. On the right, both read one saved record and both see the door open.](opn-5-shared.svg "Two viewers of one world have to agree, which means something has to be saved. A simplified diagram.")
 
-- Price the full-detail version. Vazza did, and it fails for a same-physics host. [1]
-- Look for the grid. Beane and colleagues derived a bound on a cubic lattice spacing from the cosmic-ray cut-off and said a grid could show up as rotational asymmetry in the highest-energy rays. [8]
-- Test whether learned models hold true physics. Out-of-distribution failures and wrong detours suggest they don't yet. [15, 16, 18]
+Vazza's objection is that "a shared and consistent experience of reality requires a consistent simulated model of the world", which quickly grows toward a detailed model of the whole planet once physics experiments are involved. [1] Edge and Brown reply that this isn't an argument, only an assertion. [4] As they see it, the world only has to hang together where and when somebody checks it. [4]
 
-### Not yet run
+Vazza hasn't proved the growth, and Edge and Brown haven't shown how small the record could stay. Every measurement anyone makes has to agree with every related one, including measurements made years apart by people who've never met. How much memory that takes hasn't been calculated in any of this work.
 
-- Look for joint inconsistency between independent measurements of the same quantity that were never compared before, such as lab constants against distant spectra. A cheap lazy world might hold each one alone and slip on a combination. [My suggestion]
-- Measure how a learned world's inconsistency grows with the number of independent viewers. Run the same scene for one, ten and a hundred viewers and count the contradictions. [My suggestion]
-- Ask for a simple lower bound on the memory a world needs to stay consistent for a stated list of observations. I don't know of a published one. [My suggestion]
+The AI systems don't settle it. Google lists realistic interaction between several independent characters in a shared world as an unsolved research problem for Genie 3. [12] Its memory reaching back about a minute is a long way from a record that has to last for centuries. [12]
 
-## Rabbit holes
+The second cost is the source. A learned world has to learn from something. GameNGen learned DOOM from the real DOOM, a program that people had already written. [14] A simulator using this method would need its own source, either a world to copy or rules that generate one. The AI results don't say where that would come from, or what it would cost.
 
-- Vazza notes the cosmic web's statistical history may compress to about 10^16 bits, against 10^124 for the holographic count. [1] How far that kind of compression goes for finer scales is the key unknown.
-- Lloyd's ceiling counts what the real universe has done in total. Vazza's argument is about the rate a host would need. They are different limits. [1, 7]
-- The cost looks different from the other direction. Genie 4 runs a language model alongside the world model to plan and check frames, which hints at hybrids. [13] See [OPN-6](../topics/new-themes.md#opn-6) for the idea that the base layer is itself a network.
-- A model that renders only what's seen resembles the game-engine tricks in [OPN-4](../topics/new-themes.md#opn-4), where quantum mechanics is the awkward case.
-- See [AGN-2](../topics/case-against.md#agn-2) for Lloyd's capacity, [AGN-13](../topics/case-against.md#agn-13) for the consciousness objection that Bostrom's observer-only budget leans on, and [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md) for models behind agents.
+## Could any of this be tested?
 
-## Content kit
+For the full-detail version, Vazza's calculation is itself the test, and that version fails for a host with our physics. [1]
 
-### 60-second script
+Another test looks for a grid. Some simulations carve space into a lattice of points, like pixels in three dimensions. In 2012 Silas Beane, Zohreh Davoudi and Martin Savage worked out that such a grid could leave a mark on cosmic rays, fast particles from space. [8] The most energetic ones would favor some directions over others, and their energies already limit how coarse any such grid can be. [8] It tests one particular design, and finding no grid wouldn't rule out other designs.
 
-Could a universe be cheap enough to simulate?
+An on-demand simulation is much harder to catch. Bostrom pointed out that a simulator who noticed someone spotting a flaw could edit that person's brain, or rewind a few seconds and run the scene again. [6] A simulator with that power can survive any test, and an idea that fits every possible result gets no support from any of them.
 
-In 2025 an astrophysicist priced it. Even a low-resolution Earth, he found, needs about ten to the thirty-one operations on every bit for each simulated second. [1]
+A version without that escape hatch could in principle be probed. The three ideas below are reasoning from what's above, and none of the work cited here has run them.
 
-But that assumes you compute everything. The philosopher who started this debate says you don't. [6] You only need what the people inside can check.
+- Compare precise measurements that have never been checked against each other. A world filled in piece by piece might get each right alone and slip on the combination.
+- Run one AI-built world for one, ten and a hundred viewers and count the contradictions. That would show how the cost of agreement grows, at least for this kind of machine.
+- Work out the smallest memory that could keep a stated list of observations consistent.
 
-AI now does exactly that. A model trained on DOOM replays the game at 20 frames per second, and raters can barely tell short clips from the real thing. [14] Google's Genie 3 builds worlds you can walk through. [12]
+Other proposals are covered in [whether we could test the idea at all](phy-12-tests.md).
 
-Then the catch. They drift after a minute or two. [13] They break physics outside what they've seen. [15] And they were trained on a real world to begin with. [14]
+## The studies side by side
 
-So cheap fakes exist. Whether a fake could survive every physicist in the world, at once, for thirteen billion years, is the part nobody has priced.
+| Year | Who | What they did | What they found | Checked by others? |
+|---|---|---|---|---|
+| 2001 | Seth Lloyd [7] | Estimated all the computing our universe could have done | At most 10¹²⁰ operations on 10⁹⁰ bits stored in matter | Theoretical estimate |
+| 2012 | Beane, Davoudi, Savage [8] | Asked what a grid-based simulation would show | A grid could skew the directions of top-energy cosmic rays | Theoretical proposal |
+| 2022 | Li and others [9] | Trained a network on Othello moves | It built an internal board | Original experiment |
+| 2023 | Nanda, Lee, Wattenberg [10] | Re-examined the Othello network | The board is stored in a simple form | Follow-up, not a repeat |
+| 2023 | Hafner and others [11] | Built DreamerV3, which practices inside its own model | Collected Minecraft diamonds from nothing | No repeat cited |
+| 2024 | Valevski and others [14] | Recreated DOOM with a network | Short clips were hard to tell from the game | No repeat cited |
+| 2024 | Kang and others [15] | Tested video models on laws of motion | Failed outside familiar situations | No repeat cited |
+| 2024 | Vafa and others [16] | Tested models trained on taxi routes | Valid turns, badly wrong map | No repeat cited |
+| 2025 | Vazza [1] | Priced three simulations | All three out of reach for a same-physics host | Scope disputed, numbers not [3] |
+| 2025 | Google DeepMind [12] | Announced Genie 3 | Consistent for a few minutes | Company announcement |
+| 2026 | Google DeepMind, as reported [13] | Announced Genie 4 | Consistent for up to two minutes | News report of company claims |
+| 2026 | Yutao Li and others [19] | Tested learned motion of shaken objects | Good results, including a rarely seen effect | Recent, no repeat cited |
+| 2026 | Tian and others (WorldAtlas) [17] | Compared many world generators | Most tested got less reliable from 30 to 60 seconds | Recent, no repeat cited |
 
-### Slide outline
+## How cheap could a universe be?
 
-1. Title over a field of dots with one lit frame
-2. Vazza's three cases and Table 1 [1]
-3. The cost of the cheapest case: 10^31 operations per bit [1]
-4. Bostrom's reply: render what is observed [5, 6]
-5. Othello-GPT: a board nobody told it about [9]
-6. The board is linear [10]
-7. Dreamer and imagination [11]
-8. GameNGen: DOOM from a diffusion model [14]
-9. Genie 3, then Genie 4 [12, 13]
-10. Where they fail: drift, physics, detours [13, 15, 16]
-11. My 63-orders-of-magnitude comparison, and why it's only a floor [My reasoning]
-12. What the cost objection looks like now
+For a world that is computed whether or not anyone is looking, one careful estimate gives a clear answer: a computer obeying our physics couldn't run even a coarse Earth at a useful speed. [1] That conclusion says nothing about a host with different laws.
 
-### Short quotes
+For a world produced only as people observe it, nobody knows. Bostrom's estimate suggests that it could be enormously cheaper, but it rests on guesses about brains and assumes the filling-in can be done without anyone noticing. [6]
 
-> "Simulating the entire universe down to the quantum level is obviously infeasible, unless radically new physics is discovered." [6]
+AI world models show that part of the trick works on a small scale. A network can learn a stand-in for a world from recordings and produce it one view at a time. So "a simulation would have to compute every atom" isn't a safe objection.
 
-> "Critiques based on the assumption that a simulation would have to be fully comprehensive (e.g. Vazza (2025)) thus miss the point." [5]
+What they haven't shown is the hard part. Current learned worlds drift, stumble on unfamiliar physics and can hide badly wrong maps behind good behavior. None of the work here has made one that stays consistent for many independent observers over long periods.
 
-> "Only universes with very different physical properties can produce some version of this Universe as a simulation." [1]
+The link to the simulation hypothesis is weak. A cheaper way to fake a world makes the idea harder to dismiss on cost, but it isn't evidence that anyone has done it. Nothing in these results would look different if our world were simply what it appears to be.
 
-> "retaining consistency for a few minutes at a resolution of 720p" [12]
+## Sources
 
-> "Details and objects can drift the longer a simulation runs" [13]
-
-> "far less coherent than they appear" [16]
-
-> "A falling ball can look convincing even when it accelerates at the wrong rate." [18]
-
-### Visual ideas
-
-- The top picture: hollow dots everywhere, solid dots only in a lit frame. Drawn for this project, so free to use.
-- Two bars on a log scale, 10^82 against 10^19, labelled as my arithmetic. Needs drawing.
-- A Manhattan map with impossible flyovers beside the real one, from Vafa's figure [16]. Needs drawing; the paper's figures belong to the authors.
-- Genie and GameNGen frames belong to the companies and authors. Ask before reusing.
-
-## Sources and gaps
-
-What I couldn't open or settle:
-
-- The Frontiers page for Vazza's paper is a PDF where several words run together, so I read it carefully but copied no quotes from the run-together passages. The table gives 3.0 × 10^59 erg for full-resolution Earth, and the text (equation 13) gives 2.55 × 10^59. I can't tell which the author intended. The conclusion is unaffected. [1]
-- I read only the abstract of Vazza's arXiv version. [2]
-- A TechSpot report on Project Genie's consistency and DeepMind's own Genie 4 page didn't open (a network error and a 404). The Genie 4 figures come from one TechCrunch article, which quotes the team. I couldn't compare them with DeepMind's own wording. [13]
-- I read the Edge and Brown Substack post up to its closing sections and didn't reach the end. [4]
-- I read the abstract of the Beane paper and not its body. The bound is as the abstract states it. [8]
-- Bostrom's FAQ and 2003 paper I read in the sections on computation, not in full. [5, 6]
-- The DreamerV3, Othello and GameNGen papers were read in part, mainly the abstracts, introductions and the sections quoted. [9, 10, 11, 14]
-- Every 2026 preprint (items 17 to 23) is an abstract only, and none has been checked against the full paper.
-- I found no published compute or energy figure for Genie 3 or Genie 4. The 63 orders of magnitude are my arithmetic on output rate, not on cost.
-- I found no source that tests whether a lazy, shared-world simulation stays consistent for a large number of independent observers. That test is my suggestion.
-- I didn't check GWM Worlds 2 from Runway or other newer world models, which TechCrunch mentions. [13]
+Most papers were read only in part, and the 2026 research papers, items 17 to 23, only as summaries. The Genie 4 details come from a single news report.

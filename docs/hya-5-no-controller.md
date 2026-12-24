@@ -2,10 +2,10 @@
 id: hya-5
 title: Can a crowd act as one without anyone in charge?
 covers: [hya-5]
-updated: 2026-12-21
-phenomenon: {rating: Established, reason: "Flocks, fish schools and ant trails have been measured, and local interaction rules reproduce much of what they do. Some mechanisms (slime mould mazes, long-range order in flocks) are still being worked out."}
-link: {rating: None, reason: "Local rules explain these crowds without a hidden driver, which weakens one argument for hypothesis A. Nothing here is more likely if we're simulated than if animals evolved."}
-art: {file: hya-5.svg, alt: "About seventy purple dots in a loose flock, each joined to a few neighbours, one yellow dot joined to its six nearest, and a dashed crossed-out circle above the flock with no lines to it", caption: "Each bird watches its six or seven nearest neighbours (yellow). Nothing above the flock gives orders (crossed-out circle). Drawn to show the idea, not measured."}
+updated: 2026-12-23
+phenomenon: {rating: Established, reason: "Flocks, fish schools and ant trails have been measured, and local interaction rules reproduce much of what they do. Some mechanisms (slime mold mazes, long-range order in flocks) are still being worked out."}
+link: {rating: None, reason: "Local rules and visible signals go a long way toward explaining these crowds, so they give no reason to suppose a hidden director. Nothing here is more likely if we're simulated than if animals evolved."}
+art: {file: hya-5-hero.svg, alt: "A flock of small birds sweeping round in a curve, with a dashed circle and a question mark above it", caption: "A flock turns together. Is anything telling it to? A drawing, not measured data."}
 sources:
   1: {title: "Interaction Ruling Animal Collective Behaviour Depends on Topological rather than Metric Distance: Evidence from a Field Study (abstract page)", who: "Michele Ballerini and others", year: 2007, url: "https://arxiv.org/abs/0709.1916", read: abstract}
   2: {title: "The same paper, full text (published in PNAS in 2008)", who: "Michele Ballerini and others", year: 2007, url: "https://arxiv.org/pdf/0709.1916", read: part}
@@ -31,220 +31,178 @@ sources:
 ---
 ## Hook
 
-Yes, mostly. Starling flocks, fish schools, ant trails and slime moulds all coordinate through what each member senses nearby, and measured rules at that scale reproduce a lot of what the crowd does. Where something does steer the group, it's a visible signal or a few informed individuals, not a hidden controller. [1, 6, 7, 11]
+Thousands of starlings can wheel across an evening sky and turn almost as one, with no obvious leader calling the moves. Fish schools do something similar, ants lay down busy roads that no ant designed, and a slime mold with no brain can find the short way through a maze.
 
-## Verdict
+It looks as if something must be directing them. If it did, and the director couldn't be seen, that would be a tempting hint that a hidden program runs living things. So it's worth finding out what each member of these crowds is actually doing.
 
-The crowd-without-a-boss result is solid. Researchers have photographed flocks of up to 2,600 starlings in three dimensions and found that each bird tracks about six or seven neighbours. [1, 2] They've also pulled interaction rules out of fish trajectories, and a 2026 test found that real schools show coordination that groups of never-interacting fish don't. [6, 17]
+## Three ways a crowd can move together
 
-For hypothesis A (a hidden model drives organisms), this removes one reason to want such a model. A flock moving as one used to look like it needed a coordinator, and it doesn't. It also costs A nothing it hadn't already given up, since A could always say "the same model runs in every bird". That version of A predicts the same local rules. [My reasoning.]
+A group could stay coordinated in at least three ways. A director outside the group could tell every member what to do, like a choreographer. A few members could lead while the rest follow. Or each member could simply react to what's happening close by.
 
-So the simulation link is None. No finding on this page is more likely in a simulation than in a world where animals evolved senses and rules.
+Think of the wave at a stadium. Nobody conducts it. You watch the people beside you, stand up a moment after they do, and a ripple runs round the whole ground. Each person follows a short rule about their neighbors, and a pattern appears that's far bigger than anyone's view of it. This is what scientists mean by a local rule.
 
-## The theory
+The comparison has limits. People in a stadium know the game and choose to join in, and we can't assume a starling knows it's part of a shape in the sky. Some real animal groups also have members who lead, so the three ways can be mixed.
 
-The project's hypothesis A says a few main language models sit behind all organisms and connect them. If that were true, one place to look would be crowds: thousands of birds turning in the same instant, a cell with no brain finding the way out of a maze, ants building trails that no ant planned. A shared hidden layer would explain the sync.
+The first way, an outside director, is the one that touches the [simulation hypothesis](phl-1-bostrom-multiverse.md), the idea that our world is a computer simulation run by someone else. One version of it holds that a few large AI models, the kind of program behind chatbots, sit [behind all living things](hya-1-dna-instinct-memory.md) and link them. A flock turning in step looks like just the place where such a link would show.
 
-Stated fairly, the case has some pull. Flock turns cross the group faster and more cleanly than older theories predicted. [4] Slime moulds store a memory and make choices with no nervous system. [12] Both look like "more" than their parts.
+## Flocks on a computer screen
 
-This page asks one narrow question. Is a hidden controller needed to explain them, or do local rules and visible signals already cover it?
+Before asking what birds do, it helps to know whether local rules could make a flock at all. In 1986 Craig Reynolds built a computer model with simple flying creatures he called boids. Each boid looks only at the flockmates near it and follows three steering rules. [5]
 
-## In plain words
+It steers away if it's getting crowded (separation), turns toward the average heading of its neighbors (alignment), and drifts toward their average position so it isn't left behind (cohesion). The yellow boid below follows each rule in turn.
 
-Think of a crowd doing the wave at a stadium. Nobody conducts it. Each person watches the neighbours and stands up a moment after they do, and a ripple runs round the whole ground.
+![Three panels showing a yellow bird among purple neighbors: steering away from a crowd, turning to match their heading, and moving toward their middle.](hya-5-boids.svg "The three rules of Reynolds' boids. The yellow boid reacts only to the neighbors inside the dashed circle. A simplified diagram.")
 
-The picture holds for the main point. A global pattern can come from a short rule applied by everyone to the people next to them. It breaks in two places. Wave-doers know the game and choose to join, while a bird just follows its rule. And real crowds sometimes do have a leader: a few pigeons, a few informed bees, a chemical trail someone laid down earlier. [7, 8, 9]
+No boid has a plan for the flock, and no rule mentions one, yet the result on screen moves like a flock. [5]
 
-## Evidence for
+That shows local rules can be enough. It doesn't show that birds use these rules, or any rules like them, because many different models can produce something flock-like. In 2007 Michele Ballerini and colleagues wrote that "very little is known about the nature of such interaction" among real animals. [1, 2] Somebody had to measure real birds.
 
-This panel holds the best case that something beyond local rules is at work, plus the best case for the version of A that survives.
+## What the starlings were doing
 
-### Flocks turn faster than the old theories said they should
+Starlings gather in the evening over their roosts. Between December 2005 and February 2006, Ballerini's team photographed flocks from a museum terrace facing Termini railway station in Rome. Two cameras set 25 meters apart fired at the same instant. Your two eyes judge depth because each sees from a slightly different spot, and the paired photos work the same way. [2]
 
-In a field study of turning starling flocks, the signal to change direction crossed the flock "linearly in time with negligible attenuation". The authors say that contrasts with theories predicting slower, fading transport, and they needed a new theory, borrowed from superfluid physics, to explain it. [4] A reader who wants a hidden driver can start here: the crowd behaves better than simple models say it should.
+From them a computer could work out where each bird was in three dimensions, in flocks of up to 2,600 birds. The team says this was almost two orders of magnitude (close to a hundred times) beyond earlier experiments. [2]
 
-### Order reaches across whole flocks
+The photos show positions, so how can they reveal who is paying attention to whom? The clue was in the arrangement. A bird's closest neighbor was seldom straight ahead of it or behind it, and much more often off to one side. Birds far away showed no such preference. [2]
 
-A model built only from measured local alignment, with no free parameters, correctly predicted how order spreads through entire flocks of starlings and the "scale invariance of long ranged correlations". [3] Large flocks acting as one object at every scale is also what a controller would produce. [My reading.]
+The team read this lopsided pattern as the mark of interaction. They counted outward from each bird (nearest neighbor, second nearest and so on) until the pattern faded into randomness. It faded after about six or seven birds. [1, 2]
 
-### Single cells solve problems
+The next question was what sets that limit. One possibility, the one most models assumed, was distance: a bird responds to everyone within, say, a couple of meters. In a tightly packed flock that would mean many birds, and in a thinly spread one only a few.
 
-The slime mould *Physarum polycephalum* is one cell with no nervous system. In the classic experiment it found the shortest route through a maze. [10] It also built networks comparable in efficiency, fault tolerance and cost to the Tokyo rail system. [11] And it stores where food was in the diameters of its own tubes. [12] A skeptic of "it's all local" can say that's a lot of computing for a blob.
+![Two flocks, one packed and one spread out, each with the same size circle around a yellow bird. The circle holds many birds in the packed flock and only three in the spread one.](hya-5-step-metric.svg "What a distance rule would predict: the same reach everywhere, so the number of neighbors changes with crowding. This is the expectation that failed. A simplified diagram.")
 
-### Some groups do have a steering signal
+The other possibility was a head count: a bird tracks a set number of neighbors, however far away they are. Physicists call this a topological rule, and the distance version a metric one.
 
-Honeybee scouts send stop signals to rival dancers, which settles the swarm's choice of nest site. [9] Homing pigeons show "a well-defined hierarchy among flock members", with some birds reliably leading. [8] In a model, a very small share of informed animals can guide a group, even when no one knows who is informed. [7] Coordination can come from a few members who know more.
+![The same two flocks. In each, the yellow bird is joined to its seven nearest neighbors, so the lines are short in the packed flock and long in the spread one.](hya-5-step-topological.svg "What the photos pointed to: about the same number of neighbors in both flocks, at whatever distance they happen to be. A simplified diagram.")
 
-### The strongest version of A that survives (my reasoning)
+The flocks differed a lot in how crowded they were, which made a clean test. The distance covered by a bird's interactions stretched as flocks thinned out, while the number of neighbors stayed about the same. [2] Reynolds' boids use a distance rule [5], so starlings turn out to do something a little different from the famous model.
 
-Take away the central controller and A's other half is left: every organism runs the same inherited program on its own senses. A 2026 preprint on LLM agents trains one shared "anonymous" policy that every agent runs on its own local view, and groups organise without roles or a global plan. [21] That's the structure A would need, and it's compatible with everything above. It's also the same shape as "one genome in every cell".
+A head count has a practical advantage. When the team ran computer flocks and sent in a simulated predator, flocks using a distance rule usually broke apart, most often into five pieces. Flocks using a head count usually stayed whole, because a bird that drifted still had neighbors to follow. [2]
 
-## Evidence against
+Why six or seven is less certain. The authors suggest it may be the limit of how many things a bird's brain can keep track of, since trained pigeons can tell apart groups of fewer than seven objects. Another explanation is that this number is a good trade-off for reacting to predators. [2]
 
-This panel holds the best case that no hidden controller is needed, and some direct evidence that none is used.
+## How the pattern reaches across the whole flock
 
-### The rules have been measured, and they're local
+If each bird watches only a handful of others, how can thousands move together? Because the neighbors of your neighbors have neighbors too. An influence can pass along the chain to birds that never see where it started.
 
-Ballerini and colleagues found each starling interacts with a fixed number of neighbours (six or seven), not everyone within a set distance. They tested it against a metric rule in simulation and found the topological one holds a flock together better against density changes. [1, 2] Their paper's own framing is that collective behaviour "may emerge from simple local rules of interaction among the individuals". [1]
+William Bialek and colleagues tested whether that's enough. They built a mathematical model that matches one thing measured in real flocks, how closely neighboring birds' directions line up, and assumes nothing beyond it. With no extra settings to adjust, it correctly predicted how order spreads through entire flocks. [3]
 
-In golden shiners, interaction rules inferred from two- and three-fish shoals carried over to groups of 10 and 30, and speed changes and copying of those ahead explained how alignment appears. [6] Reynolds' 1986 boids showed that three steering rules (separation, alignment, cohesion), each looking only at nearby flockmates, produce flock-like motion on a screen. [5]
+It also matched an odder observation. A bird's small changes of direction are linked to those of birds far away, and the reach of that link grows with the size of the flock. The model accounted for that too. [3]
 
-### Turn off the senses and the coordination goes
+Turns are harder. When Alessandro Attanasi and colleagues recorded starling flocks turning, the message to change direction crossed each flock at a steady speed and arrived almost as strong as it started, "with negligible attenuation" in their words. Existing theories had predicted it would slow down and fade. [4]
 
-A 2026 preprint measures how much of a group's motion comes from members interacting, against a copy of the same members with every interaction removed. Real fish schools scored 0.54 to 0.91 across 17 recordings and two species. Groups that never interacted scored between -0.10 and 0.07. [17] The abstract adds: "it falls to zero when zebrafish are placed in the dark". [17] A controller outside the fish wouldn't care about the lights. This is the cleanest single result against a hidden coordinator on this page. It's one preprint, and I read only the abstract.
+![Two rows of birds. In the top row a turn passes quickly weakening and slowing; in the bottom row it passes at a steady speed and every bird makes the full turn.](hya-5-turn.svg "Above, the slowing, fading turn that older theories led scientists to expect. Below, what was measured: a steady pace with hardly any fading. A simplified diagram, not measured data.")
 
-### Fast signals have local explanations too
+So the simple theories of the time were missing something. The authors proposed a new one, with mathematics borrowed from superfluids (liquid helium that flows without friction). It also predicts that the more closely a flock's birds are aligned, the faster a turn should cross it, and the data agreed. [4] Their explanation is a new account of how the flock itself passes information, with no signal from outside.
 
-Inside the slime mould, nuclei ride the cytoplasm's shuttle flow and carry signals from node to node like pigeon post, and the authors say this beats even diffusive relay signalling by up to twenty-fold in velocity. [13] Tubes grow and shrink in response to a softening agent carried by the flow, so food location is written into tube widths. [12] The McGill project notes the maze result isn't trivially explained and credits a feedback loop between a signalling molecule and contraction waves, offered as a hypothesis. [10]
+## Fish, and what happens in the dark
 
-### Ants don't need a planner
+Fish allow something that's hard with wild birds: you can film them from above in a tank and change the conditions. Yael Katz and colleagues tracked golden shiners, a small freshwater fish, in groups of two and three, and worked out how each fish typically sped up or turned depending on where the others were. [6]
 
-A 2026 model derives pheromone trail behaviour from an optimal-control problem and reproduces the classic two-bridge experiment, including choosing the shorter bridge and getting stuck on the longer one. [18] Another team imaged single pheromone deposits for the first time, in the ant *Lasius niger*. [19] A third found the same statistical mechanism in ants and in robot swarms. [20]
+The fish backed off from neighbors that were very close and were drawn toward ones farther away. They tended to copy the turns of fish ahead of them, and changes of speed mattered a great deal. The team found no sign that a fish deliberately lines its body up with others. Alignment came out of the pushing and pulling. [6]
 
-### Groups can "compute" without any member computing
+A fish with two neighbors didn't simply average its two separate reactions, so the rules are less tidy than many models assume. The overall pattern seen in small groups still held in groups of 10 and 30. [6]
 
-A school can be described as doing approximate Bayesian inference about a darkness gradient, though agents "only modulate their speed in response to local light intensity" and follow simple social forces. [16] The description says nothing of a controller. It shows how a "the group knows" story can sit on top of members that know nothing.
+A 2026 preprint (a study posted before other scientists have formally reviewed it) asked a more basic question: how do you know a group is coordinating at all, and not just a set of individuals that happen to be in the same place? Its authors built a "no-interaction twin" of each group, a computer version with the same members and every influence between them removed. [17]
 
-### The plain explanation
+Then they compared how well each version forecasts what the group does next. The score runs up toward 1 as letting members affect each other improves the forecast, and sits near 0 when it makes no difference. [17]
 
-Animals that stay close together live longer, so evolution selects for short rules that keep them close. The rules are small, visible in the data, and run in each animal's own senses and brain. [My reasoning.]
+![A school of fish joined by lines, its twin with the lines removed, and a school in a dark tank, with the score for each.](hya-5-twin.svg "The score asks how much better the group is forecast when its members can affect each other. A simplified diagram of the method, with the preprint's results.")
 
-## Existing studies
+Real fish schools scored 0.54 to 0.91 across 17 recordings and two species. Stand-in groups of fish that had never interacted scored between -0.10 and 0.07. [17] And when zebrafish were placed in the dark, the authors report, "it falls to zero". [17]
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Ballerini and others [1, 2] | 2007 (PNAS 2008) | 3D stereo photos of starling flocks at dusk | Flocks of up to 2,600 birds, Rome | Each bird tracks about six to seven neighbours | The same group's later model [3] finds a fixed number of neighbours too. I found no outside lab |
-| Bialek and others [3] | 2011 | Maximum-entropy model fitted to flock flight directions | Not checked | Predicts order across flocks, with no free parameters | Same group |
-| Attanasi and others [4] | 2013 (preprint) | Field recordings of turning flocks | Not checked | Turn signal crosses the flock with negligible fading | Not checked |
-| Katz and others [6] | 2011 | Tracked golden shiners, inferred forces | Two- and three-fish shoals, then groups of 10 and 30 | Pairwise rules explain the structure, with three-body effects | Not checked |
-| Couzin and others [7] | 2005 | Computer model | Simulated groups | A small informed share steers a group | A model, not tested on animals in this paper |
-| Nagy and others [8] | 2010 | GPS tracks of homing pigeons | Flocks of up to 10 birds | Clear leader hierarchy | Not checked |
-| Seeley and others [9] | 2012 | Honeybee swarm observations plus model | Not checked | Stop signals settle nest choice | Not checked |
-| Tero and others [11] | 2010 | Physarum grown on a map of food sources | Not checked | Network comparable to the Tokyo rail system | Not checked |
-| Kramar and Alim [12] | 2021 | Imaging tube diameters after a food cue | Not checked | Memory is stored in tube widths | Not checked |
-| No-interaction twin preprint [17] | 2026 | Compare real groups to a twin with no interaction | 17 fish recordings, two species | Real schools 0.54 to 0.91, never-interacted groups near 0 | Preprint |
-| Waggle [21] | 2026 | One shared policy run by every LLM agent | Not checked | Coordination forms without roles | Preprint |
+With the lights out, the measured sign of the zebrafish affecting one another was gone. That points to coordination running through the fish's senses, sight above all. It rests on one preprint from 2026.
 
-Most of the animal work is field recording with small to mid-sized groups. The newest items here are preprints that I read as abstracts.
+The rules for fish aren't settled. A 2026 experiment put a live fish among four moving robot fish. Standard models could match its behavior, but only with very precise settings, and a small change made them fail. Adding a term for the fish's tendency to explore fixed this. [15] A 2026 review also reports that leadership in schools is brief and linked to speed, with no fixed ranking. [14]
 
-## What people get wrong
+Groups can also appear to know things their members don't. In a computer simulation of fish seeking darker water, no simulated fish worked out which way was darker. Each only changed speed with the light where it was and responded to its neighbors. Yet the school as a whole can be described as estimating the direction of the dark. [16]
 
-### "Birds in a flock read each other's minds"
+## Ant trails
 
-The field data say otherwise. Each bird tracks six or seven neighbours it can see, and the authors link the number to how many things a bird can keep track of at once. [1, 2] The seeming telepathy is a short chain of reactions.
+Ants coordinate through something they leave behind. A walking ant can deposit a pheromone, a chemical that other ants smell and follow. A 2026 study imaged single deposits from the black garden ant for the first time: each is about a trillionth of a liter, and most of it evaporates within seconds. [19]
 
-### "A slime mould has solved the Tokyo rail network better than engineers"
+A trail is a loop. Ants follow scent, and the ants that follow add more, so a route that gets slightly ahead tends to get further ahead. Meanwhile unused scent fades. A classic experiment offers a colony two bridges to food. The usual explanation for the shorter one winning is that ants get there and back sooner, so scent builds up on it faster.
 
-The paper says its network had "comparable" efficiency, fault tolerance and cost. It doesn't say better. [11]
+![Ants crossing from a nest to food by a short bridge and a long one. At first both carry equal traffic; over time the short bridge gets a thick scent trail and most of the ants.](hya-5-bridge.svg "How a colony can settle on the shorter route with no ant comparing the two. A simplified diagram, not measured data.")
 
-### "Without a brain it can't have memory"
+A 2026 mathematical model reproduces this, including the choice of the shorter bridge. It also reproduces the failure: a colony can stay stuck on the longer route for a while because it got established. [18] That's the kind of mistake you'd expect from a trail that feeds on itself, and not from a planner that knew both lengths.
 
-Kramar and Alim show a slime mould storing a food location in the thickness of its tubes. It's memory in the body, which is not the same as brain memory, and nothing about it needs an outside store. [12]
+Other work from 2025 reports that the statistics of how ants move fit a principle also seen in gases and liquids, and that robots programmed on the principle can cooperate with very little computing each. [20]
 
-### "The boids model proves how flocks work"
+## A single cell that solves a maze
 
-Reynolds' model shows that three local rules can look like a flock. [5] Ballerini's group says plainly that many models fit and field data were scarce. [2] Measuring the rule, not drawing it, is what moved things on.
+*Physarum polycephalum* is a slime mold. It's one giant cell, which can reach centimeters across, containing many nuclei and no nervous system. [10, 13] It takes the form of a network of tubes whose walls squeeze rhythmically, pumping fluid back and forth. [12]
 
-### "No controller means no leader"
+In an experiment from 2000, Toshiyuki Nakagaki and colleagues spread pieces of it through a maze, where they joined into one organism filling the passages. Then the researchers put food at two points. [10]
 
-Pigeons have a measurable hierarchy and a small informed minority can steer a model group. [7, 8] The claim that holds up is no central coordinator, not no differences between members.
+![Three views of the same maze: the slime mold filling every passage, then the dead ends shrinking, then one thick tube along the shortest route between two pieces of food.](hya-5-maze.svg "The maze experiment in three stages. A simplified diagram, not a copy of the real maze.")
 
-## People and story
+Within hours the tubes in dead ends shrank, leaving a thick tube joining the food. Where one route was much shorter (22 percent), the mold consistently favored it. Where two routes differed by only 2 percent, it used each about as often. [10]
 
-Craig Reynolds built a computer model of flocks in 1986 and called the simulated creatures boids. [5] In 2007 the Ballerini team wrote: "very little is known about the nature of such interaction". [1] Their stereo photos of starlings at the Termini railway station roost in Rome gave a field measurement of birds in flocks almost two orders of magnitude larger than earlier experiments. [2]
+How it does this isn't fully explained. One proposal is that food releases a signaling molecule that makes the nearby tube wall squeeze harder, which pushes fluid that carries the molecule onward to squeeze the next stretch. [10]
 
-Iain Couzin's group moved the question to fish and to leadership, and Katz and colleagues showed rules could be read off trajectories. [6, 7] Karen Alim's group has done the same for slime moulds, from tube memory in 2021 to nuclei acting as pigeon post in 2026. [12, 13]
+The mold's networks can be efficient. Atsushi Tero and colleagues found they had "comparable" efficiency, resistance to breakage and cost to the Tokyo rail system, and they develop "without centralized control". [11] Comparable doesn't mean better than the engineers.
 
-My read of the turn since: the field has gone from "what's the rule?" to "when does the rule break down?", and to using a group's measurable output as a test of whether its members interact at all. [17]
+It can also keep a kind of memory. Mirna Kramar and Karen Alim showed that when the mold meets food, tubes near that spot widen while others shrink, and the new pattern lasts and affects where it goes next. They propose that the food releases a softening agent that the flow carries through the network, and their mathematical version of this matches the measurements. [12] The memory is in the shape of the body.
 
-## Existing media
+![Three views of one tube network: all tubes equal, then food added and a softening agent spreading, then the tubes toward the food thick and the others thin.](hya-5-memory.svg "How tube widths can record where food was. A simplified diagram of the proposed mechanism.")
 
-I opened no books, films or videos for this page, and I haven't searched video sites. I didn't find a popular piece that puts the newest experiments (the dark-tank fish test, the slime-mould nuclei) next to the "hive mind" story. That seems the obvious gap.
+Signals also have to travel across this huge cell. A 2026 preprint observed that some nuclei drift with the flowing fluid while others are held in the tube walls. Its authors calculate that the drifting ones could carry signals between the stationary ones like carrier pigeons, fast enough to account for how quickly the mold reorganizes. [13]
 
-## What would prove it wrong
+## When some members do lead
 
-### Already tried
+Having nobody in overall charge doesn't mean every member counts the same. Homing pigeons flying in flocks of up to 10 wore small GPS trackers, and the records showed "a well-defined hierarchy among flock members". Some birds reliably turned first and others followed after a short delay. [8]
 
-- Remove the interaction and compare. A no-interaction twin scores near zero where real schools score high, and zebrafish in the dark lose the effect. [17]
-- Build the group from the measured rules and see what happens. A maximum-entropy model with no free parameters predicted how order spreads in real flocks. [3]
-- Run a model with only a few informed members. A small share can steer a group. [7]
+A few knowledgeable members may be enough. In a computer model by Iain Couzin and colleagues, a very small share of animals that knew where to go could guide the whole group accurately, without signaling and without anyone knowing who was informed. The larger the group, the smaller the share needed. [7]
 
-### Not yet run
+Honeybees use an outright signal. A swarm choosing a new home sends out scouts, which advertise sites by dancing. Thomas Seeley and colleagues found that scouts also give a "stop signal" to bees dancing for rival sites. Their model shows this helps the swarm avoid deadlock between two equally good choices. [9]
 
-- Look for coordination between groups that can't see or smell each other, such as two flocks at opposite ends of a town turning in the same second. A hidden shared layer predicts matches, and local rules predict only chance. [My suggestion]
-- Block one sense at a time (light, flow, smell) in schools and trails and see which remove the group order. The dark test is one case of this. [17]
-- Compare flocks of LLM-driven agents with animal flocks on the same turning statistics. A shared-policy swarm that matches would show the shape of A, though not that A is true. [21; my suggestion]
+In all three cases the guidance comes from members of the group, acting on other members around them. It's a different thing from a director who stands outside and can't be detected.
 
-## Rabbit holes
+## Could a hidden director still be there?
 
-- Why 6 or 7? The authors suggest it could come from a limit on how many things a brain can track, or from the best trade-off for dodging predators. They find the first more likely, citing counting experiments in pigeons. [2] Whether the same limit shows up across species is open. [2]
-- Fish schools may sit near a tipping point. A 2026 review reports avalanche-like turning cascades with scale-free sizes, and it argues that order and critical-like variability coexist. [14]
-- A fish model that matches experiments only for very specific parameters broke when perturbed, until an extra exploratory term was added. [15] Worth reading if you think the simple models are finished.
-- A group can look like it "computes". The Bayesian-school paper's own framing is a description of the group, with no claim the fish do it themselves. [16]
-- See [HYA-6](../topics/hypothesis-a-llms-drive-organisms.md#hya-6) for fungi, [HYA-7](../topics/hypothesis-a-llms-drive-organisms.md#hya-7) for Levin's basal cognition, and [HYA-13](../topics/hypothesis-a-llms-drive-organisms.md#hya-13) for many-agent LLM simulations. See [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md) for the full list.
+The strongest case for one starts with what's unfinished. The maze isn't fully explained, fish models can be fragile, and flocks did something that the theories of the time failed to predict. But an unfinished explanation isn't evidence for any particular replacement. In the flock case, the gap was met by a new theory of how birds affect one another. [4]
 
-## Content kit
+A better argument is that a director could work quietly. Reynolds' boids are themselves a computer simulation, so local rules are exactly what a simulator might use. For animation work, the model could also be given a gentle extra urge that made a flock follow a scripted path. [5] A faint outside nudge can hide inside flock-like motion.
 
-### 60-second script
+Another version drops the central controller. Perhaps every animal runs a copy of the same model, each on its own view of the world. A 2026 preprint shows that this can organize AI agents: all of them run one shared set of learned behavior on what they see nearby and the messages they exchange, and coordination forms without assigned roles. [21]
 
-Thousands of starlings turn in the same instant. Nobody is in charge. [1]
+That shows such a design is possible, which is different from showing that animals are built that way. "The same program in every member" also describes animals that inherited similar senses and brains, so it predicts the same flock.
 
-Researchers photographed flocks of up to 2,600 birds in 3D and found each bird tracks about six or seven neighbours. That's it. [1, 2]
+For the idea to be tested, it has to say what would differ. What does the director send, which members receive it, and what would they do that their senses couldn't explain? Nothing in the studies here answers those questions.
 
-The odd part is how fast the turn crosses the flock. The signal arrives "with negligible attenuation", faster than older theories said it should. [4]
+A version with a direct hidden link does make a prediction: groups that can't see, hear or smell each other should still move in matching ways more often than chance. Two flocks at opposite ends of a town would be one place to look, after ruling out shared causes such as weather. None of these studies ran that test. Blocking one sense at a time in schools and ant trails would help too, and the dark-tank result is a first case of it. [17]
 
-Now the test. Take a school of zebrafish and measure how much their group motion comes from interacting. Real schools score high. Put them in the dark and it falls to zero. [17]
+The ordinary explanation needs less. Animals that stay together can be safer from predators [2], so rules that keep them together could be favored by evolution, and those rules run in each animal's own senses and brain.
 
-So if a hidden mind were steering fish, it doesn't need light. These fish do.
+## The studies, by year
 
-Where something does steer, you can see it: a pigeon hierarchy, bees sending stop signals. [8, 9]
+| Who | Year | What they did | What they found |
+|---|---|---|---|
+| Couzin and others [7] | 2005 | Computer model, not a test on animals | A small informed share can guide a group |
+| Ballerini and others [1, 2] | 2007 (published 2008) | Field study: 3D photos of starling flocks | Each bird interacts with about six or seven neighbors |
+| Nagy and others [8] | 2010 | Experiment: GPS tracks of pigeon flocks | A ranking of leaders and followers |
+| Tero and others [11] | 2010 | Experiment and model with slime mold | Networks comparable to the Tokyo rail system |
+| Bialek and others [3] | 2011 | Model of measured flocks, by an overlapping team to Ballerini's | Neighbor-level alignment predicts flock-wide order |
+| Katz and others [6] | 2011 | Experiment: tracked fish in tanks | Measured how fish react to neighbors |
+| Seeley and others [9] | 2012 | Honeybee swarm study with a model | Stop signals can break a deadlock |
+| Attanasi and others [4] | 2013 | Field recordings of turning flocks | Turns cross the flock with hardly any fading |
+| Kramar and Alim [12] | 2021 | Experiment and model with slime mold | Food location is stored in tube widths |
+| No-interaction twin preprint [17] | 2026 | Compared real groups with non-interacting copies | Zebrafish coordination score fell to zero in the dark |
+| Waggle preprint [21] | 2026 | AI agents sharing one learned behavior | Coordination without assigned roles |
 
-A crowd can act as one with no one in charge. The strange part is how little each member has to know.
+None of these rows is an independent repeat of another by an outside team.
 
-### Slide outline
+## What this settles and what it doesn't
 
-1. Title over a flock of dots, with a crossed-out circle above it
-2. The question: what's steering the flock?
-3. Reynolds' boids: three rules on a screen [5]
-4. Rome, 2005 to 2006: 3D photos of up to 2,600 starlings [2]
-5. Six or seven neighbours [1]
-6. The turn that travels without fading [4]
-7. Fish: rules read from trajectories [6]
-8. The dark-tank test [17]
-9. A slime mould with no brain: maze, rail network, tube memory [10, 11, 12]
-10. Where there is a leader: pigeons, bees, informed minority [7, 8, 9]
-11. What it does to hypothesis A
-12. Close: how little each member has to know
+A crowd can behave in an organized way with no one in overall charge. Models show that local rules are enough to make flock-like motion and trail choices, and measurements on starlings, fish and slime molds show members or body parts responding to what reaches them locally. Some groups also have leaders or signals, and those are things researchers can observe.
 
-### Short quotes
+It doesn't show that any of these systems is completely understood. The exact rules differ from species to species, the reason starlings track six or seven neighbors is a suggestion, the maze mechanism is a proposal, and several of the newest results are unreviewed preprints.
 
-> "may emerge from simple local rules of interaction among the individuals" [1]
+Some popular readings go further than the evidence. Starlings don't need to read each other's minds: a chain of quick reactions can carry a turn across the flock. And a flock that looks like a single creature hasn't been shown to have a single mind.
 
-> "linearly in time with negligible attenuation" [4]
+For the simulation question, the link is none. A flock moving as one once seemed to need a coordinator, and what's been measured gives no reason to add one. That counts against the simple picture of a hidden hand steering bodies directly, especially if the dark-tank result holds up. It can't rule out a simulator that works through each animal's senses or writes the local rules itself, and nothing here gives a reason to think one does.
 
-> "they develop without centralized control" [11]
+## Sources
 
-> "it falls to zero when zebrafish are placed in the dark" [17]
-
-> "without requiring individual agents to perform probabilistic belief updates themselves" [16]
-
-### Visual ideas
-
-- The dots-and-crossed-out-circle picture at the top. Drawn for this project, so it's free to use.
-- A stadium wave in three frames, labelled with the one-neighbour rule. Needs drawing.
-- Two side-by-side fish tanks, lit and dark, with the interaction score under each [17]. Needs drawing.
-- A slime-mould tube network with thick and thin tubes. Needs drawing; paper figures belong to the publishers.
-- Photos from the Rome flock study belong to the authors. Ask before reusing.
-
-## Sources and gaps
-
-What I couldn't open or settle:
-
-- Nakagaki, Yamada and Tóth (2000), the original maze paper. Nature returned a bot check and Europe PMC held no abstract, so the maze result comes from the McGill student project, which is secondary. [10]
-- The published PNAS versions of the Ballerini, Bialek, Katz and Attanasi papers. I read arXiv preprints and, for Katz, the PMC full text. Attanasi's year is the preprint's.
-- The Couzin, Nagy, Seeley and Tero papers themselves. I read abstracts through Europe PMC. Sample sizes for those are not checked.
-- Every 2026 item (the fish review, biohybrid fish, Bayesian school, no-interaction twin, ant stigmergy, pheromone imaging, nuclei and Waggle) is a preprint read as an abstract. None has been through review as far as I can tell. The fish dark-tank result and its pre-registration claim are the authors' own.
-- I haven't checked how the Waggle tasks relate to anything in real organisms.
-- I found no source here that tests a hidden-layer account directly. My "not yet run" tests are my own suggestions.
-- Quorum sensing in bacteria and synchronised fireflies are other cases of local signalling that I searched for and did not open.
-- I did not check ant queens, army ant bridges or termite mounds.
+Many of these papers were read only as short summaries (abstracts), and the 2026 studies are mostly preprints that haven't been formally reviewed. The maze experiment is described from a student project's account of the original paper.

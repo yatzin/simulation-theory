@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" font-family="sans-serif" font-size="20">
+<style>@media (prefers-reduced-motion: no-preference){
+.wi-a,.wi-b{stroke-dasharray:1;animation:wi-draw 9s linear infinite}
+.wi-b{animation-name:wi-draw2}
+.wi-late{animation:wi-late 9s linear infinite}
+@keyframes wi-draw{0%{stroke-dashoffset:1}45%,100%{stroke-dashoffset:0}}
+@keyframes wi-draw2{0%,15%{stroke-dashoffset:1}60%,100%{stroke-dashoffset:0}}
+@keyframes wi-late{0%,58%{opacity:0}66%,100%{opacity:1}}
+}</style>
+<text x="20" y="30" fill="#fff" font-weight="bold">The same history, run twice</text>
+<path class="wi-a" pathLength="1" d="M60 150H300C420 150 480 90 600 90H720" fill="none" stroke="#c4bdf3" stroke-width="4"/>
+<path class="wi-b" pathLength="1" d="M60 162H300C420 162 480 240 600 240H720" fill="none" stroke="#f2c14e" stroke-width="4"/>
+<circle cx="60" cy="150" r="7" fill="#c4bdf3"/><circle cx="60" cy="162" r="7" fill="#f2c14e"/>
+<text x="30" y="125" fill="#c4bdf3">run 1: the start as it was</text>
+<text x="30" y="205" fill="#f2c14e">run 2: one starting condition changed</text>
+<g class="wi-late">
+<circle cx="720" cy="90" r="9" fill="#c4bdf3"/><circle cx="720" cy="240" r="9" fill="#f2c14e"/>
+<text x="740" y="68" text-anchor="end" fill="#c4bdf3">one ending</text>
+<text x="740" y="276" text-anchor="end" fill="#f2c14e">a different ending</text>
+</g>
+</svg>

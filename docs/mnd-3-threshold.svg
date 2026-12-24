@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 405" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes th-up{0%,20%{transform:translate(-260px,105px)}55%,94%{transform:translate(0,0)}100%{transform:translate(-260px,105px)}}
+.th-up{animation:th-up 8s ease-in-out infinite}
+@keyframes th-yes{0%,58%{opacity:0}62%,94%{opacity:1}100%{opacity:0}}
+.th-yes{animation:th-yes 8s linear infinite}
+}</style>
+<line x1="60" y1="330" x2="860" y2="330" stroke="#c4bdf3" stroke-width="2"/>
+<line x1="60" y1="165" x2="860" y2="165" stroke="#ffc62e" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="290" y="153" text-anchor="middle" fill="#ffc62e" font-size="19">reality threshold</text>
+<rect x="120" y="230" width="110" height="100" style="fill:#fff"/>
+<text x="175" y="362" text-anchor="middle" fill="#fff" font-size="19">Faint real pattern</text>
+<text x="175" y="388" text-anchor="middle" fill="#c4bdf3" font-size="19">stays below</text>
+<rect x="360" y="225" width="110" height="105" style="fill:#9a8ff0"/>
+<text x="415" y="362" text-anchor="middle" fill="#9a8ff0" font-size="19">Imagined pattern</text>
+<text x="415" y="388" text-anchor="middle" fill="#c4bdf3" font-size="19">stays below</text>
+<rect x="620" y="230" width="110" height="100" style="fill:#fff"/>
+<rect class="th-up" x="620" y="125" width="110" height="105" style="fill:#9a8ff0"/>
+<text x="675" y="362" text-anchor="middle" fill="#fff" font-size="19">Both at once, same tilt</text>
+<g class="th-yes"><text x="675" y="388" text-anchor="middle" fill="#ffc62e" font-size="19">crosses: seems real</text></g>
+<text x="60" y="30" text-anchor="start" fill="#fff" font-size="21">Strength of the signal for one tilt</text>
+</svg>

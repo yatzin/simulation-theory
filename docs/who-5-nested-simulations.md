@@ -2,10 +2,10 @@
 id: who-5
 title: Could simulations sit inside simulations, and what happens if someone pulls the plug?
 covers: [who-5, who-9]
-updated: 2026-12-22
+updated: 2026-12-23
 phenomenon: {rating: Speculation, reason: "Nobody has seen a nested simulation or a shutdown. Both are conclusions from an argument that is itself unproven, and the papers that treat them disagree on how deep nesting could go."}
-link: {rating: Weak, reason: "Compute limits suggest most simulated worlds would sit at the bottom of the stack, which fits our present position, but the result depends on the prior odds each author feeds in and shrinks if simulators can cap their sims."}
-art: {file: who-5.svg, alt: "Three nested rounded squares in violet, the innermost dashed and holding a yellow dot, next to three horizontal bars that get shorter from top to bottom", caption: "Each simulated world has less computing power than the one that runs it (bars on the right). The yellow dot marks us, if we are the bottom layer. Drawn to show the idea, not to scale."}
+link: {rating: Weak, reason: "Limits on computing power suggest that most simulated worlds would be ones that can't run simulations of their own, which fits our present position. A world that isn't simulated could look the same, and the odds that come out depend on the starting assumptions. A case can be made for None, since nesting supplies no evidence, but Weak stands because the computing-limit argument at least connects to our own position."}
+art: {file: who-5-hero.svg, alt: "Three boxes nested inside one another: a real world, a simulated world inside it, and a second simulated world inside that. A cable runs from the outer world into the first simulation and ends in an unplugged plug.", caption: "A simulation inside a simulation, and the plug that someone outside could pull. A simplified diagram of the idea."}
 sources:
   1: {title: "Are You Living in a Computer Simulation?", who: Nick Bostrom, year: 2003, url: "https://simulation-argument.com/simulation.pdf", read: part}
   2: {title: "The Simulation Argument FAQ", who: Nick Bostrom, year: 2025, url: "https://simulation-argument.com/faq", read: part}
@@ -18,216 +18,161 @@ sources:
   9: {title: "How To Live In A Simulation", who: Robin Hanson, year: 2001, url: "https://mason.gmu.edu/~rhanson/Lifeinsim.html", read: full}
   10: {title: "The Simulation Argument Reconsidered", who: Keith Harris, year: 2024, url: "https://simulation-argument.com/pdf/harris-the-simulation-argument-reconsidered.pdf", read: full}
   11: {title: "Living in a Simulated Universe", who: John D. Barrow, year: 2007, url: "https://simulation-argument.com/barrowsim.pdf", read: part}
-  12: {title: "The Matrix as Metaphysics", who: David J. Chalmers, year: 2003, url: "https://consc.net/papers/matrix.html", read: part}
   13: {title: "Let's Hope We're Not Living in a Simulation", who: Eric Schwitzgebel, year: 2023, url: "https://faculty.ucr.edu/~eschwitz/SchwitzPapers/Simulation-230309.htm", read: part}
-  14: {title: "The Thirteenth Floor (Wikipedia)", who: Wikipedia, year: 2026, url: "https://en.wikipedia.org/wiki/The_Thirteenth_Floor", read: part}
-  15: {title: "World on a Wire (Wikipedia)", who: Wikipedia, year: 2026, url: "https://en.wikipedia.org/wiki/World_on_a_Wire", read: part}
+  16: {title: "Theological Implications of the Simulation Argument", who: Eric Steinhart, year: 2010, url: "https://curiousrealm.s3.us-east-2.amazonaws.com/vault/Theological%20Implications%20of%20the%20Simulation%20Argument.pdf", read: part}
 ---
 ## Hook
 
-Yes, in theory, and the stack probably can't go far. Every simulated world runs on the computer of the world above it, so each layer has less power to spend than the last. [3, 5, 6] That means most simulated worlds would sit near the bottom, unable to run simulations of their own. [2, 3, 5] As for the plug: a handful of philosophers argue that simulators might end a simulation that gets too costly, or too different from what they wanted to study. [1, 6, 8] Nobody has shown they would, or that anyone could notice. [My reasoning.]
+If a computer could hold a whole world, with people in it, those people might one day build computers and make worlds of their own. Their creations could do the same, and you'd have simulations stacked inside simulations like a set of nesting dolls.
 
-## Verdict
+The idea raises two unsettling questions. If there's a stack, where in it would we be? And since every world in it runs on somebody else's machine, what happens if the owner switches that machine off?
 
-The phenomenon is Speculation. Nesting and shutdown are things a simulation would do, if we're in one. They are not things anyone has observed, and none of the papers here has a test that would catch either. [My reasoning.]
+## A world inside a world
 
-The simulation link is Weak. Kipping's 2020 calculation says nesting makes most simulated worlds childless, which matches our own position: we can't run full simulations of minds yet. [4, 5] But the answer, about even odds that we're simulated, comes from an assumption of equal starting odds that Bostrom calls "shaky". [4] Shutdown adds a reason for caution if we're simulated. It adds no reason to think we are. [My reasoning.]
+Start with the basic idea, called the simulation hypothesis: our world, including us, is a computer simulation run by someone else. In 2003 the philosopher Nick Bostrom put forward an argument about it. The argument is that at least one of three things is true: almost no civilizations like ours survive to become far more technologically advanced; almost none of the advanced ones run many simulations of their ancestors; or we are almost certainly living in a simulation. [1] The argument doesn't say which of the three is true, and [the page on it](phl-1-bostrom-multiverse.md) goes through it step by step.
 
-## The theory
+Bostrom also noticed that simulations could be nested. Computers can already do a small version of this: one computer can imitate a second computer, which imitates a third. Bostrom pointed out that such "virtual machines" can in principle be stacked many times over. [1]
 
-Bostrom's 2003 paper already noticed the stacking. If we're simulated, the people running our simulation may be simulated too, "and their creators, in turn, may also be simulated beings", so reality "may thus contain many levels". [1] The paper adds a catch. The machines at the very bottom would face "prohibitively expensive" bills, and if so "we should expect our simulation to be terminated when we are about to become posthuman". [1]
+So if our descendants one day run simulations full of conscious people, we would have to suspect that whoever runs our world is simulated too, and perhaps their creators as well. "Reality may thus contain many levels," Bostrom wrote. [1]
 
-The "lowest level" argument came later. In August 2016 Sean Carroll described a question from the audience at David Chalmers's table at a physics conference: simulated civilisations can run simulations of their own, but a simulated civilisation has less computing power than the one simulating it, so lower levels have lower resolution. [3] Somewhere there's a bottom level that can't run realistic civilisations. [3] Carroll then ran the standard simulation argument on that and got a conundrum: if most observers live in simulations and the stack bottoms out, "we probably live in the lowest-level simulation", the one that can't run simulations. [3] That clashes with the premise that simulating civilisations is easy. [3]
+It helps to name the ends of the stack. The world that isn't running on anyone's computer is usually called base reality, or the basement. A simulation it runs is one level down, a simulation inside that one is two levels down, and so on.
 
-Kipping put numbers on it in 2020. He pictures a base civilisation that runs some number of simulations, each of which may in turn run its own, "dreams within dreams". [5] Each generation has less computing power than the one above, so there's a limit to how deep the stack can go. [5] Most realities then sit in the last generation. [5]
+## Why each level has less to work with
 
-Shutdown has its own thread. Hanson wrote in 2001 that if simulations tend to be ended when enough of their inhabitants become confident they're in one, you might want to prevent that, and that it might even be a problem "if too few people said this". [9] Greene argued in 2020 that nesting itself creates a risk of termination for the simulators, and that experiments probing whether we're simulated could too. [6]
+A simulated computer isn't a second machine. When people inside a simulation run their computer, the work is really being done by the computer that runs their whole world. The philosopher Preston Greene put it this way: "any computation performed in a simulation must ultimately be supported by computation on the basement level". [6]
 
-## In plain words
+Picture the basement's computer as a fixed budget. At first nobody has spent any of it on simulations.
 
-Think of a computer running a virtual machine, which runs another virtual machine inside it. Each layer works, but each costs the layer beneath it some speed. Start a third and a fourth and the real machine slows to a crawl. Its owner can cap the layers, or stop the program that's eating the memory.
+![A large box labeled base reality. Beside it, a bar showing the whole computing budget.](who-5-step-one.svg "Base reality, with one computer and a fixed amount of computing power. A simplified diagram.")
 
-The picture holds for the cost and for the cap. It breaks at the people. A virtual machine has no residents who might notice they're in one, and its owner doesn't need a reason to end it. For a simulated world, the hard question is why anyone would bother. [My reasoning.]
+Now the basement runs ten simulated worlds on that computer. The astronomer David Kipping, who turned this picture into a mathematical model, pointed out that each of the ten can then have no more than a tenth of the budget. [5]
 
-## Evidence for
+![The base reality box now holds ten simulated worlds. Beside it, the budget bar is cut into ten slices, one of them highlighted.](who-5-step-two.svg "Ten simulations share the budget, so each gets at most a tenth. The number ten is chosen for illustration.")
 
-This panel holds the best case that simulations nest, that the stack has a bottom, and that a plug-pull is a live risk.
+Suppose each of those runs ten of its own. Their share is at most a tenth of a tenth, or one hundredth. In fact it's less, because each parent also has to use part of its share to generate its own world. [5]
 
-### Compute has to run out somewhere
+![Each of the ten simulated worlds now holds ten smaller ones. The highlighted tenth of the budget bar is cut again into ten thin slices.](who-5-step-three.svg "One level further down, each world gets at most a hundredth of the budget. A simplified diagram.")
 
-Greene puts it plainly: "any computation performed in a simulation must ultimately be supported by computation on the basement level". [6] Keith Harris says the same: if the base level's resources are finite, "there must be a limit to the layers of simulation these resources can support". [10] Kipping's model builds that in: each simulated generation has less than the one above, so the number of generations is capped. [5] A civilisation with a fixed budget can't fund a bottomless stack. [My reasoning.]
+The worlds further down don't have to stop working right away. They could be smaller, coarser and less detailed than the worlds above them. But if the basement's budget is finite, at some depth there isn't enough left to run a world whose people are conscious. [5] The philosopher Keith Harris draws the same conclusion: finite resources at the base mean a limit to the number of layers. [10]
 
-### Most simulated worlds would sit at the bottom
+The people running a simulation could also set the limit on purpose. Bostrom's online answers to common questions say simulators could stop a simulated civilization from using too much computing power, or end the simulation once it starts to, which wouldn't necessarily mean ending the individuals in it. [2]
 
-Kipping shows that when each world runs several others, the last generation holds a large share of all the worlds. [5] Bostrom's 2025 FAQ agrees on the shape of the result: unless the basement universe allows infinite computation, "most civilizations would be leaf nodes of the simulation tree". [2] Leaf nodes can be simulated but "never run genuine simulations of their own". [2] Today we can't run a simulation holding conscious minds, which fits a leaf. [4, 5] That's a mild point in favour of being simulated, not a proof. [My reasoning.]
+This limit leans on an assumption, which is that the stack has a basement with a finite computer. The philosopher Eric Steinhart goes a step further than Bostrom here. Steinhart argues that if it's at all plausible that our universe is simulated from outside, it's equally plausible that the outer universe is simulated too, and so on for every universe after that, each with a more powerful computer, with no basement at all. [16] The claim is conditional on that first step, and it's an argument about what would be arbitrary, not an observation. [The page on simulation and religion](rel-26-simulation-religion.md) follows where Steinhart takes it.
 
-### Nesting is a real termination risk
+## Where most of the worlds would be
 
-Greene describes a "hanging problem". If a simulated computer ran a simulation, and that one ran another, the program would never halt. [6] The usual fix in ordinary computing is to terminate the program that loops or exhausts resources. [6] Bostrom's FAQ makes a similar move from the other side: simulators "could avoid" the cost explosion by stepping in, or by ending sims that start using too much, which "wouldn't necessarily entail ending the individuals". [2] Turchin and co-authors rank computational overload as the most probable cause of simulation shutdown, because "it inevitably follows from the setup" of the simulation argument. [8]
+Go back to the example with a basement, and count the worlds. There is one base reality, then ten simulations, then a hundred simulations inside those. If the stack stops there, 100 of the 110 simulated worlds are on the bottom level.
 
-### Philosophers take the stack seriously
+![A tree that grows in three stages: one base world at the top, then ten simulated worlds, then a hundred on the bottom row.](who-5-tree.svg "Each world that can runs ten more, so the last row holds most of them. The numbers are chosen for illustration.")
 
-Barrow wrote in 2007 that simulators can "watch their simulated realities grow to a level of sophistication that allows them to simulate higher-order realities of their own". [11] Chalmers allows that our world could have been made by a relatively ordinary being in the "next universe up". [12] Hanson built an essay on the practical side: if simulations end when their people grow confident they're simulated, a rational inhabitant might want to hold that back, though the essay adds that if the real history held many such confident people, it "should be all right" for a simulated world to hold a similar number. [9]
+If every world above the bottom runs several of its own, the last generation is always bigger than all the others put together. In Kipping's model too, when the worlds that simulate run many simulations each, most realities end up in that last generation, which can't create conscious simulations of its own. [5]
 
-## Evidence against
+Bostrom's answers reach a similar picture by the other route. If simulators cut off their simulations before they get expensive, one result may be that most civilizations are dead ends: simulated themselves, but never running real simulations of their own. The exception would be a basement universe that allows unlimited computing. [2]
 
-This panel holds the best case that nesting and shutdown say little about our world.
+We can't run a simulation with conscious people in it, so we look like one of those dead ends. [4, 5] It's tempting to count that as a clue that we're simulated. It isn't much of one, because a real world that never gets around to building such simulations would look exactly the same from where we stand.
 
-### The numbers depend on the prior
+## The puzzle of the bottom level
 
-Kipping starts from equal odds for "no simulations" and "simulations exist". [4] Bostrom's reply in Scientific American: "The invocation of the principle of indifference here is rather shaky," because the same logic gives the original three options a third each, or "any result one wishes". [4] Kipping's paper agrees with the limit: the most generous probability for simulation is one half. [5] Change the prior and the answer moves. [My reasoning.]
+In August 2016 the physicist Sean Carroll was at a conference in Banff, Canada, where the philosopher David Chalmers was leading a table discussion on whether we live in a simulation. One of the younger people at the table raised the point about shrinking computing power, and Carroll wrote it up afterwards. [3]
 
-### Carroll's premise is the weak point
+Carroll set it against a popular version of the argument that says we probably are simulated. That version starts by saying that it's easy to imagine simulating civilizations, so it probably happens a lot. Simulated people then far outnumber unsimulated ones, and since we should assume we're typical, we're probably among the simulated. [3]
 
-Carroll doubts the first step, that simulating a civilisation is easy. [3] The last premise gets harder treatment: assuming "we are typical observers" is "more or less completely without justification" when the group we're drawn from is mixed, and "that's a fake kind of humility". [3] Carroll also says the argument is probably not original, and the point came from someone in the audience. [3] The lowest-level result is a puzzle for the standard argument, not a finding about us. [My reasoning.]
+Now add that the stack has a bottom and that most observers are down there. The same reasoning leads somewhere odd:
 
-### Simulators can cap the stack, which removes the problem
+> "We probably live in the lowest-level simulation, the one without an ability to perform effective simulations." [3]
 
-Bostrom answers the cost objection by saying simulators can limit what their sims do. [2] A capped stack doesn't bottom out through bad luck, it bottoms out by design, so the compute argument says nothing about which level we're on. [My reasoning.] Harris goes the other way: because of the cost, beings who fear for their survival have good reason not to run complex simulations at all, which supports Bostrom's second option and lowers the odds that we're simulated. [10]
+The argument began by assuming that simulating a civilization is easy. It ends by saying that we're in a world where it can't be done. When a chain of reasoning contradicts its own starting point, one of its links has to be wrong. [3]
 
-### Shutdown rests on assumptions nobody can check
+Carroll named two suspects. The starting assumption, that such simulations are easy to run, struck Carroll as questionable. The assumption that we're typical observers fared worse: Carroll called it more or less completely without justification when the group you're drawing from is very mixed and you already know something about your own situation. [3]
 
-Braddon-Mitchell and Latham answer Greene in four steps, "even if" arguments each built to catch a reader unmoved by the last. [7] Simulators may care as much about sims as about base worlds. [7] Discovery may change little. [7] Any effect of seeming to discover could also happen in a base world. [7] There's little reason to think a catastrophe follows, and no precaution can rest on "the negligible credence one ought have in this". [7] Their conclusion: "if we do develop a simulation probe, then let's do it." [7] Bostrom's FAQ meets Greene halfway: it advises against such an experiment, but says a test looks hard to design because simulators "could fake the results". [2]
+So the puzzle doesn't show that we live on the bottom level. It shows that this kind of counting can go wrong. Carroll also doubted that the point was new. [3]
 
-### A plug-pull can't be seen from inside
+## What nesting does to the odds
 
-If a simulation stops, nobody inside is left to report it. That makes shutdown unusable as evidence for or against anything, whatever its odds. [My reasoning.] The one exception is Turchin's claim that a slow shutdown could look to its inhabitants like parts of the world fading, with "glitches are much more probable in it". [8] That's a speculation about what a power cut would look like, not an observation.
+Kipping tried to put a number on the whole question. You begin with two possibilities. Either nobody ever runs simulations containing conscious beings, or somebody does. With no evidence either way, Kipping gave each a 50% starting chance. [4, 5]
 
-### The plain explanation
+In the first case there's only base reality, so you're certainly in it. In the second case there's one real world among many, and your chance of being in it is small. Using the tree above, it would be 1 in 111. [5]
 
-There's no sign of a stack, a bottom, or a plug. If our world isn't a simulation, none of this applies. The argument is built from "if". [My reasoning.]
+Then you combine the two, giving each its half. The chance of being in base reality comes to half of 100% plus half of a tiny number, which is a little over 50%. [5]
 
-## Existing studies
+![Two equal halves. In the left half, with no simulations, the whole area is shaded as base reality. In the right half, with simulations, only a thin sliver is base reality. Together the shaded part is just over half.](who-5-odds.svg "Kipping's sum, using the ten-and-a-hundred example. The half-and-half start is an assumption, and it largely decides the answer.")
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Bostrom [1] | 2003 | Philosophical argument | n/a | Notes many levels are possible; the base machines' cost counts against it | Not applicable |
-| Carroll [3] | 2016 | Blog essay on an audience question | n/a | Bottom level should hold most observers, which clashes with simulating being easy | Not a study |
-| Kipping [5] | 2020 | Bayesian calculation | Model with a stack of generations | Simulation odds at most about one half; most sims childless | Bostrom agreed with the result, with caveats [4]; no independent rerun found |
-| Greene [6] | 2020 | Decision theory plus computing analogies | n/a | Nesting and probes create termination risk; the model says believe we're at the basement level and don't build sims | Answered by [7] |
-| Braddon-Mitchell and Latham [7] | 2022 | Four nested arguments | n/a | Probes are unlikely to cause termination; do them | A reply, not a rerun |
-| Turchin and others [8] | 2019 | Typology and risk list | Typology of simulation kinds | Most simulations end after the singularity | Not replicated |
-| Harris [10] | 2024 | Philosophical argument | n/a | Fear of overload gives reason not to run sims | Single paper |
+The more simulations there are, the closer the answer gets to even, but it never tips past it. Kipping concluded that one half is the most generous probability the simulation idea can be given under these assumptions. [5] Kipping also checked what happens if you take into account that we haven't built such simulations, and got much the same result. [5]
 
-I found no experiment that tests whether our world is nested or that it can be shut down. Every row is an argument. [My reasoning.]
+The weak spot is the starting split. Bostrom, who agreed that the result doesn't conflict with the original argument, called the equal starting chances "rather shaky". [4] You could just as well give a third each to Bostrom's three options, or divide the possibilities some other way "and get any result one wishes". [4] An even split is a choice about what to assume, so the 50% isn't a measurement of anything.
 
-## What people get wrong
+Kipping's model has one dramatic feature. If we ever did create simulations with conscious beings, the possibility that nobody can do it would be ruled out. The odds would then swing to make it very probable that we're simulated too. [4, 5]
 
-### "Sean Carroll showed we live in the lowest level"
+## Why someone might pull the plug
 
-Carroll called it a conundrum for the standard argument and said "one of the premises must be false". [3] The post doesn't claim we're at the bottom. It credits the starting point to a young audience member at Chalmers's table, and doubts it's original. [3]
+Every level of the stack depends on the levels above it. If a machine stops, the world it was running stops, and so does everything being simulated inside that world.
 
-### "Kipping proved the odds are fifty-fifty"
+![A column of nested worlds. The plug is pulled on the first simulation, and it and the simulation inside it fade to empty dashed outlines.](who-5-plug.svg "Stopping one simulation also stops every simulation running inside it. A simplified diagram of the reasoning.")
 
-The even split is an input, not a finding. Kipping assigns equal prior odds and calls one half "the most generous probability" for the simulation idea. [4, 5] Bostrom calls the equal prior "rather shaky". [4] The paper's abstract says the chance we're simulated is "less than 50%", while one passage in the body says the chance we're in base reality is below 50%. Both can't be right, and the Scientific American account says base reality comes out ahead by "just a smidgen". [4, 5]
+One reason to do it is cost. In the same 2003 passage, Bostrom wrote that simulating even one very advanced civilization might be prohibitively expensive for the basement, and that "if so, then we should expect our simulation to be terminated when we are about to become posthuman", meaning about to reach that far more advanced stage. [1]
 
-### "Testing whether we're simulated could switch off the universe"
+Nesting makes the bill worse. Greene pointed out that if every simulated computer ran a simulation containing another such computer, without end, the program would never finish. The ordinary fix for a program that loops forever or eats up all the memory is to shut it down. [6] A group led by Alexey Turchin, which listed possible reasons for ending a simulation, judged this overload to be the most probable one. [8]
 
-Greene says termination is a risk under assumptions, and calls the conclusions "provisional". [6] The assumption is that simulators watch, care about the result, and react. [6] Braddon-Mitchell and Latham argue each of those is shaky. [7] Bostrom's advice is that we should "probably not" run such a test, and the FAQ adds that a good test looks hard to design. [2]
+Another reason has nothing to do with cost. Suppose a simulation is run to learn how a civilization like the simulators' own would have developed. Greene argued that once its people discover they're simulated, their history stops resembling the real one, the simulation loses its value, and the simulators might end it. [6] Turchin's group also expects many simulations to be ended once they've covered the period they were built to study, such as the arrival of very advanced AI. [8]
 
-### "Philosophising about simulation can get us deleted"
+Would anyone inside notice? A sudden stop would leave nobody to report it. Turchin's group speculates that a slow one, with different machines switching off at different speeds, might look from inside as though parts of the world were ceasing to exist, maybe with the stars disappearing first. [8]
 
-Bostrom's FAQ says "philosophical" methods are "immune" to Greene's concern, because both simulated and non-simulated civilizations would reason the same way and reach the same conclusions. [2] Greene makes a similar point: theorising creates no divergence from the basement level. [6] Turchin and co-authors say "observed glitches, but not philosophical speculations" could end a simulation. [8]
+The philosopher Eric Schwitzgebel adds a related worry. If we're simulated, Schwitzgebel argues, we have good reason to doubt that there will be a tomorrow, partly because cost might favor simulations that are small or brief. [13]
 
-### "Hanson says you must act interesting or be deleted"
+All of these are descriptions of what a simulator could do. Nothing tells us whether there is one, what it would want or what its machine can afford.
 
-Hanson's advice is a list of weak "all else equal" nudges: care less about others, live more for today, be "dramatic". [9] Bostrom says the considerations "may well be sound as far as they go, but they are quite weak". [2] Hanson doesn't claim anyone is watching.
+## Is it dangerous to test whether we're simulated?
 
-### "The stack goes on forever"
+Some physicists have suggested experiments that might catch signs of a simulation, such as odd features in high-energy particles arriving from space. [6] [The page on tests](phy-12-tests.md) looks at what they could and couldn't find. Greene argued that such an experiment is risky: if it succeeds, it could be the very discovery that gets the simulation switched off. Greene calls the essay's conclusions provisional. [6]
 
-Bostrom's 2003 paper says the hierarchy may bottom out and that "the number could be increasing over time". [1] The 2025 FAQ says that unless the base universe allows infinite computation, most worlds would be leaves. [2]
+Thinking about the question is a different matter, according to Greene. People in base reality would reason their way to the same thoughts, so philosophy doesn't make a simulated history differ from a real one. An experiment that could only succeed inside a simulation does. [6] Bostrom's answers agree, and say that if a test could give clear evidence, we should "probably not" run it, though one looks hard to design because simulators could fake the results. [2]
 
-## People and story
+Greene applied similar reasoning to building simulations. If you go ahead and run one, that's a sign civilizations like yours do such things, including any that might be running you, and your new simulation adds to the load on their machine. Greene's simplified decision model recommends not building them. [6]
 
-Bostrom's 2003 paper mentioned both the stack and the shutdown, in a few sentences. [1] Hanson's 2001 essay, inspired by reading Bostrom's paper, took the shutdown idea in a practical direction: if you might be simulated, what should you do? [9] Barrow, a cosmologist, wrote in 2007 that simulators might see their creations simulate "higher-order realities", and expected glitches and slow drifts in physical constants as a result. [11]
+The philosophers David Braddon-Mitchell and Andrew Latham replied in 2022 with four arguments, each one meant for a reader who wasn't persuaded by the one before. [7] Simulators are as likely to be interested in worlds that run simulations as in real ones. Even if they only care about mimicking real worlds, the discovery would change little about ordinary events. Even if it did change things, a real world could also wrongly believe it had made the same discovery, and simulators might want to study that. [7]
 
-The lowest-level argument comes from a conference. Carroll was at a Foundational Questions Institute meeting in Banff in August 2016, at a "science speed-dating" session where Chalmers sat at one of the tables. [3] A young audience member raised the compute point, and Carroll wrote it up on the Carroll blog. [3] Kipping, an astronomer at Columbia, then turned it into an equation in 2020. [4, 5]
+The last argument is that there's little reason to expect a catastrophe, and that such a small chance can't justify holding back on grounds of precaution. Their conclusion: "if we do develop a simulation probe, then let's do it." [7]
 
-The shutdown debate is a short exchange. Greene's paper was received in November 2017 and published in Erkenntnis in 2020. [6] It cites earlier remarks on simulation shutdown by Bostrom in 2002 work on existential risk, by Cirkovic, and by Torres. [6] Turchin's team added a typology of termination causes in 2019. [8] Braddon-Mitchell and Latham replied in 2022 with "then let's do it". [7] Harris, in 2024, turned Greene's worry around: if running simulations is dangerous, a careful civilisation won't. [10] Bostrom's FAQ, in its 2025 version, now carries a section on Greene's argument and the cost of nesting. [2]
+The two sides disagree about what unknown beings would care about, and neither has any way to ask them.
 
-## Existing media
+## How to behave if the plug is real
 
-I opened no video, podcast or finished documentary for this page. What I read about: the 1999 film The Thirteenth Floor, summarised on Wikipedia. It has three layers, a 1937 simulation inside a 1999 simulation inside a 2024 base world, and a character who realises his own world isn't real and asks whether someone will unplug him. [14] It's a remake of the 1973 West German miniseries World on a Wire, where a character is told that his "real world" is a simulation of the real world, "one level above", and the news unhinges him. [14, 15] I read plot summaries only. I haven't watched either. Media is not evidence.
+Robin Hanson asked in 2001 what you should do if you might be simulated. One of the answers concerns shutdown. If simulations tend to be ended when enough of their inhabitants become confident that they're simulated, and you want to live long, you might want to prevent that. [9]
 
-For articles, Carroll's blog post and the Scientific American piece are the two plain-language accounts I opened; Hanson's essay is the only one on practical advice. [3, 4, 9]
+Hanson added a twist. If real history included plenty of people saying they were probably in a simulation, a simulated world should be able to hold a similar number, and having too few might even be a problem. [9] Other advice follows the same logic: be entertaining, since a simulation run for fun may be dropped when it gets dull. [9]
 
-The gap I can see: I didn't find a plain-language piece that puts the nesting limit, the lowest-level argument and the shutdown debate in one place. My search was short, so this may exist. [My reasoning.]
+Every piece of this hangs on an "if" about the simulators' tastes. Bostrom's view is that Hanson's considerations may be sound as far as they go, but are quite weak and partly outweighed by others. [2] [The page on living in a simulation](who-8-living-in-one.md) takes up that question.
 
-## What would prove it wrong
+Simulators who fear for their own safety have something to think about too. Harris argued in 2024 that running a simulation risks starting a chain that ends in one too expensive to support, which could bring down worlds above it. A careful civilization therefore has a strong reason never to start. [10] If most civilizations decide that way, simulated worlds are rare and we're less likely to be in one. [10]
 
-### Already tried
+## Who has argued what
 
-Nothing tests nesting or shutdown directly. For tests of the wider question see [PHY-12](phy-12-tests.html). [My reasoning.]
+None of these is an experiment. Each is an argument or a model, listed by year.
 
-### Not yet run
+| Year | Who | Kind of work | What they concluded |
+|---|---|---|---|
+| 2001 | Robin Hanson [9] | Essay | If you might be simulated, it may pay to be entertaining and not rock the boat |
+| 2003 | Nick Bostrom [1] | Philosophical argument | There may be many levels, but the cost to the basement counts against it |
+| 2010 | Eric Steinhart [16] | Philosophical argument | If our world is plausibly simulated, an endless series of outer worlds is just as plausible |
+| 2016 | Sean Carroll [3] | Blog post on an audience member's point | Counting observers puts us on the bottom level, so a premise must be wrong |
+| 2019 | Turchin and colleagues [8] | List of types and risks | Overload is the likeliest reason for a shutdown |
+| 2020 | Preston Greene [6] | Decision theory | Building or testing for simulations carries a risk of termination |
+| 2020 | David Kipping [5] | Mathematical model | Chance we're simulated is just under even at most |
+| 2022 | Braddon-Mitchell and Latham [7] | Reply to Greene | The risk from testing is too small to stop us |
+| 2024 | Keith Harris [10] | Philosophical argument | Fear of overload is a reason not to run simulations |
 
-- Check whether physical limits on computing, if they ever become known, rule out a stack of any depth. The compute argument needs the cost of a world, which nobody knows. [My suggestion]
-- Look for a drop in resolution of the kind Carroll's argument implies for lower levels. [3] I found no report of one. [My suggestion]
-- A plug-pull gives no result inside the simulation, so tests of shutdown can only look for what comes before it, such as the slow fading Turchin describes. [8] A test like that has no known design. [My reasoning.]
+## What we can and can't say
 
-## Rabbit holes
+The clearest result is a conditional one. If there's a basement with a finite computer, the stack can't go down forever, because every level draws on the same budget. [5, 6, 10] If worlds that can run simulations usually run several, most simulated worlds are near the bottom. [5]
 
-- Greene's decision-theory result is to believe you're at the bottom and not build sims. Kipping's is that building conscious sims would make you almost certainly simulated. [4, 6] They look like they pull against each other, but the papers use different assumptions and I haven't seen either reply to the other. [My reasoning.]
-- Our own training worlds run under compute caps and their owners can end them at will, which is a small model of the cap-and-terminate idea. [My reasoning.] See [WHO-2](who-2-training-worlds.html) for training worlds and [TST-1](tst-1-ai-noticing.html) for models that notice they're being tested.
-- Kipping's "parous" and "nulliparous" worlds raise a count of observers. See [PHL-1](phl-1-bostrom-multiverse.html) for the counting dispute.
-- See [WHO-6](../topics/who-runs-it.md#who-6) on whether simulators are bad people, since Schwitzgebel says cost might favour "small or brief" simulations. [13]
-- See [AGN-1](../topics/case-against.md#agn-1) for the energy cost of simulating a universe.
+How deep a stack could be is unknown. Nobody knows what a simulated world costs or what a basement computer could do, and Steinhart argues that if our world is plausibly simulated, there's no basement at all. [16] Our own level is unknown too, even granting that we're simulated. You might think that a lack of glitches puts us near the top, since deeper worlds have less power. Harris argues that it doesn't follow: there are so many more worlds further down that most of the glitch-free ones could still be there. [10]
 
-## Content kit
+Other signs have been proposed. The cosmologist John Barrow suggested that a simulated world might show occasional glitches and slow drifts in its constants of nature, as its makers patch and correct it. [11] That would be a sign of being simulated, not of how deep. No version of the stack here says how large a glitch or drift to expect, so finding none rules nothing out.
 
-### 60-second script
+A shutdown is even harder to study. It would leave no one behind to record a result, and a world that carries on tells you only that nobody has stopped it yet.
 
-Could a simulation run its own simulations? Yes, in theory. Nick Bostrom said so in 2003. [1] But every layer runs on the computer of the layer above, so each has less power to spend. [3, 5]
+For the simulation question itself, the link is weak. Nesting changes how you'd count worlds if simulations exist, but it supplies no evidence that any do. The fact that we resemble a bottom-level world also fits a world that was never simulated, and the headline odds come out of the assumptions that went in. The plug is a consequence of the hypothesis, so it can't count in its favor. What would change the picture is something none of these papers has: an observation that comes out differently in a simulated world than in a real one.
 
-In 2016 a young audience member put that to David Chalmers at a conference table, and Sean Carroll wrote it up. [3] If every simulated world runs more simulations until it runs out of room, most worlds sit at the bottom. [5] Carroll's twist: the argument would then say we're the bottom level, the one that can't run a simulation. [3]
+## Sources
 
-In 2020 David Kipping turned that into numbers and got about even odds. [4] But the even odds come from assuming even odds. Bostrom called that "rather shaky". [4]
-
-And the plug? Preston Greene argued in 2020 that running such experiments could get us shut down. [6] Two other philosophers replied: "then let's do it". [7]
-
-My read: the stack is a real puzzle, the plug is a guess.
-
-### Slide outline
-
-1. Title over three nested boxes
-2. Bostrom 2003: many levels, and a cost catch [1]
-3. The audience question at Banff, August 2016 [3]
-4. Compute shrinks with each level [5, 6]
-5. Kipping's even odds and the equal-prior objection [4, 5]
-6. Bostrom: most worlds are leaf nodes [2]
-7. Hanson: how to behave if you might be simulated [9]
-8. Greene: termination risk, and the reply [6, 7]
-9. What nobody can test
-10. Verdict and where it connects
-
-### Short quotes
-
-> "We probably live in the lowest-level simulation" [3]
-
-> "most civilizations would be leaf nodes of the simulation tree" [2]
-
-> "The invocation of the principle of indifference here is rather shaky" [4]
-
-> "if we do develop a simulation probe, then let's do it" [7]
-
-### Visual ideas
-
-- The top picture: three nested boxes and shrinking bars. Drawn for this project, so free to use.
-- A tree with the base at the top and sims below, leaf nodes greyed. Needs drawing. [2, 5]
-- A flow chart of Greene's argument and the four replies in [7]. Needs drawing.
-- Still images from the films belong to their studios. Ask before reusing. [14, 15]
-
-## Sources and gaps
-
-What I couldn't open or settle:
-
-- I read the Bostrom paper, his FAQ, Greene, Turchin, Kipping and Braddon-Mitchell in the sections cited here, not end to end. [1, 2, 5, 6, 7, 8]
-- The Scientific American article was opened in full, but I read the part on Kipping and not the later part on physics experiments. [4]
-- Chalmers: the excerpt of Reality+ and the 2003 Matrix paper don't discuss stacked layers directly, beyond the line about a "next universe up". I couldn't open the book, so what Chalmers says about nesting there is unchecked. [12]
-- Kipping's abstract and one body paragraph disagree on which side of 50% the chance of base reality sits. I report both. [5]
-- Several philosophy papers on nesting and simulation hierarchies sit behind a 403 error on the archive site and I couldn't read them.
-- Torres's work on simulation shutdown is known to me only through how Greene and Turchin cite it. [6, 8]
-- Schwitzgebel's page came with garbled quote marks, so I don't quote it. [13]
-- Barrow's paper has no date in the copy I opened. 2007 comes from my earlier work on the Bostrom page, not from this copy. [11]
-- No source I read puts a number on how deep a stack could go. Both "bounded" and "unbounded" rest on assumptions about the base world's physics. [2, 5, 6]
-- Status for 2024 to 2026: the newest work I read is Harris (2024) and the 2025 version of Bostrom's FAQ. [2, 10] I found no new experiment and no paper that bounds the depth.
+Most of the papers were read in the parts cited here rather than from start to finish. The newest work used is from 2024, apart from Bostrom's answers in their 2025 version.

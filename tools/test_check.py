@@ -46,6 +46,39 @@ def test_sections(tmp_path):
     assert "out of order" in run(tmp_path, swapped)
 
 
+ARTICLE = GOOD.split("## Hook")[0] + """## Hook
+H [1].
+
+## Why the slits matter
+F. [jump](#s1) and [here](#what-it-adds-up-to)
+
+> "It seems sensible to apportion one's credence." [1]
+
+## What it adds up to
+A.
+
+## Sources
+G.
+"""
+
+
+def test_article_layout(tmp_path):
+    assert run(tmp_path, ARTICLE) == ""
+    assert "start with Hook" in run(tmp_path, ARTICLE.replace("## Hook", "## Opening"))
+    assert "repeated section" in run(tmp_path, ARTICLE.replace("## What it adds up to", "## Why the slits matter"))
+    assert "notes file: Content kit" in run(tmp_path, ARTICLE.replace("## Sources", "## Content kit\nK.\n\n## Sources"))
+
+
+def test_draft_links_resolve_against_docs(tmp_path):
+    (tmp_path / "docs").mkdir()
+    (tmp_path / "drafts").mkdir()
+    (tmp_path / "docs" / "o.md").write_text("## Real Head\n", encoding="utf-8")
+    f, lg = tmp_path / "drafts" / "t.md", tmp_path / "t.tsv"
+    f.write_text(ARTICLE.replace("(#s1)", "(o.md#real-head)"), encoding="utf-8")
+    lg.write_text("200\thttps://example.org/1\tx\t2026-12-21\n", encoding="utf-8")
+    assert check.check(f, lg, get_text=lambda u: TEXT) == []
+
+
 def test_rating(tmp_path):
     assert "link.rating" in run(tmp_path, GOOD.replace("Moderate", "Huge"))
 

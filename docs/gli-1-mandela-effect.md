@@ -1,11 +1,11 @@
 ---
 id: gli-1
-title: Why do millions of people remember things that never happened?
+title: Why do so many people remember things that never happened?
 covers: [gli-1, gli-2, gli-4]
-updated: 2026-12-22
+updated: 2026-12-23
 phenomenon: {rating: Established, reason: "Shared, confident false memories of the same details are real and have been replicated. Why some images do it is still open."}
-link: {rating: None, reason: "Every example has an ordinary explanation, and a patched or merged world would predict nothing a shared memory error doesn't."}
-art: {file: gli-1.svg, alt: "Two cartoon faces in top hats with moustaches, side by side. The right one wears a yellow ring over one eye with a dotted chain.", caption: "Mr. Monopoly as printed (left) and as many people picture him (right). The yellow ring is the monocle he has never worn."}
+link: {rating: None, reason: "No example checked against a record shows that the record changed, memory can make these errors without help, and a world rewritten along with its records would predict nothing a shared memory error doesn't."}
+art: {file: gli-1.svg, alt: "Two cartoon faces in top hats with moustaches, side by side. The right one wears a yellow ring over one eye with a dotted chain.", caption: "The Monopoly man as officially drawn (left) and as many people picture him (right), with a monocle."}
 sources:
   1: {title: "Visual Mandela Effect as evidence for shared and specific false memories across people (accepted manuscript)", who: "Deepasri Prasad and Wilma Bainbridge", year: 2022, url: "https://osf.io/preprints/psyarxiv/nzh3s/download", read: part}
   2: {title: "Can you pick out the correct version of these famous pop culture icons?", who: "Sarah Steimer, University of Chicago News", year: 2022, url: "https://news.uchicago.edu/story/visual-mandela-effect-false-memories-psychology-neuroscience-pikachu-mr-monopoly-waldo", read: full}
@@ -22,7 +22,6 @@ sources:
   13: {title: "Subjective distinguishability of seizure and non-seizure déjà vu: a case report", who: "Cleary and others, Epilepsy & Behavior", year: 2021, url: "https://escholarship.org/content/qt5ck9d2kh/qt5ck9d2kh.pdf", read: part}
   14: {title: "Can Science Explain Deja Vu?", who: "Sabrina Stierwalt, Scientific American", year: 2020, url: "https://www.scientificamerican.com/article/can-science-explain-deja-vu/", read: full}
   15: {title: "Shared memories of event details in the human brain are altered by misinformation and test expectations", who: "Shao, Chen, Loftus and Zhu, PLOS Biology", year: 2026, url: "https://journals.plos.org/plosbiology/article?id=10.1371%2Fjournal.pbio.3003886", read: abstract}
-  16: {title: "When Agents “Misremember” Collectively: Exploring the Mandela Effect in LLM-based Multi-Agent Systems", who: "Naen Xu and others, ICLR", year: 2026, url: "https://arxiv.org/pdf/2602.00428", read: part}
   17: {title: "Old Wine in New Pixels? Skepticism About the Simulation Hypothesis", who: "Grant Hilary Brenner, Psychology Today", year: 2026, url: "https://www.psychologytoday.com/us/blog/experimentations/202607/old-wine-in-new-pixels-skeptcism-about-the-simulation-hypothesis", read: full}
   18: {title: "The Simulation Argument FAQ, version 2.0", who: "Nick Bostrom", year: 2025, url: "https://simulation-argument.com/faq", read: part}
   19: {title: "Living in a Simulated Universe", who: "John Barrow", year: 2007, url: "https://simulation-argument.com/barrowsim.pdf", read: part}
@@ -59,289 +58,241 @@ sources:
 ---
 ## Hook
 
-Because memory rebuilds things instead of replaying them, and a lot of people rebuild the same way. The Monopoly man has never worn a monocle, yet in one test about half of the drawings of him from memory had one. [3] No one has shown a changed world behind this, and the evidence we do have points to ordinary memory.
+Picture the Monopoly man, the gentleman in the top hat on the board game, and there's a good chance you'll give him a monocle he doesn't wear. When researchers asked people who said they knew him to draw him from memory, about a third of the drawings that could show a monocle had one. [1]
 
-## Verdict
+Mistakes like this have a popular name, the Mandela effect. Some people who share them have concluded that their memories are fine and the world has changed, perhaps because we live in a computer simulation that somebody edited.
 
-The effect is real and the simulation reading adds nothing to it. In a 2022 study of 40 famous images, seven drew the same specific wrong answer from more people than picked the right one, and a 2024 attempt to repeat the main test got the same seven. [1, 5] People were confident in the wrong picks and said they knew characters like Pikachu well. [2]
+So what would make so many strangers misremember the same detail? Part of the answer is well understood, part of it isn't, and the difference matters for what you can conclude about reality.
 
-My read: treat the pattern as a finding about how memory works, because the study shows that. Treat "the world was patched" as a story, because nothing in it can be told apart from a shared mistake. The researchers themselves haven't found one cause. [2, 4] That's an open question about memory, and it doesn't lend any weight to a simulation.
+## What the Mandela effect is
 
-## The theory
+In the 1980s Nelson Mandela was in prison in South Africa for his fight against apartheid, the country's system of racial segregation. He was released in 1990, became president in 1994 and died in 2013. [47]
 
-The name comes from Fiona Broome, a self-described paranormal researcher. In 2010 she found that she and many others remembered Nelson Mandela dying in prison in the 1980s. He was released in 1990, became president and died in 2013. [3, 20, 47]
+Yet around 2010, Fiona Broome, who researched the paranormal, found that she and many other people remembered him dying in prison in the 1980s. She named the pattern after him. [20, 1, 7]
 
-Broome came at it from the paranormal side, and that framing stuck to the name. [20] Believers in online communities build on it. Their favourite examples include the Berenstain Bears (remembered as "Berenstein"), the Fruit of the Loom logo (remembered with a cornucopia) and Darth Vader saying "Luke, I am your father". [4]
+The name now covers any case where many people share the same specific memory of something that doesn't match the record. You may know some of the favorites. People remember a children's book series as "The Berenstein Bears" when it's spelled Berenstain. They remember Darth Vader saying "Luke, I am your father." And they remember a horn-shaped basket, called a cornucopia, in the logo of the underwear maker Fruit of the Loom. [4]
 
-Simulation fans give it a technical wrapper. One Fruit of the Loom believer quoted by MIT Technology Review puts it this way: "In simulation, anything can happen." In his version there are different servers, one hasn't been updated, and some people see one version and some the other. [4] A second version says people slip between parallel universes and carry memories from the old one. [4] I'll call these the patch story and the branch story.
+What makes these odd is that the mistake is shared. Everyone forgets things, but you'd expect each person to get them wrong in their own way.
 
-My reading: both stories predict that the wrong memory was once right somewhere. That's the claim this page tests.
+Some believers explain it with the simulation hypothesis, the idea that our world, including us, is a computer simulation run by someone else (the [Bostrom page](phl-1-bostrom-multiverse.md) covers the main argument for it). A believer who goes by AJ Booras told MIT Technology Review: "In simulation, anything can happen." His suggestion is that there could be different computer servers, one of which hasn't been updated, so some people see one version of the world and some the other. [4]
 
-## In plain words
+Another popular story says people have crossed between parallel universes and brought their memories with them. [4] Both stories say the "wrong" memory was once right somewhere. The ordinary explanation says it was never right, and that our memories went astray in the same direction. To judge between them, you first need to know how memory can go wrong.
 
-Imagine a thousand people each asked to copy a famous painting from memory. Most would produce a loose, tidy version with the usual parts in the usual places. Some of the same small mistakes would show up again and again, because people share the same habits and the same prints on the same walls.
+## Memory rebuilds the past
 
-You wouldn't conclude that the painting changed overnight. You'd conclude that your memory of it was more of a summary than a photo.
+It's natural to think of memory as a recording that you play back. The cognitive psychologist Stephan Lewandowsky says that picture is mistaken: memory "is a reconstructive apparatus that is presenting us with recollections based on very fragmented snippets". [4]
 
-The picture breaks in one place. A painting hangs on a wall where anyone can check it. For some Mandela claims, like "Luke, I am your father", the check is a script and a film that anyone can open. For others, like what a tag looked like in 1985, the record is thinner, and believers can say the record changed too. That escape hatch is why the story can't lose.
+Think of the last time you described a room you'd visited. You probably kept the general idea and a few details, and the rest was filled in while you talked. The filling in doesn't feel like guessing. It feels like remembering.
 
-## Evidence for
+One thing that can steer the filling in is what usually goes with what. Psychologists call a bundle of expectations like this a *schema*. An old-fashioned rich man in a top hat might well wear a monocle, so a monocle can slip into your Monopoly man. [3] Curious George is a monkey, monkeys tend to have tails, and so people give him one. [20] Here is that idea in three steps.
 
-This is the best case for "something odd is going on", strongest first. It doesn't amount to proof of a simulation.
+![Three steps: a face without a monocle is seen; memory keeps a rough summary of top hat, moustache and old rich man; the rebuilt face has a monocle.](gli-1-rebuild.svg "One way a wrong detail can get in: memory keeps a summary, then rebuilds the picture using what usually goes with it. A simplified diagram of an idea, not measured data.")
 
-### The errors are shared and specific
+The filling in can also be steered by what other people tell you. In a typical experiment, people watch an event, then read or hear something false about it, then report what they saw. Many of them now report the false detail: a stop sign becomes a yield sign, or broken glass appears that was never there. This is called the *misinformation effect*, and the memory researcher Elizabeth Loftus reviewed 30 years of work on it in 2005. [10]
 
-People don't just forget. Across the 40 icons, seven were each picked wrongly more often than rightly, and always with the same wrong version. They were C-3PO, Curious George, the Fruit of the Loom logo, the Monopoly man, Pikachu, the Volkswagen logo and Waldo. [1] Split the volunteers into two random halves and the halves agreed closely on which images people got right (a correlation of 0.92) and on which wrong version they chose (0.88). [1] When a team repeated the test with 389 people, all of the main findings came back. [5] If the world had changed, this is the pattern you'd expect.
+Researchers have gone further and planted whole events. In one study, using stories made up by relatives of the volunteers, some people came to remember being lost in a shopping mall as young children, something that hadn't happened. [10] In another, in 1996, psychologists asked people whether they'd seen the news footage of a 1992 plane crash in Amsterdam. More than 60% said yes, although no recording of the crash exists. [4]
 
-### Some errors happen with little exposure to the wrong version
+So a memory can be detailed, confident and false. That still leaves the harder part of the puzzle: why would different people, on their own, land on the same false detail?
 
-For Pikachu and the Monopoly man, a scrape of the top 100 Google image results for each found the wrong version almost never appeared. [1] Even so, people who said they barely knew the Monopoly man still drew a monocle after seeing the correct picture for three seconds. [1] That cuts against "they've all seen the same bad fan art".
+## A test with forty famous pictures
 
-### The old standard explanation fails on some images
+In 2022 two psychologists at the University of Chicago, Deepasri Prasad and Wilma Bainbridge, put the question to a test. [1, 3] Bainbridge had first met the effect on social media, where the true spelling of the Berenstain Bears had "wowed" her. [4]
 
-Schema theory says we fill gaps with what usually goes with a thing, like monocles with rich men. [3] But for Fruit of the Loom, volunteers picked the cornucopia over a plate, though fruit sits on plates far more often than in horns of plenty. [2] The authors say no single account fits all the images. [3]
+They gathered 40 well-known characters, logos and symbols. For each one they made three versions: the official one and two with a single detail changed. Some of the changes came from popular Mandela effect claims, and the researchers invented the others. [1, 2]
 
-### Believers can point to leftovers
+One hundred people online saw all 40 sets, picked the version they thought was real, and rated how sure they were and how well they knew the thing. [1] For the Monopoly man, the choice looked something like this.
 
-In the community these are called residue. MIT Technology Review lists a 2006 film with a cornucopia on parody underwear, a 1992 novel, and a 1973 album cover. Its author contacted the novelist, who is sure the tag had a cornucopia. [4] A journalist who mentioned it in 1994 said he has no idea where he got it. [4]
+![Three faces in top hats side by side, labeled nothing added, monocle added and glasses added.](gli-1-choice.svg "The kind of question volunteers were asked. One face is the official design and two have an added detail. A simplified redrawing, not the study's images.")
 
-### The error rate is high
+If people were simply unsure, their wrong answers should have been split between the two altered versions. For most of the 40, the correct version did well. For seven of them, people picked one particular altered version more often than the real one. [1]
 
-In a 2022 YouGov poll reported by MIT, 55% of Americans said the logo has a cornucopia, 25% weren't sure, and 21% said it doesn't. [4] MIT adds a caution: the question was worded in a way that left it unclear whether it was asking about the horn or the fruit. [4]
+The seven were C-3PO (the gold robot from *Star Wars*), Curious George, the Fruit of the Loom logo, the Monopoly man, Pikachu (the yellow Pokémon), the Volkswagen logo and Waldo from *Where's Waldo?* [1] People tended to be confident in their wrong picks, and said they knew characters like Pikachu well. [2]
 
-## Evidence against
+One study of 100 people could be a fluke, so it matters that another team ran it again. In 2024 Isaac Handley-Miner and Amanda Metskas, of a project called Transparent Replications, stated their plan in advance and tested 389 people. All the main findings came back. The same seven pictures showed the effect, and so did an eighth, Tom from *Tom and Jerry*. [5]
 
-### The record doesn't show a change
+They also found a mistake in the original statistics. Redone correctly on the first study's data, only six of the seven passed, with Waldo falling short. Waldo passed clearly in the new, larger group. [5]
 
-For the cases that can be checked, the record is simple. The first Berenstain Bears book, in 1962, printed the authors as "Berenstain", and the family name was already being "corrected" to Bernstein by a teacher in Stan Berenstain's childhood. [7] Snopes rates the cornucopia claim False and says the company denies ever using one, and a Snopes reporter found no cornucopia in newspaper ads from the 1920s to the 2020s. [6, 8] I went through the claims commonly cited as Mandela effects in the table under "What people get wrong". In every row where I could open a record, the record showed the real version and no change.
+This repeat covered the first experiment only. Within that limit, it's solid evidence that some pictures push many people toward the same wrong answer.
 
-### Memory is known to rebuild
+## Looking for the cause
 
-Elizabeth Loftus's review covers 30 years of work in which misleading information, added after an event, changes what people report. [10] Researchers have also planted whole events that never happened, such as being lost in a shopping mall as a child. [10] In 1996 more than 60% of people asked said they'd seen news footage of an Amsterdam plane crash, though no recording exists. [4] A 2026 brain-scan study of 100 people found that misinformation raised the chance of people forming the same false memory, and that those people showed similar activity in one region while reading it. [15]
+### Did people never look properly?
 
-### The online spread explains the 2016 wave
+Perhaps nobody pays attention to the monocle area, or the tip of Pikachu's tail, so memory has to guess. To check, the researchers showed 60 new people the correct versions of the seven problem pictures, mixed with seven others that were just as familiar but that people had usually got right. Each picture was covered, and people uncovered it bit by bit with a mouse, which left a trail of where they looked. [1]
 
-MIT found searches for the Fruit of the Loom cornucopia were rare from 2004 to 2017, then climbed after a Reddit post in 2016 and again after a 2023 TikTok video with over 5 million views. [4] The community calls 2016 "the wave". [4] My reasoning: that timing fits memories spreading by contagion. A world patch would have hit everyone on one date, with no link to who posted what.
+Minutes later, each person was shown the correct picture next to the popular wrong one and asked which they had just seen. With two choices, a coin toss would score 50%. For the seven comparison pictures, people scored 82%. For the seven problem pictures they scored 53%, barely better than tossing the coin, and they had only just studied the right answer. [1]
 
-### The errors are not all the same kind
+![First a correct face is studied; minutes later two faces are offered; bars show 53 percent correct for the seven famous errors and 82 percent for seven comparison images, against a 50 percent coin-toss line.](gli-1-shortterm.svg "The second experiment. Shortly after studying the correct pictures, people were barely better than chance at telling them from the famous wrong versions.")
 
-Some wrong versions are common in the real world. About a quarter of the top image results for C-3PO showed golden legs, and 18% of Volkswagen results showed the altered logo. [1] For Waldo the figure was 28%. [1] The Smokey Bear case is simpler: a 1952 song added "the", and the wrong name spread through print for decades. [32]
+The mouse trails showed no difference between pictures that fooled people and pictures that didn't, or between people who got them right and wrong. [1] Failing to look doesn't seem to be the explanation, although a mouse trail is only a stand-in for what eyes do in everyday life. Many of these volunteers, about two thirds, had also heard of the Mandela effect before. [1]
 
-### Some "Mandela effects" are real quotes or real mix-ups
+### Had people seen the wrong version somewhere?
 
-The Hamlet line is "I knew him, Horatio", not "I knew him well". [45] "Play it again, Sam" has its own film and its own Wikipedia page as a misquotation. [40] Shazaam, the Sinbad genie film, never existed, but a real 1996 genie film, Kazaam, starred Shaquille O'Neal. [46] Where there's a real near-match, a shared slip needs no explanation beyond the near-match.
+If fan art and knock-offs are full of the wrong version, people may be remembering something they really saw. The researchers collected the top 100 Google image results for each of the seven. [1]
 
-### Déjà vu can be made in a lab from a new scene
+The answer depended on the picture. About a quarter of the C-3PO results showed him with two golden legs, although one of his lower legs is silver. The wrong Waldo turned up in 28% of his results and the altered Volkswagen logo in 18%. [1] For Pikachu, the Monopoly man, Curious George and Fruit of the Loom, the wrong version was rare or appeared only in material about the Mandela effect itself. [1, 3]
 
-About 60% of people report déjà vu, and it falls with age and rises with stress and tiredness. [12] A "reloaded scene" reading would need an earlier scene to reload. In virtual-reality tests, a brand-new scene that shared only its layout with an earlier, forgotten one produced higher familiarity and more déjà vu reports than a scene with no match. [11] A 2020 summary reports a brain-scan study of 21 people where the memory region (the hippocampus) was not especially active during induced déjà vu. [14] A case report on one patient, who has both seizure and everyday déjà vu, found the patient reported the everyday kind during the virtual tour with no abnormal brain-wave readings. [13] Frequent déjà vu can also signal a focal seizure, most often in the medial temporal lobe. [13] My reading: a feeling a seizure can switch on has no need of an outside cause.
+Exposure can explain part of the pattern, then, but not all of it.
 
-### Nobody has measured glitch reports properly
+### Can people produce the error on their own?
 
-I found no validated scale and no representative study of simulation belief. [17] One commercial 2026 poll reported 22% of US adults call a simulation at least somewhat likely. [17] The Psychology Today author, a psychiatrist writing a blog post, says the factors linked to the belief are largely unresearched. [17] Glitch reports themselves have never been counted and coded, so "people keep seeing glitches" is a claim about stories, not data.
+Choosing from a menu puts the wrong detail in front of you. So in a further experiment people drew the pictures. Those who knew a character drew it from memory, and those who didn't were shown it for three seconds and then drew it. [1]
 
-### Ordinary perception errors cover the rest
+The errors appeared without anyone suggesting them. Among the familiar group, about half of all drawings of the seven that could show the famous error did show it, though the share varied enormously: most drawings of C-3PO and Waldo, about a third for the Monopoly man, and far fewer for Pikachu and Fruit of the Loom. [1]
 
-People often fail to notice major changes to a scene that appears and disappears. [21] That's the plain account of "the object that vanished" and "the stranger who repeated". It needs no rendering story.
+Some people who barely knew a character made the famous error too, moments after seeing the correct picture. Half of those drawing the Monopoly man this way gave him a monocle. [1] These groups were small, around a dozen people per picture, so the exact share shouldn't carry much weight. [1]
 
-### Even a perfect simulation could hide it
+### Is it just expectation?
 
-Bostrom's FAQ says simulators could prevent the creatures inside from noticing anomalies, including "by retrospectively editing the brain states of observers". [18] That makes any glitch report impossible to test either way, and Bostrom says he's very skeptical of such claims. [18] John Barrow argued the other way, that a simulation should leave small flaws in the laws of nature. [19] Neither author said that shared false memories are those flaws.
+The schema idea from earlier predicts errors that fit what usually goes with a thing. It suits the monocle. It struggles with Fruit of the Loom, where volunteers could pick the real logo, one with a cornucopia, or one with a plate under the fruit. Most of us see fruit on plates far more often than in horns, yet the horn won. [2]
 
-## Existing studies
+The researchers concluded that no single explanation covers all seven. Expectation may drive some errors, exposure to wrong copies others, and something about the pictures themselves others again. [1, 3] "I was surprised to find there was no singular explanation," Bainbridge said. [4] She suspects the answer lies in how a picture's features fit with what's already stored in memory, and describes that work as early. [4]
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Prasad and Bainbridge [1] | 2022 | Four online experiments on 40 pop-culture icons: choose the real one, track where people look, scrape Google Images, draw from memory | 100, 60 and 50 people in three of the experiments | 7 icons drew the same wrong version more than the right one. No attention difference. Wrong versions also appear in drawings. | Yes, 2024 [5] |
-| Handley-Miner and Metskas [5] | 2024 | Repeat of experiment 1, pre-registered | 389 | All 10 main findings replicated. One side test in the original could not be reproduced from its data. | Is a replication |
-| Loftus [10] | 2005 | Review of 30 years of misinformation experiments | Many studies | Misleading information after an event changes what people report. Whole false events have been planted. | Large body of work |
-| Cleary and others [11] | 2012 | Virtual-reality tours, new scenes with old layouts | Not in the abstract | More familiarity and déjà vu when a new scene matched a forgotten one's layout | Used in later studies [13] |
-| Cleary and others [13] | 2021 | Case report with intracranial recording | 1 patient | The patient reported everyday déjà vu in the virtual tour with no seizure activity on the recording | One case |
-| Shao and others [15] | 2026 | fMRI, misinformation after film clips | 100 | Misinformation raised the chance of shared false memories, with matching activity in one frontal region | New |
-| Xu and others [16] | 2026 | Benchmark of LLM agents under social pressure | Several models | Every model tested picked up the shared false answer. Defences cut it by 74.40% on average. | New |
-| YouGov poll, reported by MIT [4] | 2022 | Poll on the Fruit of the Loom logo | Not given | 55% said the logo has a cornucopia. MIT calls the question's wording ambiguous. | No |
-| Polls and Insights poll, reported by Psychology Today [17] | 2026 | Commercial poll on simulation belief | Not given | 22% called a simulation at least somewhat likely | No |
+## How a private mistake becomes a shared one
 
-Only the first two rows test a Mandela effect directly. Nothing I found measured glitch reports or compared Mandela cases against a simulation prediction.
+The pictures show that many people can make the same error independently. People also talk to each other, and misinformation from others is one of the best studied ways to change a memory. [10]
 
-## What people get wrong
+A 2026 study with 100 people showed them one of two versions of some events, which differed in small details, then gave them false information to read before they recalled what they'd seen. The misinformation made it more likely that people would share the same false memory. Those who did also showed similar brain activity, in one region near the front of the brain, while reading it. [15]
 
-### The popular version and the record
+The internet does this at scale. MIT Technology Review found that few people searched for the Fruit of the Loom cornucopia for years, that searches grew after a Reddit user posted an apparent piece of evidence in 2016, and that they spiked again after a 2023 TikTok video that has passed 5 million views. [4] Believers call 2016 "the wave", a rush of newly noticed examples. [4]
 
-People often say "millions of people can't all be wrong". The study answers that. They can, if the same habit pushes them the same way. [1, 3] Another popular line is "schema theory explains it all". The researchers say it doesn't. [2]
+People were writing about the horn long before that, though. It appears on a 1973 album cover, a 1992 novel and a 1994 newspaper article. [4]
 
-The table below goes through each claim I could find on the main fan lists, 40 in all. A "record" is the product, script, text or news item. Wikipedia pages are named as such, and I read them as summaries, not as the final word. Where I couldn't open a record, the verdict says "not checked".
+![A timeline: 1973 album cover, 1992 novel and 1994 newspaper article come before a shaded online wave holding the 2016 Reddit post and the 2023 TikTok video.](gli-1-timeline.svg "Some examples of the cornucopia memory. It was in print well before the online discussion took off.")
 
-| The claim | What the record shows | How I know | Verdict |
-|---|---|---|---|
-| Spelling: "Berenstein Bears" | Every book since 1962 prints "Berenstain". Stan Berenstain's own surname was "corrected" to Bernstein by a teacher. A few "Berenstein" slips exist on knockoff merchandise. | Snopes, with Internet Archive scans [7]; Wikipedia [9] | Misremembered |
-| Spelling: "Looney Toons" | The franchise is Looney Tunes. A 2000 trade headline listed in Wikipedia's references also wrote "Toons". | Wikipedia text and reference list [22] | Real but common mix-up |
-| Spelling: "Febreeze" | The name is a blend of "fabric" and "breeze", spelled Febreze since 1996. | Wikipedia [23] | Misremembered |
-| Spelling: "Kit-Kat" with a hyphen | The article writes Kit Kat or KitKat over 200 times and never with a hyphen. I did not open a trademark filing. | Wikipedia [24] | Misremembered (trademark not checked) |
-| Spelling: "Sketchers" | The company is Skechers. | Wikipedia [25] | Misremembered |
-| Spelling: "Oscar Meyer" | The company is Oscar Mayer, after founder Oscar F. Mayer. The page never uses "Meyer". | Wikipedia [26] | Misremembered |
-| Spelling: "Jiffy" peanut butter | The brand is Jif. | Wikipedia [27]; Psychology Today [20] | Misremembered |
-| Spelling: "Fruit Loops" | The cereal is Froot Loops, sold since 1963. | Wikipedia [28]; Psychology Today [20] | Misremembered |
-| Spelling: "Dr. Suess" | The author is Theodor Seuss Geisel. | Wikipedia [29] | Misremembered |
-| Spelling: "Chic-fil-A" | The chain is Chick-fil-A. | Wikipedia [30] | Misremembered |
-| Spelling: "The Flinstones" | The show is The Flintstones. | Wikipedia [31] | Misremembered |
-| Spelling: "Sex in the City" | The series is Sex and the City, from 1998. | Wikipedia [34]; MIT [4] | Misremembered |
-| Spelling: "Tostino's" pizza rolls | The brand is Totino's. | Wikipedia [35]; MIT [4] | Misremembered |
-| Name: "Smokey the Bear" | The name is Smokey Bear. A 1952 song added "the" and it spread in print and speech. The name was never changed. | Wikipedia [32] | Real but common mix-up |
-| Name: "Captain Crunch" | The product and mascot are Cap'n Crunch. Wikipedia sends "Captain Crunch" to that page. | Wikipedia [33] | Real but common mix-up |
-| Logo: the Monopoly man wears a monocle | He never has. In the study, wrong picks beat right ones, and the finding replicated. | UChicago [2]; the study [1]; replication [5]; Wikipedia [36] | Misremembered |
-| Logo: Pikachu's tail has a black tip | The tail has brown colouring at its base and no black tip. | UChicago [2]; the study [1] | Misremembered |
-| Logo: Fruit of the Loom has a cornucopia | The logo is an apple, leaves, green and purple grapes and white currants. Snopes rates the cornucopia claim False. | Wikipedia [8]; Snopes [6] | Misremembered |
-| Character: Curious George has a tail | He has no tail. | UChicago [2]; the study [1] | Misremembered |
-| Character: Waldo | The correct version holds a cane. The text I read doesn't say which wrong version people chose. | UChicago [2]; the study [1] | Misremembered (wrong version not checked) |
-| Character: C-3PO has a gold leg | One leg is silver. About a quarter of the top Google images for him do show gold legs. | UChicago [2]; the study [1] | Real but common mix-up |
-| Logo: Volkswagen with no bar between the V and the W | The study names this as the wrong version. 18% of the images it scraped showed an altered logo. I didn't open Volkswagen's own design record. | The study [1] | Real but common mix-up (design record not checked) |
-| Character: Hello Kitty has a mouth | Sanrio draws her with no visible mouth. | Wikipedia [37] | Misremembered |
-| Quote: "Luke, I am your father" | Vader says "No. I am your father." | Screenplay [38] | Misremembered |
-| Quote: "Mirror, mirror on the wall" | The 1937 film says "Magic Mirror on the wall". | Fan transcript of the film [39] | Misremembered |
-| Quote: "Play it again, Sam" | Casablanca has "Play it, Sam. Play 'As Time Goes By.'" The wrong version is the title of a 1972 film and a play. | Wikipedia [40]; AFI list [43] | Real but common mix-up |
-| Quote: "Beam me up, Scotty" | The exact phrase was never spoken in any Star Trek episode or film. | Wikipedia [41] | Misremembered |
-| Quote: "Elementary, my dear Watson" | It never appears in Conan Doyle's 60 stories. Film use not checked. | Wikipedia [42] | Misremembered (stories only) |
-| Quote: "We're gonna need a bigger boat" | The AFI list gives "You're gonna need a bigger boat." | AFI list [43] | Misremembered |
-| Quote: "Life is like a box of chocolates" | The screenplay has "Life was like a box of chocolates." | Screenplay [44] | Misremembered (spoken line not checked) |
-| Quote: "Alas, poor Yorick! I knew him well" | The text reads "Alas, poor Yorick! I knew him, Horatio". | Hamlet text [45] | Misremembered |
-| Quote: "Do you feel lucky, punk?" | The AFI list gives "Do I feel lucky? Well, do ya, punk?" | AFI list [43] | Real but common mix-up |
-| Quote: "We don't need no stinking badges" | The AFI list gives "We don't need no badges! I don't have to show you any stinking badges!" | AFI list [43] | Real but common mix-up |
-| Quote: "Hello, Clarice" | The Silence of the Lambs screenplay on IMSDb has neither "Hello, Clarice" nor "Good evening, Clarice". I haven't seen the film. | Screenplay [49] | Can't tell |
-| Event: Nelson Mandela died in prison in the 1980s | He was released in 1990, led the ANC to victory in the 1994 election and died on 5 December 2013. | Wikipedia [47]; APS [3] | Misremembered |
-| Event: a tank ran over Tank Man | The lead tank stopped. Jiang Zemin said in 2000 it didn't run him over. His fate is unknown. | Wikipedia [48] | Misremembered |
-| Film: Sinbad starred in a genie film called Shazaam | No such film exists. A real 1996 genie film, Kazaam, starred Shaquille O'Neal. | Wikipedia [46] | Real but common mix-up |
-| Claim: Australia has moved on the world map | MIT says believers hold this and that it has been shown to be incorrect. I didn't check an atlas. | MIT [4] | Not checked |
-| Claim: the sun used to be yellow and is now white | Same as above. | MIT [4] | Not checked |
-| Claim: organs have shifted position inside the body | Same as above. | MIT [4] | Not checked |
+So the internet didn't create this memory from nothing. It did let people who held it find each other, and it put the idea in front of many who may never have thought about the logo. Lewandowsky sees the Mandela effect as mainly a social thing: when many people say they believe something happened, that supports others in saying so too. [4]
 
-That's 40 claims. By my count, 27 are plain misremembering, 9 are real mix-ups where a near-match exists in the world, 1 I can't tell, and 3 I haven't checked. Where I could open a record, none of them showed a change in the world.
+The subreddit devoted to the effect commonly draws more than 170,000 visitors a week. [4] Its longtime moderator, Don, says some people spread posts "because they want to believe it". [4] How common the beliefs are is harder to pin down. In a 2022 YouGov poll, 55% of Americans said the Fruit of the Loom logo has a cornucopia, 25% weren't sure and 21% said it doesn't. [4] The question was worded so that it's unclear whether it asked about the horn or the fruit, so treat the figures with caution. [4]
 
-### Three other popular lines
+## What the records show
 
-"It proves parallel universes." Nothing in any study I opened points that way. Psychology Today says psychologists lean on memory distortions, and that the paranormal reading comes partly from the person who named the effect. [20]
+Believers have a fair reply to all of this. A laboratory can show that memory makes mistakes without showing that *this* memory is one. For that you have to look for the thing itself.
 
-"The simulation explains the errors." Both the patch story and the branch story explain them only by assuming what they set out to show. My reasoning: a shared slip and a shared patch would look identical from inside, so the stories can't be wrong, and for the same reason they can't be tested.
+### What believers point to
 
-"Glitch reports show how often the world breaks." The phrase is common, but I found no count of how often anyone reports one. [17] A popular phrase measures popularity.
+In the Mandela effect community, traces suggesting the world used to be different are called *residue*. The cornucopia has plenty: parody underwear with a horn on the tag in the 2006 film *The Ant Bully*, the album cover, the novel, and various newspaper and magazine pieces from the 1970s to the early 2000s. [4]
 
-## People and story
+The novelist, David James Duncan, is adamant that he copied the label on boxer shorts he owned. The journalist who wrote the 1994 article says he has no idea why he described a cornucopia. [4]
 
-Fiona Broome named the effect in 2010 after finding that she shared a false memory of Nelson Mandela's death with many other people. [20, 7] She works on the paranormal, and the name came with that frame. [20]
+Residue shows that the memory is old and widespread. It's a record of what people believed the logo looked like, though, which is different from a label that has the horn on it.
 
-The Berenstain Bears became its poster child, and the record has its own twist. According to Stan and Jan Berenstain's son Mike, the Berenstain Bears name was their publisher's idea, and the publisher was Ted Geisel, better known as Dr. Seuss. [7] The family had never been able to get the surname said or spelled correctly. A teacher told young Stan there was no such name as Berenstain. [7]
+### What the logo itself shows
 
-The research started on social media. Wilma Bainbridge, a psychologist at the University of Chicago, first met the effect there and was "wowed" by the Berenstain spelling. [4] With Deepasri Prasad she turned online lists into a 40-image test. [2] Prasad did the work as a research assistant in Bainbridge's lab, and is now a doctoral student at Dartmouth. [3]
+The official logo is an apple, leaves, green and purple grapes and some small pale berries. [8] A Snopes reporter searched newspaper advertisements from every decade from the 1910s to the 2020s and found none with a cornucopia. The company says it never had one, and Snopes rates the claim false. [6]
 
-Believers run their own research. The Mandela effect subreddit gets more than 170,000 weekly visitors and over 1,000 comments a day. [4] A Fruit of the Loom believer called AJ Booras told MIT Technology Review the community calls 2016 "the wave of 2016" and that his first reaction to the idea was dread, "that something was dreadfully wrong with reality itself". [4] The subreddit's moderator says some people spread posts "because they want to believe it", and that people "want to be part of the experience". [4]
+Pictures of labels with the horn do circulate. The ones Snopes examined were built from two known fakes, one of them made by the company itself as an April Fools' joke in 2022. A 1970s trademark filing was indexed under a code that covers baskets and cornucopias, which believers cite, but that code is a search aid and the application was later dropped. [6]
 
-Interest has cooled. Google searches for the term have dropped from their 2016 highs, though a 2023 TikTok video on the cornucopia got over 5 million views. [4]
+There's also a plausible source for the mistake. From the 1960s to the early 2000s, the logo had brown leaves behind the fruit, which were turned green in 2003. Amelia Tait, who wrote the MIT article and also remembered a horn, concluded that those brown leaves were probably what had looked like one to a child. [4]
 
-## Existing media
+### The bears and the other famous cases
 
-I've read about these and haven't watched them, except where noted.
+The Berenstain Bears are similar. The first book, in 1962, credits its authors as Berenstain, and the spelling has stayed that way in the books and television shows. [7, 9] The confusion is older than the books: the co-author Stan Berenstain wrote that a third-grade teacher told him there was no such name and that his must be Bernstein. [7] A few "Berenstein" spellings have turned up on knock-offs and in references to the series. [9]
 
-- MIT Technology Review's 2025 piece on the Fruit of the Loom logo is the best long read I found. It lets the believers talk. [4] I read it in full except the final section.
-- Scientific American notes that in The Matrix, Trinity calls déjà vu a glitch, then points out that this "doesn't give us any scientific understanding". [14] The phrase "glitch in the Matrix" comes from the film.
-- A CollegeHumor April Fools video showed fake footage of a 1990s Sinbad genie film, Shazaam. [46]
-- The Reddit community and TikTok videos are the main places the effect lives. [4]
-- The 2021 documentary A Glitch in the Matrix is covered on [the PHL-1 page](phl-1-bostrom-multiverse.md).
+Mandela's release, presidency and death in 2013 are all on record. [47] "Luke, I am your father" is, in the script, "No. I am your father." [38]
 
-Overdone: Berenstain, "parallel universe", and the quote "millions can't be wrong".
+Some errors have something real nearby to grow from. Many people remember a genie film called *Shazaam* starring the comedian Sinbad. There's no such film, but there is a 1996 genie film called *Kazaam* starring Shaquille O'Neal, and Sinbad wore a genie-like costume while presenting Sinbad the Sailor movies on television in 1994, which may be part of the story. [46] The bear in the US fire safety posters is Smokey Bear, but a popular 1952 song called him "Smokey the Bear" to keep its rhythm, and the extra word spread. [32]
 
-Nobody seems to have covered these:
+### Popular claims checked against the record
 
-- the 2024 replication, which tested the main result with 389 people
-- people with low familiarity drawing the same wrong monocle after three seconds with the right picture
-- the 2026 fMRI work on shared false memories
-- the 2026 paper where AI agents pick up a shared false answer from each other
+The table is for reference. "Misremembered" means the record doesn't match the popular version. "Something close is real" means the popular version, or something near it, does turn up somewhere, which gives the mistake an obvious place to come from. Film quotes checked against scripts or transcripts can differ slightly from what's spoken on screen.
 
-I haven't searched video sites for any of these.
+| What people remember | What the record shows | Verdict |
+|---|---|---|
+| "Berenstein Bears" | The books say Berenstain. [7, 9] | Misremembered |
+| "Looney Toons" | It's Looney Tunes, though "Toons" has appeared in print. [22] | Something close is real |
+| "Febreeze" | Febreze, from "fabric" and "breeze". [23] | Misremembered |
+| "Kit-Kat" | Written Kit Kat or KitKat, without a hyphen. [24] | Misremembered |
+| "Sketchers" | Skechers. [25] | Misremembered |
+| "Oscar Meyer" | Oscar Mayer, after its founder. [26] | Misremembered |
+| "Jiffy" peanut butter | Jif. [27, 20] | Misremembered |
+| "Fruit Loops" | Froot Loops, sold since 1963. [28, 20] | Misremembered |
+| "Dr. Suess" | Dr. Seuss, born Theodor Seuss Geisel. [29] | Misremembered |
+| "Chic-fil-A" | Chick-fil-A. [30] | Misremembered |
+| "The Flinstones" | The Flintstones. [31] | Misremembered |
+| "Sex in the City" | *Sex and the City*, from 1998. [34, 4] | Misremembered |
+| "Tostino's" pizza rolls | Totino's. [35, 4] | Misremembered |
+| "Smokey the Bear" | Smokey Bear; a 1952 song added "the". [32] | Something close is real |
+| "Captain Crunch" | The cereal is Cap'n Crunch. [33] | Something close is real |
+| Monopoly man's monocle | Not part of the original design, though some depictions added one after the belief spread. [1, 36] | Misremembered |
+| Black tip on Pikachu's tail | No black tip; there's brown at the base. [2, 1] | Misremembered |
+| Fruit of the Loom cornucopia | Fruit and leaves only. [8, 6] | Misremembered |
+| Curious George's tail | He has none. [2, 1] | Misremembered |
+| An altered Waldo | The official picture has him holding a cane [2]; the popular wrong version is common online. [1] | Something close is real |
+| C-3PO all gold | One lower leg is silver; many pictures show gold. [2, 1] | Something close is real |
+| Volkswagen logo with V and W joined | The official logo keeps them apart; altered copies circulate. [1] | Something close is real |
+| Hello Kitty's mouth | Sanrio draws her with no visible mouth. [37] | Misremembered |
+| "Luke, I am your father" | "No. I am your father." [38] | Misremembered |
+| "Mirror, mirror on the wall" | The 1937 Disney film says "Magic Mirror on the wall". [39] | Misremembered |
+| "Play it again, Sam" | *Casablanca* has "Play it, Sam. Play 'As Time Goes By.'" A later play and film used the wrong version as a title. [43, 40] | Something close is real |
+| "Beam me up, Scotty" | Those exact words are never spoken in *Star Trek* television or films. [41] | Misremembered |
+| "Elementary, my dear Watson" | Not in any of Conan Doyle's 60 stories, but in newspapers by 1909 and in some versions of a stage play. [42] | Something close is real |
+| "We're gonna need a bigger boat" | "You're gonna need a bigger boat." [43] | Misremembered |
+| "Life is like a box of chocolates" | The *Forrest Gump* script has "Life was like a box of chocolates." [44] | Misremembered |
+| "Alas, poor Yorick! I knew him well" | "Alas, poor Yorick! I knew him, Horatio". [45] | Misremembered |
+| "Do you feel lucky, punk?" | "Do I feel lucky? Well, do ya, punk?" [43] | Something close is real |
+| "We don't need no stinking badges" | "We don't need no badges! I don't have to show you any stinking badges!" [43] | Something close is real |
+| "Hello, Clarice" | The *Silence of the Lambs* screenplay doesn't contain the line. [49] | Unsettled without the film |
+| Mandela died in prison in the 1980s | He was freed in 1990 and died in 2013. [47, 3] | Misremembered |
+| A tank ran over "Tank Man", who stood before tanks in Beijing in 1989 | The lead tank stopped. His later fate is unknown. [48] | Misremembered |
+| Sinbad's genie film *Shazaam* | No such film; *Kazaam* exists. [46] | Something close is real |
 
-## What would prove it wrong
+None of these checks turns up an official version that used to be the way people remember it and was then changed. A believer can answer that the records were changed along with the world, and no record could refute that. That reply decides what the simulation idea can claim.
 
-### Already tried
+## Déjà vu and other "glitches"
 
-- Is it an attention effect? People looked at the icons the same way whether or not they later got them wrong. [1]
-- Is it exposure? The top Google images for Pikachu and the Monopoly man almost never showed the wrong version. For C-3PO and Waldo, the wrong version is common enough to matter. [1]
-- Is it the study itself? A pre-registered repeat with 389 people found the same seven. [5]
-- Is déjà vu a replay? Virtual-reality tests got the feeling from new scenes that only shared a layout. [11]
-- Can misinformation make shared false memories? In a 2026 brain-scan study, yes. [15]
+Shared false memories aren't the only experience that gets called a glitch in the simulation. *Déjà vu* is the odd sense that a new moment has happened before. In *The Matrix*, the character Trinity calls it a glitch, which works for a film but explains nothing. [14]
 
-### What someone could run
+About 60% of people have felt it. It becomes less frequent with age and is linked to stress and tiredness. [12]
 
-My own suggestions, not tests anyone has run.
+One explanation is that a new scene can resemble an old one that you can't bring to mind. You get the familiarity without the source. In 2012 Anne Cleary and colleagues tested this with virtual reality. People explored new virtual scenes, some arranged like a scene they'd visited earlier. When they couldn't recall the earlier one, the matching layout still produced more familiarity, and more reports of déjà vu, than a wholly new layout did. [11] One published example used a garden and a junkyard with the same layout. [14]
 
-- Make up a new cartoon character that doesn't exist yet and give half of the participants a version with a plausible extra detail. If both groups later add the detail, the pull comes from the image and the viewer, not from a changed world.
-- Ask people to write down their memory of 40 items before showing any answer, then compare with dated records such as old ads and scans. Mandela believers would predict some dated records contradict the memories. The memory-error account predicts none do.
-- Get a count of glitch reports from a real survey, coded by type. Nobody has done this yet. [17]
-- Test whether Mandela effects appear in people who never used the internet, in places where the schema differs. The patch story would predict the same errors everywhere.
+![Three steps: a garden with bushes is toured; it slips from memory; a junkyard with the same layout is toured and feels familiar.](gli-1-dejavu.svg "Two scenes that look different but share a layout. If the first one can't be recalled, the second may just feel strangely familiar. A simplified diagram.")
 
-## Rabbit holes
+So déjà vu can be brought on in a lab, in a scene that is demonstrably new. That doesn't show that every case arises this way. Frequent déjà vu can also come from seizures that start in one area of the brain, usually the inner part of the temporal lobe, beside the ear. [13] One patient with such seizures, who also had the everyday kind, felt the everyday kind during a virtual tour while electrodes inside the brain recorded no seizure activity. [13] A smaller puzzle remains about what the brain is doing: a brain-scan study of 21 people with lab-induced déjà vu found decision-making areas active, and not the main memory area you might expect. [14]
 
-- Memory and "made-up" reasons. Confabulation, where the brain supplies a confident account for something it didn't record, is covered in [Do people and AI models invent their reasons?](hya-11-made-up-explanations.md). The Mandela effect looks like the same machinery pointed at the past.
-- The brain's edits. [Does your brain edit reality before you see it?](mnd-11-brain-edits-time.md) covers the timing tricks your senses play, which is the same family of effects.
-- The main simulation argument. [Are we living in a simulation?](phl-1-bostrom-multiverse.md) has Bostrom's FAQ answer on glitches, and my reading there matches it: simulators could hide them.
-- Coincidence. The next topic in the glitch group, [GLI-3 synchronicity](../topics/reported-glitches.md#gli-3), asks why events feel too neat.
-- LLM agents. Xu and colleagues found AI agents adopt a false answer from each other, and that prompts cutting it by 74.40% on average exist. [16] My reading: it's a cousin of social contagion, and it fits [hypothesis B](../topics/hypothesis-b-thinking-in-words.md) only loosely, since the paper is about agents talking, not about models thinking in words.
-- Fifty-fifty odds. The Kipping 50-50 figure is used by believers in MIT's piece. [4] It's covered in the Bostrom page and, as there, rests on the starting assumption.
-- Why some images and not others. Bainbridge thinks the cause is how an image's features fit together with what is already in memory, and says the work is early. [4]
+Other "glitch" stories involve objects that vanish or change. People often fail to notice large changes to a picture that flickers off and on, a well-studied lapse called *change blindness*. [21] It's a reminder that you hold much less of a scene than you feel you do.
 
-## Content kit
+Stories like these are easy to find, but a pile of stories isn't a measurement of how often reality misbehaves. Belief in the simulation idea has barely been studied either. A 2026 commercial poll found 22% of US adults calling it at least somewhat likely, and a literature review reported no validated scale or representative study of the belief. The psychiatrist Grant Hilary Brenner, reporting both, notes that what goes along with such belief is largely unresearched. [17]
 
-### 60-second script
+## Could a simulation explain it?
 
-Millions of people remember the Monopoly man wearing a monocle. He never has. [2]
+A simulation could, in principle, produce a Mandela effect. Someone running our world changes a logo, updates most memories and misses some. Nothing in the memory research rules that out, any more than it rules out other things a sufficiently powerful programmer might do.
 
-Researchers at the University of Chicago tested 40 famous images. Seven of them fooled people in the same way, over and over. The Monopoly monocle, Pikachu's black tail tip, Fruit of the Loom's cornucopia, a gold leg on C-3PO. [1]
+The trouble is that being possible isn't the same as having evidence. To be tested, the idea would need to say what gets changed, why old records are all updated while some memories aren't, why the leftover memories look so much like the slips memory makes on its own, and what we'd see that ordinary forgetting wouldn't produce. No version on offer answers these.
 
-When another team repeated it with nearly 400 people, the same seven came back. [5]
+One version does make a prediction. If the change left things behind, we should find a real label with a cornucopia or a real book that says Berenstein on its cover in the original printing. That could happen, and it would be worth attention. So far the checks above haven't turned one up. The version where every record was rewritten predicts nothing at all, because from inside it would look exactly like a shared mistake.
 
-Some people say the world got patched, or that we slipped between universes. Here's the problem. A shared mistake looks exactly like a shared patch from the inside. (my reasoning)
+The parallel-universe story has an extra problem. In the experiments, some people made the famous error moments after seeing the correct picture. Bainbridge argues that it's unlikely they changed universes in that short time, and that the effect has more to do with the shortcuts memory takes. [4, 1] That doesn't disprove other universes. It shows that memory can make these errors with no help from one.
 
-And when I checked 40 popular claims against the record, the record showed the real version every time I could open it. Vader says "No. I am your father." [38] Nobody on Star Trek says "Beam me up, Scotty". [41]
+Two well-known writers on simulations give this reading no support. The philosopher Nick Bostrom, author of the best-known simulation argument, says of people reporting glitches: "I am very skeptical of such claims." We'd expect such reports even in an unsimulated world, he writes, because minds misremember and misread things. Bostrom adds that capable simulators could stop anyone noticing a flaw, even by editing memories afterwards. [18]
 
-So what's going on? Even the researchers say there's no single answer. [2] What we know is that your memory is a summary, and lots of us write the same summary.
+The physicist John Barrow argued that a simulation might show glitches, but he meant small flaws and drifts in the laws of nature, something to look for with physics rather than logos. Neither writer says that shared false memories are such flaws. [19, 18]
 
-### Slide outline
+So the strongest fair case for a link is that shared false memories are real, not fully explained, and not logically impossible as editing errors. The reply is that an unexplained detail of memory is a question about memory. The simulation story adds no prediction that has come true and no mechanism anyone can examine.
 
-1. Title over the two Monopoly faces
-2. The monocle that never was
-3. The 40-icon test and the seven that fooled people [1]
-4. The repeat with 389 people [5]
-5. The Berenstain record: 1962 cover [7]
-6. Four more cases with records: Luke, Beam me up, Elementary, Mirror [38, 41, 42, 39]
-7. What a patch would predict, and why it predicts nothing extra
-8. Déjà vu in the lab [11]
-9. How the idea spread: 2016 and TikTok [4]
-10. Close: what we still don't know
+## What has been tested, and what could be
 
-### Short quotes
+| Year | Who | What they did | What they found | Original or repeat? |
+|---|---|---|---|---|
+| 2005 | Loftus [10] | Reviewed 30 years of misinformation experiments | False information after an event changes what people report | Review |
+| 2012 | Cleary and others [11] | Virtual scenes sharing layouts | More familiarity and déjà vu when the layout matched a forgotten scene | Original |
+| 2021 | Cleary and others [13] | One patient with electrodes in the brain | Everyday déjà vu without seizure activity | Single case |
+| 2022 | Prasad and Bainbridge [1] | Choosing, studying, image searching and drawing of famous pictures | Seven pictures drew the same specific error | Original |
+| 2024 | Handley-Miner and Metskas [5] | Reran the choosing test with 389 people | The seven errors came back, plus one more | Repeat of the first experiment |
+| 2026 | Shao and others [15] | Misinformation after viewing events, with brain scans | More shared false memories | Original |
 
-> "In simulation, anything can happen," [4]
+Bainbridge has said she hopes to see whether she can create new Mandela effects on purpose. [4] If researchers could design a fresh character and predict which wrong detail people will later give it, that would show the pull comes from the image and the mind looking at it.
 
-> "I was surprised to find there was no singular explanation," [4]
+Two other tests would help. Researchers could write down people's memories of many items before anyone checks them, then compare them with dated objects and advertisements. A change-in-the-world account that expects leftovers predicts some of those dated objects will match the memories; a memory account predicts they won't. And a proper survey could count glitch experiences and sort them by type, which would show what there is to explain.
 
-> "I am very skeptical of such claims." [18]
+## What we know and what we don't
 
-### Visual ideas
+Shared false memories are real. For certain famous pictures, many people choose or draw the same wrong detail, and the main choosing test held up when another team repeated it. [1, 5] Memory is also known to rebuild the past and to take in false information from others, sometimes with great confidence. [10]
 
-- The two faces at the top of this page. Drawn for this project, so they're free to use.
-- A grid of the 40 claims as pass or fail, in the table's own colours. Needs drawing.
-- Side-by-side of the real Fruit of the Loom logo and the believers' version. The logo is a trademark, so check before posting or draw a stand-in.
-- A timeline of searches for "Mandela effect" and the 2016 wave. The data belongs to Google; draw from the MIT description.
-- Stills from films belong to the studios. Get permission or use your own drawings.
+Why these particular pictures do it is still open. Expectation and exposure to wrong copies may account for some cases, but neither covers all of them, and the researchers have no single explanation. [1, 4] The study also used only American volunteers and pictures familiar in the United States, so it can't say how the pattern travels. [1]
 
-## Sources and gaps
+For the simulation question, the answer is that the Mandela effect tells us nothing either way. None of the claims checked against a record shows that the record has changed. The version of the idea that survives this, where someone rewrote every record and left a few memories behind, can't be tested, so these memories can't count in its favor. Your memory of that monocle may be vivid, and vividness turns out to be a poor guide to whether it was ever there.
 
-What I couldn't open or settle:
+## Sources
 
-- The published version of Prasad and Bainbridge (Psychological Science blocked it with error 403). I read the author's accepted manuscript on OSF, which may differ slightly from the printed version, and I read only the parts on the main tests, not the whole.
-- Fiona Broome's own site would not open, so her account comes from Snopes, Psychology Today and APS.
-- A CNN piece on the effect would not open.
-- Loftus's 1974 car-crash paper and the Bijlmer study on the Amsterdam crash. I have the Bijlmer figure from MIT only, and Loftus from her 2005 review.
-- For the déjà vu rows I read two abstract records and one case report, not the full 2012 paper.
-- Most of the rows in the claims table rest on Wikipedia summaries, fan transcripts or screenplays. A screenplay can differ from the filmed line. I didn't open trademark filings, archive scans of books, or the films.
-- Three claims (Australia, the sun, organs) and one quote ("Hello, Clarice") I couldn't settle.
-- The Queen song "We Are the Champions" is often named in these lists, and I didn't verify the lyric claim, so it isn't in the table.
-- No survey of simulation belief exists in what I found, besides one commercial 2026 poll reported by Psychology Today. The poll's wording and sample are unknown to me.
-- I did not find any research that tests a patch or branch prediction directly.
+Several sources were read only in part or as abstracts, as the list shows. The main study was read as the authors' accepted manuscript, which may differ slightly from the published version.

@@ -1,11 +1,11 @@
 ---
 id: gli-9
-title: Are rising placebo effects and the Versailles "time slip" glitches, or ordinary psychology?
+title: Are rising placebo responses and the Versailles "time slip" glitches, or ordinary psychology?
 covers: [gli-9, gli-10]
-updated: 2026-12-22
+updated: 2026-12-23
 phenomenon: {rating: Contested, reason: "The placebo rise is documented in some trial fields, but not everywhere and its cause is argued (Contested). The Versailles time slip is a single account written down months later, with no record made on the day (Anecdotal)."}
-link: {rating: None, reason: "Trial size, scoring and enrolment habits explain the placebo trend, and shifting, embellished memory explains the time slip. Neither needs a world that adjusts to belief or replays old assets."}
-art: {file: gli-9.svg, alt: "Two bars on the left: 27 percent in 1996 in pale violet and 9 percent in 2013 in yellow, showing the drug advantage over placebo shrinking. On the right a clock face stands for the 1901 Versailles walk.", caption: "Left: the drug-over-placebo pain gap in US neuropathic pain trials, 27% in 1996 and 9% in 2013 (Marchant, Nature/Scientific American). Right: a clock for the 1901 Versailles walk."}
+link: {rating: None, reason: "Trial size, length, scoring and enrolment are candidate explanations for the placebo trend, none proved, and shifting, embellished memory can plausibly account for the time slip. Neither calls for a world that adjusts to belief or replays old assets."}
+art: {file: gli-9-hero.svg, alt: "Two panels. On the left, two bars for US nerve pain drug trials: the drug beat the dummy pill by 27 percent in 1996 and by 9 percent in 2013. On the right, a timeline: a walk at Versailles in August 1901, accounts written about three months later, and a book in 1911.", caption: "Two puzzles. In US pain trials, drugs lost much of their lead over dummy pills. At Versailles, a walk in 1901 became a book ten years later."}
 sources:
   1: {title: "Placebo Effect Grows in U.S., Thwarting Development of Painkillers", who: "Jo Marchant, Nature magazine, reproduced by Scientific American", year: 2015, url: "https://www.scientificamerican.com/article/placebo-effect-grows-in-u-s-thwarting-development-of-painkillers/", read: full}
   2: {title: "Increasing placebo responses over time in U.S. clinical trials of neuropathic pain (abstract record)", who: "Tuttle, Tohyama, Ramsay, Kimmelman, Schweinhardt, Bennett and Mogil, Pain", year: 2015, url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:26307858%20AND%20SRC:MED&resultType=core&format=json", read: abstract}
@@ -19,232 +19,154 @@ sources:
 ---
 ## Hook
 
-Because the placebo trend turns out to track how trials are run, and the time slip turns out to track how a story grows. In US pain trials the drug-over-placebo gap fell from 27% in 1996 to 9% in 2013, while the drugs themselves worked as well as before. [1, 2] In 1901 two Oxford principals walked in the gardens of Versailles and later wrote that they had seen the eighteenth century. [7] The accounts were written months later, they disagree on key details, and the book grew with each edition. [7, 9]
+In American drug trials, people given dummy pills with no medicine in them have been reporting more and more relief from pain. In 1996, patients in trials of nerve pain drugs reported 27% more relief from the real drug than from the dummy. By 2013 that lead had shrunk to 9%. [1]
 
-## Verdict
+In 1901, two English women took a walk in the gardens of Versailles, outside Paris, and later came to believe they had seen the place as it was in the eighteenth century. [7, 8]
 
-Two oddities, rated separately. The placebo rise is real in the fields where it was measured: antipsychotic trials since 1960, US neuropathic pain trials 1990 to 2013, migraine prevention to 2021. [2, 3, 4] But the rise isn't universal, and the authors point to design changes, not to a world that bends to belief. [1, 2, 3] The Versailles time slip is a single story, and a senior psychical researcher wrote that the authors left "the whole affair in an impenetrable fog of uncertainty". [7]
+Both stories can be read as glitches: signs that our world is a computer simulation that bends to what people expect, or sometimes replays an old scene. To judge that, you need to know how a drug trial works and when the two women wrote things down.
 
-My read: both are better explained by ordinary human things. Participants in bigger, glossier trials expect more, and two friends who talk for months about a walk end up remembering more than they saw.
+## How a drug is tested against a dummy pill
 
-The simulation link is None. A "responsive world" or an "old asset layer" would need a prediction that ordinary psychology doesn't already make, and I found none in the sources.
+Suppose you have a new painkiller. You give it to a hundred people in pain, and many say they feel better a few weeks later. That doesn't yet tell you the drug works, because some of them might have felt better anyway.
 
-## The theory
+So researchers run two groups side by side. One gets the drug. The other gets a **placebo**, a dummy treatment made to look like the real one, such as a sugar pill or an injection of salt water. [6] People aren't told which group they're in. [6] The drug earns its keep by how much better the first group does than the second.
 
-The simulation reading of the placebo rise goes like this. If belief and expectation feed back into outcomes, the world is responding to what people are told, like a system that adapts to its user. Placebo response has grown in several kinds of trial, so perhaps the "settings" shift with the culture's expectations. That's the idea in the topic file, and I'll call it the user-model story.
+![Volunteers are split into two groups. One gets the drug and one gets an identical-looking dummy pill. Both report their pain, and the difference between the two results is the drug's lead.](gli-9-trial.svg "A placebo trial measures the gap between two groups. A simplified diagram.")
 
-The placebo evidence behind it is real. In 2015 a McGill-led team looked at 84 trials of drugs for chronic neuropathic pain from 1990 to 2013 and found placebo responses had risen while drug responses stayed flat. [1, 2] An earlier review of antipsychotic trials found the same direction since 1960. [3]
+Whatever change happens in the dummy group is called the **placebo response**. [6] It's easy to read that as the power of belief, but it holds several things at once.
 
-The time-slip version is about the world's clock. On 10 August 1901, Charlotte Anne Moberly (principal of St Hugh's College, Oxford) and Eleanor Jourdain (later her successor) walked from the palace at Versailles toward the Petit Trianon and reported odd people, buildings and a feeling of depression and flatness. [7, 8] They came to believe they had stepped into scenes from the French Revolution era, with one of them seeing Marie Antoinette. [7, 8] Their book, *An Adventure*, appeared in 1911 under the names Elizabeth Morison and Frances Lamont. [7]
+Some of it can be belief. Expecting relief can ease pain, and since 1978 it has been known that this kind of pain relief depends on the brain releasing its own opioids, its natural painkillers. [6]
 
-A simulation fan would say a time slip looks like a stored older version of the scene leaking through, the one glitch that touches the world's time index. That's the topic's framing, not something the sources claim. I'll call it the old-asset story.
+Some of it has nothing to do with the dummy pill. People's symptoms often improve on their own. An unusually bad score also tends to be followed by a less extreme one, which statisticians call regression to the mean. [6] A person who joins a trial during a terrible week will probably report a better week later, pill or no pill.
 
-## In plain words
+![The change seen in the dummy group is made of several parts: expectation, recovery that would have happened anyway, and unusually bad scores drifting back to normal.](gli-9-parts.svg "What can be inside a placebo response. The sizes are illustrative, not measured.")
 
-Think of a school that gives out gold stars. Over the years the school gets bigger, the classes run longer and the teachers spend more time on each pupil. Marks go up for everyone, including pupils who got no extra tuition. Nothing about the world changed. The setting around the test did. Placebo trials look like this: the sham arm picks up the glossier setting, and the drug arm doesn't climb with it. [1, 2]
+The **placebo effect** is narrower. It's the difference between taking the dummy and getting no treatment at all. [6] A trial with only a drug group and a dummy group can show that the response has changed, but it can't say which part changed. One reference summary of the research adds that placebos can affect some outcomes, such as pain and nausea, but otherwise don't generally have important medical effects. [6]
 
-The time slip is closer to a game of telephone played between two people over years. Each retelling is a little tidier, and a remembered detail picks up the meaning you've since learned for it. [7, 9]
+## What happened in the pain trials
 
-The picture breaks in one place. A school's marks can be counted, and a placebo trend can be tested. A walk taken in 1901, written down months later and researched until 1910, can't be rerun. The first is a measurement problem and the second is an archive problem.
+Neuropathic pain is long-lasting pain that comes from the nervous system itself. [1] A team led by Jeffrey Mogil at McGill University in Montreal gathered the published results of 84 trials of drugs for it, run between 1990 and 2013. [1, 2] These were not new experiments. The team went back through other people's trials and compared older ones with newer ones.
 
-## Evidence for
+The relief reported by people taking the drugs stayed about the same over those years. The relief reported by people taking dummies went up. [1, 2] The gap between the two, which is what a drug has to show to succeed, got smaller. [2]
 
-This is the best case that something odd is going on, strongest first. None of it points to a simulation by itself.
+![Two sets of bars. In earlier trials the drug bar is well above the dummy bar. In later trials the drug bar is the same height, the dummy bar is taller, and the gap is small.](gli-9-shrink.svg "The pattern in US pain trials: the drug group held steady while the dummy group caught up. A schematic, not the measured values.")
 
-### The placebo rise shows up in more than one field
+Mogil said, "We were absolutely floored when we found out". [1] The stakes are practical. Fabrizio Benedetti, who studies placebo responses at the University of Turin, told the same reporter that more than 90% of potential drugs for nerve pain and cancer pain had failed at late stages of testing over the previous ten years. [1] A rising placebo response could hide a drug that does help. [1]
 
-A 2014 meta-analysis of antipsychotic trials from 1960 to 2013 (105 trials) found that change in the placebo arms rose with year of publication (r = 0.52, P = .001, 39 placebo arms), while change in the medication arms fell (r = −0.26, 208 arms). [3] The 2015 pain analysis found the same direction for neuropathic pain over 1990 to 2013. [2] A 2023 review of 83 migraine-prevention trials found a rise in the continuous outcomes (rho = 0.32, p = 0.006). [4] A 2025 review of knee injections found stronger placebo response in more recently published trials. [5]
+The odder finding was about geography. The trend came from 35 trials run in the United States. Trials in Europe, Asia and elsewhere showed no significant change in placebo response. [1, 2]
 
-### In pain trials the drug effect stayed flat and the placebo moved
+So the claim that placebos are getting stronger everywhere goes further than this study does. It also doesn't show that painkillers have become worse. The drug groups held level, although these were many different drugs, not one drug tested again and again. [1, 2]
 
-In 1996, drugs relieved neuropathic pain by 27% more than placebo. By 2013 the gap was 9%. [1] The abstract says placebo responses "increased considerably over this period, but drug responses have remained stable". [2] Jeffrey Mogil, who led the work, said "We were absolutely floored when we found out". [1]
+## Other illnesses show rises, with exceptions
 
-### It was local to the US
+Pain isn't the only place where researchers have seen this. Each of the studies below pools many earlier trials, a method called a meta-analysis.
 
-The pain result was driven by 35 US trials. Trials in Europe, Asia and elsewhere showed no significant change. [1] That's a sharp pattern, and it's why people reach for culture and expectation as the cause. [1]
+In 2014, a team looked at 105 trials of antipsychotics, medicines used for schizophrenia, published from 1960 to 2013. The improvement in the dummy groups grew over those years. The improvement in the drug groups shrank. [3] That differs from the pain trials, where the drug groups stayed level. [2]
 
-### The two women's reports were detailed and made by careful people
+A 2023 study of 83 trials of drugs that aim to prevent migraines found a split result. Measured as an average change, such as in days with migraine per month, the placebo response rose between 1990 and 2021. Measured as the share of patients who improved by a set amount, there was no significant trend. [4]
 
-Moberly and Jourdain were respected academics who wrote their own accounts three months after the walk, and both described the same stretch of strange stillness: trees "flat and lifeless, like a wood worked in tapestry". [7] Mark Lamont's 2021 book-length study argues that four points in the very first accounts may point to some paranormal event, and that the paranormal claims "cannot be completely discredited". [7] Terry Castle, as summarised on Wikipedia, concludes a core of mystery remains in the psychological dynamics of the pair. [8]
+A 2025 study of salt-water injections for worn knee joints (osteoarthritis) found that the placebo response was stronger in more recently published trials. [5]
 
-### An old map matched a bridge
-
-Wikipedia says an old map of the gardens, found in 1903, showed a bridge the women said they had crossed that appeared on no other map. [8] I didn't open the map or the source behind that claim, so I treat it as a lead, not a result.
-
-## Evidence against
-
-### The placebo rise is not universal and has ordinary candidate causes
-
-The pain trend was absent outside the US. [1] In the same pain data, larger and longer US trials went with larger placebo response. [2] The antipsychotic authors list "inflation of baseline scores, enrollment of less severely ill participants, and higher expectations of patients" as possible causes. [3] In migraine, the pattern depends on how you score it: continuous outcomes rose, while responder rates showed no significant linear trend (rho = 0.08, p = 0.596). [4]
-
-### The sources name specific, boring mechanisms
-
-Mogil speculates that bigger US trials cost more and look glossier, that US drug advertising raises expectation, and that contract research firms can assign dedicated nurses to patients. [1] These are guesses from the researchers, not tested findings. [1] Placebo pain relief also has a known biology: since 1978 it has been known to depend on the release of the brain's own opioids. [6] Fabrizio Benedetti, a placebo researcher, doubts that tightening placebo control would fix failing trials, and says firms need more effective drugs. [1]
-
-### The drug and placebo arms don't behave the same across fields
-
-In pain trials the drug response stayed flat; in antipsychotic trials the drug arms fell as the placebo arms rose. [2, 3] My reasoning: a single "world adjusts to belief" mechanism would have to explain both, and the sources give separate, field-specific stories instead.
-
-### The time-slip account was not written on the day
-
-The women didn't discuss it for a week, and wrote separate accounts about three months later. [7, 8] William Salter of the Society for Psychical Research noted that the two originals were destroyed after being copied for publication, and said the authors left "the whole affair in an impenetrable fog of uncertainty". [7] Eleanor Sidgwick's 1911 review put it down to memory error. [7]
-
-### The two witnesses didn't see the same things
-
-Moberly saw a woman shaking a cloth out of a window and a lady sketching. Jourdain saw neither. [7, 8] Jourdain saw a woman with a jug at a cottage door. Moberly didn't. [8] The pair only settled on 1789 and named some of the figures after months of discussion, note-sharing and reading. [9] That doesn't look like two cameras on one rendered scene.
-
-### The story grew
-
-The book expanded with each edition. [9] Michael Coleman, as summarised on Wikipedia, found that the earliest accounts, from November 1901, had "little or nothing" supernatural in them, and that the 1911 text had been "considerably aggrandized". [8] Coleman also pointed out that few of the women's informants were named. [8] A later chapter, "A Rêverie", imagines Marie Antoinette watching two strangers, and a sceptic says it moves the book "from the realm of reporting into that of fantasy fiction". [7, 9]
-
-### They were lost in a large place
-
-Versailles is about 3.5 kilometres from end to end, the women said they were lost, and footbridges and kiosks of many kinds exist there, so a match to a lost landmark proves little. [9]
-
-### The costume-party idea is weaker than its fame
-
-Philippe Jullian proposed they walked into a costume party by the poet Robert de Montesquiou, who lived nearby. [7, 8] Dunning notes no evidence survives that such a party took place in 1901, and Lamont has little confidence in the idea. [7, 9] So I would not lean on it. The simpler reading doesn't need it: lost, tired, and interpreting ordinary people and buildings afterwards. [9]
-
-### Both women reported other visions
-
-Moberly said she saw a Roman emperor, Constantine, in the Louvre, and the two reported a ghostly army in 1912. [7, 8] That pattern fits people prone to such experiences, though the sources disagree on the year of the Louvre sighting (1913 in one, 1914 in another). [7, 8, 9]
-
-## Existing studies
-
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Rutherford and others [3] | 2014 | Meta-analysis of antipsychotic trials, 1960 to 2013 | 105 trials | Placebo-arm change rose with year (r = 0.52); drug-arm change fell | Similar rises in other fields, see below |
-| Tuttle and others [2] | 2015 | Analysis of published trials of neuropathic pain drugs, 1990 to 2013 | 84 trials, 35 of them US [1] | Placebo response rose, drug response stable, driven by US trials | Not by a second pain study I opened |
-| Tepper and others [4] | 2023 | Meta-analysis of migraine prevention trials, 1990 to 2021 | 83 trials | Rise for continuous outcomes; no significant trend for responder rates | Partly |
-| Previtali and others [5] | 2025 | Review of saline injections for knee osteoarthritis | 73 articles, 5,895 patients | Stronger placebo response in recent trials and with more women | Not tested |
-| Sidgwick review, SPR [7] | 1911 | Review of the published account | One account | Memory error; much more evidence needed | Not applicable |
-| Salter [7] | 1950 | Note on the evidence | One account | Unreliable record, embellished editions | Not applicable |
-| Coleman [7, 8] | 1988 | Compared early and later published versions | Two women's accounts | Later text "considerably aggrandized" | Not applicable |
-| Lamont [7] | 2021 | Book-length case review | One case | Enigma; cannot be fully discredited | Not applicable |
-
-For the time slip there are no experiments, only reviews of one written account. I found no controlled study of "time slips".
-
-## What people get wrong
-
-The popular version on the left, and what the sources I opened say.
-
-| The claim | What the source shows | Source |
+| Study | What was pooled | What happened to the placebo response |
 |---|---|---|
-| "Placebo effects are getting stronger everywhere." | In the pain analysis the rise held only for US trials; Europe, Asia and elsewhere showed no significant change. | Marchant [1]; Tuttle and others [2] |
-| "Drugs are getting worse." | In US pain trials the drug response stayed stable while the placebo response rose. | Tuttle and others [2] |
-| "It's proven that placebo growth is why painkillers fail." | The researchers say it could mask real effects, but Benedetti doesn't think controlling placebo will raise success rates. | Marchant [1] |
-| "The rise proves belief changes outcomes." | Trial size, length, baseline scoring and enrolment are all linked to the trend. Expectation is one candidate cause among several. | [1, 2, 3] |
-| "Two witnesses saw the same vision." | They shared a walk, but each reported things the other didn't see, and the 1789 setting was worked out afterwards. | [7, 8, 9] |
-| "They were Oxford dons, so they can't have been mistaken." | Dunning's point: honesty and credentials don't protect memory or perception. | [9] |
-| "It was proved they walked into a costume party." | It's a suggestion made in a 1960s biography, and no record of such a party has been found. | [7, 9] |
-| "The case was debunked as a hoax." | The sources say there was probably no conscious attempt to deceive. The women believed what they wrote. | [9] |
-| "The 1911 book is what they saw in 1901." | The earliest accounts were written months later, and the later editions grew. | [7, 8, 9] |
+| Rutherford and others, 2014 [3] | 105 antipsychotic trials, 1960 to 2013 | Rose, while drug groups improved less |
+| Tuttle and others, 2015 [2] | 84 nerve pain trials, 1990 to 2013 [1] | Rose, driven by US trials; drug groups stayed level |
+| Tepper and others, 2023 [4] | 83 migraine prevention trials, 1990 to 2021 | Rose as an average change; no clear trend in share of patients improving |
+| Previtali and others, 2025 [5] | 73 articles on knee injections, 5,895 patients | Stronger in newer trials, and in trials with more women |
 
-## People and story
+These are separate analyses of different illnesses, not repeats of one experiment. Together they show that rising placebo responses turn up more than once, and that the pattern depends on the illness, the country and how improvement is counted.
 
-Jeffrey Mogil's lab at McGill led the 2015 pain analysis, and Mogil said the team "were absolutely floored". [1] Fabrizio Benedetti (University of Turin) and Ted Kaptchuk (Harvard) responded in the same article. Benedetti doubts that placebo control would rescue failing trials, and Kaptchuk says that if placebo is the main component of a drug's effect, non-drug care should come first. [1]
+## Why the placebo response might be rising
 
-Charlotte Anne Moberly was the tenth of fifteen children of the headmaster of Winchester College, later Bishop of Salisbury, and became the first principal of St Hugh's College, Oxford, in 1886. [8] Eleanor Jourdain was the eldest of ten, ran a school of her own, and became her successor. [8] Jourdain was a dominant personality, and died in 1924 amid a dispute over her leadership that led to mass resignations. [8]
+The explanations on offer are mostly about how trials have changed. None has been proved.
 
-Their former student Lucille Iremonger attacked them in a 1957 book, and her suggestion that the two shared a delusion, called a folie à deux, became the popular "shared delusion" idea. [7, 9] Joan Evans, Jourdain's literary executor, defended them and offered the costume-party idea from Jullian's biography. [8, 9] Michael Coleman, in 1988, compared the versions. [7, 8] Mark Lamont, in 2021, wrote the most recent study, and sees a case that "remains an enigma". [7]
+In the pain data, US trials grew larger and longer while trials elsewhere didn't, and larger, longer trials went with larger placebo responses. [2] That is a link between two trends, which falls short of showing that one causes the other.
 
-The historian Roy Strong said the story had been debunked yet "retained its hold on the public imagination for half a century". [8]
+Mogil speculates that big, long, expensive trials feel more impressive to take part in, and that this raises patients' expectations. [1] Some large US trials also hire companies that can assign nurses just to the trial's patients, which is a very different experience from a small university study with busy staff. [1] Another suggested cause is drug advertising aimed at the public, which only the United States and New Zealand allow. [1]
 
-## Existing media
+The antipsychotic researchers point to other possibilities. Trials may have started recording inflated symptom scores at the beginning, or enrolling people who were less severely ill, or raising participants' expectations. [3] An inflated starting score matters because it can fall later without anyone getting better.
 
-I haven't watched or listened to any of these. I read the text pages, and what they say is not evidence.
+Scientists also disagree about what to do. Benedetti doubts that reining in the placebo response would make more trials succeed, and says drug companies need more effective drugs. [1] Ted Kaptchuk, who directs placebo research at Harvard Medical School, argues that where most of a drug's benefit is placebo, treatments without drugs should be tried first. [1]
 
-Brian Dunning's Skeptoid podcast episode #296, "The Versailles Time Slip" (2012), is a sceptical retelling that argues credentials don't protect against honest mistakes, and I read its text page. [9] Jo Marchant's 2015 Nature piece, reproduced by Scientific American, is the clearest popular account of the US placebo result, and quotes both Mogil and critics. [1] The Psi Encyclopedia article is the fullest account from the psychical-research side and lists the critiques. [7]
+## A walk at Versailles
 
-Wikipedia says the story has also been adapted for television and radio. I opened none of those, so I don't name them.
+The second puzzle has no groups and no statistics, only what two people said. Charlotte Anne Moberly was head of St Hugh's, a women's college at Oxford. Eleanor Jourdain was being considered as her deputy, and years later succeeded her. [7, 8] The two were in France getting to know each other. [7, 8]
 
-Overdone, in my view: the "respectable professors, so it must be true" opening, which Dunning takes apart. [9] Also the costume-party answer presented as settled. [7, 9] Nobody I found sets the placebo trend beside the way trials are staffed and advertised, in plain terms, for a general reader, or asks whether the same people who call placebo a "glitch" would call a bigger sample a "glitch". I haven't searched video sites.
+On 10 August 1901 they visited the Palace of Versailles and set off through the grounds to find the Petit Trianon, a small country house that Queen Marie Antoinette had made her own before the French Revolution. [7, 8] They missed a turn and got lost. [8]
 
-## What would prove it wrong
+Their book, *An Adventure*, published in 1911 under false names, tells what came next. [7, 8] They met two men in long grayish-green coats and small three-cornered hats, whom they took to be gardeners, and asked the way. [7] Both felt a heavy gloom. [7] Moberly wrote that "even the trees seemed to become flat and lifeless, like wood worked in tapestry". [8] They passed a sinister-looking man beside a small garden pavilion, and a running man who told them which way to go. [7, 8]
 
-### Already tried
+They didn't see all the same things. Moberly saw a woman shaking a white cloth from a window, and a lady sitting outside the house who seemed to be sketching. Jourdain saw neither. [7, 8] Jourdain saw a woman with a jug at a cottage door, which Moberly did not. [8]
 
-- Check whether the placebo rise is just a US pain-trial result. It isn't only that: antipsychotic and migraine reviews also show rises, though by different measures. [3, 4]
-- Check whether design explains it. In the pain data, bigger and longer trials went with bigger placebo response. [2]
-- Check the time-slip story against the paper trail. Reviewers from the psychical-research side found embellished editions and no record from the day. [7]
+![The walk in order. Each sight is marked under Moberly, Jourdain or both. Both reported the two men in coats, the man by the pavilion and the running man. Only Moberly reported the woman with the cloth and the sketching lady. Only Jourdain reported an old plow and the woman with a jug.](gli-9-saw.svg "Who reported what, as the accounts were later published. A diagram of the order of events, not a map.")
 
-### Not yet run
+The women came to believe that the sketching lady was Marie Antoinette herself. [7, 8] That was not a conclusion they reached on the path.
 
-- Hold trial size, length, staffing and baseline scores fixed, and compare placebo response across years. If the rise goes away, expectation set by trial design explains it. [My suggestion; [2] and [3] name the variables.]
-- Randomly vary how much a placebo arm is told or advertised to, inside one trial, and see whether placebo response moves. [My suggestion. I found no such study in these sources.]
-- A model of "world responds to belief" would have to predict something ordinary expectation doesn't, such as the placebo rise appearing where no one expects anything. [My suggestion. No one in the sources has proposed this.]
-- For the time slip, the test is a written record made on the day, before any research or discussion. None exists here. [My suggestion. The two original accounts were written months later. [7]]
-- Compare the earliest accounts and every later edition side by side, line by line, for added detail. Coleman has done this in part. [7, 8]
+## How the account was put together
 
-## Rabbit holes
+Neither woman mentioned anything strange to the other for a week. Then Moberly asked whether Jourdain thought the Petit Trianon was haunted, and Jourdain said yes. [7, 8]
 
-- Does the placebo rise persist into the 2020s? The migraine review reaches 2021 and the knee review appeared in 2025. [4, 5] I found no review of all fields up to 2026.
-- Why would drug arms fall in antipsychotic trials but stay flat in pain trials? [2, 3] I found no source that explains the difference.
-- Mogil says drug and placebo effects may not simply add up, because both use similar biology such as endorphin release. [1] That's a real open question about how trials work.
-- How do expectation effects compare with prompt framing in language models? My speculation: a model told a task is "difficult" or "easy" may change its answer, a bit like a participant told a drug is promising. I found no source tying the two, so treat it as a question, not a finding. See [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md).
-- The women's papers, including their diaries for 1901 and the second and third editions, sit in the Bodleian Library at Oxford. [7] I haven't seen them, and the topic's question about the original notes versus the 1911 text is still open.
-- [GLI-1](gli-1-mandela-effect.md) covers shared false memories, the same family of error as a shared remembered walk. [MND-11](mnd-11-brain-edits-time.md) covers how the brain edits time. [GLI-3](gli-3-coincidence-and-psi.md) covers coincidence and psi.
+About three months later they talked again, and found that one had clearly seen the sketching lady and the other had not. [7] They then wrote separate accounts and began reading up on the history of the place. [7, 8] So the accounts were written separately, but after the two had started comparing memories.
 
-## Content kit
+Over the following years they went back to Versailles and dug through books. Things they remembered, such as a plow, a bridge and the style of people's clothes, were matched to the eighteenth century. [7] It was only after much discussion, note-sharing and research that they settled on a date and put names to some of the figures. [9] Accounts differ on which date: one source says the year 1789, another says August 1792. [8, 9]
 
-### 60-second script
+![A timeline: the walk in August 1901; a week later the question of haunting; about three months later the written accounts and the start of research; research continuing to 1910; the book in 1911; later editions.](gli-9-record.svg "Nothing was written on the day. Research and discussion ran alongside the story for years.")
 
-Some people say rising placebo effects and a ghost at Versailles are glitches in the simulation. Here's what happened.
+The record has gaps. William Salter, a senior member of the Society for Psychical Research, a group that investigates claims of the paranormal, noted that the two original accounts were destroyed after being copied for publication. Salter also saw signs that later editions had been embellished and that research had fed into some of the memories, and wrote that the authors left "the whole affair in an impenetrable fog of uncertainty". [7]
 
-In US pain trials, the gap between a real drug and a sugar pill fell from 27% in 1996 to 9% in 2013. [1] The drug didn't get weaker. The sugar pill got better. [2] But that only happened in US trials. Trials in Europe and Asia showed no change. [1] The researchers think bigger, longer, glossier trials raise expectations. [1, 2]
+In 1988 Michael Coleman, also writing for the Society, compared the published versions, including one dated November 1901 that the women printed in 1913. Coleman concluded that the widely read 1911 text had been "considerably aggrandized" after their investigations began, and that the original accounts had "little or nothing" to suggest anything supernatural. Coleman also found that few, if any, of the people who supplied the women with information were named. [8]
 
-Now Versailles, 1901. Two Oxford principals walk through the gardens and later say they saw Marie Antoinette. [7] But they wrote it down three months later, they didn't see the same things, and the book grew with every edition. [7, 8, 9]
+The book grew with each edition. [9] It also gained a chapter called "A Rêverie", which imagines Marie Antoinette watching two strangers pass as she sketches. One skeptic, Brian Dunning, wrote that it moves the book "from the realm of reporting into that of fantasy fiction". [7, 9] Dunning adds that writers on the case generally agree the women probably weren't trying to deceive anyone and believed what they wrote. [9]
 
-A simulation would be a strange explanation. The ordinary one is more interesting: people expect, people remember, and stories grow.
+That matters for the usual defense, that these were educated, respected women who couldn't have been mistaken. Dunning's answer is that honesty and credentials don't protect anyone's memory or perception. [9] A game of telephone is a loose comparison: nobody lies, yet the message shifts as it's passed along. The comparison is limited, because here two people were passing a story between themselves while also reading about what it might mean. Memory that firms up through sharing is a [well-documented habit](gli-1-mandela-effect.md).
 
-### Slide outline
+## What might have happened
 
-1. Title over the bars and clock graphic
-2. The 27% to 9% gap [1]
-3. Drug flat, placebo up [2]
-4. Only the US [1]
-5. The same rise in antipsychotic and migraine trials [3, 4]
-6. What the researchers suspect: size, length, adverts, nurses [1, 2]
-7. Versailles, 10 August 1901 [7]
-8. What each woman saw, and didn't [7, 8]
-9. Three months, then years of research [7, 9]
-10. The growing editions [8, 9]
-11. The costume-party idea and its weak spot [7, 9]
-12. Rating: Contested and Anecdotal, simulation link None
+An early review in 1911, known to be by Eleanor Sidgwick of the Society for Psychical Research, put the experience down to memory error and said much more evidence would be needed before accepting anything like it as fact. [7]
 
-### Short quotes
+Getting lost helps explain a lot. The grounds of Versailles are about 3.5 kilometers from end to end, with many footbridges and small buildings. [9] When the women later couldn't find a bridge or a pavilion they remembered, it was hard to know whether these had vanished or they were simply looking in the wrong place. [7, 9] In the other direction, one reference article reports that an old map found in 1903 showed a bridge the women said they'd crossed, which appeared on no other map. [8]
 
-Each is matched against its source by the page checker.
+You may hear that they wandered into a costume party. A 1960s biography of the poet Robert de Montesquiou, who lived nearby, noted that he reportedly held parties in the grounds where friends dressed in period clothes. [7, 8] No evidence survives of such a party in 1901, so this remains a suggestion. [9]
 
-> "We were absolutely floored when we found out" [1]
+Lucille Iremonger, a former student of their college, argued in 1957 that the two shared a delusion. [7, 9] Another thread is that both reported other strange experiences. Moberly described seeing the Roman emperor Constantine in the Louvre museum, and together they reported a ghostly army in 1912. [7] People who have such experiences more than once may be prone to them, though that can't show what happened on any one afternoon.
 
-> "placebo responses have increased considerably over this period, but drug responses have remained stable" [2]
+Some writers think something is left over. Mark Lamont, who published a book-length study in 2021, reads the earliest material differently from Coleman. Lamont argues that four points in the very first accounts may point to something paranormal, that the case remains a puzzle, and that the claim can't be completely ruled out. [7] Lamont puts little weight on the costume party, and leans toward an earlier researcher's view that the scenes belong to the reign of Louis XV, before the Revolution. [7] The literary scholar Terry Castle doubted the shared-delusion theory and concluded that a core of mystery remains, as much about the psychology of the pair as about anything paranormal. [8]
 
-> "higher expectations of patients" [3]
+| Year | Who | What they concluded |
+|---|---|---|
+| 1911 | Sidgwick [7] | Memory error; far more evidence needed |
+| 1950 | Salter [7] | The record is too muddled to rely on |
+| 1988 | Coleman [8] | The published story had been built up after the research began |
+| 2021 | Lamont [7] | Still a puzzle; a paranormal element can't be ruled out |
 
-> "the whole affair in an impenetrable fog of uncertainty" [7]
+## Where the simulation idea comes in
 
-> "from the realm of reporting into that of fantasy fiction" [7]
+The [simulation hypothesis](phl-1-bostrom-multiverse.md) is the idea that our world, including us, is a computer simulation run by someone else. Each of these puzzles can be turned into an argument for it.
 
-> "considerably aggrandized" [8]
+The first says that a simulated world might respond to its users. If people expect relief and the world supplies more of it, then a culture that expects more from medicine would see dummy pills work better. The strongest points in its favor are real: rises show up in several kinds of trial, the pain result has a sharp national pattern, and its cause hasn't been pinned down. [1, 2, 3]
 
-> "Moberly and Jourdain were simply human" [9]
+The trouble is that ordinary psychology already says expectation can change how much pain people feel. [6] Some of the rise may also involve no change in anyone's experience, only changes in who joins trials and how they're scored. [3] A world that bends to belief would have to predict something extra: relief where nobody has reason to expect it, say, or dummy pills changing things that expectation isn't known to change. No such prediction has been offered in the research described here.
 
-### Visual ideas
+The second argument treats the Versailles walk as an old version of the scene showing through, as if a game had loaded last year's scenery by mistake. It needs the event to have happened as described, and that is the part in doubt. It would also need to say why one walker would see the lady and the other wouldn't, and which period was being replayed. Those questions have no answers.
 
-- The bars and clock graphic at the top. Drawn for this project, so it's free to use.
-- A line of placebo response against year for each field. Needs drawing from the studies in the table. [2, 3, 4]
-- A map of Versailles with the women's route and what each saw. Needs drawing; uses [7, 8]. Historical maps and the Wertmüller and Vigée Le Brun portraits on Wikipedia need their own rights checked.
-- Journal figures and photos belong to their publishers. Ask before reusing.
+You could always add that the simulator edits memories, or shows different things to different people. That makes the idea impossible to rule out, but it also means no observation could count in its favor. A thing being possible isn't evidence that it happens.
 
-## Sources and gaps
+## What would settle it
 
-What I couldn't open or settle:
+For the placebo trend, a few checks have been made. The rise is not confined to one illness, although it may be confined to certain countries within an illness. [1, 2, 3, 4] In the pain trials, the size and length of studies moved along with it. [2]
 
-- Tuttle 2015, Rutherford 2014, Tepper 2023 and Previtali 2025 were read as abstracts through Europe PMC's search tool, so I haven't read their methods or full results. Part of the Rutherford abstract was cut off by the page reader, so I only use the figures I could read in full.
-- I didn't open the 2015 pain paper's own text, so "84 trials" and "27% to 9%" come from the Nature news article, and the "35 US trials" figure too. [1]
-- I didn't open Wikipedia's sources for the Coleman, Castle, Iremonger and 1903 map claims, or Salter's, Sidgwick's, Lambert's, Coleman's or Lamont's own writing. Their views come from the Psi Encyclopedia, Wikipedia and Skeptoid. A first attempt to open the Atlas Obscura article returned 404.
-- The Psi Encyclopedia is run by the Society for Psychical Research, which has an interest in the topic, and it was edited with AI help, as it says. [7]
-- Sources disagree on when Moberly saw the Roman emperor (1913 or 1914). [7, 8, 9]
-- I found no newer review of the placebo trend across all fields, and no tests of a "responsive world" idea. That could be a gap in my search.
-- I opened no film, video or book. The Skeptoid page is a text page, and I didn't listen to the audio.
+A sharper test would compare older and newer trials that match in size, length, staffing and starting scores. If the rise disappeared, that would point to the way trials are run. Another would be to vary, inside a single trial, how impressive the experience is made to feel, assigning people by chance, and see whether the dummy group's response moves with it.
+
+For Versailles, the missing piece is a record written on the day, before the two had talked or read anything. Without one, no later research can separate what they saw from what they learned. What can still be done is to compare the earliest versions with each later edition line by line, which Coleman's work began. [8] The women's papers, including their diaries from around 1901, are held in the Bodleian Library at Oxford. [7]
+
+## What we know and what we don't
+
+Placebo responses have risen in some sets of drug trials. In nerve pain the rise came from American trials and narrowed the lead that drugs had to show. [1, 2] It hasn't appeared by every measure, and the cause is still argued. [1, 3, 4] It also isn't established that the power of belief itself has grown, since the placebo response includes more than belief. [6]
+
+At Versailles, two people walked, got lost and later described things they found strange. They probably believed what they wrote. [9] The account was written months afterward, the two didn't see all the same things, and the story developed alongside their research. [7, 8, 9] That is too weak a record to show that anything supernatural happened, though it can't tell us exactly what they did see.
+
+Neither case gives a reason to think we're in a simulation. The explanations built from expectation, trial design and memory are incomplete, especially for the American pain trials. A gap in an explanation is a reason to run the next test, and nothing so far in either story calls for a world that rewrites itself.
+
+## Sources
+
+The four pooled studies were read only as summaries (abstracts), so their methods couldn't be checked. The Versailles material comes from later accounts of the book and its critics, and one of them, the Psi Encyclopedia, is published by a society with an interest in the subject.

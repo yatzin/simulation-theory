@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="sans-serif" font-size="20">
+<text x="335" y="40" text-anchor="middle" fill="#fff" font-weight="bold">It's a game</text><text x="635" y="40" text-anchor="middle" fill="#fff" font-weight="bold">It's an experiment</text>
+<text x="20" y="120" fill="#fff" font-weight="bold">Eventful life</text><text x="20" y="240" fill="#fff" font-weight="bold">Dull life</text>
+<rect x="190" y="65" width="290" height="100" rx="12" fill="none" stroke="#6f63cf" stroke-width="2"/><text x="335" y="110" text-anchor="middle" fill="#c4bdf3">Drama is</text><text x="335" y="138" text-anchor="middle" fill="#c4bdf3">the point</text>
+<rect x="490" y="65" width="290" height="100" rx="12" fill="none" stroke="#6f63cf" stroke-width="2"/><text x="635" y="110" text-anchor="middle" fill="#c4bdf3">A crisis worth</text><text x="635" y="138" text-anchor="middle" fill="#c4bdf3">studying</text>
+<rect x="190" y="185" width="290" height="100" rx="12" fill="none" stroke="#6f63cf" stroke-width="2"/><text x="335" y="230" text-anchor="middle" fill="#f2c14e">You're a minor</text><text x="335" y="258" text-anchor="middle" fill="#f2c14e">character</text>
+<rect x="490" y="185" width="290" height="100" rx="12" fill="none" stroke="#6f63cf" stroke-width="2"/><text x="635" y="230" text-anchor="middle" fill="#f2c14e">Ordinary history</text><text x="635" y="258" text-anchor="middle" fill="#f2c14e">is the data</text>
+</svg>

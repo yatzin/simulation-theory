@@ -2,10 +2,10 @@
 id: opn-15
 title: Can life-like complexity grow from simple computed rules, and can anyone measure it?
 covers: [opn-15, opn-16]
-updated: 2026-12-22
-phenomenon: {rating: Contested, reason: "Self-copying programs really do appear from random code in several toy systems, so that part is Established. Whether any score can tell life or selection from non-life is Contested: a proposed cut-off was broken by a mineral, and the maths is argued over."}
-link: {rating: None, reason: "Easy replicators in toy code show that computation can make life-like things. They don't show our world is computed, and the one test aimed at real chemistry has been challenged."}
-art: {file: opn-15.svg, alt: "Top: a bar with 40 percent filled, labelled 40 percent grew self-copying programs and 60 percent did not. Bottom: a number line of assembly index with a dashed line at 15 labelled proposed line for life, a pale dot at 2, and a yellow dot at 21 labelled mineral, no life.", caption: "Two results side by side. In 1,000 runs of random code, 40% grew self-copying programs. A mineral piece with no life in it scored 21 on a scale where 15 was proposed as the line for life."}
+updated: 2026-12-23
+phenomenon: {rating: Contested, reason: "Self-copying programs really do appear from random code in several toy systems, so that part is Established. Whether any score can tell life or selection from non-life is Contested: calculations on minerals challenged a proposed cut-off, the theory's authors dispute that challenge, and the math is argued over."}
+link: {rating: None, reason: "Easy replicators in toy code show that computation can make life-like things. They don't show that our world is computed, and nothing in these studies offers a test that would."}
+art: {file: opn-15-hero.svg, alt: "On the left, rows of small squares in mixed colors, standing for random programs. An arrow leads to the right, where every row has the same pattern of colors, standing for copies of one program.", caption: "Start with random programs and let them run on each other. In some runs, one that copies itself fills the whole collection. A simplified diagram, not real code."}
 sources:
   1: {title: "Computational Life: How Well-formed, Self-replicating Programs Emerge from Simple Interaction", who: "Blaise Agüera y Arcas and seven co-authors, arXiv", year: 2024, url: "https://arxiv.org/pdf/2406.19108", read: part}
   2: {title: "Lenia: Biology of Artificial Life", who: "Bert Wang-Chak Chan, arXiv", year: 2019, url: "https://arxiv.org/pdf/1812.05433", read: part}
@@ -21,224 +21,197 @@ sources:
   12: {title: "Assembly theory", who: Wikipedia, url: "https://en.wikipedia.org/wiki/Assembly_theory", read: part}
   13: {title: "Will the assembly theory imbroglio do anything for evolution?", who: "Philip Ball, Chemistry World", year: 2023, url: "https://www.chemistryworld.com/opinion/will-the-assembly-theory-imbroglio-do-anything-for-evolution/4018232.article", read: part}
   14: {title: "A new theory linking evolution and physics has scientists baffled, but is it solving a problem that doesn't exist?", who: "The Conversation", year: 2023, url: "https://theconversation.com/a-new-theory-linking-evolution-and-physics-has-scientists-baffled-but-is-it-solving-a-problem-that-doesnt-exist-216639", read: part}
+  15: {title: "Experimentally measured assembly indices are required to determine the threshold for life", who: "Walker, Mathis, Marshall and Cronin, Journal of the Royal Society Interface", year: 2024, url: "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11576842/fullTextXML", read: part}
+  16: {title: "Reply to 'Experimental measurement of assembly indices are required to determine the threshold for life'", who: "Hazen, Burns, Cleaves, Downs, Krivovichev and Wong, Journal of the Royal Society Interface", year: 2024, url: "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11576840/fullTextXML", read: part}
 ---
 ## Hook
 
-Yes for the first half, in toy worlds: random code, left to run, grew programs that copy themselves in 40% of 1,000 runs of one test. [1] Not yet for the second half: a score meant to separate life from non-life, with a cut-off at 15, was matched by a mineral subunit scoring 21. [6] Neither result says our world is computed.
+Fill a computer with random gibberish, let the pieces of gibberish run as programs on one another, and sometimes the whole collection ends up taken over by programs that make copies of themselves. Nobody writes those programs, and nobody tells the computer what to aim for.
 
-## Verdict
+Copying yourself is one of the things living creatures do. If it can appear out of noise, you might wonder whether a simple set of computer rules could grow something like life, and whether our own world could be running on such rules.
 
-Self-copying programs appearing from random code is a solid result in the systems tested. [1] Whether a single number can tell selection or life from chance is Contested. The score's authors say it can be measured in a lab. [5, 11] Critics say the cut-off fails and the maths adds nothing. [6, 8, 9] The authors reply that the maths is distinct. [10]
+That raises a second puzzle. If complicated things can come from simple rules, how would you tell which ones came from life? Some chemists say you can put a number on it, and other scientists say the number doesn't work.
 
-The simulation link is None. The results show that replicators are easy to get from computation. They don't show that our chemistry is computation, and the paper that tried to test real chemistry has been contested.
+## A soup of random programs
 
-As of late 2026 I found no study that settles the dispute either way. I looked for work newer than the 2025 rebuttal [10] and found none, which may be a gap in my search.
+A program is a list of instructions that a computer carries out one after another. In 2024 a team from Google and the University of Chicago, led by Blaise Agüera y Arcas, made a huge pool of programs that weren't written by anyone. [1] Each one was a string of 64 characters picked at random, and there were usually about 131,000 of them. [1] The authors call the pool a "soup." [1]
 
-## The theory
+The programming language was an altered version of a tiny, awkward language called Brainfuck. [1] Out of 256 possible characters, only a handful are commands, and the rest do nothing when run. [1] So a random program is mostly junk.
 
-Two ideas sit on one page here. They share a theme (complexity from simple parts) and little else.
+The team made one change that matters a lot. In their version a program can copy characters around and overwrite its own text, as well as the text of a partner. [1]
 
-The first is artificial life from random soup. Take a large pool of random short programs, let random pairs run on each other's code, and see what happens with no goal set. The 2024 "Computational Life" paper from Google researchers reports that self-copying programs "tend to arise". [1] It ran this on an extended version of the minimal language Brainfuck, on Forth, and on emulated Z80 and 8080 chips. [1] The authors say the main driver is programs rewriting each other, with background random mutation helping but not required. [1]
+The soup then runs in rounds. Two programs are picked at random, stuck end to end into one longer program, and run for a limited number of steps. [1] Then they're cut apart again and dropped back into the soup, often changed by what just happened. [1] Here is one of those meetings.
 
-Lenia is a different tool. It's a continuous cellular automaton, a grid where every cell holds a smooth number and one local rule updates it. [2] Its creator, Bert Chan, reports over 400 life-like "species" in 18 families that look like microscopic organisms. [2] If replicators are cheap in computation, then a simulated world could grow life without anyone designing organisms. That's the pitch for hypothesis A, many organisms from simple code.
+![Four steps in a row: two random programs are picked, joined end to end, run so that characters are copied and overwritten, then split and returned to the soup.](opn-15-meeting.svg "One meeting between two programs. This repeats over and over with random partners. A simplified diagram, not real code.")
 
-The second idea is assembly theory, from the chemist Lee Cronin, the astrobiologist Sara Walker and colleagues. Take an object, count the fewest joining steps that build it from basic parts, and call that its assembly index. [4, 12] Then count how many identical copies exist. [4] The claim is that a complex object found in many copies is very unlikely without selection, so a high index plus high copy number points to life or another selecting process. [4, 5] For molecules, the authors say the index can be read from mass spectrometry and, in later work, from infrared and NMR spectra too. [5, 11]
+Nothing in this setup rewards anything. No program gets a score, and none is removed for doing badly. [1] Now and then a random character is changed, a bit like a typo. [1]
 
-## In plain words
+## When copies take over
 
-Think of LEGO. A plain 2x4 brick takes one step. A castle built from standard pieces takes many. If you find thousands of identical castles on a beach, someone, or something, was building them; tides don't. Assembly theory is that intuition turned into a number.
+Most meetings scramble a few characters and lead nowhere. But suppose one program, by luck, ends up with instructions that write a copy of itself over its partner. Now there are two of it. When each of those meets a new partner there can be four, then eight.
 
-The random soup is the opposite experiment: dump a bucket of bricks into a rattling box and see whether anything starts copying itself. In some boxes, it does.
+![A grid of squares in random colors. One gold square appears, then two, then more, until gold squares fill the grid.](opn-15-takeover.svg "How a self-copying program can spread: each copy makes more copies. A simplified diagram, not measured data.")
 
-The picture breaks in two places. Bricks have no chemistry, so a step count can't capture how easy a step is in real molecules. And a rattling box with a copy rule built in isn't a beach. In the soup tests the programs can already write to each other's memory, which is a rule the researchers chose. [1]
+A program that does this is called a self-replicator. The team didn't inspect all the programs by hand. They tracked a score for how much patterned structure the soup contained, which stays near zero for random noise and jumps when copies of the same strings fill the pool. [1]
 
-## Evidence for
+They did 1,000 separate runs of 16,000 rounds each. In 40% of them the score made that jump, which the authors tie to stable self-replicators appearing. [1] The other 60% or so produced none in the time allowed. [1]
 
-### Self-copiers appeared from random code, with no goal
+### Were the copiers there from the start?
 
-In the base Brainfuck-style test, the soup was usually 2 to the power 17 programs (about 131,000, my reading of the paper's "217") of 64 random bytes each. [1] Across 1,000 runs, 40% showed a jump to self-replicators within 16,000 rounds. [1] Forth did it faster and more consistently, with almost every run changing state within 1,000 rounds. [1]
+With so many random programs, one of them might have been a copier by pure chance before anything ran. To check, the team did another 1,000 runs that stopped after only 128 rounds, long enough for a ready-made copier to spread. The score jumped in just 3 of them. [1]
 
-### It also worked on real chip instructions
+For comparison, they slipped one hand-written copier into the soup and ran 128 rounds. It took over 22% of the time, so a lone copier is often destroyed before it can spread. [1]
 
-The Z80 test used a real 8-bit processor's instruction set, run as an emulator on a grid of random 16-byte programs. [1] Self-replicators using the chip's block-copy instructions appeared. [1] That matters because the languages weren't all invented for the study.
+![Three bars showing the share of runs that were taken over: 3 in 1,000 for a random start run for 128 rounds, 22% with one hand-written copier added and run for 128 rounds, and 40% for a random start run for 16,000 rounds.](opn-15-controls.svg "Copiers are rarely there at the start. Given many rounds, they often arise. Figures from the 2024 study.")
 
-### Life-like complexity from one smooth rule
+Typos aren't the explanation either. With the typos switched off, the takeover still happened about as often. [1] The authors conclude that copiers arise mostly because programs keep rewriting themselves and each other. [1]
 
-Lenia's single local rule produces patterns the author describes as fuzzy, resilient and adaptive, and says they resemble microscopic organisms. [2] The 2020 extension reports self-replication and "virtual eukaryotes" with internal division of labour, found by search in a richer version of the rule. [3]
+## Other languages, and one that stayed lifeless
 
-### The assembly index separated samples in the first test
+One language could be a fluke, so the team tried others. In a version of a language called Forth, almost every run changed state within 1,000 rounds. [1] That speed comes with a catch: in this version a single character is already enough to act as a crude copier. [1]
 
-Marshall and colleagues calculated the index for several million molecules and ran mass spectrometry on samples from around the world, outer space and the lab. [5] They report that only biological samples gave values above a threshold, around 15. [5] Their model suggests a molecule scoring 15 to 20 would form by chance about once in 10 to the 23rd, one molecule in a mole of material. [5]
+They also used the instructions of a real processor, the Z80, imitated in software, with tiny random programs of 16 characters placed on a grid where only neighbors meet. [1] Copiers appeared there too. [1] The early ones copied a couple of characters at a time, and later ones usually took over by using the chip's own command for copying a whole block. [1] This test matters because the chip's instructions weren't invented for the study.
 
-### The index can be measured
-
-A 2024 follow-up reports three separate lab methods (NMR, tandem mass spectrometry and infrared) that estimate the index of an unknown molecule. [11] That's the authors' headline advantage over abstract complexity scores that can't be read off an instrument. [11, 12]
-
-## Evidence against
-
-### Most random soups made nothing, and one language made nothing at all
-
-In the same 1,000-run test, roughly 60% of runs did not produce self-replicators in the allotted time. [1] A minimal language called SUBLEQ gave none, and the authors write "we were unable to catalyze the spontaneous emergence of self-replicators". [1] They suspect the shortest working replicator in that language is much longer, so a random chance of hitting one is far lower. [1]
-
-### Replication isn't the same as open-ended evolution
-
-The authors call their evidence that things get more complex after replicators appear "anecdotal". [1] My reading: a program that copies itself is life-like at the smallest scale only. The paper's own open questions are how much complexity can arise, and whether the evolution would look like nature's. [1]
-
-### Lenia's species were mostly found by people
-
-Chan's 2018 paper says the main way new species were found was interactive evolutionary computation, which needs a human to judge patterns. [2] The same paper lists self-replication as a life trait that Lenia has "yet to be discovered". [2] So "life from a random soup" describes Computational Life, not Lenia.
-
-### A mineral broke the cut-off
-
-Hazen's team showed that abiotic mineral subunits (heteropolyanions) range from 2 up to 21 on the molecular assembly index, with the highest in the rare minerals ewingite and ilmajokite. [6] They conclude the proposal is "an intriguing and testable concept" but that the claim only life reaches 15 is wrong. [6]
-
-### Critics say the index is compression in new clothes
-
-Uthamacumaran, Abrahão, Kiani and Zenil argue the method is a coding scheme "widely used by popular statistical compression algorithms" and does no better than simple ones. [8] A second paper from the same group goes further and claims the index is equivalent to Shannon entropy. [9] Note the group promotes its own complexity measures, so they aren't neutral. [9]
-
-### Biologists say the paper over-reached
-
-Jaeger calls assembly theory valuable but "not nearly as novel or revolutionary as claimed", and says it "detect[s] and quantif[ies] bias caused by higher-level constraints in some well-defined rule-based worlds". [7] The Conversation's evolutionary-biologist author writes "I had no idea we scientists grappled with this", about the Nature abstract's opening claim. [14]
-
-### The authors' reply
-
-Kempes and colleagues reply that the index is NP-complete to compute, so it sits in a different computational class from the compression methods the critics compare it to. [10] They also say approximating algorithmic complexity "is not, and was never, the goal of AT". [10] Both sides cite maths; I haven't judged which is right.
-
-## Existing studies
-
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Chan, Lenia [2] | 2019 | Search of a continuous cellular automaton for stable patterns | Over 400 species in 18 families | Life-like patterns; self-replication not found | Not tested by others in what I read |
-| Chan, Lenia extension [3] | 2020 | Semi-automatic search in a richer version | Not given in the abstract | Self-replication and "virtual eukaryotes" reported | Not tested by others in what I read |
-| Agüera y Arcas and others [1] | 2024 | Random-program soups in BFF, Forth, Z80 and 8080; SUBLEQ as a counterexample | 1,000 runs for the main tests | 40% of BFF runs grew replicators in 16,000 rounds; SUBLEQ none | Same group's own repeats across languages; outside repeat not found |
-| Marshall and others [5] | 2021 | Assembly index of several million molecules, checked by mass spectrometry | Samples from Earth, space and the lab | Only biological samples scored above about 15 | Challenged by [6] |
-| Sharma and others [4] | 2023 | Theory paper defining the "assembly" measure | Not a data study | Claims to explain and quantify selection | Disputed [7, 14] |
-| Hazen and others [6] | 2024 | Calculated the index of mineral subunits | Mineral heteropolyanions | Abiotic structures reach 21 | Not tested by others in what I read |
-| Jirasek and others [11] | 2024 | Estimating the index from NMR, tandem MS and infrared | Not given in the abstract | Index "reliably estimated" from spectra | Not tested by others in what I read |
-| Uthamacumaran and others [8]; Abrahão and others [9] | 2024 | Mathematical comparison with compression algorithms | Not a data study | Equivalent to or no better than compression | Disputed by [10] |
-| Kempes and others [10] | 2025 | Proofs about the index's complexity class | Not a data study | The index is NP-complete, so distinct from the compressors | Not tested by others in what I read |
-
-The Computational Life paper's 1,000-run figures are the group's own. I found no independent rerun of them. The authors of [8] and [9] overlap, so those two papers aren't independent of each other.
-
-## What people get wrong
-
-The popular version on the left, and what the sources I opened say.
-
-| The claim | What the source shows | Source |
-|---|---|---|
-| "Scientists made life from nothing in a computer." | Programs that copy themselves appeared in random code. The authors define life here as the rise and take-over of replicators, a narrow sense that a bacterium doesn't meet. | Agüera y Arcas and others [1] |
-| "It happens every time." | About 40% of runs in the main test, and none in the SUBLEQ language. | [1] |
-| "Lenia grows creatures from a random soup." | Lenia's species were mostly found by human-guided search. Self-replication was absent from the 2018 paper. | Chan [2] |
-| "Assembly theory proves life has a number above 15." | A mineral subunit scores 21. The proposal is testable, and a test has contradicted it. | Hazen and others [6] |
-| "Assembly theory was debunked." | A rebuttal paper argues the index sits in a different complexity class from the compressors it was compared with, and the disagreement is continuing. | Kempes and others [10] |
-| "Assembly theory is just compression." | That's the critics' claim. The authors say approximating algorithmic complexity "was never" the goal. | [9]; [10] |
-| "Biologists agree the Nature paper is nonsense." | Jaeger writes it has merit, and that the framing and hype were the larger problem. | [7] |
-| "A simulated world could cheaply grow life, so ours is likely simulated." | The results show replicators are easy in the substrates chosen. They don't connect to our physics. | My reading of [1] |
-
-## People and story
-
-Blaise Agüera y Arcas and most co-authors are on Google's "Paradigms of Intelligence" team, and the 2024 paper comes from it. [1] The soup idea builds on older tools. Tierra and Avida both started from a hand-made ancestor program, and Fontana's earlier lambda-calculus gas also showed simple replicators. [1] The new paper starts from pure noise.
-
-Bert Chan, based in Hong Kong, published Lenia as a single-author paper and kept extending it. [2, 3]
-
-Lee Cronin leads a chemistry group at the University of Glasgow and proposed the idea in 2017, working with Sara Walker's team at Arizona State from 2021. [12] The 2023 Nature paper drew an unusual reaction. Philip Ball wrote that evolutionary biologists "expressed outrage", with some calling it a Trojan horse for creationism. [13] Jaeger, an evolutionary biologist, thought the shouting hadn't been backed by argument but still faulted the paper's "hype". [7] The Hazen paper's acknowledgements thank Sara Walker for a review of an early version, so the exchange was at least partly civil. [6]
-
-Hector Zenil and Felipe Abrahão lead the compression critique, and their group builds competing complexity measures. [9] That doesn't make them wrong, but a reader should know the interest.
-
-## Existing media
-
-I haven't watched or listened to any video or podcast on these topics. I opened two articles, and what I know about them is not evidence.
-
-Philip Ball's Chemistry World column (October 2023) covers the first weeks of the Nature paper's reception and its social-media outrage; I read only the opening. [13] The Conversation's piece by an evolutionary biologist (November 2023) asks if the theory solves a problem biologists don't have. [14] Both are about the dispute, not the maths.
-
-Overdone, in my view: "a theory of everything that unites physics and evolution". The Conversation quotes that headline and the reaction to it. [14] What I couldn't find is a piece putting the Computational Life numbers (40% of runs, a counterexample language) next to the assembly-index cut-off and its challenge. I haven't searched video sites.
-
-## What would prove it wrong
-
-### Already tried
-
-- Check the proposed life cut-off against abiotic chemistry. Mineral subunits reached 21. [6]
-- Compare the index with compression algorithms by proof. Two papers say it matches them; a third says it doesn't. [8, 9, 10]
-- Look for self-replicators in a minimal language. SUBLEQ gave none. [1]
-
-### Not yet run
-
-- An independent rerun of the 1,000-run soup tests, with the languages and mutation rates picked by someone who didn't write the paper. [My suggestion.]
-- A blind test: give the assembly-index method a mixed set of natural, lab-made and abiotic complex molecules, with the labels held by a third party, and score the misses. [My suggestion; [5, 6] are the two sides.]
-- A soup run that tracks whether complexity keeps growing for millions of rounds, not 16,000, or stalls. [My suggestion; [1] lists this as an open question.]
-- A simulation-specific test: no one has proposed one for these results. If our world were a computed soup, the question would be whether some rule of our physics makes replicators easier than in a random rule set. I don't know of work on it.
-
-## Rabbit holes
-
-- What counts as "life" for the soup? The paper uses the rise of self-copying as the line between pre-life and life. [1] That's a choice, not a finding.
-- Tierra and Avida, the older digital-life systems, used hand-made ancestors; the 2024 paper is the first in this thread to start from noise. [1]
-- If a simulator wanted cheap organisms, a soup could be cheaper than designing them. That's my speculation; no source here argues it. See [OPN-5](opn-5-learned-worlds.md) for learned worlds and the cost question, and [PHY-10](phy-10-digital-physics.md) for the idea that physics itself is computation.
-- Jaeger says assembly theory can "check whether something unexpected is going on" in any computational model world. [7] Applied to a simulation, that would mean scanning a world for objects too complex for its basic rules to make alone. That's a bridge nobody in these sources builds.
-- Hypothesis A, a language model driving a persona: a population of model-run agents could be seeded in a soup-like way. See [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md). That link is my speculation, and I found no study of it.
-
-## Content kit
-
-### 60-second script
-
-Can life come out of simple code? Sort of, in a toy.
-
-In 2024 Google researchers filled a computer with random programs and let them run on each other's code. [1] No goal, no fitness score. In 40% of 1,000 runs, programs that copy themselves took over. [1] In one very minimal language, nothing did. [1]
-
-Then comes the harder question: can you put a number on life? Chemists proposed one. Count the fewest steps to build a molecule, and anything at 15 or above found in large amounts is a sign of life. [5] In 2024 a team showed a mineral scoring 21. [6]
-
-Critics say the number is just compression. The authors say it's not. [9, 10]
-
-Does that mean our world is code? No. It shows life-like copying is easy in some rule sets. It doesn't tell us ours is one.
-
-### Slide outline
-
-1. Title over the two-bar picture
-2. Random programs, no goal [1]
-3. 40% of 1,000 runs [1]
-4. The language where nothing happened [1]
-5. Lenia, and who found its species [2]
-6. LEGO and the assembly index [4, 12]
-7. The proposed line at 15 [5]
-8. The mineral at 21 [6]
-9. Compression critics versus the reply [8, 9, 10]
-10. Why it doesn't say we are simulated
-11. Rating: Contested, simulation link None
-
-### Short quotes
-
-Each is matched against its source by the page checker.
-
-> "self-replicators tend to arise" [1]
+Then there's SUBLEQ, a language with only one instruction. A person can write a copier in it, and if you drop one into the soup it often takes over. [1] Starting from random code, though, the soup stayed essentially random even after billions of program runs. [1] In the authors' words:
 
 > "we were unable to catalyze the spontaneous emergence of self-replicators" [1]
 
-> "an intriguing and testable concept" [6]
+Their best explanation is length. The shortest copier they managed to write in SUBLEQ was 60 characters, far longer than the first copiers seen elsewhere, so hitting one by chance is much less likely. [1] They expect length isn't the only factor. [1]
 
-> "not nearly as novel or revolutionary as claimed" [7]
+So the headline "self-replicators tend to arise" holds for most of the setups the team explored, not for every possible set of rules. [1]
 
-> "approximating K is not, and was never, the goal of AT" [10]
+## Is a self-copying program alive?
 
-> "Evolutionary biologists in particular have expressed outrage" [13]
+The authors use the rise and takeover of self-replicators as their line between "pre-life" and life. [1] That's a choice about definitions. A string of characters that copies itself is a long way from a bacterium, which also has to feed, repair itself and respond to its surroundings.
 
-> "I had no idea we scientists grappled with this" [14]
+The bigger question is what happens next. Life on Earth went on to become far more complex. The paper reports signs of further change after copiers appear, but its authors call that evidence "anecdotal." [1] How much complexity such systems can reach, and whether their evolution would resemble nature's, they list as open questions. [1]
 
-### Visual ideas
+The idea of digital life is older than this study. Two earlier systems, Tierra and Avida, began with a copier that a person wrote. [1] A few other experiments had already seen copiers arise from random starts or typos. [1] What the 2024 team adds is evidence that programs rewriting one another is the main route in most of their setups. [1]
 
-- The two-bar picture at the top. Drawn for this project, so it's free to use.
-- A grid of 1,000 small squares, 400 filled. Needs drawing; uses [1].
-- A number line of assembly index with the proposed cut-off and the 21-point mineral. Done in the top picture; a larger version needs drawing; uses [5, 6].
-- The "abracadabra" step-count example, from the Wikipedia article. Needs drawing; uses [12].
-- Journal figures and photos belong to their publishers. Ask before reusing.
+These are also worlds with rules picked by researchers. The ability for one program to write over another was built in from the start.
 
-## Sources and gaps
+## Lenia: life-like shapes from one smooth rule
 
-What I couldn't open or settle:
+A different project gets something that looks far more like a creature. Picture a grid of tiny squares, like graph paper. Each square holds a number between 0 and 1, which you can think of as how bright it is.
 
-- The Nature 2023 paper's own page returned a bot challenge and didn't open. I read the open-access copy through Europe PMC, in part. [4]
-- Uthamacumaran and Abrahão were read as abstracts and introductions. I haven't checked their proofs or experiments. [8, 9]
-- Jirasek 2024 was read as an abstract. The first fetches of that paper and of Jaeger's essay returned errors before they opened. [7, 11]
-- The Chemistry World column opened with only its opening paragraphs. [13]
-- I read the Computational Life paper in part: abstract, method summaries, the 1,000-run figures and the discussion. The soup size comes from text my reader garbled as "217", which I take to be 2 to the power 17. [1]
-- Apart from Kempes 2025, I didn't open the authors' other replies (a 2024 preprint answering the Hazen paper turned up in a search and I didn't read it), and I found no independent field test of the assembly index.
-- I opened no video, podcast or book.
-- Status for 2026: I found no work newer than the 2025 rebuttal, and no independent rerun of Computational Life. That could be a gap in my search.
+Time moves in small steps. At each step every square looks at the squares around it, combines their values, and gets nudged a little brighter or darker depending on the total. [2] Every square follows the same rule. A system like this is called a cellular automaton, and this one, named Lenia, was built by Bert Chan in Hong Kong. [2]
+
+![Three panels: a square in a grid with a ring of neighboring squares highlighted, the neighbors added into one total, and a choice where the square gets a little brighter or a little darker.](opn-15-lenia.svg "Lenia's rule for one square, repeated for every square at every time step. A simplified diagram.")
+
+Run it and soft blobs can form that hold their shape and glide across the grid. Chan's paper, posted in 2018 and revised in 2019, reports more than 400 "species" in 18 families that resemble microscopic organisms, and describes them as fuzzy, resilient and adaptive. [2]
+
+They didn't all pop out on their own. Some did emerge when the computer was started from random patches, but the main way new species were found was a person watching, picking promising shapes and adjusting them, much like breeding. [2]
+
+The 2019 paper also says self-replication had "yet to be discovered" in Lenia. [2] In 2020 Chan reported it in an expanded version of the system, along with "virtual eukaryotes," shapes with inner parts that do different jobs, found with a partly automated search. [3]
+
+So Lenia shows that one simple rule can support a rich variety of life-like forms. It doesn't show those forms arising and improving by themselves.
+
+## Counting the steps it takes to build something
+
+Soups and Lenia make life-like things inside a computer. Out in the real world, the problem runs the other way. If you find a complicated object, say a molecule in a sample from another planet, how can you tell whether something alive made it?
+
+The chemist Lee Cronin proposed an answer in 2017, later developed with a team led by the astrobiologist Sara Walker. [12] Start with basic parts. Join two of them, then keep joining, and allow yourself to reuse anything you've already made. Count the fewest joins that get you to the finished object.
+
+A word shows how it works. To build "abracadabra" from single letters, you can build "abra" one letter at a time, add "c," "a" and "d," and then attach the "abra" you already have in a single move. [12]
+
+![The word abracadabra is built in seven numbered joins. In the last join, the block abra, made earlier, is reused in one move.](opn-15-steps.svg "Seven joins build an 11-letter word, because a finished block can be reused.")
+
+That takes 7 joins. [12] Without reuse, 11 letters would need 10. This smallest number of joins is called the assembly index, and the whole framework is assembly theory. [4, 12] For molecules, the basic parts are chemical bonds, the links that hold atoms together. [5]
+
+The index alone isn't enough. By luck, a random process could produce one very complicated thing once. [4] It's far harder for luck to produce the same complicated thing again and again. So the theory also counts copies. [4]
+
+Think of LEGO. One small wall washed up on a beach might be an accident of tumbling bricks, but thousands of identical castles would tell you something was building them. The comparison has a limit: real chemical joins aren't all equally easy, and a simple count of joins doesn't capture that. [5]
+
+A high index in many copies is meant to show that something is steering the outcome. [4, 5] The authors call that "selection," and they mean it more broadly than Darwin's natural selection. [4, 7]
+
+## Trying it on real samples
+
+In 2021 a team that included Cronin and Walker worked out the index for several million molecules. [5] Their model suggested that a molecule scoring 15 to 20 would form by chance only about once in 10 to the power 23 molecules, which is a 1 followed by 23 zeros. [5]
+
+They also needed a way to read the score from a sample. A mass spectrometer is a machine that weighs molecules and can break them into pieces and weigh those too. The team found that molecules with a higher index tend to break into more distinct pieces, so counting the pieces gives an estimate. [5]
+
+![Two molecules are broken apart. The one with a low assembly index gives few different pieces. The one with a high index gives many different pieces.](opn-15-pieces.svg "The instrument's clue: more different pieces suggests a higher index. A simplified diagram, not measured data.")
+
+Then they tested mixtures. There were living sources such as bacteria, yeast and beer, non-living ones such as granite, limestone and lab-made chemical mixtures, and some samples whose origin was unknown at the time of analysis, including a meteorite. [5] They reported that it appears only samples from living things gave values above about 15. [5]
+
+That became the proposed line: a molecule at 15 or higher, found in quantity, should be a sign of life. Living samples also contain many low-scoring molecules, so a low score doesn't rule life out. [5]
+
+A 2024 study from Cronin's group reported that the index can also be estimated with two more laboratory methods, one using infrared light and one using magnetic fields (known as NMR), alongside mass spectrometry. [11] Being able to measure the score with an instrument is what its supporters say sets it apart from purely mathematical measures of complexity. [10, 11]
+
+## A challenge from minerals
+
+A rule that says "only life gets past 15" can be checked: look for something lifeless that gets past it. In 2024 Robert Hazen and colleagues did that with minerals. [6]
+
+Some crystals grow from small, molecule-like clusters of atoms that form in water first. The team worked out the index of these clusters from their known structures. The values ran from 2 to as high as 21, with the top ones in two rare minerals, ewingite and ilmajokite. [6]
+
+![A number line of assembly index from 0 to 25. A dashed line at 15 is labeled proposed line for life. A bar for mineral clusters runs from 2 to 21, past the line, with a note that a stricter count gives 18 at the top.](opn-15-scale.svg "Mineral clusters run from 2 to 21, past the proposed line at 15. Calculated by Hazen and colleagues; the theory's authors dispute the comparison.")
+
+The team counted in two ways. A simpler method gave 21 for the top cluster, and a stricter one gave 18. [6] Either way it's above 15. They called a cut-off at 15 "an intriguing and testable concept," and concluded that the claim that only life can make such molecules is wrong. [6]
+
+One of the two top minerals has a complication. Ewingite forms where earlier minerals react with oxygen, and Earth's oxygen comes largely from living things, so life arguably had an indirect hand in it. Ilmajokite forms only directly from molten or heat-altered rock, with no biological influence. [6]
+
+### The theory's authors disagree
+
+Walker, Cronin and two colleagues published an answer later in 2024. [15] The line at 15, they say, was never meant to apply to everything. It was found by experiment for carbon-based molecules, whose atoms are held together by shared electrons (covalent bonds), and which their instruments can measure. [15]
+
+They also say a score worked out on paper isn't a measurement. Mineral clusters keep pairing up and changing in water, so it is probably impossible to count identical copies of one, and a count of copies is half of what the theory needs. [15] They expect minerals would need their own cut-off, if one can be measured at all. [15]
+
+Hazen's team replied that the clusters are stable enough to be made in large numbers and studied in water, and that their bonds are largely covalent too. [16] They agreed that minerals could have a different maximum from the molecules Cronin's group studied, and that the question needs more study. [16]
+
+Neither side reported instrument measurements of the mineral clusters. [15, 16] The calculations don't overturn what was measured on carbon-based molecules. They do leave open whether any single cut-off works for every kind of object.
+
+## Is the score anything new?
+
+The other fight is about the math. You've met file compression if you've ever made a zip file: the computer spots repeated chunks and stores each one once. That resembles the reuse trick in "abracadabra."
+
+Hector Zenil, Felipe Abrahão and colleagues say the resemblance goes all the way. One of their papers argues that the assembly method is a kind of coding used by popular compression programs, and that it does no better than other simple ones. [8] A second argues it's fully equivalent to Shannon entropy, a standard measure of information from the 1940s, and that it can't explain selection or evolution. [9] The two papers share authors, and the group argues for measures of its own, so they're neither independent of each other nor neutral. [8, 9]
+
+Cronin, Walker and colleagues replied in 2025. With worked examples and proofs, they argue that the index gives different answers from several well-known compression methods and is much harder to compute than they are. [10] They also grant that it falls in the same difficulty class as methods that search for the very best possible compression, while saying that this doesn't make the two ideas the same thing. [10] Their position on the critics' broader benchmark, the shortest possible description of an object (written K), is that "approximating K is not, and was never, the goal of AT." [10]
+
+Biologists had their own complaints after the 2023 paper appeared in the journal Nature. [4] Philip Ball wrote in Chemistry World that "Evolutionary biologists in particular have expressed outrage," with some calling it a Trojan horse for creationism. [13] Bill Bateman, an evolutionary biologist, objected to its opening claim that scientists struggle to square evolution with physics: "I had no idea we scientists grappled with this." [14]
+
+Johannes Jaeger, who also works on evolution, took a middle line. Jaeger judged that the theory has merit but is "not nearly as novel or revolutionary as claimed," and suggested that hype may explain some of the anger. [7] In Jaeger's account, it can detect that something beyond a system's basic rules is skewing the results, but it can't say what. [7] The cause might be evolution, or something as ordinary as some chemical reactions running much more easily than others. [7]
+
+## The studies side by side
+
+Each entry is an original study or argument. None of the sources reports an outside team repeating any of these results.
+
+| Year | Who | What they did | What they found | Challenged? |
+|---|---|---|---|---|
+| 2019 | Chan [2] | Searched Lenia for stable shapes | Over 400 "species"; no self-replication | Extended by Chan in 2020 [3] |
+| 2020 | Chan [3] | Searched an expanded Lenia | Self-replication and "virtual eukaryotes" | No challenge among these sources |
+| 2021 | Marshall and others [5] | Scored molecules and tested samples | Only living samples appeared to pass about 15 | Its reach beyond organic molecules [6] |
+| 2023 | Sharma and others [4] | Theory paper on measuring selection | Proposes combining the index with copy counts | Yes [7, 14] |
+| 2024 | Agüera y Arcas and others [1] | Random program soups | Copiers in 40% of main runs; none in SUBLEQ | No challenge among these sources |
+| 2024 | Hazen and others [6] | Scored mineral clusters | Up to 21 on paper, without life | Yes, by the theory's authors [15]; answered [16] |
+| 2024 | Jirasek and others [11] | Estimated the index with instruments | Three methods give reliable estimates | No challenge among these sources |
+| 2024 | Zenil's group [8, 9] | Compared the math with compression | No better than, or equivalent to, older measures | Yes, by the 2025 reply [10] |
+| 2025 | Kempes and others [10] | Proofs and worked examples | The index differs from the compared measures | No later answer among these sources |
+
+## What would settle the open questions
+
+The gaps in the evidence point to some fairly clear next tests.
+
+For the soups, an outside team could repeat the runs with languages chosen by someone else, to see how common life-friendly rules are. Much longer runs could show whether complexity keeps growing after copiers appear or levels off.
+
+For the life score, Walker and colleagues hold that a number worked out on paper has to be confirmed by instrument measurement before it can test the line, and they doubt that can be done for these mineral clusters. [15] A broader exam, which none of these studies proposes, would give a lab a mixed set of samples from living and lifeless sources, chosen by skeptics to be hard, with the answers hidden until the scoring is done.
+
+For the math, the question is practical as much as theoretical. If ordinary compression tools and the assembly index were run on the same blind set of samples, you could see whether one catches life that the other misses.
+
+## Does any of this mean our world is computed?
+
+Some things here are solid for the systems tested. Self-copying programs can arise from random code without anyone aiming for them, in several different programming setups, and they can fail to arise in another. [1] Simple rules like Lenia's can support strikingly life-like shapes. [2]
+
+Other things are not. Nobody has shown that the soups keep building complexity the way life did. Whether the line at 15 means anything beyond the molecules it was measured on is disputed, [6, 15, 16] and whether the assembly index adds something new is still argued. [8, 9, 10]
+
+The [simulation hypothesis](phl-1-bostrom-multiverse.md) is the idea that our world, including us, is a computer simulation run by someone else. The best case these results offer it is about cost. If some rules produce replicators without any design, someone simulating a world might not need to build each organism by hand. That makes one version of the idea a bit easier to imagine, though [what a whole universe would cost to run](opn-5-learned-worlds.md) is a separate problem.
+
+Easier to imagine isn't the same as supported. Life-like copying in a computer is what you'd find whether or not our own world is simulated. The soups use rules chosen by people, not the laws of our physics, and SUBLEQ shows that being computed doesn't guarantee life will appear. [1]
+
+You might hope the assembly index could catch a simulator, by finding things too complex for a world's basic rules to produce. It can't as things stand. A high score would at most say that something is skewing the outcome, and ordinary causes can do that. [7] None of these studies says what a simulated world would show that an unsimulated one wouldn't.
+
+So these results tell us nothing about whether we're simulated. What you can fairly tell a friend is that copying can emerge from noise under the right rules, that nobody yet has a settled way to measure the difference between life's products and everything else, and that neither fact tells us what our world is made of. The separate idea that [physics itself is information](phy-10-digital-physics.md) has to be judged on its own evidence.
+
+## Sources
+
+Most of these papers were read in part, and several only as their summaries. The soup study, the Lenia papers and the critics' two math papers are posted on arXiv, a public archive where papers can appear without formal review.

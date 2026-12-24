@@ -1,11 +1,11 @@
 ---
 id: rel-12
-title: Did Buddhists describe a simulated world 1,600 years ago?
+title: Did the Yogacara school of Buddhism describe a simulated world 1,600 years ago?
 covers: [rel-12]
-updated: 2026-12-21
-phenomenon: {rating: Contested, reason: "The texts are well preserved and their teaching is clear in outline. Scholars still disagree on whether it counts as idealism."}
+updated: 2026-12-23
+phenomenon: {rating: Contested, reason: "The main texts can still be read and their teaching is clear in outline. Scholars still disagree on whether it counts as idealism."}
 link: {rating: Weak, reason: "A world made of experience with no outside matter is a real parallel. A machine, a builder and a probability argument are all missing."}
-art: {file: rel-12.svg, alt: "On the left, five rings linked to each other by thin lines with no centre. On the right, one yellow box joined to five dots", caption: "Two designs for a shared world. Left: the Yogacara picture, as I read it. Right: Bostrom's. Drawn to show the idea."}
+art: {file: rel-12-hero.svg, alt: "Three circles, each holding the same small tree. Above them, where a physical tree would stand, is only a dashed outline", caption: "The puzzle in one picture. Three minds see the same tree, yet the account says there is no tree made of matter outside them. A simplified diagram."}
 sources:
   1: {title: "Yogācāra", who: "Szilvia Szanyi, Stanford Encyclopedia of Philosophy", year: 2024, url: "https://plato.stanford.edu/entries/yogacara/", read: part}
   2: {title: "Vasubandhu", who: "Jonathan C. Gold, Stanford Encyclopedia of Philosophy", year: 2021, url: "https://plato.stanford.edu/entries/vasubandhu/", read: part}
@@ -16,230 +16,158 @@ sources:
 ---
 ## Hook
 
-Not in the sense Bostrom means. Yogacara, a Buddhist school of the 4th and 5th centuries, taught that the world we experience is made of cognitions, and that each person's store of mental "seeds" produces it. Scholars still argue about whether that is idealism. The school has no computer, no builder and no probabilities. It has a shared world with no outside matter, and that's the real parallel. [1, 2]
+Around 1,600 years ago, a Buddhist philosopher argued that you, the people around you and everything you see together could be a world with no matter underneath it. His name was Vasubandhu, and the school he helped build is called Yogacara. It taught that what we experience is made of acts of knowing, and that each mind carries the "seeds" of its own experience. [1, 2]
 
-## Verdict
+That can sound a lot like a computer simulation: a world that looks solid, that many people share, and that isn't made of what it seems to be made of. Whether it *is* like one depends on details, such as who or what keeps everyone's experience in step, and what Vasubandhu thought lay underneath.
 
-The teaching is real and well documented. The simulation link is a loose analogy, and it breaks at exactly the points that matter to Bostrom's argument.
+## Who the Yogacara philosophers were
 
-What Yogacara and a simulation share is one move: a lawful world that many beings experience together does not need matter underneath it. Vasubandhu argues this from dreams and from shared visions of hell. [4] What they don't share is everything else. Nobody runs the Yogacara world. Its "store" belongs to each stream of experience, and the school aims at liberation, not at explaining who built the world. [1, 5]
+Buddhism starts from the problem of suffering and how to end it, which it calls liberation. Two of its older ideas matter here. One is that you have no permanent self: a person is a changing bundle of physical and mental events. The other is karma, the idea that what you do on purpose brings results later, in this life or in a life after rebirth. [1] The [wider Buddhist teachings](rel-11-buddhism.md) that get compared to simulation have their own page.
 
-My read: it's fair to say Vasubandhu raised an old ancestor of the question "could this world be all appearance?" It's not fair to say he described a simulation. [My reasoning.]
+Yogacara means "yoga practice". Yoga here means disciplined meditation, not stretching, and the school was deeply interested in how the mind works and how training can change it. It is one of the traditions within Mahayana, the branch of Buddhism that aims at freeing all living beings and not only oneself. [1]
 
-## The theory
+Two Indian thinkers, the half-brothers Asanga and Vasubandhu, are credited with shaping it into a distinct school of philosophy around the 4th to 5th century. [1, 2] Vasubandhu had first written an important work of the older Buddhist philosophy, called Abhidharma, before taking up Yogacara. [2]
 
-Yogacara ("yoga practice") is one of the two big philosophical schools of Mahayana Buddhism. It was systematised by the half-brothers Asanga and Vasubandhu around the 4th to 5th century CE. [1] Vasubandhu's short works, the Twenty Verses and the Thirty Verses, are its main statements. [3, 4]
+Two of Vasubandhu's short works carry most of what follows. The Twenty Verses is a debate, in which Vasubandhu answers an opponent who believes in physical objects. The Thirty Verses is a compact summary of the system. [1] The English wording used here comes from George Cronk's rendering of the first, which condenses and paraphrases, and from a course handout of the second adapted from Stefan Anacker's translation. [3, 4]
 
-Three teachings matter here.
+One warning applies to any sentence that begins "Yogacara says". The school's texts were written over a long period and don't all agree. The idea that only mind exists is absent from the earliest layers. An early compilation called the Yogacarabhumi, traditionally credited to Asanga, mostly takes for granted the ordinary Buddhist view that physical things are real. [1] What follows is the strand that does teach "mind only", mainly as Vasubandhu argues it.
 
-The first is mind-only (cittamatra), also written "perception-only" (vijnaptimatra). In the Twenty Verses, Vasubandhu says that what looks like an outside world is made of appearances in cognition. He compares ordinary perception to the hairs a person with an eye disease sees. [1, 4]
+## Seeing things that aren't there
 
-The second is an eight-part model of consciousness. Older Buddhist schools had six kinds: five senses and the thinking mind. Yogacara adds a seventh, the "defiled mind" that clings to a sense of self, and an eighth, the store consciousness (alayavijnana). [1]
+Some people with an eye disease see hairs floating in front of them. The hairs look as if they are out there, but nothing is. Vasubandhu opens the Twenty Verses by saying that all ordinary perception is like this. [1, 4] What you take to be an outside world is appearance within cognition, meaning within the act of being aware of something. The school's names for this are "mind only" and "cognition only". [1]
 
-The third is seeds (bija). Actions leave behind potentials for future experience, and these are held in the store consciousness until they ripen. When a seed ripens, a perception appears. [1] Vasubandhu's Thirty Verses says the store "has all the seeds" and "develops like currents in a stream". [3] The store isn't a thing that stays the same. The Stanford Encyclopedia compares it to a river, an unbroken flow of changing seeds, and it ends when a person is liberated. [1]
+His opponent, a fellow Buddhist, doesn't accept it, and raises a fair challenge. If there are no objects out there, why do you see a particular thing only at a particular place and time, and not anywhere you like? Why do several people standing together see the same thing, when a floating hair is seen by one person alone? And why do things have effects, so that real food fills you and imagined food doesn't? [1, 4]
 
-Shared experience is the hard case, since people at the same place and time agree on what they see. The Stanford Encyclopedia reports the Yogacara answer:
+Vasubandhu answers each challenge with a case in which, he argues, even the opponent would agree that no outside object is present. The picture shows the three side by side.
+
+![Three panels answering three challenges. A dream, where things appear in particular spots. Beings in hell, who all see the same guards and river. An erotic dream, where there is no partner yet the body responds.](rel-12-replies.svg "Vasubandhu's three cases. In each, he argues, experience behaves in an orderly way without the object being there.")
+
+In a dream, you don't see everything everywhere. A garden appears in one spot and at one moment, though there is no garden. So order in place and time doesn't require outside objects. [1, 4]
+
+For sharing, Vasubandhu turns to hells, which his tradition and his opponent's both describe. Beings suffering there all see the same guards and the same river of pus, as punishment for their past actions. [4] For effects, he points to an erotic dream that ends in a real emission of semen. An unreal partner has produced a physical result. [1, 4]
+
+These cases show only that a world without outside objects is *possible* without losing order, sharing or effects. On a widely held reading, that is all this first round is meant to do. [1] To prefer it, Vasubandhu needs a reason why the ordinary view is worse.
+
+## Why he thought matter explained less
+
+The first reason comes out of the hell example. A believer in physical things might say that karma creates real, physical guards, and the guards then cause the prisoner to suffer. Vasubandhu replies that if you already accept that past actions can produce guards, you could skip a step and say they directly produce the experience of guards in the sufferer's mind. [1] The picture puts the two accounts one above the other.
+
+![Two chains of boxes. In the opponent's account, past deeds produce a physical guard, which produces the experience of seeing a guard. In Vasubandhu's account the middle box drops away and past deeds lead straight to the experience.](rel-12-guards.svg "Both accounts end in the same experience. Vasubandhu's has one thing fewer in it.")
+
+One modern scholar calls this a principle of lightness: when two accounts explain the same things, prefer the one that assumes less. [1]
+
+The second reason is an attack on atoms. Several schools of the time held that the objects we see are built from atoms, particles so small they have no parts. Vasubandhu asks what happens when one atom is joined by six others around it, on its four sides and above and below. If they touch it in six different places, then the middle atom has six sides. Sides are parts, so it isn't an atom after all. If instead all seven sit in the same spot, the cluster is no bigger than one atom, and you can never build a visible object that way. [1, 4]
+
+![Two drawings of seven atoms. On the left, six circles surround a central one, so the central one must have six sides. On the right, the six slide into the same spot as the central one and the cluster is no bigger than a single atom.](rel-12-atoms.svg "Vasubandhu's dilemma about atoms, drawn flat. Neither choice lets partless atoms build a larger object.")
+
+He goes through other theories of matter in the same way. [1, 4] One reading of the overall strategy is an inference to the best explanation: if every account that uses outside objects fails, the mind-only account is the one left standing. [1] Scholars reconstruct the logic in more than one way, and at least one holds that these verses show only that mind-independent things can't be what we directly perceive, not that there are none. [1]
+
+This is a philosophical argument about ancient atom theories. It doesn't test modern physics, in which atoms have internal parts and are described quite differently.
+
+Removing matter leaves a gap. If no object outside you causes what you see, something else has to.
+
+## The store of seeds
+
+Older Buddhist schools counted six kinds of consciousness: one for each of the five senses and one for the thinking mind. Yogacara added two that work below your notice. [1]
+
+The seventh is the "defiled mind", which steadily mistakes what's going on for a "me" who stands apart from the things "out there". The eighth is the store consciousness, *alaya-vijnana* in Sanskrit. [1]
+
+Here is what the store does. When you act on purpose, the act leaves behind a "seed": not a picture or a recording, but a potential for some later experience. The store holds these seeds until conditions are right. Then a seed ripens, and you have an experience: you see, hear or feel something. You respond, what you then do on purpose plants new seeds, and the round continues. [1, 2]
+
+![A cycle of four boxes lighting up in turn: an intentional act, a seed left in the store, the seed ripening when conditions are right, and an experience, which leads to the next act.](rel-12-seeds.svg "The round of action, seed and experience. A diagram of the idea, not a physical mechanism.")
+
+"Store" may suggest a warehouse with a fixed building around the goods. The texts point the other way. The Thirty Verses says this consciousness "has all the seeds" and that "It develops like currents in a stream." [3] A river keeps flowing while its water is never the same, and the store is likewise a continuous series of passing seeds. [1]
+
+That comparison answers a charge the school often faced, that it had brought back the permanent soul Buddhism rejects. The store does some of a soul's jobs: it carries a person's continuity, links actions to their results and passes from one life to the next. The Yogacara reply is that it is changing from moment to moment, and that it stops when a person is liberated. [1] The Thirty Verses even describes the sense of self as arising when the seventh consciousness takes the store as its object. [3]
+
+## How many minds can share one world
+
+Each being has its own stream and its own store. So why should your river of seeds and mine ever produce the same tree?
 
 > "These common seeds, in turn, are the result of previous shared actions and experiences stretching back through beginningless time." [1]
 
-So many minds, each with its own store, produce a common world because they hold common seeds. [1]
+Certain Yogacara works answer that the relevant stores hold matching seeds. Beings who have acted and experienced things together carry similar potentials, and when these ripen, their experiences agree. [1] In the picture, Ana and Ben stand for any two such streams.
 
-The school also has a three-natures teaching. Everything has an "imagined" nature (the subjects and objects we think we see), a "dependent" nature (the process by which appearances arise from conditions) and a "perfected" nature (the absence of the imagined from the dependent). [1] Gold describes these, in Vasubandhu's telling, as one reality seen from three angles. [2]
+![Past actions shared by two streams leave matching seeds in Ana's stream and in Ben's. Each seed ripens into an experience of a tree, and the two views agree with no tree outside.](rel-12-shared.svg "Two separate streams, one agreed-on world. The names are only labels for the drawing.")
 
-## In plain words
+So on this account there is no master copy of the tree that both people consult. The agreement comes from a shared history, and the world you have in common is shaped by many minds acting on one another. [1] Critics doubted that a purely mental reality could explain shared experience this well. [1]
 
-Picture a group of people sharing a long-running dream, with no dreamer behind it. Each person's memories of earlier days feed what they see tonight. Because their earlier days overlapped, their dreams match.
-
-The picture breaks in three places. A dream needs someone asleep, and Yogacara says the self is itself a mistake. The picture also hides the main purpose, which is to end suffering. And in a simulation there's a machine somewhere. The comparison picture of shared dreaming has none. [1, 5]
-
-## Evidence for
-
-### Vasubandhu argues a lawful, shared world needs no matter
-
-An opponent in the Twenty Verses lists three things a mind-only world seems unable to explain. Experiences happen at particular times and places. Many people share them. And objects have effects. [1]
-
-Vasubandhu answers each with a case where, even his opponent would admit, nothing physical is involved. Dreams show order in place and time. Beings in hell all see the same hell-guards and the same river of pus. A dream of sex can have physical effects. [1, 4]
-
-This is the structural parallel. A simulated world is also lawful, shared and causally effective, with no physical objects in it. [My reasoning.]
-
-### Seeds and the store are a mechanism for many private worlds in sync
-
-The seed theory gives each stream its own source of experience, with agreement coming from overlapping history. [1] Read loosely, that's many private renderings kept consistent without a single outside world. [My reasoning. The Stanford Encyclopedia doesn't use this language.]
-
-### Vasubandhu argues that matter doesn't work as an explanation
-
-In verses 11 to 15 of the Twenty Verses, Vasubandhu argues that atoms can't make sense as the building blocks of the objects we see. If they have parts they aren't atoms, and if they have no parts they can't join into things with sides. [1, 4] On a widespread reading, the Stanford Encyclopedia says, the overall strategy is an inference to the best explanation. [1]
-
-Anyone who thinks the physical world is a poor fit for the facts may like this line of attack. It doesn't lead to a computer, though. [My reasoning.]
-
-## Evidence against
-
-### Nothing in it plays the role of a simulator
-
-Bostrom's simulation has a builder and hardware. He says the posthumans running a simulation are "like gods" to those inside it. [6] I found nothing like this in the Yogacara material I opened. The store consciousness is the mind's own continuing stream, not a separate machine. The Stanford Encyclopedia notes that the school's idea of mind differs from Berkeley's perceiving souls and Hegel's absolute spirit, and that the theistic connotations of Western idealism are "generally alien" to Buddhism. [1]
-
-### Vasubandhu says mind-only isn't the ultimate truth
-
-For a simulation, the bottom layer is real. Vasubandhu doesn't offer that. In his reply to the charge that "appearance-only" refutes itself, Gold reads him as saying mind-only must be understood as a construction too. [2] Gold's summary:
-
-> "representation-only cannot be the ultimate truth." [2]
-
-The ultimate is described as "thusness" (tathata), known only to enlightened beings and beyond words. [2] In the Thirty Verses, even the thought "all this is perception-only" still involves a grasping. [3] There is no stable base layer to run a simulation on.
-
-### Whether it counts as idealism is disputed
-
-The Stanford Encyclopedia says the Yogacara position "has standardly been understood" as ontological or epistemological idealism, and that the ontological reading is the traditionally dominant one. [1] On the epistemological reading, we only ever know the contents of our own minds, and there may still be something beyond them, closer to Kant. [1] Others read it through phenomenology, as a description of experience that sets metaphysics aside. [1] Gold's view is that Vasubandhu is an idealist "only in the realm of conventions". [2] Waldron argues the Twenty Verses aren't offering an ontology at all:
-
-> "not to provide a new and improved ontology" [5]
-
-If the school's own claim is that contested, building a simulation reading on it is shaky.
-
-### The earliest layers of the school don't teach mind-only
-
-The Yogacarabhumi, an early foundational text traditionally credited to Asanga, mostly assumes the realist view of mainstream Buddhism. The Stanford Encyclopedia says mind-only is "conspicuously absent" from the earliest layers and that "not every Yogacara scripture or treatise advocates" it. [1] So "Yogacara says X" needs care about which text and which date.
-
-### The plain explanation
-
-Vasubandhu was answering a question about perception and illusion, in a debate with other Buddhist schools about atoms and the Buddha's teaching. [1, 4] The dream and hallucination examples are old tools for the question "how do I know there's an outside world?" They are not predictions about computation. [My reasoning.]
-
-## Existing studies
-
-This is a philosophy topic, so the table lists readings of the texts, not experiments. I know the scholars below only through the encyclopedia entries unless the source column shows the text itself.
-
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Vasubandhu, Twenty Verses [4] | c. 4th–5th century | Dialogue with a realist opponent | 22 verses and commentary | Mind-only explains order, shared experience and effects as well as matter does | n/a |
-| Vasubandhu, Thirty Verses [3] | c. 4th–5th century | Verse summary of the system | 30 verses | Store, seeds and three natures laid out | n/a |
-| Kapstein; Kellner and Taber, via [1] | 1988; 2014 | Close reading of the Twenty Verses | Not given | Ontological idealism, by modus tollens or argument from ignorance | Disputed by [1]'s other readings |
-| Kochumuttom, via [2] | 1982 | Book-length reading | Not given | Not idealism in the Hegelian sense. Kant-like at most | Gold says it was aimed at earlier writers [2] |
-| Oetke, via [1] | 1992 | Reading of verses 11 to 15 | Not given | Shows mind-independent objects can't be perceived, not that none exist | One view among several |
-| Lusthaus; Garfield, via [1] | 2002; 2015 | Phenomenological reading | Not given | A theory of experience, setting ontology aside | One view among several |
-| Waldron [5] | 2023 | Reading in light of dependent arising and cognitive science | One chapter | Not a new ontology, a challenge to naive realism | One view among several |
-| Gold [2] | 2021 | Three-level analysis | One entry | Idealist about appearances and causes, but not ultimately | One view among several |
-
-No reading in this table is a test. It's a map of disagreement.
-
-## What people get wrong
-
-### “Yogacara says the world is just in your head”
-
-That's the popular version of mind-only. The scholarly versions differ from it. Some say the school only claims we never get past the contents of our own minds. Some say it describes experience and takes no stance on matter. Even the idealist readings say the ultimate reality is not "mind" in the ordinary sense, since mind-only is itself an empty construction. [1, 2, 5]
-
-### “So it's solipsism”
-
-The Stanford Encyclopedia notes that Vasubandhu and other early Yogacaras never embraced solipsism, and that it clashes with the Mahayana goal of freeing all beings. In the Twenty Verses, minds affect each other directly. [1, 4]
+"Mind only" also doesn't mean that only *your* mind exists, a view called solipsism. Vasubandhu and other early Yogacarins never explicitly embraced it, and it would make nonsense of the aim of freeing all beings. [1] In the Twenty Verses, streams of consciousness affect each other directly, which is how teaching, friendship and harm remain possible. [4] Even a butcher is still responsible:
 
 > "Killing is a disruption of one stream of consciousness by another stream of consciousness" [4]
 
-### “The store consciousness is a soul”
+How you could *know* there are other minds, when all you meet is your own experience, is a harder question. Later Buddhist philosophers disagreed about it. [1]
 
-The Stanford Encyclopedia says Yogacaras were often accused of reviving the permanent self that Buddhism rejects. They answer that it's a flow of changing seeds, like a river, and that it stops at liberation. [1]
+## Why "mind only" isn't the last word
 
-### “Seeds are stored memories, like data”
+You might conclude that Vasubandhu has simply swapped one foundation for another: matter is out, mind is in. His own answer to an objection points somewhere subtler.
 
-Seeds are results of a being's own earlier actions, held as potentials for later experience. They are tied to karma, the Buddhist account of how deeds bring results. [1] That is a different idea from stored data, even if the two can be set side by side. [My reasoning.]
-
-### “1,500 years ago they described a computer world”
-
-There's no computer in the texts I opened, and no outside builder. The comparison is the modern reader's. [My reasoning.]
-
-## People and story
-
-Asanga and Vasubandhu are called the founders or first systematisers. The Stanford Encyclopedia calls them "(half-)brothers". [1] Vasubandhu was first known for a major work of mainstream Abhidharma and later wrote Yogacara works that set a new standard for the school. [2] Waldron calls the Twenty Verses and Thirty Verses influential and says a collection of Indian commentaries on them was central to the Chinese Faxiang school founded by the pilgrim Xuanzang in the seventh century. [5]
-
-The "idealism" label comes from modern Western scholars. Scholars sometimes use the neologism "Yogacara-Vijnanavada" for the strand that does teach mind-only. [1] Part of the modern argument is about whether Western categories fit at all. Gold argues that moderns often read "mind only" through a Cartesian split of mind and matter, as if it meant mental stuff in place of physical stuff. [2]
-
-## Existing media
-
-I opened no film, video or popular book. I read an excerpt from Waldron's book Making Sense of Mind Only, which is scholarship, not entertainment. [5] A web search suggested David Chalmers's Reality+ compares simulation with idealism and discusses Vasubandhu. I didn't open the book or any review, so I can't say what it claims.
-
-I haven't searched video sites. What I can't find is a careful side-by-side of Yogacara and simulation arguments that keeps the differences in view.
-
-## What would prove it wrong
-
-### Already tried
-
-- Charge: if no external object exists, how can many people share a world? Vasubandhu answers with shared visions in hell and with minds that influence each other. [1, 4]
-- Charge: mind-only refutes itself. His reply is that mind-only is also an appearance, not a final truth. [2]
-- Charge: it leads to solipsism. Vasubandhu says other minds exist and can act on each other. [1, 4]
-
-### Not yet run
-
-- Search the major Yogacara texts for any figure who builds or runs a world, as opposed to karma doing the work. I found none in what I opened, but I haven't read the full corpus. [My suggestion]
-- Check whether Asanga's own texts, not only the Stanford summary, describe the store consciousness as working like a shared source. I didn't open the Mahayanasamgraha. [My suggestion]
-- Ask a specialist whether "a lawful world with no matter" is the same claim as "a rendered world". [My suggestion]
-
-## Rabbit holes
-
-- Hypothesis A says each organism runs on its own persona prompt and memory, with a few main LLMs behind them all. Yogacara fits the first half loosely and cuts against the second. Each stream has its own store of seeds, which is like a private memory. But the agreement between streams comes from overlapping personal history, not from a few shared models. [My reasoning, comparing [1] with the hypothesis as written in RESEARCH_PROMPT.md.]
-- One thing each version would predict that the other doesn't. A model with a few central sources would predict innate behaviour shared across unrelated lineages with no way to learn it. Yogacara's account would trace shared patterns to shared past actions. The second can't be tested with anything we have, since it reaches back through rebirth. [My reasoning.]
-- The Yogacara store has its own odd features: it keeps the body alive in deep meditation states where other consciousness stops. The Stanford Encyclopedia lists this as one of the original reasons for the idea. [1]
-- Madhyamaka, the other big Mahayana school, says nothing has independent existence, and critics accused Yogacara of making mind a new ultimate. See [REL-11](../topics/religion-and-spirituality.md#rel-11). [1, 2]
-- Bostrom's page says a simulation's elements "can be naturalistic, even physical". [6] A Yogacara thinker would ask whether the computer is itself just another appearance. [My reasoning.]
-- Related: [PHL-1, Bostrom's argument](phl-1-bostrom-multiverse.md) and [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md).
-
-## Content kit
-
-### 60-second script
-
-Sixteen hundred years ago, a Buddhist philosopher named Vasubandhu asked what a world would look like if nothing physical were underneath it. [2]
-
-His answer: a lot like this one. Dreams have order in place and time. Beings in hell all see the same river of pus. A dream can have a physical effect. [4]
-
-Then comes the part that sounds like a simulation. Each mind carries a store of seeds, left by what it did before. When a seed ripens, you perceive something. And because different minds share seeds from shared past actions, we end up in the same world. [1]
-
-But there's no machine. No builder. And Vasubandhu says even "mind only" isn't the final truth. [2, 3]
-
-So did he describe a simulation? He described a world without matter, which is a smaller claim. That one comparison is fair. The computer is ours. [My reasoning.]
-
-### Slide outline
-
-1. Title over two network pictures: a mesh with no centre, and a hub with spokes
-2. Who: Asanga and Vasubandhu, 4th to 5th century [1]
-3. Mind-only in one line: appearances, no outside object [4]
-4. Eight kinds of consciousness, with the store at the bottom [1]
-5. Seeds: actions leave potentials that ripen later [1]
-6. The puzzle: how do many people share a world? [1]
-7. Answer: common seeds from shared past actions [1]
-8. Vasubandhu's three examples: dreams, hell, a dream with physical effects [4]
-9. The scholars' fight: idealism, Kant, phenomenology [1, 2, 5]
-10. Mind-only is not the ultimate truth [2]
-11. Side by side with Bostrom: what matches, what doesn't [6]
-12. Hypothesis A: many stores, no hub
-
-### Short quotes
-
-Each was matched against its source by the page checker.
-
-> "These common seeds, in turn, are the result of previous shared actions and experiences stretching back through beginningless time." [1]
+The opponent asks: if nothing exists in the way it appears, then "appearance only" doesn't exist either, so how can you establish it? Vasubandhu replies that "appearance only" must itself be understood as a mental construction. [2] Jonathan Gold, a scholar of Vasubandhu, draws the consequence:
 
 > "representation-only cannot be the ultimate truth." [2]
 
-> "It develops like currents in a stream." [3]
+The school's teaching of "three natures" shows how this can work. It says any experienced thing can be looked at in three ways. A verse work usually attributed to Vasubandhu, though its authorship is disputed, explains them with a magician who uses a spell to make a piece of wood look like an elephant. [1, 2]
 
-> "Killing is a disruption of one stream of consciousness by another stream of consciousness" [4]
+![A piece of wood and a magic spell produce a dashed elephant. Three labels appear: the appearing, brought about by causes; the belief that an elephant is there; and the fact that no elephant is there.](rel-12-elephant.svg "The magician's elephant. The same event seen as a process, as a mistake, and as free of the mistake.")
 
-> "not to provide a new and improved ontology" [5]
+The appearing of an elephant really happens, brought about by causes: that is the "dependent nature". Taking it that an elephant stands there is the "imagined nature". The fact that there is no elephant in that appearing is the "perfected nature". [2]
 
-> "the posthumans running a simulation are like gods in relation to the people inhabiting the simulation" [6]
+Now apply it to yourself. The causes are your ripening seeds. The mistake is the split into a perceiver in here and a thing out there, the split the school calls "duality". Seeing that the split was never there is the perfected nature, and reaching that insight takes long meditative practice. [1, 2] Gold describes the three as one reality viewed from three angles. [2] You can watch the magic show and still not be fooled.
 
-### Visual ideas
+What, then, is finally real? Scholars disagree. Gold reads Vasubandhu as holding that ultimate reality is an inconceivable "thusness", known only by the enlightened, so that the idea of "mind" is in the end as mistaken as the idea of external objects. [2] The Thirty Verses says that even the thought "all this is perception-only" is still a way of grasping at something. [3]
 
-- The two-network picture at the top. Drawn for this project, so it's free to use.
-- A river of seeds picture: a stream with small dots, one ripening into a flower. Needs drawing.
-- A three-panel comic of Vasubandhu's examples: dream, hell, a dream with effects. Needs drawing.
-- Photos of manuscripts or statues of Vasubandhu: image rights not checked.
+The Stanford Encyclopedia's entry on Yogacara stresses another side: the school's texts often say consciousness really exists, though not as a soul or a world-spirit, and on the standard reading there is a flow of experience underneath the mistakes, empty of false concepts and beyond words. [1] Others argue that for Yogacara consciousness too is finally an illusion. [1] Critics from [Madhyamaka](rel-11-buddhism.md), another Mahayana school, which holds that nothing at all has independent existence, objected that Yogacara had turned the mind into a new ultimate reality. Gold answers that Vasubandhu's position is clearly meant to escape that charge. [1, 2]
 
-## Sources and gaps
+## Is it idealism?
 
-What I couldn't open or settle:
+Western philosophy has a name, idealism, for views that put mind before matter. Yogacara is often given that label, but scholars disagree about what kind it is, or whether it fits. [1]
 
-- Asanga's own texts, including the Mahayanasamgraha. I read about them only in the Stanford Encyclopedia, so what I say about Asanga's view is second-hand.
-- A full scholarly translation of the Twenty Verses. I read George Cronk's rendition, which paraphrases and condenses the verses and commentary, and I read only part of it. It refers to Stefan Anacker's and Thomas Kochumuttom's translations, which I did not open. The Thirty Verses text is a course handout adapted from Anacker.
-- The works of Kochumuttom, Oetke, Kapstein, Kellner and Taber, Lusthaus, Garfield and others. I know their positions only through the Stanford Encyclopedia entries.
-- Chalmers's Reality+ and any reviews of it. A web search summary suggested the book discusses Vasubandhu, but I didn't open it.
-- The Stanford Encyclopedia entries were read in the sections on psychology, mind-only, the Twenty Verses and Vasubandhu's levels of analysis, not every part.
-- Waldron's excerpt is one chapter, and its constructivist reading is an argument, not consensus.
-- Bostrom's paper was read in the sections on the argument and its religious analogy.
-- I didn't search for Yogacara teachings outside the Indian tradition, such as the Chinese Faxiang school or later Tibetan readings.
-- Chinese, Tibetan and Japanese Buddhist readers may treat these questions differently from the Stanford Encyclopedia. I didn't look.
+One side holds that Vasubandhu denies any material world at all. The Stanford Encyclopedia calls this the traditionally more dominant reading. A second holds that he claims only that all we ever get at are the contents of our own minds, leaving open what lies beyond, somewhat like the German philosopher Immanuel Kant. A third reads the school as describing experience while setting aside questions about what exists. [1]
+
+Gold's answer depends on the level you are talking about: Vasubandhu is an idealist about the world of ordinary experience and its causes, but not about ultimate reality. [2] William Waldron, a specialist in the school, argues that the Twenty Verses should be read as being about how illusions arise. In his words, their aim in teaching mind-only is "not to provide a new and improved ontology", that is, not a new list of what exists. [5]
+
+The table lists some of these readings. None of them is an experiment. They are different ways of reading the same texts.
+
+| Who | Year | What they concluded |
+|---|---|---|
+| Kochumuttom | 1982 | Not idealism, except perhaps in Kant's sense; things may exist beyond experience [2] |
+| Kapstein | 1988 | The verses on atoms argue against external objects [1] |
+| Oetke | 1992 | The verses show outside things can't be directly perceived, not that there are none [1] |
+| Lusthaus | 2002 | A study of experience that sets aside what exists [1] |
+| Kellner and Taber | 2014 | Idealism: there is no evidence at all for external objects [1] |
+| Gold | 2021 | Idealism about appearances and causes, not about ultimate reality [2] |
+| Waldron | 2023 | A challenge to naive belief in what we perceive, not a new theory of what exists [5] |
+
+## How close is this to a simulation?
+
+Gold offers a version of the comparison, explaining the Yogacara view of the senses with a shared virtual-reality game. In such a game the computer tracks where everything is and then produces a view for each player. Each player seems to be in a world, and it is a trick of the software. [2] Gold adds:
+
+> "For the Yogācāra, our sensory experience is something like this." [2]
+
+The match is real. Both describe a world that is orderly, shared and able to affect you, in which the solid things you meet aren't what they seem. Gold's comparison helps explain a hard idea, but a game and the Yogacara account keep people's views in step in different ways.
+
+![On the left, one computer keeps a map of the world and sends the same tree to two players. On the right, two streams each ripen their own seeds into a tree, and the views match because of shared past actions.](rel-12-compare.svg "Where the game comparison stops. A game keeps one record that everyone's view comes from. The Yogacara account has no such record.")
+
+[Bostrom's simulation argument](phl-1-bostrom-multiverse.md) is the best-known modern case. It says that at least one of three things is true: almost no civilizations like ours reach a very advanced stage, almost none that do run many simulations of their ancestors, or we are almost certainly in one. In his picture there are builders, who are "like gods" to those inside, and there are computers, which can be entirely physical. [6]
+
+The Yogacara texts described here give no role to either. The store is a being's own stream, and what shapes the world is the past actions of the beings in it. The school's idea of mind also differs from Western ones such as Bishop Berkeley's perceiving souls, and the belief in God attached to those is generally foreign to Buddhism. [1] Nor do the texts offer a probability argument about how many worlds are artificial.
+
+The purpose differs too. A simulation story asks who is running the world and on what. Yogacara asks why we suffer and how to stop, and its answer is to transform the mind so that the mistaken split between self and world ends. [1, 3]
+
+Could someone add a computer underneath, holding the streams and their seeds? You can imagine it, but nothing in the texts calls for it and nothing would look different if it were there. Vasubandhu's own habit of dropping the unneeded middle step would cut against it. That is an extension of the reasoning, not a claim he or a modern scholar is reported here as making.
+
+Three popular shortcuts also go wrong. "It's all in your head" misses that there are many minds acting on each other, and that the readings disagree about whether anything lies beyond them. "Seeds are saved data" misses that they are the results of a being's own deeds, tied to karma. [1] "They described a computer world" puts the computer into texts that are about dreams, illusions, karma and atoms.
+
+## What you can fairly say
+
+Vasubandhu argued that a world can be orderly, shared and full of effects without matter behind it, and that ancient theories of matter didn't hold together. [1, 4] His school explained each mind's experience through its own stream of seeds, and agreement between minds through shared past actions. [1] Those are statements about what the texts teach. Whether the teaching is true is a separate question for philosophy.
+
+What stays open is how to read it: as a denial of matter, as a limit on what we can know, or as a study of how illusions arise, and whether consciousness is its final ground. [1, 2, 5]
+
+The link to simulation is weak. It is a good analogy for one feature, a shared world that isn't made of what it appears to be made of. It isn't evidence that we are in a simulation, because an ancient argument that the world *could* be appearance tells us nothing about whether a machine produces it. If you want to say that Buddhists asked long ago whether the solid world is what it seems, you're on firm ground. Saying they described a simulation adds a builder and a machine that the account doesn't have.
+
+The same question turns up in [other ancient traditions](phl-8-ancient-precursors.md), each with its own reasons for asking it.
+
+## Sources
+
+Much of this rests on two encyclopedia entries and one book excerpt, read in part. The Twenty Verses is quoted from a rendering that condenses the original, and the works of most scholars in the table are known here only through the encyclopedia entries.

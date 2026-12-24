@@ -2,10 +2,10 @@
 id: gli-16
 title: When does "I think I'm in a simulation" become a clinical symptom?
 covers: [gli-16, gli-17, mnd-12]
-updated: 2026-12-22
+updated: 2026-12-23
 phenomenon: {rating: Established, reason: "Clinicians have documented fabricated-world delusions, unreality feelings and game intrusions in many patients and surveys. Case numbers are small for the delusion, and what causes each is still studied."}
-link: {rating: None, reason: "These are findings about how brains and cultures produce the feeling that the world is staged or unreal. A real world and a simulated one would produce the same reports, so they favour neither."}
-art: {file: gli-16.svg, alt: "A lit frame with a small figure inside it, and four cameras pointing at the frame from the corners.", caption: "The belief at the centre of the Truman Show delusion: a life being filmed. Drawn to show the idea, not measured."}
+link: {rating: None, reason: "These are findings about how brains and cultures produce the feeling that the world is staged or unreal. A real world and a simulated one would produce the same reports, so they favor neither."}
+art: {file: gli-16.svg, alt: "A lit frame with a small figure inside it, and four cameras pointing at the frame from the corners.", caption: "The belief at the center of the Truman Show delusion: a life being filmed. Drawn to show the idea, not measured."}
 sources:
   1: {title: "The \"Truman Show\" delusion: psychosis in the global village (abstract via Europe PMC)", who: "Joel Gold and Ian Gold", year: 2012, url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:22640240%20AND%20SRC:MED&format=json&resultType=core", read: abstract}
   2: {title: "The Truman Show Delusion (summary of Gold and Gold, Psychology Today)", who: "Mark Griffiths", year: 2016, url: "https://www.psychologytoday.com/gb/blog/in-excess/201608/the-truman-show-delusion", read: full}
@@ -26,230 +26,159 @@ sources:
 ---
 ## Hook
 
-When the belief is fixed, can't be shaken by evidence, and comes with distress, fear or trouble living a normal life. Believing in the simulation argument as an idea isn't a symptom. Clinicians have documented a small number of patients who believed their lives were being filmed or staged, and many more people who feel the world is unreal without believing it. None of that tells us whether the world is real. [1, 9, 11]
+Some people have come to believe that their whole life is a television show, with hidden cameras filming them and everyone around them playing a part. [1, 2] Psychiatrists treat that as a symptom of serious illness.
 
-## Verdict
+Yet plenty of thoughtful, healthy people wonder aloud whether the world is a computer simulation. So where is the line between an idea you're entertaining and a belief that has taken hold of you? And do the patients' experiences tell us anything about whether the world is real?
 
-The clinical facts are solid. Gold and Gold described five patients in 2012 who believed their lives were broadcast as a reality show, and the AP reported they'd heard of about 50 more. [1, 2, 6] A separate research line found a milder "Truman" feeling in half of 26 people at high risk of psychosis. [4] Feelings of unreality are common: between 26% and 74% of people have a brief episode, and about 1% have the lasting disorder. [9, 10] Game intrusions are reported by most gamers surveyed. [12]
+## Holding an idea and being held by it
 
-What's thin is the simulation-specific part. I found one patient who believed they were in The Matrix, mentioned in passing by a psychologist in a 2008 news report, and no case series. [6] I found no study of how common simulation belief is, or whether it tracks psychosis. The one 2025 study on technology delusions doesn't mention simulation. [7] I opened a limited set of sources, so absence in this list isn't proof of absence in the literature.
+The simulation hypothesis is the idea that our world, including us, is a computer simulation run by someone else. Philosophers discuss it seriously. The best known example is Nick Bostrom's [simulation argument](phl-1-bostrom-multiverse.md), which says that at least one of three possibilities must be true, and only one of them is that we're almost certainly simulated. You can find that argument interesting, give it some odds, change your mind next week, and go to work as usual.
 
-On the simulation link I say None. These reports say how a brain under strain, or a culture full of screens, produces the sense of a staged world. They don't give a reason to think the world is staged. [My reasoning.]
+Now picture someone who is certain that the people in their own kitchen are actors. You show them evidence against it, and the evidence becomes part of the plot. Psychiatrists call a belief like this a delusion: a fixed belief that doesn't change in the face of conflicting evidence. [15] Delusions are one of the main signs of psychosis, a state in which a person loses touch with what's real.
 
-If this page is close to home, a doctor or a local crisis line is the right next step. Nothing here is a way to judge your own beliefs.
+Being fixed isn't the only thing clinicians look at. In practice they tend to call a belief delusional when it's plainly impossible, causes serious distress or takes over the person's thinking, especially if counter-evidence and argument don't move it. [15] A recent study of technology-related delusions also points to how much distress a belief causes, and how far the person thinks events are aimed at them in particular. [7]
 
-## The theory
+Strong beliefs can fall short of delusion. Psychiatry has long had a separate category, the overvalued idea, for a belief that comes to dominate someone's life without being a delusion. [13] Specialists who advise the courts also set apart beliefs that a person shares with others in their culture or subculture, however fiercely they're held. [14] That doesn't make every shared belief harmless, since the same authors note that such beliefs can drive violence. [14]
 
-Put as its supporters would, the idea runs like this. If the simulation hypothesis is a sober scientific idea, then people who report that the world is fake may not all be ill. Some may be noticing something that others miss. Psychiatry labels the report "delusion" because the belief seems impossible, but that depends on assuming the world is real.
+So the subject of a belief doesn't decide the matter. What counts is the grip it has, what it does to the person's life, and whether it's something their community holds or something built around them alone. Nothing in these definitions turns a philosophical argument you're still weighing into a symptom.
 
-A softer version says the clinical reports are a window on the brain's "realness" signal. In the unreality disorder, the senses work and the world still doesn't feel real. [11] That suggests realness is something the brain adds, and a simulation, if it existed, might exploit that. Supporters also point out that the Truman delusion, the Matrix patient and the unreal-world feeling all use the same picture: a made-up world with someone behind it. [3, 6]
+## The people who thought they were on a reality show
 
-Clinicians don't hold this view. The summary below is the case they would make against it. I've written both sides, because the first version is the one people ask about.
+In the 1998 film *The Truman Show*, Truman Burbank has been filmed since birth without knowing it. His town is a set and his friends and family are actors. [2, 6] Over the film he slowly works this out.
 
-## In plain words
+Two brothers, Joel Gold, a psychiatrist, and Ian Gold, a professor of philosophy and psychology, noticed patients describing something very like it. They called it the Truman Show delusion: the patient "believes that he is being filmed, and that the films are being broadcast for the entertainment of others". [1] Their 2012 paper described five men from psychiatric practice, three of whom mentioned the film by name. [2]
 
-Think of a smoke alarm. It's a useful sensor, and sometimes it goes off when nothing is burning. The sense that "something is wrong here, and it's about me" works like that. It normally fires when something odd happens. In some illnesses it fires constantly, and the mind then hunts for a story to explain the alarm. The story comes from whatever is around: spies in one decade, radios in another, cameras and reality television in this one. [3, 7]
+One believed the attacks of September 11 had been faked. He traveled to New York to see whether the Twin Towers were still standing, which to him would prove he was the star of a show. [2] Another planned to meet a woman at the top of the Statue of Liberty, who he expected would free him from "an extended network" of people taping him. [2] A third, a journalist, believed the news was made up for his amusement, and tried to get out of the hospital to check. [2]
 
-The analogy breaks in three places. An alarm has a single cause, and these experiences have several: psychosis, trauma, drugs, and heavy gaming each produce different versions. [1, 11, 12] A faulty alarm is a bad signal about a real house, while a delusion's content isn't a signal about anything outside the head. And a person can feel the world is unreal while knowing that it isn't, which is the usual case for the unreality disorder and not for the delusion. [11]
+These men weren't enjoying a sense of being famous. The second had attempted suicide three times, driven by low mood, hopelessness and his belief that he was being persecuted. [2] The Associated Press reported that one of Joel Gold's patients planned to take his own life if he couldn't leave his supposed reality show. [6]
 
-## Evidence for
+The five also didn't share one illness. Their diagnoses included schizophrenia, schizoaffective disorder, bipolar disorder and possible drug-induced psychosis. [2] "Truman Show delusion" names what the belief is about. It isn't a disease of its own, and it isn't listed in the DSM, the American manual of psychiatric diagnoses. [16]
 
-This panel holds what supports the claim that fabricated-world beliefs are a real, recognised clinical thing, and the best case for a link to simulation talk.
+The number of cases is small. After the brothers began speaking about their patients, they heard of about 50 more people with similar symptoms, according to a 2008 news report, though that isn't the same as 50 examined and published cases. [6] In 2014 a team in Milan described a man who believed hidden cameras recorded his life for a television show and that his parents were actors. To their knowledge it was the first such case reported outside English-speaking countries. [5]
 
-### A documented delusion with a name
+## How a strange feeling can turn into certainty
 
-Joel Gold and Ian Gold wrote up patients who "believes that he is being filmed, and that the films are being broadcast for the entertainment of others". [1] They described five short cases from their own practices. One believed the 9/11 attacks were fabricated and travelled to New York to see whether the Twin Towers still stood. Another planned to meet a woman at the Statue of Liberty to be freed from "an extended network" taping him. A third, a journalist, believed the news was written for his amusement and tried to escape the ward to check. [2] The AP reported one patient planned to take his own life if he couldn't leave his supposed reality show. [6]
+A delusion like this doesn't always arrive fully formed. In 2008 a London team, led by the psychiatrist Paolo Fusar-Poli, described a 26-year-old postman who felt that something subtle was going on around him, which others knew about and he didn't. People seemed to be acting. [3]
 
-### A milder form shows up before illness
+He also "had a sense the world was slightly unreal, as if he was the eponymous hero in the film". [3] But he wasn't sure. The team wrote:
 
-In 2008 Fusar-Poli and colleagues described a 26-year-old man who felt "the world was slightly unreal, as if he was the eponymous hero in the film". They wrote that "At no point did his conviction reach delusional intensity", and over nine months it became delusional and he was diagnosed with schizophrenia. [3] They called the cluster "Truman syndrome" and noted it's a common complaint at an early-psychosis clinic. [3] A 2016 follow-up of 26 high-risk people and 14 controls found the symptoms in 50% of the high-risk group and none of the controls. [4]
+> "At no point did his conviction reach delusional intensity." [3]
 
-### It has been seen outside the English-speaking world
+He did meet the clinic's criteria for being "at risk", a state they put at a 25 to 45% chance of developing psychosis within a year. [3] Over the next nine months his preoccupation grew into delusions, along with badly disordered thinking, and he was diagnosed with schizophrenia. The picture below follows him.
 
-D'Agostino and colleagues in Milan reported a patient who believed hidden cameras recorded his life for a television show, and that his parents were actors. They call it the first such case outside English-speaking countries. [5]
+![Three cards in order. At the clinic the man feels something is going on and the world is slightly unreal, but is not fully convinced. Over nine months delusions set in and he is diagnosed with schizophrenia. After treatment the delusions resolve but he cannot return to work.](gli-16-london-case.svg "One patient's course, from a suspicion to a delusion and then treatment. The bars showing how sure he was are a simplified diagram, not a measurement.")
 
-### Unreality feelings are common and measured
+Medication cleared the delusions and the disordered thinking, though he still couldn't return to work. [3]
 
-Hunter and colleagues' review found 26% to 74% of people have transient depersonalisation or derealisation at some point, and 1.2% to 2.4% have current clinically significant symptoms in community surveys. [9] A 2022 review of 23 papers puts the disorder at 0% to 1.9% of the general population, and says it's "around 1%". [10] It's more common in young adults and in people who experienced interpersonal abuse. [10] People describe the world as "dreamlike, empty, lifeless, or visually distorted". [11]
+The London team named this cluster of early experiences "Truman syndrome" and said it was a common complaint at their clinic for people who might be in the early stage of schizophrenia. [3] Note the difference from the Golds' patients. The syndrome is the unsettled, searching feeling, and the delusion is the settled answer.
 
-### Game intrusions
+Their explanation goes like this. First, ordinary things start to feel changed and loaded with meaning. Then the mind searches for what the meaning is, and in this man's case the search ended at "I'm in a film". [3] Researchers call that first step aberrant salience: things that should be background start to feel as if they matter enormously. It's a theory of how delusions form, and one case can't prove it.
 
-Game transfer phenomena are intrusions such as thoughts, images or automatic actions linked to a video game. Ortiz de Gortari and Gackenbach say the share of players who have had at least one is estimated at 82% to 96% in earlier international studies of more than 6,000 people. [12] In their own sample of 343 students who played games, 91.4% had experienced one. [12] They sit on a continuum from everyday mental imagery to the unusual experiences "commonly linked with psychopathology". [12]
+A smoke alarm is a rough comparison. It should sound when something is wrong, and if it sounds all the time you'll go looking for a fire that would explain it. The comparison stops working quickly, though, because these experiences have many causes and a smoke alarm has a simple job.
 
-### Delusion content follows the culture
+One small study has looked at how common the feeling is. Luis Madeira and colleagues assessed 26 people at very high risk of psychosis and 14 matched people who weren't. Half of the high-risk group had Truman symptoms and none of the comparison group did. [4] The authors call the study exploratory, so it suggests a pattern and doesn't settle a rate. [4]
 
-Burns and colleagues reviewed 228 adults with psychosis treated between 2016 and 2024. Over half (51.7%) had delusions involving technology, and the odds of that rose about 15% for each year of admission. [7] The authors conclude that the internet and new technologies are "increasingly salient in delusional frameworks". [7]
+## The story borrows from whatever is on the screens
 
-### The strongest case for a simulation link
+If the film gave the delusion its name, did it cause it? Ian Gold told the Associated Press that reality television doesn't make healthy people delusional, though it seemed possible to him that people who would become ill might do so faster or in a different way. [6] Vaughan Bell, a psychologist who has researched internet-related delusions, put it this way: "I don't think that popular culture causes delusions", while adding that delusions can only be fully understood in the light of the wider culture. [6]
 
-This is my construction. The Matrix patient, the Truman patients and the unreality disorder all show minds reaching for the same picture of a made-up world with a hidden author. If simulation talk is spreading, more people may reach for it. And the unreality disorder shows the sense of realness can fail while the senses work, which is the premise a simulation-minded reader would find most interesting. [6, 11]
-
-## Evidence against
-
-This panel holds the case that these are ordinary clinical and cultural findings, and the places where the story is weaker than it sounds.
-
-### The plain explanation
-
-Gold and Gold's own conclusion cuts against a special "simulation" reading. They write that "Delusions are both variable and stable": particular ideas follow the culture, but the broad categories stay stable across time and culture. [1] The Truman delusion is the old persecutory and grandiose delusion in modern dress. The 2025 study says it "can be considered persecutory, grandiose and referential". [7] The five patients also had different diagnoses: schizophrenia, schizoaffective disorder, bipolar disorder and a drug-related psychosis among them. [2] So there's no single "Truman illness".
-
-### Culture shapes content and doesn't cause the illness
-
-Ian Gold said reality television doesn't make healthy people delusional, though people who would become ill might become ill faster or differently. [6] The psychologist Vaughan Bell, who mentioned the Matrix patient, is quoted: "I don't think that popular culture causes delusions". [6] Griffiths summarises the same view: watching reality television doesn't cause psychosis, but people with an underlying illness may take on familiar themes. [2]
-
-### The simulation-specific evidence is thin
-
-The only Matrix patient I found is a single passing mention by a psychologist in a news story, not a published case. [6] The 2025 technology-delusion study, the best recent dataset I opened, doesn't mention simulation or The Matrix. [7] That's a retrospective review of one academic centre's notes, with no standard interview scales, and the authors say greater staff awareness over the years may have raised how often technology was asked about. [7] So the rise could partly be clinicians looking harder. A news report on the study repeats its main numbers and the history of delusion content shifting with radio, television and the internet. [8] I didn't open the many 2025 and 2026 reports about delusions involving AI chatbots, so I say nothing about them beyond that they exist.
-
-### The unreality feeling isn't a belief
-
-In depersonalisation and derealisation, patients "display intact reality testing". [11] One said, "I was not crazy because I knew that something was not right". [11] That's the opposite of the Truman delusion, where the person is sure. Calling the unreality disorder "seeing through the simulation" gets the experience wrong. The simulation language is a way of describing distress, and it's the patient's metaphor. [11] My reading from the sources: the feeling that the world isn't real is a symptom, and it doesn't produce a belief that it isn't.
-
-### Game intrusions are learned, and mostly harmless
-
-The authors say these experiences are "relatively common and not necessarily negative", though some players report distress. [12] Higher odds were linked to fantasy proneness, neuroticism and problematic gaming, which fits learned habit and imagery, and the figures come from people who chose to answer a survey about gaming. [12] The paper doesn't link them to belief in a simulation. My reasoning: seeing a health bar after six hours of play doesn't tell us the world is a game, any more than hearing a tune stuck in your head tells us the world is a radio.
-
-### The strongest case against a simulation link
-
-Everything here is an effect inside a brain or a culture. A real world would produce Truman patients, because the delusion follows the media people watch. A simulated world would too. A test would be a delusion or perception report that carried information about the world that the patient couldn't have had, and none has been documented. [My reasoning.]
-
-## Existing studies
-
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Fusar-Poli and others [3] | 2008 | Single case report, early-psychosis clinic | 1 patient | Truman-themed unreality feeling before delusions; later schizophrenia | Single case |
-| Gold and Gold [1, 2] | 2012 | Case series from own practices | 5 patients | Fabricated-world delusion; diagnoses differ across patients | No outside replication found |
-| D'Agostino and others [5] | 2014 | Single case report, Milan | 1 patient | Same delusion seen outside English-speaking countries | Single case |
-| Madeira and others [4] | 2016 | Interviews and scales in high-risk clinics | 26 high-risk, 14 controls | Truman symptoms in 50% of high-risk, none in controls | Not found; small |
-| Burns and others [7] | 2025 | Retrospective chart review, one academic centre | 228 adults | 51.7% had technology delusions; odds up about 15% per year | Single study |
-| Hunter and others [9] | 2004 | Systematic review | Many surveys | Transient unreality 26% to 74% lifetime; 1.2% to 2.4% current in community surveys | Review of many |
-| Yang and others [10] | 2022 | Systematic review | 23 papers | 0% to 1.9% in the general population; 5% to 20% in outpatients; 17.5% to 41.9% in inpatients | Review of many |
-| Ortiz de Gortari and Gackenbach [12] | 2021 | Online survey | 343 students | 91.4% had game transfer phenomena | Earlier studies cited with 82% to 96% |
-
-The Truman delusion rests on case reports and one small pilot. Prevalence for the unreality disorder is better established. For sample sizes the abstract didn't give, I've left it out. The Truman delusion has no published prevalence figure that I found.
-
-## What people get wrong
-
-### "Believing in the simulation hypothesis is a mental disorder"
-
-No source I opened says that. Delusion is described as a fixed belief that isn't open to change given conflicting evidence. [15] The Truman and Matrix patients were distressed and often unwell in other ways. [2, 6] Holding a philosophical argument is a different thing from a fixed belief that causes distress. A belief that others in a person's cultural or subcultural group share is treated as different from a delusion in the forensic-psychiatry literature, and psychiatry has long kept a separate category, the overvalued idea, for strong beliefs that fall short of delusion. [13, 14]
-
-### "The Truman Show delusion is an official diagnosis"
-
-Wikipedia says it isn't listed in the DSM. [16] Gold and Gold called it a delusion, not a disease, and the patients' underlying diagnoses varied. [1, 2]
-
-### "Truman patients have been seeing through the illusion"
-
-The patients believed things that were checkable, such as cameras or the Twin Towers, and tested them by travelling to check. [2] The delusions fell when the illness was treated in at least one case. [3] They don't hold up as hidden knowledge.
-
-### "The film caused it"
-
-Ian Gold, as the AP reports him: reality television doesn't make healthy people delusional. [6] The name is a label taken from the film. My reading: the film gave patients a ready story, the way radios and satellites did before it. [6, 7]
-
-### "Everyone with derealisation thinks the world is fake"
-
-Most people with it know the world is real and say it feels unreal. [11] Brief episodes are common and not a sign of illness. [9]
-
-## People and story
-
-Joel Gold is a psychiatrist and Ian Gold a philosophy and psychology professor, and they're brothers. [6] The AP says they began presenting their five patients at medical schools in 2006, and after word spread in 2008 they heard of about 50 more with similar symptoms. [6] Their 2012 paper is the standard reference. [1] A few months before the AP report, a London team had described the milder "Truman syndrome" in a young postman, four years before the Golds' paper appeared. [3, 6]
-
-Neither group had the field to themselves. In the Golds' account, Fusar-Poli's report was the only earlier mention they found. [2] D'Agostino's 2014 Milan case came next. [5] The Matrix patient appears only as an aside from Vaughan Bell. [6]
-
-Anthony David and Elaine Hunter at University College London are behind the unreality reviews. [9, 10] Angelica Ortiz de Gortari has led the game transfer work. [12]
-
-## Existing media
-
-I haven't watched or read any of these. What I know is from the sources above and Wikipedia, which are not evidence. [16]
-
-The Truman Show (1998, directed by Peter Weir) gave the delusion its name. The Matrix (1999) is the film patients and the public link to simulation. Both are covered in popular articles that quote the Golds, such as the AP report and the Psychology Today summary. [2, 6] Overdone: "Truman syndrome is spreading" and the idea that films cause illness. What I didn't find is a piece that sets the Truman delusion, the unreality disorder and game intrusions side by side with the philosophical argument and explains why each is different.
-
-## What would prove it wrong
-
-### Already tried
-
-- Look for the Truman symptoms in healthy people. In the 2016 pilot none of the 14 controls had them. [4]
-- Check whether the Truman delusion is its own illness. The five patients had different diagnoses, and the authors place it among known delusion categories. [1, 2]
-- Check whether technology delusions are rising. In 228 patients the answer is yes, with caveats. [7]
-
-### Not yet run
-
-- A study counting simulation themes in delusions across years, since the 2003 simulation argument and the 2010s boom. I found none. [My suggestion.]
-- A survey of how many people hold the simulation hypothesis and how many of them report distress, with a comparison group. I found none.
-- A larger replication of the Truman-symptom pilot. Madeira's is 26 high-risk people. [4]
-- A check on whether game transfer phenomena predict later unreality feelings or glitch reports, as the topics file asks. [My suggestion; none found.]
-
-## Rabbit holes
-
-- Why do delusions keep their form but swap content? Gold and Gold build their cognitive-theory argument on this. [1]
-- If the Truman delusion is a story built to explain a feeling that the ordinary is changed, what is it about the felt alarm that needs a story? Fusar-Poli's team link it to "aberrant salience". [3]
-- The unreality disorder's brain findings sit in the stress response and in large-scale networks. [11] See [MND-12](../topics/mind-and-perception.md#mnd-12) for the topic entry and [MND-11](mnd-11-brain-edits-time.md) for where the brain's timing patches fit.
-- The overlap between "hallucination-like" and "everyday" for game intrusions suggests a spectrum. [12]
-- Mandela effects, déjà vu and other glitch reports are covered at [GLI-1](gli-1-mandela-effect.md).
-- Hypotheses A and B: nothing here bears on either. The loose parallel, my speculation, is that an AI chatbot answering a user's delusion is a new way for a story to find a person. See [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md) and [hypothesis B](../topics/hypothesis-b-thinking-in-words.md).
-
-## Content kit
-
-### 60-second script
-
-Some people believe their life is a TV show. [1]
-
-Psychiatrists Joel and Ian Gold described five patients in 2012. They believed hidden cameras were filming them for an audience. [1, 2]
-
-It isn't a simulation, and it isn't an official diagnosis. The five patients had different illnesses. [2, 16]
-
-A milder version, a sense that the world is slightly unreal, turned up in half of a small group of people at high risk of psychosis. [4]
-
-Feeling the world is unreal is common. Up to three in four people have a brief episode, and about one in a hundred has it long-term. [9, 10]
-
-Believing the simulation argument isn't a symptom. A fixed, distressing belief that won't move is something else. [15]
-
-So these reports tell us about brains and culture, not about the world.
-
-### Slide outline
-
-1. Title over a lit frame and four cameras
-2. The question: when is the belief a symptom?
-3. The Truman Show delusion: five patients [1, 2]
-4. The milder sign before illness [3, 4]
-5. Unreality feelings: common brief, rare lasting [9, 10]
-6. Game intrusions: 82% to 96% [12]
-7. Delusion content follows the culture [7]
-8. Belief against delusion: conviction, distress, culture [14, 15]
-9. What nobody has measured: simulation themes
-10. Rating: Established, simulation link None
-
-### Short quotes
-
-Each was matched against its source by the page checker.
+The Golds' own conclusion is that:
 
 > "Delusions are both variable and stable" [1]
 
-> "At no point did his conviction reach delusional intensity" [3]
+The particular idea changes with the culture, and the broad types stay the same across time and place. [1] Someone's conviction that they're being targeted is the stable part. What they think is targeting them is the variable part. Radio and television brought patients who believed the sets were sending them thoughts or controlling them, and smartphones brought new versions. [8]
 
-> "I don't think that popular culture causes delusions" [6]
+![The same worry, that someone is getting at me, told three ways: a radio or TV set sending thoughts, hidden cameras filming a show, and a hacked phone.](gli-16-new-stories.svg "The underlying type of belief lasts while its details follow the technology of the day. The wording in the boxes is illustrative, not quoted from patients.")
 
-> "increasingly salient in delusional frameworks" [7]
+In this view the Truman delusion is a modern form of familiar ones. A 2025 study says it "can be considered persecutory, grandiose and referential": someone is out to get me, I'm extraordinarily important, and events are about me. [7]
 
-> "intact reality testing" [11]
+That study, by Alaina Burns and colleagues, went through the records of 228 adults with psychosis seen at one large medical center from 2016 to 2024. Of those, 201 had described delusional ideas, and about half of the 201 (104 people, or 51.7%) mentioned new technologies in them. The most common theme was that a computer, phone or WiFi had been hacked. [7]
 
-> "relatively common and not necessarily negative" [12]
+The share also rose over time. For each later year of admission, the odds that a person's delusions involved technology were about 15% higher. [7] The margin of error is wide, running from a barely detectable rise to about 31% a year. [7] The authors conclude that the internet and new technologies are "increasingly salient in delusional frameworks". [7]
 
-### Visual ideas
+Part of the rise could be doctors looking harder. The researchers were reading old treatment notes, no standard interview had been used, and staff may have asked about technology more often as the years went on. [7]
 
-- The lit frame and cameras picture at the top. Drawn for this project, so it's free to use.
-- A bar from 0% to 100% showing "about 1% have the disorder" against "26% to 74% have a brief episode" [9, 10]. Needs drawing.
-- A line from 2016 to 2024 showing the Burns trend [7]. Needs drawing; the journal's figure belongs to the publisher.
-- Film stills belong to their studios. Don't use them.
+The study says nothing about simulations or *The Matrix*, the 1999 film in which the everyday world is a computer-generated fake. [7] The one example of a simulation-style delusion here is a passing remark from Bell, who said a former patient of his believed he was in the virtual-reality universe of that film. [6] A single remark in a news story tells us such a belief can occur, and nothing about how often.
 
-## Sources and gaps
+## Feeling that the world is unreal without believing it
 
-What I couldn't open or settle:
+There's a very different experience that uses the same words. A person looks around and everything seems flat, distant or like a dream, or they seem to be watching themselves from outside. Yet they know the world is real and that something has gone wrong with how it feels.
 
-- PubMed pages returned a cookie wall, so the Gold and Gold 2012 paper, the Hunter 2004 paper and the Madeira 2016 paper were read as abstracts through Europe PMC's search tool. The Golds' paper is behind a paywall, and the case details come from Griffiths' summary in Psychology Today, which I read in full.
-- The APA Monitor page and the 2026 JMIR Mental Health review of technology delusions returned too little text to read. The JMIR review might contain simulation-specific cases I couldn't check.
-- I found no published case series of Matrix-themed delusions. The one patient is an aside in a 2008 news report. A 2001 case report titled "Computer game delusions" turned up in searches and wasn't opened.
-- I found no study of how common simulation belief is, or how it relates to psychosis. This is a gap in what I opened, not proof none exists.
-- Reports and preprints on delusions linked to AI chatbots turned up in searches in 2025 and 2026 and weren't opened or cited. They would be the best place to look for a change in delusion content after 2022.
-- The Golds' prevalence ("several hundred cases") appears in Wikipedia and search summaries. I couldn't trace it to an opened source, so I don't state it.
-- I didn't open the DSM. The culture-shared-belief point comes from two psychiatry sources. Murphy's review was read in part. Its brain-mechanism section I only skimmed, so the page doesn't describe the mechanism beyond what the abstract says.
-- Replication: none of the Truman findings has a replication I could find. The unreality prevalence comes from reviews and is better established.
+The first kind of feeling, aimed at the world, is called derealization, and the second, aimed at the self, is depersonalization. They usually come together. One review describes the surroundings as perceived as "dreamlike, empty, lifeless, or visually distorted". [11]
+
+Brief spells are common. A 2004 review found that between 26% and 74% of people have at least one at some point in their lives, a wide range partly because studies define and count it differently. [9] A lasting form that causes real trouble, called depersonalization-derealization disorder, is much rarer. The same review found that about 1% to 2% of people in population surveys had symptoms serious enough to matter clinically. [9] A 2022 review of 23 studies found rates from 0% to 1.9% in the general population, and summed it up as around 1%. [10]
+
+![Two grids of 100 dots. For a brief spell of unreality, 26 dots are solid and up to 74 are ringed. For the lasting disorder, about 1 dot is filled.](gli-16-how-common.svg "A passing spell of unreality is common and the lasting disorder is rare. The wide range on the left reflects disagreement between studies.")
+
+The disorder often continues for months or years and can badly affect work and social life. [11] It turns up more in adolescents and young adults and in people with other mental health conditions, and there's a possible link with abuse by other people. [10]
+
+What separates it from psychosis is that these patients "display intact reality testing". [11] In plain terms, they can still check a feeling against the facts. One patient said, "I was not crazy because I knew that something was not right". [11]
+
+People with this disorder may reach for images like screens or games to describe it. Reading that as "seeing through the simulation" gets the experience backwards, because they're reporting that something is wrong with their perception, not announcing a discovery about the world.
+
+## When games leak into daily life
+
+Video games offer a milder version of the world looking wrong. After playing, someone might see shapes from the game, hear its sounds, keep replaying it in their head, or catch themselves reacting to real things as if they were still playing. [12] Researchers call these game transfer phenomena.
+
+They're very common among players. The psychologist Angelica Ortiz de Gortari's earlier international surveys, covering more than 6,000 people, estimated that 82% to 96% had experienced at least one. [12] In a 2021 study by Ortiz de Gortari and Jayne Gackenbach of 343 university students who played games, the figure was 91.4%. [12]
+
+Those students received course credit for taking part in an online survey, so they may not stand for all players. [12] The authors describe the experiences as "relatively common and not necessarily negative", although some players have reported distress. [12] They range from ordinary things, like an image stuck in your mind, toward experiences more often linked with mental illness. [12]
+
+Men, people prone to vivid fantasy, people who score high on neuroticism (a tendency to worry and feel negative emotions) and people with problem gaming were more likely to report them. [12] That fits habit and imagination. A game shape appearing after hours of play doesn't show the world is a game, any more than a tune stuck in your head shows the world is a radio. The study doesn't connect these experiences to any belief about simulations.
+
+## So where is the line?
+
+Put the four cases next to each other and two questions separate them. Does the world seem changed to the person? And are they sure it's fake, whatever anyone shows them?
+
+![A table of four cases. Someone weighing the simulation argument needs no strange feeling and is open to argument. Someone with the unreality disorder finds the world changed but knows it is real. Someone with Truman syndrome finds it changed and is not fully sure. Someone with the Truman Show delusion finds it changed and is sure.](gli-16-where-line.svg "The same word, unreal, covers very different states. A simplified guide, not a way to diagnose anyone.")
+
+The person weighing Bostrom's argument is doing philosophy. The person with the unreality disorder is suffering, and knows the world is real. The person with early warning signs is unsettled and searching for an explanation. The person with the delusion has found one and can't let go of it.
+
+Real people don't always sit neatly in one row, as the postman who moved from the third to the fourth shows. If this is close to home, for you or someone you know, a doctor is the right next step, and a local crisis line if there's any risk of harm. A table can't assess anyone.
+
+## Could any of this be evidence of a simulation?
+
+Someone could argue that it might. Psychiatry calls "the world is staged" a delusion because it assumes the world is real. If the simulation hypothesis is a serious possibility, maybe a few of the people reporting a fake world are noticing something the rest of us miss. And the unreality disorder shows that the sense of realness can fail while you're still seeing and hearing the world, so perhaps that sense is something added on top, which a simulation could get wrong.
+
+The second point is interesting as a fact about minds. It suggests that perceiving a thing and feeling that it's real can come apart. But a feeling generated by a brain can misfire for reasons inside the brain, whether or not that brain sits in a simulation.
+
+The first point runs into what the patients actually believed. Their claims were about cameras, actors and faked news, things that could in principle be checked, and two of the men described here set out to check. [2] In the London case the belief faded with treatment. [3] None of the reports contains something the person couldn't have known and that later proved true.
+
+The deeper problem is that a report of a staged world is just what you'd expect either way. A real world with television in it can produce a man who believes he's on television. A simulated copy of that world could too. When an observation is equally likely under both ideas, it can't help you choose between them.
+
+![A real world and a simulated world both lead to a brain under strain in a culture full of screens, which gives the same report: my life is being staged.](gli-16-two-worlds.svg "Both kinds of world would produce the same report, so the report doesn't favor either one. A diagram of the argument, not data.")
+
+You could rescue the idea by saying that the simulators cause these experiences, or let some people glimpse the truth and then discredit them. Nothing rules that out, but it predicts nothing that would look different from ordinary illness. A possibility like that isn't evidence.
+
+What would count is a report that carried real information about the world which the person had no ordinary way of getting, checked under controlled conditions. None of the studies here reports anything of the kind.
+
+Several ordinary questions could be tested and, as far as these studies go, haven't been answered. How often do delusions use simulation themes, and has that changed since Bostrom's 2003 argument became well known? Do people who find the hypothesis convincing report more distress than similar people who don't? Does the Truman symptom result hold in a larger group? Each would teach us about people and culture, and none would show what the world is made of.
+
+## The studies side by side
+
+| Year | Who | What they did | What they found | Original or repeat |
+|---|---|---|---|---|
+| 2004 | Hunter and others [9] | Reviewed earlier surveys of unreality feelings | Brief spells in 26% to 74% of people; clinically significant symptoms in about 1% to 2% | Review of many studies |
+| 2008 | Fusar-Poli and others [3] | Described one patient in an early-psychosis clinic | Truman-like feeling before delusions and schizophrenia | Single original case |
+| 2012 | Gold and Gold [1, 2] | Described patients from psychiatric practice | Five men with the reality-show delusion and differing diagnoses | Original case series |
+| 2014 | D'Agostino and others [5] | Described one patient in Milan | The same theme outside English-speaking countries | Single case in a new place |
+| 2016 | Madeira and others [4] | Assessed 26 high-risk people and 14 others | Truman symptoms in half of the high-risk group and none of the others | Small exploratory study |
+| 2021 | Ortiz de Gortari and Gackenbach [12] | Surveyed 343 student gamers online | 91.4% had game transfer experiences | In line with earlier work by one of the same authors |
+| 2022 | Yang and others [10] | Reviewed 23 studies of the unreality disorder | Around 1% of the general population | Review of many studies |
+| 2025 | Burns and others [7] | Read records of 228 adults with psychosis | About half of those with delusions mentioned technology, rising by year | Single original study |
+
+## What we know and what we don't
+
+It's well established that some people hold a fixed, distressing belief that their life is staged, that many more have felt the world turn unreal while knowing it isn't, and that most gamers surveyed have had a game intrude on ordinary life. It's also well supported that the details of delusions follow the surrounding culture.
+
+Much less is known about the Truman delusion itself. It rests on a handful of published cases and one small study, with no figure for how common it is. Why one person's strange feeling hardens into certainty and another's passes is still being studied. And the research described here hardly touches simulation beliefs at all.
+
+Holding the simulation hypothesis as an open question isn't a symptom. A belief becomes a clinical concern when it stops responding to evidence, causes distress or starts running the person's life, and that judgment belongs to a clinician who knows the person.
+
+For the question of whether the world is simulated, these findings offer no support either way. They show how a brain under strain, or a culture full of screens, can produce the sense of a staged world. A real world and a simulated one would both produce that sense.
+
+If you're struggling or thinking about ending your life, help is available. In the US, call or text 988. Elsewhere, findahelpline.com lists free services by country.
+
+## Sources
+
+Several papers, including the Golds' 2012 article, could be read only as short summaries, so the details of their five patients come from a secondary account. [1, 2] This is also not a full survey of the medical literature, and newer work on delusions involving AI chatbots isn't covered.

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes mnd-5-s1-d{0%,8%{stroke-dashoffset:1}60%,95%{stroke-dashoffset:0}100%{stroke-dashoffset:0}}
+.mnd-5-s1-d{stroke-dasharray:1;animation:mnd-5-s1-d 8s linear infinite}
+@keyframes mnd-5-s1-f{0%,58%{opacity:0}68%,100%{opacity:1}}
+.mnd-5-s1-f{animation:mnd-5-s1-f 8s linear infinite}
+}</style>
+<text x="20" y="30" text-anchor="start" fill="#fff" font-weight="bold">Step 1. The sleeper signals from inside the dream</text><rect x="30" y="110" width="180" height="140" rx="10" style="fill:#2e2870" stroke="#c4bdf3" stroke-width="3"/><text x="120" y="188" text-anchor="middle" fill="#fff" >Researchers</text><circle cx="780" cy="180" r="62" style="fill:#2e2870" stroke="#c4bdf3" stroke-width="4"/><path d="M759 176q8 8 16 0" stroke="#c4bdf3" stroke-width="3" style="fill:none"/><path d="M785 176q8 8 16 0" stroke="#c4bdf3" stroke-width="3" style="fill:none"/><path d="M771 194h18" stroke="#c4bdf3" stroke-width="3"/><text x="780" y="285" text-anchor="middle" fill="#c4bdf3" >Sleeper in REM sleep</text><path class="mnd-5-s1-d" pathLength="1" d="M690 180 L640 180 L610 180 L593 130 L576 230 L568 180 L556 180 L539 130 L522 230 L513 180 L501 180 L484 130 L467 230 L459 180 L230 180" stroke="#ffc62e" stroke-width="5" stroke-linejoin="round" style="fill:none"/><path d="M230 180l18 -10v20z" style="fill:#ffc62e"/><text x="450" y="85" text-anchor="middle" fill="#c4bdf3" >Electrodes pick up the eye movements</text><g class="mnd-5-s1-f"><text x="450" y="295" text-anchor="middle" fill="#ffc62e" >"I know I'm dreaming"</text></g>
+</svg>

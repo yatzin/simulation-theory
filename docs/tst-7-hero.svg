@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="sans-serif" font-size="22">
+<line class="a-draw" pathLength="1" x1="40" y1="340" x2="760" y2="340" stroke="#6f63cf" stroke-width="3"/>
+<g stroke="#c4bdf3" stroke-width="5" fill="none" stroke-linecap="round" class="a-fade" style="--d:.4s"><circle cx="130" cy="222" r="16" fill="#c4bdf3" stroke="none"/><path d="M130 240v55M130 295l-18 42M130 295l18 42M104 274l26 -22l26 22"/></g>
+<g stroke="#c4bdf3" stroke-width="5" fill="none" stroke-linecap="round" class="a-fade" style="--d:.4s"><circle cx="270" cy="222" r="16" fill="#c4bdf3" stroke="none"/><path d="M270 240v55M270 295l-18 42M270 295l18 42M244 274l26 -22l26 22"/></g>
+<g stroke="#c4bdf3" stroke-width="5" fill="none" stroke-linecap="round" class="a-fade" style="--d:.4s"><circle cx="530" cy="222" r="16" fill="#c4bdf3" stroke="none"/><path d="M530 240v55M530 295l-18 42M530 295l18 42M504 274l26 -22l26 22"/></g>
+<g stroke="#c4bdf3" stroke-width="5" fill="none" stroke-linecap="round" class="a-fade" style="--d:.4s"><circle cx="670" cy="222" r="16" fill="#c4bdf3" stroke="none"/><path d="M670 240v55M670 295l-18 42M670 295l18 42M644 274l26 -22l26 22"/></g>
+<g stroke="#ffc62e" stroke-width="5" fill="none" stroke-linecap="round" class="a-fade" style="--d:.7s"><circle cx="400" cy="222" r="16" fill="#ffc62e" stroke="none"/><path d="M400 240v55M400 295l-18 42M400 295l18 42M374 274l26 -22l26 22"/></g>
+<g class="a-fade" style="--d:1s" fill="#8f86d6"><circle cx="360" cy="90" r="34"/><circle cx="402" cy="72" r="46"/><circle cx="446" cy="92" r="32"/><rect x="326" y="86" width="152" height="40" rx="20"/></g>
+<line class="a-draw" pathLength="1" style="--d:1.3s" x1="345" y1="150" x2="337" y2="178" stroke="#c4bdf3" stroke-width="4" stroke-linecap="round"/>
+<line class="a-draw" pathLength="1" style="--d:1.6s" x1="332" y1="292" x2="324" y2="320" stroke="#c4bdf3" stroke-width="4" stroke-linecap="round"/>
+<line class="a-draw" pathLength="1" style="--d:1.3s" x1="372" y1="140" x2="364" y2="168" stroke="#c4bdf3" stroke-width="4" stroke-linecap="round"/>
+<line class="a-draw" pathLength="1" style="--d:1.3s" x1="399" y1="150" x2="391" y2="178" stroke="#c4bdf3" stroke-width="4" stroke-linecap="round"/>
+<line class="a-draw" pathLength="1" style="--d:1.3s" x1="426" y1="140" x2="418" y2="168" stroke="#c4bdf3" stroke-width="4" stroke-linecap="round"/>
+<line class="a-draw" pathLength="1" style="--d:1.3s" x1="453" y1="150" x2="445" y2="178" stroke="#c4bdf3" stroke-width="4" stroke-linecap="round"/>
+<line class="a-draw" pathLength="1" style="--d:1.6s" x1="440" y1="292" x2="432" y2="320" stroke="#c4bdf3" stroke-width="4" stroke-linecap="round"/>
+<g class="a-fade" style="--d:1.9s"><text x="400" y="385" fill="#c4bdf3" text-anchor="middle">Rain that falls on only one person</text>
+</g>
+</svg>

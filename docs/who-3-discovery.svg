@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+.dc-s1{animation:dc-k1 10s linear infinite}
+@keyframes dc-k1{0%,18%{opacity:0}25%,100%{opacity:1}}
+.dc-s2{animation:dc-k2 10s linear infinite}
+@keyframes dc-k2{0%,36%{opacity:0}43%,100%{opacity:1}}
+.dc-s3{animation:dc-k3 10s linear infinite}
+@keyframes dc-k3{0%,54%{opacity:0}61%,100%{opacity:1}}
+}</style>
+<g><rect x="220" y="15" width="360" height="72" rx="12" fill="none" stroke="#6f63cf" stroke-width="2"/><text x="400" y="45" text-anchor="middle" fill="#fff">Run a world to study</text><text x="400" y="71" text-anchor="middle" fill="#fff">how real history goes</text></g>
+<g class="dc-s1"><path d="M400 93V114M391 105L400 115L409 105" fill="none" stroke="#c4bdf3" stroke-width="3"/><rect x="220" y="120" width="360" height="72" rx="12" fill="none" stroke="#6f63cf" stroke-width="2"/><text x="400" y="150" text-anchor="middle" fill="#fff">The people inside find</text><text x="400" y="176" text-anchor="middle" fill="#fff">out they're simulated</text></g>
+<g class="dc-s2"><path d="M400 198V219M391 210L400 220L409 210" fill="none" stroke="#c4bdf3" stroke-width="3"/><rect x="220" y="225" width="360" height="72" rx="12" fill="none" stroke="#6f63cf" stroke-width="2"/><text x="400" y="255" text-anchor="middle" fill="#fff">Their history stops</text><text x="400" y="281" text-anchor="middle" fill="#fff">looking like real history</text></g>
+<g class="dc-s3"><path d="M400 303V324M391 315L400 325L409 315" fill="none" stroke="#c4bdf3" stroke-width="3"/><rect x="220" y="330" width="360" height="72" rx="12" fill="none" stroke="#f2c14e" stroke-width="2"/><text x="400" y="360" text-anchor="middle" fill="#f2c14e">The run is less useful</text><text x="400" y="386" text-anchor="middle" fill="#f2c14e">and may be shut down</text></g>
+</svg>

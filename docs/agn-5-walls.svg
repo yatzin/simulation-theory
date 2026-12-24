@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" font-family="sans-serif" font-size="21">
+<line x1="150.0" y1="110.0" x2="640.0" y2="110.0" stroke="#6f63cf" stroke-width="1"/>
+<line x1="260.0" y1="50.0" x2="750.0" y2="50.0" stroke="#6f63cf" stroke-width="1"/>
+<line x1="260.0" y1="250.0" x2="750.0" y2="250.0" stroke="#6f63cf" stroke-width="1"/>
+<line x1="150.0" y1="310.0" x2="640.0" y2="310.0" stroke="#6f63cf" stroke-width="1"/>
+<line x1="150.0" y1="150.0" x2="260.0" y2="90.0" stroke="#6f63cf" stroke-width="1"/><line x1="150.0" y1="190.0" x2="260.0" y2="130.0" stroke="#6f63cf" stroke-width="1"/><line x1="150.0" y1="230.0" x2="260.0" y2="170.0" stroke="#6f63cf" stroke-width="1"/><line x1="150.0" y1="270.0" x2="260.0" y2="210.0" stroke="#6f63cf" stroke-width="1"/><line x1="177.5" y1="95.0" x2="177.5" y2="295.0" stroke="#6f63cf" stroke-width="1"/><line x1="205.0" y1="80.0" x2="205.0" y2="280.0" stroke="#6f63cf" stroke-width="1"/><line x1="232.5" y1="65.0" x2="232.5" y2="265.0" stroke="#6f63cf" stroke-width="1"/>
+<polygon points="150,110 260,50 260,250 150,310" fill="none" stroke="#ffc62e" stroke-width="3"/>
+<line x1="640.0" y1="150.0" x2="750.0" y2="90.0" stroke="#6f63cf" stroke-width="1"/><line x1="640.0" y1="190.0" x2="750.0" y2="130.0" stroke="#6f63cf" stroke-width="1"/><line x1="640.0" y1="230.0" x2="750.0" y2="170.0" stroke="#6f63cf" stroke-width="1"/><line x1="640.0" y1="270.0" x2="750.0" y2="210.0" stroke="#6f63cf" stroke-width="1"/><line x1="667.5" y1="95.0" x2="667.5" y2="295.0" stroke="#6f63cf" stroke-width="1"/><line x1="695.0" y1="80.0" x2="695.0" y2="280.0" stroke="#6f63cf" stroke-width="1"/><line x1="722.5" y1="65.0" x2="722.5" y2="265.0" stroke="#6f63cf" stroke-width="1"/>
+<polygon points="640,110 750,50 750,250 640,310" fill="none" stroke="#c4bdf3" stroke-width="3"/>
+<path d="M230,180 A25,25 0 1 0 205,205" fill="none" stroke="#ffc62e" stroke-width="4"/><polygon points="216,205 203,196 203,214" fill="#ffc62e"/><circle cx="205.0" cy="180.0" r="11" fill="#ffc62e"/>
+<path d="M670,180 A25,25 0 1 1 695,205" fill="none" stroke="#c4bdf3" stroke-width="4"/><polygon points="684,205 697,196 697,214" fill="#c4bdf3"/><circle cx="695.0" cy="180.0" r="11" fill="#c4bdf3"/>
+<g><line x1="440.0" y1="180.0" x2="296.0" y2="180.0" stroke="#c4bdf3" stroke-width="2"/><polygon points="290,180 301.7,185.7 301.7,174.3" fill="#c4bdf3"/></g>
+<g><line x1="440.0" y1="180.0" x2="594.0" y2="180.0" stroke="#c4bdf3" stroke-width="2"/><polygon points="600,180 588.3,174.3 588.3,185.7" fill="#c4bdf3"/></g>
+<text x="445" y="165" fill="#ffffff" text-anchor="middle">far apart</text>
+<text x="445" y="210" fill="#c4bdf3" text-anchor="middle">the extra dimension</text>
+<text x="205" y="350" fill="#ffc62e" text-anchor="middle">the particle you want</text>
+<text x="695" y="350" fill="#c4bdf3" text-anchor="middle">its mirror partner</text>
+</svg>

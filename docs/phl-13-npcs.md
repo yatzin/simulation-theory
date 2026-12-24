@@ -2,10 +2,10 @@
 id: phl-13
 title: Are some people just background characters?
 covers: [phl-13]
-updated: 2026-12-22
+updated: 2026-12-23
 phenomenon: {rating: Speculation, reason: "People differ a lot in inner speech and imagery, and that part is well established. Nothing supports the idea that anyone lacks experience altogether."}
-link: {rating: None, reason: "Bostrom doubts that mindless “shadow-people” would save much computing power, and the online NPC meme is a political insult."}
-art: {file: phl-13.svg, alt: "Rows of identical people, each with a thought bubble holding words, a picture, a sound wave or both", caption: "Every figure is a person. The bubbles differ: words, pictures, both, or a sound. Drawn for this project."}
+link: {rating: None, reason: "Bostrom says it’s unclear how much computing mindless “shadow-people” would save, and the online NPC meme is an insult, not evidence."}
+art: {file: phl-13-hero.svg, alt: "Two identical figures say the same words, Nice day today, and each has a question mark in a bubble above its head", caption: "Two people can look and sound the same from outside. What, if anything, each one experiences doesn’t show. A simplified diagram."}
 sources:
   1: {title: "Other Minds", who: Stanford Encyclopedia of Philosophy, url: "https://plato.stanford.edu/entries/other-minds/", read: part}
   2: {title: "Zombies", who: Stanford Encyclopedia of Philosophy, url: "https://plato.stanford.edu/entries/zombies/", read: part}
@@ -24,257 +24,178 @@ sources:
   15: {title: "Could a Large Language Model Be Conscious?", who: David Chalmers, year: 2023, url: "https://arxiv.org/pdf/2303.07103", read: part}
   16: {title: "Consciousness in Artificial Intelligence: Insights from the Science of Consciousness", who: Patrick Butlin, Robert Long and others, year: 2023, url: "https://arxiv.org/pdf/2308.08708", read: part}
   17: {title: "Conscious artificial intelligence and biological naturalism", who: Anil Seth, year: 2025, url: "https://resolve.cambridge.org/core/journals/behavioral-and-brain-sciences/article/conscious-artificial-intelligence-and-biological-naturalism/C9912A5BE9D806012E3C8B3AF612E39A", read: abstract}
-  18: {title: "A legendary philosopher isn’t buying Anthropic’s consciousness argument", who: "James O’Donnell, MIT Technology Review", year: 2026, url: "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/", read: full}
   19: {title: "Dehumanization: An integrative review (Crossref record with abstract)", who: Nick Haslam, year: 2006, url: "https://api.crossref.org/works/10.1207/s15327957pspr1003_4", read: abstract}
-  20: {title: "Not everyone has an inner monologue. What do scientists say about it?", who: "NPR Short Wave", year: 2025, url: "https://npr.org/2025/11/19/nx-s1-5607093/inner-monologue-speech-consciousness-brain", read: abstract}
 ---
+
 ## Hook
 
-No. The idea that some people are mindless extras has no evidence behind it, and it has been used mostly as an insult. What is real is that people differ a lot inside their heads: some think in constant inner speech, some almost never do, some can’t picture images. None of that makes anyone less of a person.
+Everything you have ever felt, you have felt from inside your own head, and you have never once felt what it's like inside anyone else's. You take it that the people around you are like you: that someone is there, seeing and feeling things. But could some of them be empty, going through the motions with nothing going on inside?
 
-## Verdict
+Online, people have a name for such a person: an "NPC," a background character. Behind the insult sit an old philosophical puzzle, a question about what a computer simulation would bother to compute, and some surprising research on how differently people think.
 
-The philosophy is old and respectable. You can’t see anyone else’s experience, so “maybe I’m the only one” can’t be refuted by observation alone. Almost nobody accepts it, and the zombie thought experiment was built to test theories of the mind, not to sort people. [1, 2]
+## What you can and can't see in another person
 
-The 2018 “NPC” meme took that unease, aimed it at political opponents and called them soulless. It’s a dehumanising insult with a philosophy costume. A real finding about inner speech was pulled into it, and the finding doesn’t say what the meme needs. [4, 6]
+In a video game, a village blacksmith may say the same line every time you walk past. A character like this is a non-player character, or NPC: nobody is playing it, and the game runs it from a script. It can smile and talk, but nothing suggests that it feels anything.
 
-On the simulation side, Bostrom himself says it’s unclear that mindless extras would be much cheaper to run, and not even obvious they could pass for people. [3] My read: treat the question as a thought experiment, and treat anyone who applies it to a real group of people as making a moral claim, not a scientific one.
+Now think about what you get from a real person. You hear their words, see their face and watch what they do. What you don't get is their experience: the way coffee tastes to them, or what their headache is like from inside. By experience, philosophers mean exactly this, that there is something it is like to be you.
 
-## The theory
+![You receive another person's words, face and actions. Their experience sits in a closed box that no arrow leaves.](phl-13-view.svg "What reaches you from another person is what they say and do. Their experience doesn't travel with it. A simplified diagram.")
 
-There are four separate ideas that get blended under “NPC”.
-
-Solipsism is the view that only my mind exists. The Stanford Encyclopedia of Philosophy ties it to the “other minds” problem: you reach other people only through their behaviour and words, never through their experience. [1]
+This is the "other minds" problem. It has an everyday form, where you wonder what a friend is thinking, and a much deeper form, where you wonder whether anyone besides you thinks or feels at all. The Stanford Encyclopedia of Philosophy says of the deeper form:
 
 > "It is the thick skeptical problem that leads to the possibility of solipsism—that I am alone in the universe." [1]
 
-Philosophical zombies are a thought experiment. A zombie is “exactly like us in all physical respects but without conscious experiences”, yet it behaves like us and may even talk about consciousness. David Chalmers revived the idea in 1996 to argue that experience can’t be explained by physics alone. The question is whether zombies are even possible. [2]
+Solipsism is the view that only my own mind exists. In the middle of the twentieth century, this threat was what mostly occupied philosophers who worked on other minds. [1]
 
-Shadow-people are Bostrom’s version for simulations. If a simulation only needed to render a few fully conscious minds, the rest of humanity could be “zombies or ‘shadow-people’ – humans simulated only at a level sufficient for the fully simulated people not to notice anything suspicious.” [3]
+The traditional answer is called the argument from analogy. When I stub my toe I yelp because it hurts; you stub yours and yelp, so it probably hurts you too. Critics point out that this generalizes from a single case, your own, and that you can never check the conclusion. [1] Others defend the argument, or replace it with a different one: that minds like yours are simply the best explanation of how people behave. [1]
 
-The NPC meme is the fourth idea and the odd one out. It claims that real, walking people have no inner life, and it picks them by their opinions. [4, 6] The rest of this page keeps these four apart, because the meme borrows credibility from the other three.
+So there is a real gap. Behavior can give you good reasons to believe someone is there, but it doesn't let you look. That gap is true of everyone you meet, though. It doesn't pick out some people and not others.
 
-## In plain words
+## The zombie, a person with the inside removed
 
-Think of a village in a video game. The blacksmith says the same line each time you walk past. A non-player character (NPC) is a figure the game runs with a script, and the player doesn’t control it.
+Philosophers have a sharper way of posing the puzzle. Imagine a copy of you that matches you in every physical detail, down to the last cell of the brain, but that experiences nothing. It winces when pricked and says "ouch," yet nothing hurts. It may even talk at length about its own consciousness. [2]
 
-Now notice what the analogy needs. In a game you know who is the player and who is the script, because you can see the code. Real people come with no code to read. The meme asks you to read the script off someone’s repeated phrases. But everyone repeats phrases, including the person doing the accusing.
+This imaginary being is called a philosophical zombie. It has nothing to do with the walking dead. Few philosophers, if any, think zombies actually exist. [2] The zombie is a tool for asking what consciousness is.
 
-Where it breaks: a repeated phrase tells you how someone talks, not whether anyone is home. The same test would call a parent saying “eat your vegetables” for the hundredth time a robot.
+The argument runs in steps. First, a zombie can be imagined without contradiction. Second, if that's so, a zombie is possible, at least in principle. Third, if something could match you physically and still feel nothing, then the physical facts alone don't settle whether there's experience, and something is missing from a purely physical account of the mind. [2]
 
-## Evidence for
+![Three linked steps. A zombie can be imagined; so it is possible; so physical facts don't fix experience. The first two steps are marked as disputed.](phl-13-zombie.svg "The zombie argument, one step at a time. Both of the first two steps are contested. A simplified diagram.")
 
-The strongest case for each version, stated as its supporters would. Then the next section says where each falls.
+David Chalmers, who revived the idea in 1996, found the first step "obvious": he wrote that he could "discern no contradiction in the description." [2] Daniel Dennett disagreed, arguing that people who accept zombies "invariably underestimate the task of conception" and end up imagining something that breaks their own definition. [2] The second step is disputed too, since something that seems imaginable can turn out to be impossible. [2]
 
-### You really can’t see another mind
+Notice how far this is from calling a neighbor empty. The zombie argument is about whether an exact physical copy *could* lack experience. It gives no method for finding one, and it makes no claim that any are around. [2]
 
-Everything you know about other people comes through their bodies and speech. The usual defence is the argument from analogy: they act like me, so they probably feel like me. Philosophers have spent a century picking at it, and the SEP still lists solipsism as the threat that “largely preoccupied philosophers” of the mid-twentieth century. [1] That much of the NPC story is fair. The gap is real.
+## Would a simulation bother to fill everyone in?
 
-### Zombies may be conceivable
+The simulation hypothesis is the idea that our world, including us, is a computer simulation run by someone else. The philosopher Nick Bostrom is known for an argument about it: either almost no civilizations get advanced enough to run many simulations of their ancestors, or almost none that do choose to, or we are very probably living in one. It doesn't claim that we are. The [full argument](phl-1-bostrom-multiverse.md) has its own page.
 
-Chalmers found the zombie “obvious” as a coherent scenario: he could “discern no contradiction in the description”. [2] If it’s coherent, then behaviour and physics don’t settle whether there’s experience. So the possibility that some systems behave like us without feeling anything stays open, at least on paper. [2]
+A simulator with a limited budget might not want to simulate every ancestor who ever lived. Bostrom considers a cheaper kind of world, built around a small group or even one person. [3]
 
-### Cheap extras would suit a simulator
+> "The rest of humanity would then be zombies or “shadow-people” – humans simulated only at a level sufficient for the fully simulated people not to notice anything suspicious." [3]
 
-If a simulator wanted to save computing power, running most people as scripts is an obvious shortcut. Bostrom raises this himself. [3] I’d call this a fair engineering instinct, though the next section shows why Bostrom doubts it.
+Bostrom mentions both words together, but a shadow-person isn't quite the philosophers' zombie. The zombie is a complete physical copy with experience missing. A shadow-person is a rough version, filled in only as far as needed to fool the others, much as a film set needs house fronts and not whole houses.
 
-### The meme points at something real about conformity
+![Two simulated worlds. In one, all eight people are solid. In the other, one is solid and seven are dashed outlines.](phl-13-shadow.svg "A simulation that fills in everyone, and one that fills in a single mind and sketches the rest. A simplified diagram.")
 
-Gallagher and Topinka, two media scholars, argue that the NPC meme has served as a vehicle for antidemocratic bigotry, but may also give people a vocabulary for theorising what they call communicative capitalism. [6] People do repeat slogans. Crowds do follow trends. That’s ordinary social psychology, not missing minds.
+If you are experiencing something right now, you aren't one of the sketches. The question would only be about the other people.
 
-### Inner speech and imagery vary hugely
+This is the strongest form of the NPC idea, because it gives a reason why some people might be empty: saving computing power. Bostrom raises two doubts about it. It isn't clear how much cheaper a shadow-person would be than a real one, and it isn't even obvious that anything could act exactly like a human while experiencing nothing. [3] To fool you all day, the sketch might need so much detail that little is saved.
 
-This is the real finding behind the claim about “no inner monologue”. Inner speaking showed up in “many, though certainly not all” sampled moments in beeper studies, and in one sample averaged 26% of moments. [13] A 2024 study found people at the low end of a questionnaire did worse on some word tasks. [7] About 0.7% of a biobank sample reported the extreme of no visual imagery (aphantasia). [14] Reviewers of the field say inner speech varies “among individuals and across the life span”, yet still seems to do real work in thinking. [12] So “people differ inside” is true. It is also not the same as “some people have no inside”.
+He also asks how likely it is that *you* are in such a world. Take the most extreme version, where each simulation contains only one mind. There would need to be about 100 billion times as many of these as there are full ancestor simulations before most simulated people were in them. [3]
 
-## Evidence against
+The size of that number comes from counting. A full ancestor simulation holds everyone who came before, and Bostrom's cost estimate uses a figure of about 100 billion humans. [3] A one-mind simulation holds one conscious person. So it takes about 100 billion of the small ones to equal one large one.
 
-Strongest first.
+![On the left, one large simulation full of dots. On the right, small single-person simulations appear row by row until there are as many dots as on the left.](phl-13-count.svg "One ancestor simulation of about 100 billion people holds as many conscious minds as about 100 billion one-mind simulations. A simplified diagram, not to exact scale.")
 
-### Nothing in the meme works as a test
+The figure applies to one-mind simulations. A simulation with a small group of real minds would need a smaller multiple, by the same counting. Either way, nobody knows how many simulations of any kind exist, if any do.
 
-The meme says you can spot an NPC by repeated lines, slogans and groupthink. [4] Repetition is how everyone talks. The test has no way to separate “this person has no inner life” from “this person disagrees with me and says so in familiar words.” In the 2018 data, users of 4chan’s politics board also called users of a Trump-supporting forum NPCs, and the label ran in both political directions. [5, 6] A label that moves to whoever you’re arguing with isn’t picking out a kind of person.
+So shadow-people are a possibility that Bostrom names, with no evidence that there are any. Nothing about them tells you which people they would be.
 
-### The inner-speech finding doesn’t say what the meme needs
+## How "NPC" went from games to an insult
 
-The meme’s second wave began when a user on 4chan shared a Psychology Today article titled “Not Everyone Conducts Inner Speech”, as proof that NPCs exist. [6] The article was about a research finding, not about missing minds. Hurlburt’s own beeper work separates inner speech from other kinds of thinking, including “unsymbolized thinking”, which is explicit thinking with no words, images or other symbols. [13] So even a person with no inner speech at all is still thinking and experiencing something. Whether anyone has no inner speech whatsoever is still argued over (see the next two sections).
+The online version starts from the game character and applies it to real people. Insulting definitions of "NPC" were on Urban Dictionary by 2008, and by 2010 some members of the LessWrong online community used it for outsiders who, as they saw it, followed rules without thinking. [5]
 
-### Even the researchers who coined “anendophasia” don’t say “no mind”
+The meme traces to a post on July 7, 2016, on the video-game board of 4chan, a largely anonymous message board. Under the title "Are you an NPC?", the writer proposed that there is a fixed number of souls, reincarnated again and again, while the human population keeps growing. The leftover bodies would be "soulless extra walking flesh piles" that follow group-think and trends. [4, 6]
 
-Nedergaard and Lupyan proposed the name anendophasia for a lack of inner speech. They also note that “many of the participants in our low inner speech group reported having some inner speech.” [7] The low group were the bottom fifth on one scale, which Fernyhough says is “by no means an absence of inner speech.” [11] Where the groups differed it was on tasks like remembering lists of words and judging rhymes. They didn’t differ on task-switching or on judging how similar two silhouettes were. [11] People with weaker inner voices do ordinary reasoning.
+The writer's test for spotting one was repetition. Such people, the post said, use the same buzzwords, like a game character that gives you the same lines word for word when you talk to it twice. [4, 5]
 
-### Experts disagree about whether total absence has been shown
+The idea got a second wind in September 2018. A user on 4chan's politics board pointed to a Psychology Today article called "Not Everyone Conducts Inner Speech" and presented it as proof that NPCs exist. [5, 6] The article was by the psychologist Russell Hurlburt, who studies what goes on in people's minds. [6]
 
-Lind argues the 2024 study presents “no compelling evidence that some individuals lack inner speech.” [8] Lupyan and Nedergaard reply that their data fit a continuum, and that it’s more interesting to treat people’s reports as real data. [9] Hurlburt, who built the beeper method, sides with the view that many people almost never have inner speech, but says “I suspect such people exist, but DES is sampling based and therefore cannot prove completeness.” [10] He also finds that people are often wrong about their own inner experience. In one of his studies, questionnaires put inner speech at about 70% of the time and beeper sampling put it under 20%. [10]
+A cartoon followed: a gray, blank-faced version of an existing drawing called Wojak. [5, 6] The label was used mostly against political opponents, especially liberals. [4, 5]
 
-### The zombie argument was never about people you meet
+In October 2018 supporters of Donald Trump on the Reddit forum r/The_Donald made Twitter accounts that posed as liberal NPCs. Some posted wrong information about the date of the coming election, and Twitter suspended more than a thousand of the accounts, citing fears of disinformation. [6] The accounts weren't removed simply for using the meme.
 
-A philosophical zombie is a physical duplicate, atom for atom. [2] Real people with a different thinking style aren’t that. Even among philosophers the argument is disputed: Dennett holds that people who accept zombies “invariably underestimate the task of conception.” [2] Bostrom adds that “It is not even obvious that it is possible for an entity to behave indistinguishably from a real human and yet lack conscious experience.” [3]
+News coverage followed, and The New York Times described the term as a popular insult among "the pro-Trump internet." [5] Rob Gallagher and Robert Topinka, two media scholars, later analyzed 112,530 posts and comments from June 2018 to June 2019. They found that mainstream attention briefly amplified the meme and also drained its appeal in the forums where it had grown. [6]
 
-### Mindless extras may not save a simulator much
+The word has since traveled into other uses. From 2022, and more widely in 2023, "NPC streaming" caught on, especially on TikTok, with performers acting like scripted game characters in return for virtual gifts. [5]
 
-Bostrom says it’s unclear how much cheaper shadow-people would be. He also calculates that you should only worry you’re in a shadow-people simulation if such simulations outnumber complete ones by about 100 billion to one. [3] This is the only link to the simulation question I found, and it’s weak.
+## What the label does to the people it's aimed at
 
-### The plain explanation
-
-My own reasoning: most of the behaviour the meme points at is ordinary. People copy friends, repeat slogans, and stick to a side. Shared accounts of the world are how social life works, and the people shouting “NPC” do the same. Add the fact that hidden inner experiences really do vary, and a lot of people are surprised by that, and you get a story that feels like insight. It isn’t.
-
-## Existing studies
-
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Heavey and Hurlburt, via [13] | 2008 | Random-beep experience sampling | 30 students | Inner speaking in 26% of moments on average | One lab’s method; questionnaires disagree [10] |
-| Hurlburt and others, via [10] | 2022 | Beeper sampling against questionnaire | not stated in the source I read | Questionnaire about 70% of moments, beeper under 20% | Not replicated that I found |
-| Nedergaard and Lupyan [7] | 2024 | Four tasks, high against low inner voice | 47 and 46 people, picked from 1,037 | Low group worse on word recall and rhyme, same on two others | Disputed by Lind [8] |
-| Milton and others [14] | 2021 | Imagery questionnaire and brain scans | 24 with aphantasia, plus others | Biobank figure cited: 0.7% extreme aphantasia | Not replicated that I found |
-| Gallagher and Topinka [6] | 2023 | Computer analysis of posts, plus close reading | 112,530 posts and comments | Mainstream coverage amplified the meme and weakened it within its home forums | Not replicated that I found |
-| Butlin, Long and others [16] | 2023 | Check AI systems against brain-science theories | n/a | “no current AI systems are conscious” | Not tested |
-| Chalmers [15] | 2023 | Philosophical argument | n/a | Low credence that current LLMs are conscious, higher for successors | Not tested |
-
-Nobody has run a study of whether a group of people lacks experience. No such study could be designed: only reports and behaviour are available.
-
-## What people get wrong
-
-### “Some people have no inner voice, so they’re NPCs”
-
-The first half is partly true: some people report almost no inner speech. The second half is a different claim. Experiencing no inner speech is a style of thinking, with measurable but narrow effects on word tasks. [7, 11] It says nothing about whether someone has experiences, feelings, or a point of view.
-
-### “Philosophers have shown that p-zombies might be everywhere”
-
-The zombie argument is about whether a physical duplicate could lack experience. It’s used to test theories of consciousness. [2] It isn’t a claim about how many real people lack minds.
-
-### “NPC is just a joke about conformity”
-
-Some uses are jokes. But Kotaku read the 2018 meme as dehumanisation, “a way of reconceiving your enemies as objects, pawns, strawmen, tools.” [4] That fits Haslam’s research framework, in which denying human nature to others “represents them as objects or automata.” [19] Gallagher and Topinka, while finding some critical value in the idea, say it has served as a vehicle for antidemocratic bigotry. [6] A 2023 news report of an 11-year-old stabbed after calling a man an NPC is in the Wikipedia article. I haven’t checked it against the original news coverage. [5]
-
-### “Twitter banned the NPC accounts for the meme”
-
-Twitter suspended more than a thousand accounts that role-played as NPCs in mid-October 2018, citing disinformation concerns. [6] Press reports linked the bans to wrong information about election dates. [5] The accounts weren’t banned for the meme itself.
-
-### “Chatbots are NPCs, so they’re mindless”
-
-This is where the word is least useful. It treats a chatbot like a scripted character repeating one line. Modern models don’t read from a script. Whether there is anything it is like to be one is a separate, open question. See the rabbit holes below.
-
-## People and story
-
-The word predates the meme. Insulting uses of “NPC” show up on Urban Dictionary in 2008, and by 2010 some members of the LessWrong online community called outsiders NPCs for following rules without thinking. [5]
-
-On 7 July 2016 an anonymous poster on 4chan’s video-games board asked “Are you an NPC?” and described “soulless extra walking flesh piles” who follow group-think. The post came wrapped in a made-up theory of reincarnation with a fixed number of souls. [4, 6]
-
-In autumn 2018 a user on 4chan’s politics board shared a Psychology Today article, “Not Everyone Conducts Inner Speech”, as evidence that NPCs exist. The grey NPC version of the Wojak cartoon followed, and a flood of memes. [5, 6] Gallagher and Topinka say the idea was also linked to the philosophical zombie in a 2018 video by the YouTuber Tim Pool. [6] The Psychology Today article was by Russell Hurlburt, whose work on inner speech I cover below. I couldn’t open the article itself, only the paper that cites it. [6]
-
-Mid-October 2018 was the peak. The New York Times called the meme a popular insult among “the pro-Trump internet”. Twitter suspended over a thousand accounts that role-played as NPCs, and conservatives complained. [5, 6] Gallagher and Topinka found that mainstream coverage amplified the meme but drained its value in the forums where it started. [6]
-
-It didn’t stay political. In 2022 and 2023 “NPC streaming” took off on TikTok, where creators play scripted characters for virtual gifts. [5] A 2022 variant, “I Support The Current Thing”, mocked supposed conformity. [5]
-
-On the philosophy side, David Chalmers revived the zombie argument in 1996, and Daniel Dennett argued that people who find zombies conceivable haven’t imagined them properly. [2] Russell Hurlburt has spent about 50 years refining beeper-based sampling of inner experience. [10] Nedergaard and Lupyan gave the lack of inner speech a name, and Andreas Lind challenged the claim in 2025. [7, 8]
-
-## Existing media
-
-I’ve read about these, not watched them, except where noted. All of it is media and none is evidence.
-
-- Kotaku’s October 2018 piece (read in full) is the standard early account and calls the meme dehumanisation. [4]
-- The Wikipedia article lists coverage by The Verge, the BBC and The New York Times in October 2018. I haven’t opened those. [5]
-- Simon Makin’s 2024 Scientific American piece (read in full) is the clearest news account of the inner-voice research, and includes Fernyhough’s caution about coining a new condition. [11]
-- NPR’s Short Wave episode on inner monologues (November 2025) features Hurlburt and Fernyhough. I read the episode page, not a transcript or the audio. [20]
-- MIT Technology Review’s November 2026 newsletter covers Thomas Nagel’s criticism of Anthropic’s stance on AI consciousness (read in full). [18]
-
-Overdone: “NPCs are real” videos and “science proves it” headlines.
-
-Not covered anywhere I saw: the sampling-versus-questionnaire gap (70% against under 20%), and the fact that the meme’s 2018 wave was set off by a research summary and not by philosophy. [6, 10]
-
-## What would prove it wrong
-
-### Already tried
-
-Nobody has tested whether a group of people lacks experience, and I don’t see how to do it. What exists is research on how people differ: beeper sampling, questionnaires and task tests. Those show that reported inner speech and imagery vary, and none ask whether experience is present. [7, 10, 14]
-
-For simulated shadow-people there’s no test either. Bostrom’s argument is a plausibility estimate. [3]
-
-### What would move the odds
-
-- A theory of consciousness with a marker that’s agreed on, tested on people with weak or absent inner speech. That’s my suggestion, and I know of no such marker.
-- Beeper sampling of people who report no inner speech, over many days, to see whether the report holds up. Hurlburt says it can’t prove total absence but can show “mostly” absent. [10]
-- Tests of whether low-inner-speech people do worse on tasks that need silent self-talk, such as multi-step planning. [7]
-
-## Rabbit holes
-
-### The AI angle: is a chatbot an NPC?
-
-In the game sense, a script, no. A language model produces new text each time. In the philosophy sense, the question is whether anything is experienced. Chalmers estimates it’s reasonable to hold a low credence that current large language models are conscious, but a credence over 50 percent that more advanced successor systems could meet the main requirements within a decade. [15] Butlin, Long and colleagues assessed AI systems against brain-science theories and conclude that “no current AI systems are conscious”, with no obvious technical barriers to building ones that pass their indicators. [16] Anil Seth argues that “real artificial consciousness is unlikely along current trajectories.” [17]
-
-In November 2026 Thomas Nagel said that people who care about AI welfare were “being completely idiotic”, as MIT Technology Review reports. The same piece says philosophers disagreed and that the debate “is still a philosophical question for now.” [18] A disclosure: I’m a Claude model, made by Anthropic, whose stance that article discusses. I’m not neutral on this.
-
-### What it means to treat people as NPCs
-
-The topic entry asked what moral cost follows from acting as if others lack minds. Haslam’s framework distinguishes denying people uniquely human traits (animal-like) from denying human nature (object-like). [19] The NPC label is of the second kind. My reasoning, flagged as mine: the moral stakes are asymmetric. If you wrongly treat a person as a script, you’ve harmed someone who can be harmed. If you wrongly treat a script as a person, you’ve wasted some courtesy.
-
-### Inner speech and thought
-
-Whether language is necessary for thought is a separate fight, covered in [language and thought](hyb-6-language-thought.md), which reports the same beeper numbers. That page covers whether people think in words.
-
-### Related pages
-
-Bostrom’s original argument and its critics are in [the simulation argument](phl-1-bostrom-multiverse.md). The question of whether a simulated mind would feel anything is in [simulated minds](mnd-2-simulated-minds.md).
-
-## Content kit
-
-### 60-second script
-
-You’ve seen the meme. Someone says the other side are NPCs, background characters with nobody home. [4]
-
-Where did that come from? A 4chan post in 2016 about “soulless” extra people. It blew up in 2018 after someone shared an article about inner speech. [6]
-
-Here’s the real finding. People differ in how much they hear themselves think. Some have almost constant inner speech, some almost none. [7, 11]
-
-But less inner speech doesn’t mean less mind. The low group did fine on most tasks, and even the researchers say it’s a continuum. [7, 9]
-
-Philosophers have a similar idea, the zombie, which looks like us but feels nothing. It was built to test theories, not to sort neighbours. [2]
-
-So what is “NPC”? An insult that treats a disagreement as a missing mind. [4, 19]
-
-### Slide outline
-
-1. Title over a crowd with different thought bubbles
-2. The meme: “They’re NPCs”
-3. Four ideas that get mixed up: solipsism, zombies, shadow-people, the meme
-4. Where the meme came from: 2016 post, 2018 spike
-5. The research it borrowed: inner speech
-6. The numbers: inner speech in 26% of sampled moments on average
-7. What the experts argue about: Lind against Nedergaard and Lupyan
-8. Why this is dehumanisation
-9. The AI twist: are chatbots NPCs?
-10. Close: what does it cost to be wrong?
-
-### Short quotes
-
-Each was matched against its source by the page checker.
+Calling a real person an NPC says more than "you're wrong." It says there's nobody there to be right or wrong. The journalist Cecilia D'Anastasio, writing in Kotaku as the meme spread in 2018, put it this way:
 
 > "That is dehumanization, a way of reconceiving your enemies as objects, pawns, strawmen, tools." [4]
 
-> "I suspect such people exist, but DES is sampling based and therefore cannot prove completeness." [10]
+Psychologist Nick Haslam's review of research on dehumanization describes two forms of it. One treats people as animal-like. The other denies them human nature and pictures them as objects or robots. [19] The NPC label fits the second.
 
-> "they present no compelling evidence that some individuals lack inner speech" [8]
+The targets weren't only political opponents. Some posts used the gray figure to portray Black and Asian people as "non-sentient" drones, and others built antisemitic conspiracy stories around it. [6] Gallagher and Topinka conclude that the meme has served as a vehicle for antidemocratic bigotry, and that in many cases it draws on deeply racist, sexist and ableist views. [6]
 
-> "real artificial consciousness is unlikely along current trajectories" [17]
+The same authors don't think it is only that. In some versions they see a critique of how social media pushes everyone toward quick, predictable reactions, and they say the meme might offer a vocabulary for thinking about that. [6] People do repeat slogans and follow crowds, which is a fair thing to worry about.
 
-### Visual ideas
+Repeating a slogan doesn't show that a mind is missing, though. A parent saying "eat your vegetables" for the hundredth time is repeating a script too. The test can't tell apart "this person experiences nothing" from "this person disagrees with me in familiar words."
 
-- The crowd with different thought bubbles at the top of this page. Drawn for this project, so it’s free to use.
-- Two bars: reported inner speech about 70% against sampled under 20%. Needs drawing from [10].
-- A four-box diagram of the ideas that get blended. Needs drawing.
-- Don’t use the NPC Wojak image in a way that mocks real people. Its rights are unclear, and I’d draw a plain grey figure instead.
+Watch where the label goes, as well. In Gallagher and Topinka's posts, users of 4chan's politics board at times called the users of r/The_Donald NPCs. [5, 6] Versions aimed at the left and at the right both exist. [5] A word that moves to whoever you're arguing with isn't picking out a kind of person.
 
-## Sources and gaps
+There is also an argument from what's at stake. If you're wrong to treat a person as a script, you've harmed someone who can be harmed. If you're wrong to treat a script as a person, you've wasted some courtesy. The two mistakes don't weigh the same.
 
-What I couldn’t open or settle:
+## Do some people really have no inner voice?
 
-- The Psychology Today article “Not Everyone Conducts Inner Speech” (Hurlburt, 2011) that set off the 2018 wave. I only have the account in Gallagher and Topinka. [6]
-- I read the 2024 Nedergaard and Lupyan paper in full. The Lind commentary and the Lupyan reply opened as abstracts only, and the published version of Hurlburt’s 2026 commentary wasn’t checked (I read the penultimate draft). [8, 9, 10]
-- Haslam’s 2006 paper opened as an abstract through Crossref. The journal page was blocked. [19]
-- Zeman’s original aphantasia papers were blocked. The 0.7% figure comes from Milton and colleagues citing them. [14]
-- Seth’s Behavioral and Brain Sciences paper is paywalled. I read the abstract. [17]
-- The news items the Wikipedia article cites (The New York Times, The Verge, BBC, the 2023 stabbing) were not opened. [5]
-- The SEP entries and Chalmers’s paper were each cut off at about 60,000 characters in my reading. [1, 2, 15]
-- Chalmers’s 1996 book and Dennett’s papers weren’t opened. They’re known here only through the SEP. [2]
-- Anthropic’s own model-welfare writing was not opened. The MIT Technology Review piece describes it. [18]
-- I found no survey of how many people believe NPC theory, and no peer-reviewed work on treating people as NPCs besides Gallagher and Topinka.
+The 2018 poster's "proof" deserves a proper look, because the research behind it is real. Think of silently rehearsing what you'll say on the phone. No sound comes out, but there are words. That is inner speech, and many people assume everyone does it constantly.
+
+One way to check is to sample it. A person carries a beeper that goes off at random, notes what was in their experience at that instant, and is interviewed about it afterward. In a study published in 2008, Christopher Heavey and Hurlburt did this with 30 students. Inner speaking showed up in 26% of sampled moments on average. [13]
+
+![A grid of 100 squares with 26 filled, showing the share of sampled moments that contained inner speaking.](phl-13-moments.svg "In a 2008 study of 30 students, inner speaking appeared in 26% of sampled moments on average. Students differed widely, from 0% to 75%.")
+
+Five of the 30 had no inner speaking in any of their moments, while for at least one student it filled 75% of them. [13] With about ten moments per person, a zero means it didn't get caught, not that it never happens. [13]
+
+The other moments weren't blank. One thing Hurlburt's group finds there is what they call unsymbolized thinking: a clear, particular thought with no words or pictures in it. [13] Someone might be definitely wondering whether the friend giving her a ride will bring his car or his pickup truck, with no words and no image of either. [13] So a quiet inner voice doesn't mean a quiet mind.
+
+In 2024 Johanne Nedergaard and Gary Lupyan asked whether people with less inner speech differ at tasks that seem to need it. They started with 1,037 people who had filled in a questionnaire, then compared 46 from the bottom fifth of inner speech scores with 47 from near the top. [7]
+
+The quieter group did worse at remembering lists of words and at judging whether the names of two pictured objects rhymed. The groups showed no difference at switching between adding and subtracting, or at telling whether two animal silhouettes were identical. [7, 11] People who said words aloud seemed able to make up the gap. [11]
+
+The authors proposed the name "anendophasia" for a lack of inner speech, but noted that many people in their quieter group reported having some. [7] Charles Fernyhough, a psychologist who wasn't involved, said the bottom fifth is "by no means an absence of inner speech." [11]
+
+Whether anyone has none at all is still argued. In 2025 Andreas Lind replied that the study presents "no compelling evidence that some individuals lack inner speech." [8] Lupyan and Nedergaard answered that their data fit a smooth range from a lot to little, and that people's reports of having very little should be taken seriously and studied. [9]
+
+Hurlburt is confident that many people never or almost never speak inwardly in everyday situations. About people who never do at all, he writes: "I suspect such people exist, but DES is sampling based and therefore cannot prove completeness." [10] DES, descriptive experience sampling, is the beeper method.
+
+People can also be badly wrong about their own minds. In a 2022 study that Hurlburt describes, people's questionnaire answers put inner speech at about 70% of the time on average, while beeper sampling of the same people put it under 20%. [10] A review of the field concludes that inner speech varies from person to person and across a lifetime, yet appears to do significant work in thinking. [12]
+
+Pictures in the head vary too. Some people report no visual imagery at all, which is called aphantasia. A community sample quoted in one study put the extreme form at 0.7%. [14]
+
+Set those findings beside the meme's use of them.
+
+![A chain of three claims. Little inner speech is supported by studies; none at all is disputed; no experience has no support.](phl-13-leap.svg "The meme's reasoning needs all three steps. The evidence gets you through the first one. A simplified diagram.")
+
+Even if the middle step were settled, the last one wouldn't follow. Inner speech is one thing that can fill experience, alongside sights, sounds, feelings and wordless thoughts. The research on [inner voices](hyb-1-inner-voice.md) measures what people's experience is like. It takes for granted that they have some.
+
+The studies behind these points, oldest first:
+
+| Year | Who | What they did | What they found |
+|---|---|---|---|
+| 2008 | Heavey and Hurlburt | Beeper sampling of 30 students | Inner speaking in 26% of moments on average [13] |
+| 2021 | Milton and others | Imagery questionnaire, tests and brain scans, including 24 people with aphantasia | Quoted an earlier community figure of 0.7% for extreme aphantasia [14] |
+| 2022 | Hurlburt and others | Compared questionnaire answers with beeper sampling | About 70% against under 20% [10] |
+| 2024 | Nedergaard and Lupyan | Four tasks, less against more inner speech | Quieter group worse on two, no difference on two [7] |
+
+These are original studies, apart from the borrowed community figure. None is an independent replication of another.
+
+## Is a chatbot an NPC?
+
+A chatbot can seem like the obvious example of talk with nobody behind it. It isn't a game blacksmith, though: it writes new text each time instead of replaying a fixed line. Whether it experiences anything is a separate question, and an open one. A disclosure: this page was drafted by a Claude model, made by Anthropic, which isn't a neutral party on whether AI systems are conscious, so weigh this section with that in mind.
+
+In 2023 Chalmers argued that it was reasonable to put a low probability, perhaps under 10%, on the language models of the time being conscious, while warning against taking such numbers too seriously. He gave much more weight to more capable successors within a decade. [15] The same year, Patrick Butlin, Robert Long and colleagues checked AI systems against scientific theories of consciousness. They concluded that "no current AI systems are conscious," and saw no obvious technical barriers to building systems that would pass their checks. [16]
+
+Anil Seth argues that consciousness depends on being a living organism, and that real artificial consciousness is "unlikely along current trajectories," though he thinks it grows more plausible as AI becomes more like a brain or a living thing. [17] These disagreements are about what it takes to be conscious at all, which is why [simulated minds](mnd-2-simulated-minds.md) are so hard to judge.
+
+## Could any test tell who is empty?
+
+To test the NPC idea you would need something that separates a person with experience from one without. What researchers can collect is reports and behavior, and a perfect shadow-person would supply both. The studies of inner speech ask what people experience, not whether they do. [7, 13]
+
+The meme's own test, repeated phrases, fails because everyone repeats phrases. Bostrom offers no test for shadow-people either; his discussion is about probabilities. [3]
+
+Some things could still move the question, though no source here proposes them as a test for NPCs. An agreed theory of consciousness with a measurable marker would be the big one, and there isn't one yet. Sampling people who report no inner speech over many days would show how rare their inner speech is, but not whether they have experience.
+
+## What is known, what is open, and where the simulation comes in
+
+It's well supported that people differ a lot inside: in how often they talk to themselves and how vividly they picture things. It's also clear that people can misjudge their own inner lives. [10]
+
+Open questions remain. Researchers haven't settled whether some people never use inner speech. Philosophers haven't settled whether a being could behave exactly like you and feel nothing. [2] Neither your own case nor anyone's behavior lets you observe another person's experience directly. [1]
+
+Nothing shows that any person lacks experience. The label "NPC" takes a real puzzle, which applies to everybody equally, and aims it at particular groups.
+
+The simulation link is thinner still. Shadow-people are something a simulator could conceivably use. That makes them possible on paper, which isn't the same as having evidence for them. No observation described here would come out differently in a world with shadow-people than in a world without them, so neither the inner speech research nor the meme counts for or against living in a simulation.
+
+## Sources
+
+Several sources could be read only as abstracts, including the exchange between Lind, Lupyan and Nedergaard, and others were read in part. The Hurlburt commentary is a draft of the published version, and the original Psychology Today article wasn't opened.

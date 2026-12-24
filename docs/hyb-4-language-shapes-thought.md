@@ -2,10 +2,10 @@
 id: hyb-4
 title: Does the language you speak shape what you can think?
 covers: [hyb-4, hyb-5, hyb-7, hyb-8]
-updated: 2026-12-22
-phenomenon: {rating: Contested, reason: "Thought without words is well shown in babies, crows and Pirahã speakers. Whether words build some mental tools is still argued, and the famous colour result lost its main support in 2020."}
+updated: 2026-12-23
+phenomenon: {rating: Contested, reason: "Reasoning without words is well shown in babies and crows, and Pirahã speakers without number words make exact matches when they can pair items one for one. Whether words build some mental tools is still argued, and a famous color result did not hold up in a 2020 re-run."}
 link: {rating: None, reason: "These are findings about how minds develop. Each has an ordinary explanation, and none is more likely if we are simulated."}
-art: {file: hyb-4.svg, alt: "A horizontal scale from Fails the words-only idea on the left to Supports it on the right. Four dots sit on it: infants and animals far left, language of thought left of centre, colour words just right of centre, and language deprivation furthest right.", caption: "Four pieces of evidence placed on a line from Fails to Supports Hypothesis B. The positions are my reading of the sources, drawn to show the idea and not measured."}
+art: {file: hyb-4-hero.svg, alt: "A strip of ten blue squares from very light to very dark. A single bracket above labels them all blue in English. Two brackets below split them into goluboy, the lighter blues, and siniy, the darker blues, in Russian.", caption: "English can call all of these blue. Russian makes its speakers choose between two words. A simplified diagram; the colors are illustrative."}
 sources:
   1: {title: "Whorfianism (supplement to Philosophy of Linguistics)", who: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/linguistics/whorfianism.html", read: part}
   2: {title: "Russian blues reveal effects of language on color discrimination", who: "Jonathan Winawer, Nathan Witthoft, Michael Frank, Lisa Wu, Alex Wade and Lera Boroditsky, PNAS", year: 2007, url: "https://langcog.stanford.edu/papers/winawer2007.pdf", read: part}
@@ -26,242 +26,202 @@ sources:
   17: {title: "Nicaraguan Sign Language", who: "Wikipedia", url: "https://en.wikipedia.org/wiki/Nicaraguan_Sign_Language", read: part}
   18: {title: "Home sign", who: "Wikipedia", url: "https://en.wikipedia.org/wiki/Homesign", read: part}
   19: {title: "Language deprivation", who: "Wikipedia", url: "https://en.wikipedia.org/wiki/Language_deprivation", read: part}
-  20: {title: "How language shapes the way we think", who: "Lera Boroditsky, TED talk page (description only)", year: 2017, url: "https://www.ted.com/talks/lera_boroditsky_how_language_shapes_the_way_we_think", read: abstract}
-  21: {title: "The Language Instinct", who: "Wikipedia", url: "https://en.wikipedia.org/wiki/The_Language_Instinct", read: part}
+  22: {title: "Number as a cognitive technology: evidence from Pirahã language and cognition (full paper)", who: "Michael Frank, Daniel Everett, Evelina Fedorenko and Edward Gibson, Cognition", year: 2008, url: "https://langcog.stanford.edu/papers/FEFG-cognition.pdf", read: part}
 ---
 ## Hook
 
-Not in the strong form. Babies and crows reason without words, and Pirahã speakers with no number words still match large sets exactly. [6, 12, 13] Words do seem to help some thinking, mostly the kind that handles other people's beliefs. [15, 16] The best-known colour result, Russian speakers telling light and dark blues apart faster, didn't hold up when it was re-run in 2020. [2, 3]
+Russian has no single everyday word that covers all of blue, so a Russian speaker has to decide whether a blue thing is light blue or dark blue before naming it. [2] Does a lifetime of making that choice change what a Russian speaker sees?
 
-## Verdict
+The color question opens onto a much bigger one. If words can steer something as basic as sight, perhaps they steer all of thought, and what you have no words for you can't think about.
 
-Hypothesis B says thinking runs in words. I tested four pieces against it, and only one leans its way.
+Researchers have tested this with colored squares, crows, spools of thread, fake cookies and a sign language that children invented. The answer is different for different kinds of thinking.
 
-Colour studies (HYB-4) give a small and shaky push. The effect is a speed difference on a perception task, and the main Russian result failed a re-run. [2, 3] Language-of-thought theory (HYB-5) doesn't back B at all, because its "language" is an unspoken code that "surely does not have a phonology". [7] Babies and animals (HYB-7) are a direct miss for B. [12, 13, 14] Language deprivation (HYB-8) is the best case for B, and it's a case for words building certain tools, not for thought running in words. [15, 16]
+## Three things "language shapes thought" can mean
 
-The simulation link is None. Nothing here is more likely if we're simulated than if minds develop and learn language the ordinary way.
+Start with something nobody disputes. You learn a great deal from what people tell you, so language affects what you think. Philosophers call claims like that banal, because of course there's some influence, and nothing could show otherwise. [1]
 
-My read: a weak, developmental version of B survives. Words help children assemble some ideas, and may help adults hold them steady during a task. "Thinking is words" doesn't survive. For the aphasia and brain-scan side, see [HYB-6](hyb-6-language-thought.md).
+The stronger claims go further. A *strong* version says your language decides what you're able to think. A *weak* version says it nudges you: it makes some distinctions quicker to spot or easier to remember. The Stanford Encyclopedia of Philosophy reports that weak versions are commonly dismissed as banal, unless they're sharpened into something testable, and strong ones as implausible. [1]
 
-## The theory
+The idea is usually tied to Benjamin Whorf, who wrote that grammar is "the program and guide for the individual's mental activity". [1] It is often called the Sapir–Whorf hypothesis, after Whorf and Edward Sapir, although neither man set it out as a hypothesis. The name was coined in 1954, after Whorf's death. [1, 4] The more general term is *linguistic relativity*.
 
-Hypothesis B, as this project states it, says humans think in words and have trouble doing otherwise. If so, a model trained on human text may reason in human-style words for the same reason. This page doesn't test the model half.
+There is also a more extreme idea close by: that thinking simply *is* talking to yourself, so that thought runs in words. That one is the easiest to test, because all you need is a mind without words.
 
-Four lines of work could back the human half.
+## Minds with no words
 
-Linguistic relativity, often called the Sapir–Whorf hypothesis, says the language you speak shapes how you think. [1] Benjamin Whorf wrote that grammar is "the program and guide for the individual's mental activity". [1] Researchers sort the idea into a weak form (language influences thought) and a strong form (language determines it). [1]
+Human babies can't talk yet. Elizabeth Spelke and Katherine Kinzler reviewed studies of infants and of other primates and concluded that both have basic mental systems for keeping track of objects, actions, numbers and space. [12] They call these systems "core knowledge".
 
-The language-of-thought idea says the mind runs on a code with discrete parts, like a language. Jerry Fodor revived it in 1975. [7] Supporters argue it keeps turning up across cognitive science. [8]
+For objects, one such rule is that a thing moves as one connected piece: it doesn't fall apart and rejoin on the way. [12] Young infants use rules like this to work out where one object ends and what will happen to something that passes out of sight. [12]
 
-Developmental work asks what happens to a mind that lacks language. Deaf adults who grew up without a shared language (homesigners) are one test. They use home sign, gestures with consistent meanings and some word order, though it is not considered a complete language. [15, 18]
+Crows and their relatives, such as ravens and jays, offer a second test, since they will never have human language. Nathan Emery and Nicola Clayton reviewed studies of these birds. [13] One New Caledonian crow in a laboratory, named Betty, bent a plain piece of wire into a hook to pull food out of a tube. [13] Scrub jays that hid food behaved as if they remembered what they had hidden, where, and how long ago, skipping perishable food that would have spoiled by then. [13]
 
-Babies and animals are the opposite test: a mind that never had words, or never will. [12, 13]
+Emery and Clayton argue that complex thinking evolved more than once, in animals with very different brains. [13]
 
-## In plain words
+So some real thinking happens with no words at all, and the extreme idea is wrong as a general rule. That leaves a harder question open. Babies and crows can't tell us whether learning words *adds* something, some kind of thought that wasn't there before.
 
-Think of language as a set of labelled drawers in a workshop. The tools exist before the labels. But labelled drawers let you find a tool fast, hand it to someone else, and teach a newcomer which tools exist at all.
+## Matching numbers without number words
 
-Strong Whorf says the drawers decide which tools can exist. The evidence doesn't back that. Weak Whorf says labels change how quickly you reach for a tool. That's plausible, but small. The deprivation work says some tools may only get built once someone hands you the label.
+Numbers are a good place to look, because you can check an answer exactly. The Pirahã, a people in the Amazon, speak a language with "no linguistic method whatsoever for expressing exact quantity, not even 'one'". [6]
 
-The picture breaks in one place. A drawer label is stuck to the tool from outside. A word can also be part of how a concept is put together, and the sources I read can't separate those two.
+Michael Frank and colleagues checked this by showing Pirahã speakers sets of one to ten spools of thread and asking how much was there. [22] Three words came up. The word that seemed to mean "one" when the researchers added spools was used for as many as six when they took spools away. [22] The words seem to work more like "few" and "more" than like numbers. [22]
 
-## Evidence for
+Then came a matching game. A researcher set out some spools, and the person had to put out the same number of rubber balloons. Fourteen adults from one village took part. [22]
 
-This is the best case for words as the engine of thought, strongest first. It isn't a case for a simulation.
+In the simplest version the spools stood in a row, and the balloons could be laid down beside them one for one.
 
-### Language-deprived adults struggle with false belief
+![Six spools in a row. Six balloons appear one at a time, each directly beneath a spool. Label: 54 of 56 trials correct.](hyb-4-count-line.svg "Pairing one balloon with one spool. The Pirahã were nearly perfect at this. A simplified diagram; the set size is an example.")
 
-Gagne and Coppola tested deaf adult homesigners, a deaf group using an emerging Nicaraguan sign language, and hearing Spanish speakers with almost no schooling. [15] Homesigners matched the other groups on perspective-taking and on a "false photograph" task. [15] They did worse on false belief, understanding that someone can hold a belief that is wrong, even with language demands kept low. [15] The authors conclude that "language and/or educational experiences clearly scaffolds the transition into False Belief understanding". [15]
+They got 54 of 56 trials right. [22] So they understood that the answer had to be exact: one balloon too many or too few wouldn't do. [22]
 
-### Learning the language tracked the change
+Next the researcher turned the line of spools so that it stretched away from the person, while the balloons still went in a row from side to side. Everything stayed in plain view, but the two lines no longer sat against each other.
 
-Pyers and Senghas followed adult and teenage users of Nicaraguan Sign Language over two years. Those who learned a nascent version as children used few mental-state signs and failed a low-verbal false-belief task. Those whose language grew over the study period grew in false-belief understanding at the same time. [16] They conclude that "language learning, over and above social experience, drives the development of a mature theory of mind". [16]
+![Six spools in a line running away from the person, and a row of only five balloons. Label: 24 of 56 trials correct.](hyb-4-count-turned.svg "Turning the line was enough to cause many errors. A simplified diagram; the miss shown is an example.")
 
-### Words may act online in a perception task
+Only 24 of 56 trials were right. [22]
 
-Winawer and colleagues asked Russian and English speakers to pick which of two blues matched a third. Russian speakers were faster when the pair straddled the Russian light-blue (goluboy) and dark-blue (siniy) boundary. A verbal distraction task removed the advantage and a spatial one didn't. [2] English speakers on the same stimuli showed no such advantage. [2] The authors read it as showing that "the effect of language is online". [2]
+In a third version the person saw the spools, which were then hidden behind a folder.
 
-### Weak Whorf has support in other areas
+![Six spools are shown, a folder covers them, and then five balloons appear. Label: 24 of 56 trials correct.](hyb-4-count-hidden.svg "With the spools hidden, the quantity has to be carried in memory. A simplified diagram; the miss shown is an example.")
 
-Wikipedia's summary says experiments since the late 1980s have found broad support for non-deterministic versions of the idea, though the effects are "generally weak". [4] The same article describes Guugu Yimithirr speakers, whose language uses compass directions instead of left and right, giving navigation instructions in compass terms. [4]
+Again 24 of 56 were right. [22] A further version, in which spools were dropped one by one into a cup, was similarly hard, with 12 of 36 trials right among the nine people who tried it. [22] In the hard versions the errors grew as the sets grew, the pattern you'd expect from people estimating a quantity. [22]
 
-### Some language-of-thought work implies word-like structure
+The authors conclude that "number words do not change our underlying representations of number". [6] Words for numbers, on their account, are a tool people invented for holding an exact quantity and carrying it from one place or moment to another. [6, 22]
 
-Quilty-Dunn, Porot and Mandelbaum argue that six properties of a language-like code cluster across perception, development, animal reasoning and everyday intuition. [8] If they're right, the mind has a symbolic format. That is not the same as speech, but it gives B's "words" a loose, structural sense. [7, 8]
+That conclusion has a limit the authors state themselves. You can match one for one without ever grasping the total, just by repeating "one balloon next to one spool". [22] So the study shows that the idea of exactness doesn't need number words, but it doesn't show that a Pirahã speaker holds "exactly eight" in mind. [22]
 
-## Evidence against
+An earlier study by Peter Gordon had found Pirahã speakers making errors even on one-for-one matching. Frank's team suspects the testing conditions, such as batteries rolling about on an uneven surface. [22]
 
-### Babies and crows reason without words
+## Do two words for blue change what Russians see?
 
-Spelke and Kinzler review four "systems for representing objects, actions, number, and space" that show up in human infants and in non-human primates. [12] Emery and Clayton review corvids (crows, ravens, jays) making tools, planning ahead and reading other birds' behaviour, and argue that complex thinking evolved several times in animals with very different brains. [13] Neither group has spoken words. Whatever they think in, it isn't a spoken language.
+Counting shows words helping people *remember*. Whorf's idea is bolder if words change what happens while something is right in front of your eyes.
 
-### Exact number without number words
+Color has been the testing ground since the 1950s, when Roger Brown and Eric Lenneberg turned Whorf's idea into an experiment on color words. [1, 5] In 1969 Brent Berlin and Paul Kay argued that basic color words follow universal patterns, pushing against Whorf, and made the debate famous. [5]
 
-The Pirahã, an Amazonian group, have "no linguistic method whatsoever for expressing exact quantity, not even 'one'". [6] They still matched large sets of objects exactly when the task let them look at both sets. They were inaccurate when the task relied on memory. [6] The authors conclude that "number words do not change our underlying representations of number", and treat them as a tool for keeping count over time. [6]
+Earlier color studies had mostly asked people to remember colors or to judge which ones seemed alike. A skeptic could say that people were simply leaning on the names. [2] In 2007 Jonathan Winawer and colleagues wanted a task with one correct answer and nothing to remember. [2]
 
-### The main colour result failed a re-run
+Russian and English speakers saw three blue squares. One of the two bottom squares was identical to the top one, and they had to pick it as fast as they could. [2] Sometimes all three squares fell under the same Russian word. Sometimes the odd square fell on the other side of the line between *goluboy* (light blue) and *siniy* (dark blue). [2]
 
-Martinovic, Paramei and MacInnes ran the Russian-blues tasks again, in two experiments with identical tasks. [3] They found a speed advantage at the light-blue/green boundary but not at the sinij/goluboj boundary the 2007 paper relied on. [3] Their conclusion is that Russian blues are "less well-structured than previously thought". [3] A search result shows a 2026 corrigendum to that 2020 paper; I haven't read what it corrects. [3]
+![Two sets of three blue squares. In the first, all three are light blues with the same Russian name. In the second, the non-matching square is a darker blue with the other Russian name.](hyb-4-colour-task.svg "The color matching task. Would Russian speakers be quicker when the wrong square has a different name?")
 
-### Strong Whorf has no support and weak Whorf is often trivial
+If names matter, Russians should be quicker when the wrong square has a different name, and English speakers, who call them all blue, shouldn't care.
 
-The Stanford Encyclopedia sorts "weak" claims (language influences thought) from "strong" ones (it determines thought), and calls the weak ones commonly dismissed as banal and the strong ones as implausible. [1] It adds that the primary literature is "more often polemical than enlightening". [1] Wikipedia says the strong form "has fallen out of acceptance by contemporary linguists". [4]
+The researchers added one more twist to find out whether words were at work *during* the task. In some rounds, people silently repeated an eight-digit number while matching, which keeps the language system busy. [2] In other rounds they held a pattern of shaded squares in mind instead, which is also a distraction but not a verbal one. [2]
 
-### The language of thought isn't a spoken language
+![Three steps appear in turn: learn a number, match colors while repeating it, then pick the number you learned.](hyb-4-colour-dual.svg "Keeping words busy. The same color matching, done while silently repeating a number.")
 
-The Stanford Encyclopedia says "mental language and natural language must differ in many important respects", and gives the example that Mentalese "surely does not have a phonology". [7] Roskies and Allen go further. They argue the theory is "merely one source of models", a handy abstraction over processes that don't fully fit it. [10] Oved and colleagues say neural networks are also needed to explain recognition. [11] The target article's own authors grant that the mind may use many formats, including image-like and neural-network-like ones. [8] In their reply, the authors say the paper drew connections across a broad set of evidence and list open empirical questions for the next decade. [9] None of this makes the case that words are where thinking happens.
+Russian speakers were faster when the two colors had different names, but only for the hard cases, where the colors were close together. [2] With no distraction the gain was 124 thousandths of a second, on answers that took a bit over a second. [2] Holding a pattern left the gain in place. Repeating a number wiped it out. [2]
 
-### Infant mind-reading results are shaky
+![A bar chart for Russian speakers: 124 thousandths of a second faster with no distraction, 109 faster while holding a pattern, and 64 slower while holding a number.](hyb-4-colour-results.svg "The 2007 result. The advantage from having two names disappeared when the words were kept busy.")
 
-A 2020 set of attempts to repeat an infant false-belief study found that two of three studies "failed to replicate the original findings conceptually". The closer repeat reproduced one effect, but the same effect appeared with uninformative statements. [14] If infant results this basic wobble, the case for a rich pre-verbal mind is less solid than its popular version.
+English speakers showed no such advantage under any condition. [2] The effect also doesn't mean Russians were faster at colors overall; in this study they were slower than the English speakers. [2]
 
-### Deprivation findings don't isolate words
+The authors read the result as showing that "the effect of language is online". [2] In plain terms, the words seemed to be lending a hand in the moment of looking. Twenty-one people in each language group were included in the analysis. [2]
 
-Gagne and Coppola's groups were small, rare and unusual: my count from the paper's table is 4 homesigners, 6 early signers of the new language and 8 unschooled Spanish speakers. [15] The comparison groups "did not universally pass" the false-belief tasks either. [15] Education and language are tangled together. The authors write "language and/or educational experiences", not language alone. [15]
+## When the color test was run again
 
-## Existing studies
+In 2020 Jasna Martinovic, Galina Paramei and Joseph MacInnes repeated the work, in two experiments using the same tasks. [3]
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Winawer and others [2] | 2007 | Colour triad task, with verbal or spatial distraction | Not recorded here | Russian speakers faster across the blue boundary, gone under verbal distraction; English speakers no effect | Not in the 2020 re-run [3] |
-| Martinovic, Paramei and MacInnes [3] | 2020 | Two experiments with the same tasks, plus a frequency-bias test | Not in the abstract | No speed advantage at the sinij/goluboj boundary | Is a replication attempt |
-| Frank and others [6] | 2008 | Pirahã adults on number-matching tasks | Not in the abstract | Exact matching with large sets when both are visible; errors on memory tasks | Builds on a 2004 study by Gordon, which I didn't open |
-| Quilty-Dunn, Porot and Mandelbaum [8] | 2022 | Survey of evidence from five fields | Not applicable | One language-like format "routinely crops up" | Disputed in 30 related commentaries [10] |
-| Spelke and Kinzler [12] | 2007 | Review of infant, primate and adult work | Not applicable | Four core systems | Not applicable |
-| Emery and Clayton [13] | 2004 | Review of corvid studies | Not applicable | Tool use, planning and social reasoning in crows | Not applicable |
-| Schulze and Buttelmann [14] | 2020 | Three attempts to repeat an infant false-belief study | Not in the abstract | Two conceptual failures; one close repeat replicated part | Is a replication attempt |
-| Pyers and Senghas [16] | 2009 | Two-year follow-up of Nicaraguan Sign Language users | Not in the abstract | False-belief understanding grew with language | Not checked |
-| Gagne and Coppola [15] | 2017 | Perspective and false-belief tasks in three groups | 4, 6 and 8 by my count of the table | Homesigners matched on perspective, lagged on false belief | Not checked |
+They found a speed advantage at the boundary between *goluboj* and the Russian word for green. They found none between *sinij* and *goluboj*, the light and dark blues that the 2007 result rested on. [3] (The 2020 paper spells the Russian words with a j.) The position of the blue boundary also shifted depending on which shades people had recently been shown more often. [3] Their conclusion was that the Russian blues are "less well-structured than previously thought". [3]
 
-## What people get wrong
+That leaves the best-known demonstration of language affecting sight unsettled. It doesn't sink every weak effect. Wikipedia's summary says experiments since the late 1980s have found broad support for non-deterministic versions of the idea, though the effects are "generally weak". [4] One example it gives is that men speaking Guugu Yimithirr, an Australian language, gave navigation directions using compass points. [4]
 
-The popular version on the left, and what the sources I opened say.
+One popular example deserves to be dropped. The claim that the Inuit have scores of words for snow is what the Stanford Encyclopedia calls an urban legend, and it misses that Whorf cared about grammar more than word counts. [1]
 
-| The claim | What the source shows | Source |
-|---|---|---|
-| "Your language limits what you can think." | The strong form is called implausible, and the weak form is mostly small effects. | Stanford Encyclopedia [1]; Wikipedia [4] |
-| "Inuit have hundreds of words for snow, so they see more." | The Stanford Encyclopedia calls this an urban legend and notes Whorf cared about grammar, not word counts. | [1] |
-| "Russian blues proved language changes perception." | Re-run in 2020, the sinij/goluboj advantage wasn't found. | Martinovic and others [3] |
-| "The language of thought means we think in English." | Its supporters say the code isn't any spoken language. | Stanford Encyclopedia [7] |
-| "A people with no number words can't think about number." | The Pirahã matched large sets exactly when they could look at them. | Frank and others [6] |
-| "Deaf people without sign can't understand minds." | Homesigners passed perspective-taking and false-photograph tasks at the level of the comparison groups. | Gagne and Coppola [15] |
-| "Nicaraguan Sign Language proves language builds thought." | It shows children building a language together, and a link between language and false-belief understanding. It doesn't show words are the engine. | Wikipedia [17]; Pyers and Senghas [16] |
-| "Babies obviously read minds." | One attempt to repeat an infant false-belief study failed twice before a closer copy worked in part. | Schulze and Buttelmann [14] |
+## Knowing that someone else is wrong
 
-## People and story
+So far words look like a helper rather than a gatekeeper. The strongest case for something more concerns a skill called *false belief* understanding: grasping that another person can believe something that isn't true, and will act on it.
 
-Benjamin Whorf and Edward Sapir never stated a "hypothesis". Harry Hoijer coined the name Sapir–Whorf hypothesis in 1954, and the Stanford Encyclopedia says he didn't state it. [1] Roger Brown and Eric Lenneberg turned the idea into a colour test in the 1950s. [1, 5] Brent Berlin and Paul Kay's 1969 study of basic colour terms made the debate famous and pushed the universalist side. [5]
+To test it, you need people who can't rely on a shared language. Some deaf children are born to hearing families and grow up without access to any sign language. They invent *home sign*, a system of gestures with consistent meanings and some word order, though it isn't considered a complete language. [18] Adults who have grown up this way are called homesigners. [15]
 
-Lera Boroditsky is the last author on the Russian blues paper. [2] Boroditsky has also given a TED talk on how language shapes thought, which describes the Russian blues and a compass-direction community. [20] Jasna Martinovic, Galina Paramei and Joseph MacInnes ran the 2020 re-run. [3]
+In 2017 Deanna Gagne and Marie Coppola studied three groups in Nicaragua: 4 homesigners, 6 signers from the first generation of a new sign language, and 8 hearing Spanish speakers with almost no schooling. [15] The third group matters, because the homesigners had almost no schooling either. [15]
 
-Judy Kegl, an American Sign Language linguist from MIT, was called to Nicaragua in June 1986 after school staff saw deaf children's signing as mime. [17] Wikipedia notes that Kegl avoided teaching the children other sign languages, and that critics questioned the ethics of leaving the community isolated. [17] Researchers including Ann Senghas, Marie Coppola and Jennie Pyers followed. [17]
+First came tasks about what another person can see, and about an old instant photo that no longer matched the scene. On the photo task everyone who took it succeeded, and on the viewpoint tasks the homesigners did about as well as the other two groups. [15]
 
-Genie, found in 1970 at age 13 after years strapped to a chair, is the best-known case of language deprivation. [19] After four years of language work, her linguistic performance was "similar to that of a normal two-year-old infant", and she kept problems with complex sentences. [19]
+Then came a test built from the participant's own experience, so that very little needed to be said. Each person was shown plates holding one, two and four cookies and asked for the best one. They chose the four, tried a cookie, and found that those four were ceramic fakes. Asked again, they chose the two real ones. [15]
 
-Jerry Fodor's 1975 book *The Language of Thought* revived the theory, and Quilty-Dunn, Porot and Mandelbaum argued in 2022 that it is "the best game in town". [7, 8] Roskies and Allen replied "wrong, but sometimes useful". [10]
+![Three steps appear in turn: choosing the plate of four cookies, discovering the four are fake, then choosing the plate of two.](hyb-4-belief-self.svg "The participant is fooled first, and so knows exactly what being fooled here is like.")
 
-## Existing media
+Now someone new walked in, who had not been part of any of this. Before that person chose, the participant had to predict the choice, with a little money for a correct guess. [15]
 
-I haven't watched or read any of these. What I know about them comes from the pages I opened, which are not evidence.
+![The three plates, with the question of what the newcomer will pick. Two answers appear: predicting four passes, predicting two fails.](hyb-4-belief-other.svg "The right answer is four: the newcomer has no way of knowing the cookies are fake.")
 
-Lera Boroditsky's TED talk, "How language shapes the way we think", is in the same Whorfian camp as the Russian blues paper. The page I opened shows only the talk's description, and its claim that the answer is "a resounding yes" goes further than the sources above support. [20] I didn't watch it.
+A second round did the same with a matchbox that held a key and no matches. The participant had already found the key, but the newcomer hadn't, and so should be expected to treat it as a box of matches. [15]
 
-Steven Pinker's 1994 book *The Language Instinct* argues the other way. Wikipedia lists the Sapir–Whorf hypothesis among the common ideas the book criticises. [21] I haven't read the book.
+![A chart of small figures. Cookie test: 0 of 4 homesigners, 3 of 6 first-group signers and 4 of 8 Spanish speakers passed. Matchbox test: 0 of 4, 1 of 6 and 3 of 8.](hyb-4-belief-results.svg "No homesigner passed either test. The other groups did better, though far from all of them passed.")
 
-Overdone, in my view: the "Inuit snow words" example. [1] What I couldn't find in the pages I opened is a popular piece that sets the 2007 Russian blues result beside its 2020 re-run, or that covers the homesigner studies. I haven't searched video sites or podcasts.
+No homesigner passed either one. [15] They weren't guessing at random: when they missed, they gave the answer that matched what they themselves now knew. [15] The authors conclude that "language and/or educational experiences clearly scaffolds the transition into False Belief understanding". [15]
 
-## What would prove it wrong
+Those words "and/or" are careful ones. The unschooled Spanish speakers had a language from birth and very little school, which points toward language. But they could also hear, the groups were tiny, and many people who had a language still failed. [15]
 
-### Already tried
+## What changed as a new language grew
 
-- Re-run the Russian blues tasks with identical stimuli. The boundary advantage wasn't found at sinij/goluboj. [3]
-- Test whether number words are needed for exact number. The Pirahã matched large sets exactly without them. [6]
-- Compare deprived and non-deprived adults on perspective-taking. Homesigners matched the others. [15]
-- Repeat an infant false-belief study. Conceptual repeats failed, and a closer copy replicated part. [14]
+The sign language in that study has an unusual history. Before the 1970s, deaf people in Nicaragua were mostly cut off from one another and used home signs. In 1977 a special education center opened in Managua, and as deaf pupils gathered there and at a later vocational school, a new language began to emerge between them. [17] Staff at first took the signing for mime. In 1986 the education ministry asked Judy Kegl, an American Sign Language linguist, for help. [17]
 
-### Not yet run
+The first group of children built the language among themselves. Those who came later learned it from them and made it more complex. [15, 17]
 
-- A preregistered, multi-site version of the Russian blues test with the verbal distraction included. [My suggestion; [2] gives the design and [3] shows why it matters.]
-- Teach adults a new colour boundary label, then test discrimination with and without verbal distraction. If words only help through the labels, a new label should create the effect. [My suggestion. I found no such study.]
-- Follow homesigners as they gain a shared language and re-test false belief at fixed intervals, with schooling tracked separately. [My suggestion; [16] did this on a smaller, shorter scale.]
-- Test whether false-belief understanding can be taught without language through visual or gesture-only training. If it can, language is a route, not a requirement. [My suggestion.]
+![Three stages appear in turn: separate children using home signs, a first group building a shared language, and a second group learning from the first and taking it further.](hyb-4-nicaragua.svg "Two groups of signers who grew up with different amounts of language. A simplified diagram.")
 
-## Rabbit holes
+This created a natural comparison between adults from the same community. The first group used fewer verbs for mental acts such as thinking and wanting, and passed false-belief tasks less often than the second group. [15]
 
-- If words build certain tools, what are they? False belief, number past about three, and "formal" logic are candidates. The aphasia work in [HYB-6](hyb-6-language-thought.md) found logic and arithmetic surviving after language is lost, which, in my reading, fits words building the tools in childhood without being needed to use them later.
-- The Pyers and Senghas result needs a control for community and schooling. I couldn't read the full paper, so I don't know how closely it did that. [16]
-- Inner speech varies a lot between people. See [HYB-1](hyb-1-inner-voice.md). If language builds tools in childhood, adults with little inner speech may still have them.
-- The 2026 corrigendum to the 2020 re-run is unread. It could change how much weight the re-run carries. [3]
-- A speculative link to models, mine and untested: a model trained only on text must build any non-verbal concepts from words alone, the reverse of a baby who gets the world first and words later. See [hypothesis B](../topics/hypothesis-b-thinking-in-words.md) and [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md).
-- Chain-of-thought work in models, covered in [HYB-9](../topics/hypothesis-b-thinking-in-words.md#hyb-9), asks the same question from the machine side: does the written reasoning drive the answer?
+Jennie Pyers and Ann Senghas also followed adult and teenage signers over two years. Those whose language developed during that time developed in false-belief understanding along with it. [16] They conclude that "language learning, over and above social experience, drives the development of a mature theory of mind". [16] *Theory of mind* is the general ability to understand what others think, want and know.
 
-## Content kit
+Kegl deliberately avoided teaching the children other sign languages while the new one was forming, and some critics have questioned the ethics of that. [17]
 
-### 60-second script
+Cases of severe neglect can't settle the matter. Genie, found in 1970 at age 13 after years strapped to a chair, was still performing like a two-year-old in language after four years of work. [19] But Genie had also been malnourished and confined, so the effects of missing language can't be separated from everything else. [19]
 
-Do you think in words? Four sets of evidence, one question.
+Infant research complicates the picture from the other side. Some studies report that babies already expect people to act on false beliefs, which they judge from how long the babies look at what happens. Those findings are disputed. Cornelia Schulze and David Buttelmann tried to repeat one such study. In a preprint (a paper shared before formal review), two of their attempts "failed to replicate the original findings conceptually". A closer copy got the original result, but also got it when the spoken hint told the infants nothing useful. [14]
 
-Colour words first. In 2007 a team found Russian speakers told light and dark blue apart faster. [2] In 2020 another team ran the same task and didn't find it at the key boundary. [3]
+## A language in the head that isn't English
 
-Babies and crows reason with no words at all. [12, 13] The Pirahã have no exact number words and still matched large sets. [6]
+You may hear that scientists believe we think in a "language of thought". It sounds like a vote for words, but it means something else.
 
-Here's the part that goes the other way. Deaf adults who grew up without a shared language passed perspective tests but struggled with false belief, what someone wrongly believes. [15] And in Nicaragua, signers whose language grew also grew in false-belief understanding. [16]
+Compare "the dog chased the cat" with "the cat chased the dog". The same parts, arranged differently, make a different thought. The language-of-thought hypothesis says the mind stores thoughts in a code like that, with separate parts that can be recombined, where the meaning of the whole depends on the parts and their arrangement. [7] Jerry Fodor's 1975 book *The Language of Thought* revived the idea. [7]
 
-So words don't run the show. They may help build some tools. Nothing here needs a simulation.
+The code is not supposed to be any spoken language. The Stanford Encyclopedia says it "surely does not have a phonology", meaning it has no speech sounds. [7] A crow or a baby could in principle use such a code.
 
-### Slide outline
+In 2022 Jake Quilty-Dunn, Nicolas Porot and Eric Mandelbaum argued that signs of this kind of code turn up in research on perception, infants, animals and adults' snap judgments. [8] They also allow that the mind may use other formats too, including picture-like ones. [8]
 
-1. Title over the Fails-to-Supports scale
-2. Strong and weak Whorf [1]
-3. Russian blues, 2007 [2]
-4. Russian blues, 2020 [3]
-5. The Pirahã and exact number [6]
-6. The language of thought isn't a spoken language [7, 8]
-7. Babies and crows [12, 13]
-8. The infant false-belief repeats [14]
-9. Homesigners [15]
-10. Nicaraguan Sign Language [16, 17]
-11. Where B stands, piece by piece
-12. Rating: Contested, simulation link None
+Their article drew many commentaries. Adina Roskies and Colin Allen replied that the idea is "merely one source of models", a sometimes handy way of describing processes that don't fully fit it. [10] Iris Oved and colleagues argued that something like neural networks is also needed, to explain how the symbols get matched to things we recognize. [11] The original authors answered that many specific questions remain to be tested. [9]
 
-### Short quotes
+Even if they're right, you don't think in English underneath. You think in something with a language-like structure, and English is one way of getting it out.
 
-Each is matched against its source by the page checker.
+## The studies side by side
 
-> "the effect of language is online" [2]
+| Year | Study | What they did | What they found |
+|---|---|---|---|
+| 2004 | Emery and Clayton [13] | Reviewed studies of crows and jays | Tool making, memory and planning without human language |
+| 2007 | Spelke and Kinzler [12] | Reviewed studies of infants and primates | Core systems for objects, actions, number and space |
+| 2007 | Winawer and others [2] | Original experiment: matching blue squares | Russians quicker across their two blues, unless repeating a number |
+| 2008 | Frank and others [6, 22] | Matching tasks with Pirahã adults, building on Gordon's earlier study | Exact one-for-one matching; many errors once pairing wasn't possible |
+| 2009 | Pyers and Senghas [16] | Followed Nicaraguan signers for two years | False-belief understanding grew as language grew |
+| 2017 | Gagne and Coppola [15] | False-belief tests in three groups | No homesigner passed; some in the other groups did |
+| 2020 | Martinovic and others [3] | Repeat of the 2007 tasks | No speed gain between the two blues |
+| 2020 | Schulze and Buttelmann [14] | Three repeats of an infant study (preprint) | Two failed; a closer copy partly held |
+| 2022 | Quilty-Dunn, Porot and Mandelbaum [8] | Reviewed evidence from several fields | A language-like code keeps turning up, in their view |
 
-> "less well-structured than previously thought" [3]
+## What would settle the open questions
 
-> "number words do not change our underlying representations of number" [6]
+Each open question suggests a test with a result that could go either way.
 
-> "surely does not have a phonology" [7]
+For color, a large repeat of the Russian blues tasks, run in several labs with the plan published in advance and the number-repeating condition included, would show whether the 2007 effect is there. [2, 3] Another approach is to teach adults a new name that splits a color they used to treat as one. If names do the work, the new name should create a speed gain that disappears when the words are kept busy.
 
-> "merely one source of models" [10]
+For false belief, homesigners who gain a shared language could be tested at regular intervals, with their schooling tracked separately. That would help pull language apart from education.
 
-> "language and/or educational experiences clearly scaffolds the transition into False Belief understanding" [15]
+A third test asks whether the skill can be trained with no language at all, using only pictures or gestures. If it can, language is one good route to it and not a requirement.
 
-> "language learning, over and above social experience, drives the development of a mature theory of mind" [16]
+## What this adds up to, and where a simulation comes in
 
-> "more often polemical than enlightening" [1]
+Thought doesn't need words in general. Babies and crows show that, and the Pirahã matching results show that the idea of an exact match doesn't wait for number words. [6, 12, 13]
 
-### Visual ideas
+Words do seem to help with some jobs. Number words let people carry an exact quantity across space and time. [6, 22] Growing up with a language goes along with understanding false beliefs, and may be part of what builds that skill. [15, 16]
 
-- The Fails-to-Supports scale at the top. Drawn for this project, so it's free to use.
-- The two blues side by side, light and dark, with the Russian word for each. Needs drawing; uses [2].
-- A timeline for Nicaraguan Sign Language from the 1977 school to Kegl's visit in 1986. Needs drawing; uses [17].
-- Journal figures and photos belong to their publishers. Ask before reusing.
+What isn't settled is how much. The color effect is small and its best-known example failed to repeat. [2, 3, 4] The false-belief evidence comes from small and unusual groups where language, schooling and social life are hard to separate. [15] And none of these studies can say whether a word only helps you learn an idea or becomes part of the idea itself. Whether adults who have these skills still need words to use them is a separate matter, covered in [whether we think in words](hyb-6-language-thought.md).
 
-## Sources and gaps
+Could any of this hint that we're living in a simulation, a computer-run world made by someone else? The most suggestive case would go like this. A mind that works on a symbolic code sounds like software, and skills that appear once the right words arrive sound like modules being installed.
 
-What I couldn't open or settle:
+Both are comparisons, and neither is evidence. A code with recombining parts is what you would also expect from a brain that needs to combine ideas, and children picking up skills from the people around them is ordinary development. To become a test, a simulation version would have to predict something that ordinary biology doesn't, such as which skills should appear without any language, or what a mind should do when a word is missing. No such prediction is on the table, and a theory that fits either result can't be supported by it. On this evidence, the link is none.
 
-- Several papers were read as abstracts through Europe PMC's search tool: Martinovic 2020, Frank 2008, the Quilty-Dunn target article and reply, Schulze and Buttelmann, and Pyers and Senghas. I haven't read their methods or sample sizes.
-- The Quilty-Dunn, Porot and Mandelbaum target article's full text did not open. I read its abstract, plus Roskies and Allen's page and Oved and colleagues' commentary in part. I read none of the other 28 commentaries.
-- I didn't open Gordon's 2004 Pirahã paper, Berlin and Kay, Roberson's Himba work, Whorf or Fodor. I also didn't find a recent large preregistered test of the colour effect.
-- The Winawer paper was read in part. I didn't record its sample sizes.
-- The 4, 6 and 8 group sizes for Gagne and Coppola are my count of the columns in a results table, not a sentence in the paper.
-- I found one 2026 corrigendum to the Martinovic paper in a search result and didn't read it.
-- The Wikipedia pages on linguistic relativity, the colour naming debate, Nicaraguan Sign Language, home sign and language deprivation are secondary. Their claims rest on sources I didn't open.
-- The TED page gave a description only. I opened no film, podcast or video, and read no book.
-- Status for 2026: I found no new large replication of the Russian blues. That could be a gap in my search.
-- The topic entries said the 2020 paper "wouldn't open" and the target article couldn't be opened. I corrected both in the topic entries.
+The same research does bear on a nearer question about AI. Language models learn from text, while a baby meets the world first and words later. That human thought can run without words is one reason not to assume that a system trained on words thinks the way we do. It doesn't tell us what goes on inside the machine, which is the subject of [reasoning models and human patterns](hyb-10-reasoning-models-human-patterns.md). People also differ in how much they talk to themselves, covered in [the inner voice](hyb-1-inner-voice.md).
+
+## Sources
+
+Several studies were read only as abstracts, including the 2020 color re-run, the two-year study of Nicaraguan signers and the infant replication. A correction to the 2020 color paper was published in 2026 and was not read. The Wikipedia pages are summaries of research that was not checked directly.

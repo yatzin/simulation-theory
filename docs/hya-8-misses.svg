@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 445" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes ms-miss{0%,30%{opacity:1}45%,90%{opacity:0}100%{opacity:1}}
+@keyframes ms-a{0%,30%{opacity:1}45%,90%{opacity:0}100%{opacity:1}}
+@keyframes ms-b{0%,30%{opacity:0}45%,90%{opacity:1}100%{opacity:0}}
+.ms-miss{animation:ms-miss 10s linear infinite}
+.ms-a{animation:ms-a 10s linear infinite}
+.ms-b{animation:ms-b 10s linear infinite}
+}</style>
+<g class="ms-a"><text x="450" y="30" text-anchor="middle" fill="#fff" font-weight="bold">Every pair working on a problem with the same information</text>
+</g>
+<g class="ms-b" opacity="0"><text x="450" y="30" text-anchor="middle" fill="var(--accent)" font-weight="bold">What a list of multiple discoveries records</text>
+</g>
+<g class="ms-miss"><rect x="25" y="55" width="120" height="60" rx="8" fill="none" stroke="#6f63cf" stroke-width="3" />
+<polygon points="58.0,69.0 62.2,79.2 73.2,80.1 64.8,87.2 67.4,97.9 58.0,92.2 48.6,97.9 51.2,87.2 42.8,80.1 53.8,79.2" style="fill:var(--accent)" />
+<rect x="100" y="73" width="24" height="24" style="fill:#6f63cf"/>
+</g>
+<g class="ms-miss"><rect x="171" y="55" width="120" height="60" rx="8" fill="none" stroke="#6f63cf" stroke-width="3" />
+<polygon points="204.0,69.0 208.2,79.2 219.2,80.1 210.8,87.2 213.4,97.9 204.0,92.2 194.6,97.9 197.2,87.2 188.8,80.1 199.8,79.2" style="fill:var(--accent)" />
+<rect x="246" y="73" width="24" height="24" style="fill:#6f63cf"/>
+</g>
+<rect x="317" y="55" width="120" height="60" rx="8" fill="none" stroke="var(--accent)" stroke-width="3" />
+<polygon points="350.0,69.0 354.2,79.2 365.2,80.1 356.8,87.2 359.4,97.9 350.0,92.2 340.6,97.9 343.2,87.2 334.8,80.1 345.8,79.2" style="fill:var(--accent)" />
+<polygon points="404.0,69.0 408.2,79.2 419.2,80.1 410.8,87.2 413.4,97.9 404.0,92.2 394.6,97.9 397.2,87.2 388.8,80.1 399.8,79.2" style="fill:var(--accent)" />
+<g class="ms-miss"><rect x="463" y="55" width="120" height="60" rx="8" fill="none" stroke="#6f63cf" stroke-width="3" />
+<polygon points="496.0,69.0 500.2,79.2 511.2,80.1 502.8,87.2 505.4,97.9 496.0,92.2 486.6,97.9 489.2,87.2 480.8,80.1 491.8,79.2" style="fill:var(--accent)" />
+<rect x="538" y="73" width="24" height="24" style="fill:#6f63cf"/>
+</g>
+<g class="ms-miss"><rect x="609" y="55" width="120" height="60" rx="8" fill="none" stroke="#6f63cf" stroke-width="3" />
+<polygon points="642.0,69.0 646.2,79.2 657.2,80.1 648.8,87.2 651.4,97.9 642.0,92.2 632.6,97.9 635.2,87.2 626.8,80.1 637.8,79.2" style="fill:var(--accent)" />
+<rect x="684" y="73" width="24" height="24" style="fill:#6f63cf"/>
+</g>
+<g class="ms-miss"><rect x="755" y="55" width="120" height="60" rx="8" fill="none" stroke="#6f63cf" stroke-width="3" />
+<polygon points="788.0,69.0 792.2,79.2 803.2,80.1 794.8,87.2 797.4,97.9 788.0,92.2 778.6,97.9 781.2,87.2 772.8,80.1 783.8,79.2" style="fill:var(--accent)" />
+<rect x="830" y="73" width="24" height="24" style="fill:#6f63cf"/>
+</g>
+<g class="ms-miss"><rect x="25" y="133" width="120" height="60" rx="8" fill="none" stroke="#6f63cf" stroke-width="3" />
+<polygon points="58.0,147.0 62.2,157.2 73.2,158.1 64.8,165.2 67.4,175.9 58.0,170.2 48.6,175.9 51.2,165.2 42.8,158.1 53.8,157.2" style="fill:var(--accent)" />
+<rect x="100" y="151" width="24" height="24" style="fill:#6f63cf"/>
+</g>
+<g class="ms-miss"><rect x="171" y="133" width="120" height="60" rx="8" fill="none" stroke="#6f63cf" stroke-width="3" />
+<polygon points="204.0,147.0 208.2,157.2 219.2,158.1 210.8,165.2 213.4,175.9 204.0,170.2 194.6,175.9 197.2,165.2 188.8,158.1 199.8,157.2" style="fill:var(--accent)" />
+<rect x="246" y="151" width="24" height="24" style="fill:#6f63cf"/>
+</g>
+<g class="ms-miss"><rect x="317" y="133" width="120" height="60" rx="8" fill="none" stroke="#6f63cf" stroke-width="3" />
+<polygon points="350.0,147.0 354.2,157.2 365.2,158.1 356.8,165.2 359.4,175.9 350.0,170.2 340.6,175.9 343.2,165.2 334.8,158.1 345.8,157.2" style="fill:var(--accent)" />
+<rect x="392" y="151" width="24" height="24" style="fill:#6f63cf"/>
+</g>
+<rect x="463" y="133" width="120" height="60" rx="8" fill="none" stroke="var(--accent)" stroke-width="3" />
+<polygon points="496.0,147.0 500.2,157.2 511.2,158.1 502.8,165.2 505.4,175.9 496.0,170.2 486.6,175.9 489.2,165.2 480.8,158.1 491.8,157.2" style="fill:var(--accent)" />
+<polygon points="550.0,147.0 554.2,157.2 565.2,158.1 556.8,165.2 559.4,175.9 550.0,170.2 540.6,175.9 543.2,165.2 534.8,158.1 545.8,157.2" style="fill:var(--accent)" />
+<g class="ms-miss"><rect x="609" y="133" width="120" height="60" rx="8" fill="none" stroke="#6f63cf" stroke-width="3" />
+<polygon points="642.0,147.0 646.2,157.2 657.2,158.1 648.8,165.2 651.4,175.9 642.0,170.2 632.6,175.9 635.2,165.2 626.8,158.1 637.8,157.2" style="fill:var(--accent)" />
+<rect x="684" y="151" width="24" height="24" style="fill:#6f63cf"/>
+</g>
+<g class="ms-miss"><rect x="755" y="133" width="120" height="60" rx="8" fill="none" stroke="#6f63cf" stroke-width="3" />
+<polygon points="788.0,147.0 792.2,157.2 803.2,158.1 794.8,165.2 797.4,175.9 788.0,170.2 778.6,175.9 781.2,165.2 772.8,158.1 783.8,157.2" style="fill:var(--accent)" />
+<rect x="830" y="151" width="24" height="24" style="fill:#6f63cf"/>
+</g>
+<g class="ms-miss"><rect x="25" y="211" width="120" height="60" rx="8" fill="none" stroke="#6f63cf" stroke-width="3" />
+<polygon points="58.0,225.0 62.2,235.2 73.2,236.1 64.8,243.2 67.4,253.9 58.0,248.2 48.6,253.9 51.2,243.2 42.8,236.1 53.8,235.2" style="fill:var(--accent)" />
+<rect x="100" y="229" width="24" height="24" style="fill:#6f63cf"/>
+</g>
+<rect x="171" y="211" width="120" height="60" rx="8" fill="none" stroke="var(--accent)" stroke-width="3" />
+<polygon points="204.0,225.0 208.2,235.2 219.2,236.1 210.8,243.2 213.4,253.9 204.0,248.2 194.6,253.9 197.2,243.2 188.8,236.1 199.8,235.2" style="fill:var(--accent)" />
+<polygon points="258.0,225.0 262.2,235.2 273.2,236.1 264.8,243.2 267.4,253.9 258.0,248.2 248.6,253.9 251.2,243.2 242.8,236.1 253.8,235.2" style="fill:var(--accent)" />
+<g class="ms-miss"><rect x="317" y="211" width="120" height="60" rx="8" fill="none" stroke="#6f63cf" stroke-width="3" />
+<polygon points="350.0,225.0 354.2,235.2 365.2,236.1 356.8,243.2 359.4,253.9 350.0,248.2 340.6,253.9 343.2,243.2 334.8,236.1 345.8,235.2" style="fill:var(--accent)" />
+<rect x="392" y="229" width="24" height="24" style="fill:#6f63cf"/>
+</g>
+<g class="ms-miss"><rect x="463" y="211" width="120" height="60" rx="8" fill="none" stroke="#6f63cf" stroke-width="3" />
+<polygon points="496.0,225.0 500.2,235.2 511.2,236.1 502.8,243.2 505.4,253.9 496.0,248.2 486.6,253.9 489.2,243.2 480.8,236.1 491.8,235.2" style="fill:var(--accent)" />
+<rect x="538" y="229" width="24" height="24" style="fill:#6f63cf"/>
+</g>
+<g class="ms-miss"><rect x="609" y="211" width="120" height="60" rx="8" fill="none" stroke="#6f63cf" stroke-width="3" />
+<polygon points="642.0,225.0 646.2,235.2 657.2,236.1 648.8,243.2 651.4,253.9 642.0,248.2 632.6,253.9 635.2,243.2 626.8,236.1 637.8,235.2" style="fill:var(--accent)" />
+<rect x="684" y="229" width="24" height="24" style="fill:#6f63cf"/>
+</g>
+<g class="ms-miss"><rect x="755" y="211" width="120" height="60" rx="8" fill="none" stroke="#6f63cf" stroke-width="3" />
+<polygon points="788.0,225.0 792.2,235.2 803.2,236.1 794.8,243.2 797.4,253.9 788.0,248.2 778.6,253.9 781.2,243.2 772.8,236.1 783.8,235.2" style="fill:var(--accent)" />
+<rect x="830" y="229" width="24" height="24" style="fill:#6f63cf"/>
+</g>
+<g class="ms-miss"><rect x="25" y="289" width="120" height="60" rx="8" fill="none" stroke="#6f63cf" stroke-width="3" />
+<polygon points="58.0,303.0 62.2,313.2 73.2,314.1 64.8,321.2 67.4,331.9 58.0,326.2 48.6,331.9 51.2,321.2 42.8,314.1 53.8,313.2" style="fill:var(--accent)" />
+<rect x="100" y="307" width="24" height="24" style="fill:#6f63cf"/>
+</g>
+<g class="ms-miss"><rect x="171" y="289" width="120" height="60" rx="8" fill="none" stroke="#6f63cf" stroke-width="3" />
+<polygon points="204.0,303.0 208.2,313.2 219.2,314.1 210.8,321.2 213.4,331.9 204.0,326.2 194.6,331.9 197.2,321.2 188.8,314.1 199.8,313.2" style="fill:var(--accent)" />
+<rect x="246" y="307" width="24" height="24" style="fill:#6f63cf"/>
+</g>
+<g class="ms-miss"><rect x="317" y="289" width="120" height="60" rx="8" fill="none" stroke="#6f63cf" stroke-width="3" />
+<polygon points="350.0,303.0 354.2,313.2 365.2,314.1 356.8,321.2 359.4,331.9 350.0,326.2 340.6,331.9 343.2,321.2 334.8,314.1 345.8,313.2" style="fill:var(--accent)" />
+<rect x="392" y="307" width="24" height="24" style="fill:#6f63cf"/>
+</g>
+<rect x="463" y="289" width="120" height="60" rx="8" fill="none" stroke="var(--accent)" stroke-width="3" />
+<polygon points="496.0,303.0 500.2,313.2 511.2,314.1 502.8,321.2 505.4,331.9 496.0,326.2 486.6,331.9 489.2,321.2 480.8,314.1 491.8,313.2" style="fill:var(--accent)" />
+<polygon points="550.0,303.0 554.2,313.2 565.2,314.1 556.8,321.2 559.4,331.9 550.0,326.2 540.6,331.9 543.2,321.2 534.8,314.1 545.8,313.2" style="fill:var(--accent)" />
+<g class="ms-miss"><rect x="609" y="289" width="120" height="60" rx="8" fill="none" stroke="#6f63cf" stroke-width="3" />
+<polygon points="642.0,303.0 646.2,313.2 657.2,314.1 648.8,321.2 651.4,331.9 642.0,326.2 632.6,331.9 635.2,321.2 626.8,314.1 637.8,313.2" style="fill:var(--accent)" />
+<rect x="684" y="307" width="24" height="24" style="fill:#6f63cf"/>
+</g>
+<g class="ms-miss"><rect x="755" y="289" width="120" height="60" rx="8" fill="none" stroke="#6f63cf" stroke-width="3" />
+<polygon points="788.0,303.0 792.2,313.2 803.2,314.1 794.8,321.2 797.4,331.9 788.0,326.2 778.6,331.9 781.2,321.2 772.8,314.1 783.8,313.2" style="fill:var(--accent)" />
+<rect x="830" y="307" width="24" height="24" style="fill:#6f63cf"/>
+</g>
+<text x="450" y="395" text-anchor="middle" fill="#c4bdf3" >Two stars: both found it. Star and square: only one did.</text>
+<text x="450" y="428" text-anchor="middle" fill="#fff" >The real share of hits is unknown. These numbers are made up.</text>
+
+</svg>

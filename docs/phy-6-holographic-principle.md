@@ -2,10 +2,10 @@
 id: phy-6
 title: Is the universe a hologram, and is that the same as a simulation?
 covers: [phy-6]
-updated: 2026-12-22
-phenomenon: {rating: Contested, reason: "The area limit on information comes from black hole physics, and the exact 'hologram' duality is worked out for a universe unlike ours. Whether our own universe works that way is open."}
-link: {rating: Weak, reason: "A bound on information per area is a fact about gravity and needs no computer to explain it. 'Hologram' means a description with fewer dimensions, not that anyone runs it."}
-art: {file: phy-6.svg, alt: "Two panels. On the left, a box with dots filling its inside. On the right, an oval with dots only along its edge.", caption: "Left: the everyday guess, that a region holds information in proportion to its volume. Right: the holographic bound, where the surface sets the limit. A schematic I drew, not a plot of data."}
+updated: 2026-12-23
+phenomenon: {rating: Contested, reason: "A limit on information set by area comes from black hole physics, in a general form that has to be stated carefully, and the exact 'hologram' duality is worked out for a universe unlike ours. Whether our own universe works that way is open."}
+link: {rating: Weak, reason: "The limit on information per area comes out of gravity and quantum physics with no computer in the argument. 'Hologram' means a description with fewer dimensions, not that anyone runs it."}
+art: {file: phy-6-hero.svg, alt: "A ball filled with scattered dots on the left, an arrow, and the same ball on the right with dots only on its surface, followed by a question mark.", caption: "The question behind the hologram idea: could everything going on inside a region be described using only its surface? A simplified diagram."}
 sources:
   1: {title: "The holographic principle", who: Raphael Bousso, year: 2002, url: "https://arxiv.org/pdf/hep-th/0203101", read: part}
   2: {title: "Dimensional Reduction in Quantum Gravity", who: "Gerard 't Hooft", year: 1993, url: "https://arxiv.org/pdf/gr-qc/9310026", read: part}
@@ -29,224 +29,184 @@ sources:
 ---
 ## Hook
 
-Not in the way the headlines mean it. Physicists do think the information a region can hold is set by the area of its edge, and not by its volume. Whether our universe is a projection from a flat surface is a different claim, and nobody has shown it. [1, 7]
+Some physicists think that everything happening inside a region of space could be fully described on the surface around it, the way a flat hologram holds a three-dimensional picture.
 
-It also isn't the same as a simulation. A hologram is a way of describing the same physics with fewer dimensions. Nothing in it says a computer is running the thing. [1, 3]
+The idea has a serious origin in the physics of black holes. It has also produced headlines saying that the universe is a hologram, and a popular argument that a hologram must be a kind of computer file, so we must be living in a simulation.
 
-## Verdict
+Each of those is a different claim, with a different amount of support. To tell them apart, start with a plain question: how much can you pack into a space?
 
-The area limit is well argued. It follows from black hole thermodynamics, and the 'hologram' duality called AdS/CFT is a worked-out piece of mathematics. [1, 4] But that duality is built for a universe shaped differently from ours, and Polchinski says it's "not clear how these carry over to cosmology". [7] So my rating for the phenomenon is "Contested".
+## How much can a space hold?
 
-For the simulation idea my read is "Weak". A finite storage limit looks like a hard disk, and that's the pull of the idea. But the limit comes out of gravity and quantum theory without any machine, and the two headline experiments that claimed to test 'the hologram' tested something narrower. [16, 17, 14]
+Information can be counted in bits. One bit is the answer to one yes-or-no question, such as whether a switch is on or off. A memory chip with more switches can hold more bits.
 
-## The theory
+Now picture a ball-shaped region of space, and ask how many yes-or-no answers it would take to say exactly what is going on inside, down to the smallest detail. The natural guess is that this depends on the volume. Twice the room should mean twice as much to describe.
 
-### Black holes have entropy
+Volume and surface grow at different speeds, so it matters which one sets the limit. Here is what happens to a ball as you make it wider.
 
-In the 1970s Jacob Bekenstein argued that a black hole's entropy (a count of the hidden arrangements it could be hiding) grows with the area of its horizon. Hawking's calculation of black hole radiation then fixed the coefficient at one quarter of the area, measured in Planck units (a tiny natural unit of area). [1] The result is odd. Ordinary stuff stores more information when there's more room. A black hole's entropy tracks the surface, not the volume. [1]
+| Width of the ball | Room inside (volume) | Surface around it (area) |
+|---|---|---|
+| 1 | 1 | 1 |
+| 2 times wider | 8 times more | 4 times more |
+| 10 times wider | 1,000 times more | 100 times more |
 
-### The information paradox
+The volume guess says a ball ten times wider can hold 1,000 times as much. The claim at the heart of the holographic idea is that its limit is only 100 times higher, because the limit follows the surface. [1, 3] The reason comes from black holes.
 
-Hawking found that a black hole radiates, and that in his approximation the radiation is thermal and carries no information about what fell in. [6] If the hole evaporates completely, a pure quantum state has turned into a mixed one, and quantum theory's rule that information is never destroyed (unitarity) breaks. [6] Page's 1993 work asked how the information could come out if it does, and found it may come out so slowly that it would never show in a simple approximation. [5] The Page curve is the plot of how entangled the radiation is with the black hole over time: it should rise, then fall, if information escapes. [7, 10]
+## Why a black hole's capacity follows its surface
 
-### The holographic principle
+A black hole is a region where gravity is so strong that, classically, nothing that crosses its edge gets back out. That edge is called the horizon. From outside, a classical black hole looks almost featureless: you can measure its mass, spin and charge, but not what fell in. [1]
 
-In 1993 Gerard 't Hooft proposed that the observable degrees of freedom could be described "as if they were Boolean variables defined on a two-dimensional lattice, evolving with time". [2] Susskind took it up in 1994 and put it as one discrete degree of freedom per Planck area. [3] Bousso's 2002 review gives the bound as 1.4 × 10<sup>69</sup> bits per square metre of area, and calls the evidence for it "strong". [1] He is also clear that "It has yet to be explained". [1]
+That raises a problem. A cup of hot tea has entropy, which you can think of as the number of bits you're missing about it: the exact motion of every molecule, given that you only know things like its temperature and volume. Physics has a well-tested rule, the second law of thermodynamics, that total entropy doesn't go down. If you drop the tea into a featureless black hole, its entropy seems to vanish from the world. [1]
 
-### AdS/CFT: a working example
+Starting in 1972, Jacob Bekenstein proposed a way out. A black hole itself has entropy, in proportion to the area of its horizon, and the second law applies to the total of the black hole's entropy and everything outside. [1] When the tea falls in, the horizon grows by enough to keep the total from dropping.
 
-In 1997 Juan Maldacena conjectured that string theory on anti-de Sitter space (AdS, a universe with negative curvature) is equivalent to a conformal field theory (CFT, a quantum theory with no gravity) living on its boundary. [4] Hawking described it in 2005 as a duality between string theory in AdS and a CFT on the boundary at infinity. [6] The boundary theory is unitary, so the gravity side must keep information too. [6] Here the hologram is concrete: a gravity theory in one more dimension is the same thing as a theory without gravity on the edge.
+In the mid-1970s Stephen Hawking showed that black holes give off a faint glow, now called Hawking radiation. Something that glows this way has a temperature, so the entropy is a real physical quantity and not only a bookkeeping trick. Hawking's calculation also fixed the exact amount: a quarter of the horizon's area, measured in tiny squares called Planck areas. [1]
 
-### Where it stands now
+A Planck area is about 2.6 × 10<sup>−70</sup> square meters. [1] Turning a quarter of the area into bits gives roughly one bit for every 2.8 of these squares, or about 1.4 × 10<sup>69</sup> bits per square meter. [1, 2] For comparison, one estimate from 2001 put everything stored in all the world's computers at about 10<sup>21</sup> bits. [18]
 
-Since 2019 a series of calculations using "islands" (regions inside the black hole that count as part of the radiation's side of the ledger) has reproduced the Page curve. [8, 9, 10] Penington showed the surface that sets the entropy shifts at the Page time. [8] A 2020 review by Almheiri and colleagues gives the rules. [10] The calculations are clean in AdS, and are mostly done with black holes coupled to an outside bath, a set-up that isn't our universe. [10, 13]
+The strange part is the word "area". The tea, and every other ordinary thing, can store more when there is more room. A black hole's entropy tracks its surface. [1]
 
-## In plain words
+## Why the limit applies to ordinary things too
 
-A credit-card hologram is a flat film, and a 3D picture appears when you shine light on it. All the detail of the picture is in the film.
+A rule about black holes would be a curiosity if it stopped there. An argument that goes back to Bekenstein, and that Susskind developed, shows why it doesn't. You can follow it as a thought experiment. [1, 3]
 
-The holographic principle says something like this about space. All the information in a region could be written on its boundary, and the inside would be the picture. The analogy breaks in three places. A real hologram is a copy of an object that already exists, and the physics claim is that the boundary description is the complete one. A real hologram needs light and a viewer, and the boundary theory needs neither. And the Southampton press release's cinema comparison, a 3D film from a flat screen, has the same flaw: someone made the film. [15]
+Take any ordinary object that is stable and not dominated by its own gravity, and draw the smallest sphere that fits around it. Suppose, for the sake of argument, that the object has more entropy than a black hole of that size would have. It must weigh less than that black hole, or it would already be one. [1]
 
-## Evidence for
+![Step one. A sphere holds an ordinary object. A bar shows the object's entropy rising above a dashed line that marks the entropy of a black hole of the same size.](phy-6-step-box.svg "Step 1. Suppose an ordinary object holds more entropy than a black hole that would just fit the same sphere. A thought experiment, not to scale.")
 
-### The area law for black hole entropy
+Now send a shell of matter falling inward around it, carrying exactly the missing mass. The shell has some entropy of its own, or at least none less than zero. [1]
 
-Hawking's calculation fixed the one-quarter coefficient in Bekenstein's formula, so the entropy is a real physical quantity and not an analogy. [1] Bousso builds a covariant version of the bound and tests it in a wide range of examples. [1] This is the strongest leg: a number that comes out of gravity, quantum theory and thermodynamics together.
+![Step two. A ring of matter shrinks inward toward the sphere. The bar now shows the object's entropy plus the shell's entropy, still above the black hole line.](phy-6-step-shell.svg "Step 2. A shell with just the right mass falls in. The total entropy is the object's plus the shell's.")
 
-### A working dictionary
+The object and shell together now collapse into a black hole that just fills the sphere. A black hole's entropy is fixed by its area, so the total has dropped to that value. [1]
 
-AdS/CFT has survived since 1997 as a large body of results, though it is a conjecture and not a theorem. [4, 7] Polchinski says the information problem led to its discovery, and that it gave a "partial resolution" of the paradox. [7] Hawking himself, who had argued that information is lost, wrote in 2005 that "Elementary quantum gravity interactions do not lose information or quantum coherence." [6]
+![Step three. The sphere is now a black hole. The bar has fallen to the dashed black hole line, and the part above it is marked as lost.](phy-6-step-hole.svg "Step 3. The result is a black hole, whose entropy is set by its area. If we started above that value, total entropy has gone down, which the second law forbids.")
 
-### Islands and the Page curve
+Total entropy went down, which the second law doesn't allow. So the starting assumption was wrong: the object could never have had that much. [1, 3] No ordinary object in that sphere can hold more than the black hole can.
 
-Penington (2019) and Almheiri and colleagues (2019) showed that a Page curve comes out of gravity calculations. [8, 9] The 2020 review lays out how to compute it, taking the minimum over candidate surfaces, with an "island" appearing at late times. [10] Antonini, Chen, Maxfield and Penington (2025) argue that islands can appear without an external bath, in setups that include radiation at null infinity in flat space, and that the Page curve is "physically observable". [12]
+This also shows what was wrong with the volume guess. If you count every way of filling each tiny cell of space, almost all the arrangements you count carry so much energy that they would have collapsed into a black hole first. [1, 2]
 
-### A bound that other physics respects
+The simple sphere version has conditions, and it fails if you apply it to any volume you like. In a closed universe or a collapsing star, for instance, the entropy inside a surface can exceed the surface's limit. [1] Physicist Raphael Bousso proposed a more careful version that measures the entropy crossed by light rays leaving the surface in particular directions. A 2002 review by Bousso reports that no physically realistic counterexample to it had been found. [1]
 
-Lloyd (2001) applied the bound to the whole universe and estimated the universe has performed no more than 10<sup>120</sup> operations on 10<sup>90</sup> bits. [18] That is a number you could compare with other estimates, which is more than most speculative ideas offer.
+So the evidence for a limit set by area is what Bousso calls "strong". It is evidence from theory, checked against many worked examples, not a measurement anyone has made. The review also says of this link between geometry and information: "It has yet to be explained." [1]
 
-## Evidence against
+## The world as a hologram
 
-### The best-understood hologram isn't our universe
+If surfaces set the limit on how much a region can hold, maybe a description written on the surface is all you ever need.
 
-AdS/CFT lives in a negatively curved space. Polchinski writes: "For special spacetimes, like anti-de Sitter, we have good answers to some of these questions, but it is not clear how these carry over to cosmology." [7] Our universe is expanding in a way closer to de Sitter space, a different case (my summary of standard cosmology). Bousso's review gives de Sitter holography its own section, separate from AdS/CFT. [1] My reading: calling our universe a hologram is an extrapolation from a model in a different kind of space.
+Gerard ’t Hooft made that proposal in 1993. The argument was that at the very smallest scales, what can be observed "can best be described as if they were Boolean variables defined on a two-dimensional lattice, evolving with time". [2] In everyday terms, picture a flat grid of on-off switches that change from moment to moment. ’t Hooft compared this to a hologram. [2]
 
-### The island results are disputed
+Leonard Susskind developed the idea in a 1994 paper called "The World as a Hologram", crediting ’t Hooft, Charles Thorn and earlier work of Susskind's own. [3] Susskind's version needs about one switch for each Planck area of the boundary, and no more for the room inside. [3] This proposal is the holographic principle.
 
-In February 2026 Geng, Karch, Perez-Pardavila, Raju, Randall and Riojas argued that in a standard theory of gravity "information does not 'emerge' from a black hole in the manner suggested by the Page curve", because it is already encoded in observables at infinity. [13] They say Page curves and islands then appear when part of the observables is left out, and describe "only the redistribution of information between measured and unmeasured degrees of freedom". [13] The 2025 paper by Antonini and colleagues is one they respond to. [12, 13] Both camps think information gets out. They disagree on what the island calculations show.
+The hologram on a credit card is a flat film that shows a picture with depth when light hits it. The comparison helps with one thing: a flat surface can carry the full detail of something that looks solid.
 
-### The experimental tests that made headlines were narrower
+It misleads in other ways. A credit card hologram is a picture of an object, made by someone, and you need light and a viewer to see it. The physics claim involves no original object, no light and no viewer. It says that two descriptions, one with an extra dimension and one without, can cover the same events. It also doesn't say the world is really flat, or that you could travel to the edge and look at the image.
 
-Fermilab's Holometer looked for a particular model of space-time jitter proposed by Craig Hogan. Fermilab reported that it "ruled out Hogan's theory of a pixelated universe". [17] The final paper puts limits on "quantum geometrical shear noise", with a sensitivity it says exceeds a Planck-scale holographic information bound on position states by a large factor. [16] That doesn't test AdS/CFT or the area bound. The 2017 Southampton paper tested holographic models of the very early universe against the cosmic microwave background, and its own abstract says ΛCDM, the standard model, "does a better job globally". [14]
+Nor does it say that space is made of pixels. The bound limits how much a region can hold; it doesn't say the room inside is a grid. ’t Hooft noted that a simple grid cutting up space and time seems to conflict with symmetries that relativity requires. [2]
 
-### An information bound doesn't need a machine
+## A hologram that can be written down
 
-My reasoning, not a sourced claim. Any theory of gravity where black holes have finite entropy gives a finite information limit. The limit is a statement about how much quantum states a region can hold. It would be there whether or not anyone built the universe. A hard drive has a capacity because someone made it, and a black hole has one because of what gravity does.
+In 1993 and 1994 the principle was a bold argument with no full example. In 1997 Juan Maldacena proposed one. [4]
 
-### 't Hooft's own programme is stuck
+It concerns a kind of universe called anti-de Sitter space, or AdS. This is a space that curves in the opposite way to a sphere, and it has a boundary infinitely far away. [1, 4] Maldacena conjectured that string theory, a theory that includes gravity, inside such a space is equivalent to a quantum theory without gravity living on that boundary. [4, 6] The second kind of theory is called a conformal field theory, or CFT, and the pairing is known as AdS/CFT.
 
-'t Hooft's 1993 essay says the dimensional reduction "implies more constraints than the freedom we have in constructing models", and that is why no consistent model of quantum black holes had been found. [2] His later cellular-automaton work argues quantum mechanics could sit on a classical grid underneath. [19] I read only the abstract of the later book, and it's a minority view.
+![A disk labeled as the inside, with gravity and a black hole, and a ring around it labeled as the boundary theory with no gravity. A double arrow says the two describe the same physics.](phy-6-boundary.svg "AdS/CFT in outline: a theory with gravity inside and a theory without gravity on the boundary describe the same events. A simplified diagram; real AdS has more dimensions.")
 
-## Existing studies
+"Equivalent" means that every question you can ask in one has a matching question in the other, with the same answer. The boundary theory isn't a photograph of the inside. It looks quite different, has no gravity, and has one dimension fewer. [1, 4]
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Page [5] | 1993 | Estimate of how information would leave a black hole | Theory | Information may come out too slowly to show in simple approximations | Became the Page curve [7, 10] |
-| Maldacena [4] | 1997 | Conjecture: string theory on AdS equals a CFT on its boundary | Theory | A concrete holographic dictionary | Tested extensively in theory, not experiment [7] |
-| Hawking [6] | 2005 | Euclidean path integrals in AdS | Theory | Information is preserved | Argued over [7] |
-| Penington [8] | 2019 | Gravity calculation in AdS/CFT with evaporation | Theory | Page curve from a shift of the surface at the Page time | Matched by [9] |
-| Almheiri and others [9, 10] | 2019 and 2020 | Quantum extremal surfaces and "islands" | Theory | Page curve from semiclassical geometry | Re-derived in [12] |
-| Lloyd [18] | 2001 | Apply the bound to the observable universe | Theory | At most 10<sup>120</sup> operations on 10<sup>90</sup> bits | Not checked |
-| Fermilab Holometer [17, 16] | 2015 and 2017 | Two 40 m laser interferometers, outputs cross-correlated to 25 MHz | One instrument | Did not detect the noise Hogan's model predicts | Not by another lab |
-| Afshordi and others [14] | 2017 | Holographic models fitted to CMB data | Planck data | Competitive with ΛCDM, but ΛCDM better globally | Not that I found |
-| Antonini and others [12] | 2025 | Islands without a bath | Theory | Islands appear, Page curve observable | Disputed in [13] |
-| Geng and others [13] | 2026 | Algebra of observables at infinity | Theory | Page curve reflects discarded observables in standard gravity | Too new |
+Because of this, AdS/CFT is the clearest case of holography physicists have. It is still a conjecture, not a proven theorem, supported by a large body of theoretical work. [1, 7] It has also been put to work on the hardest puzzle about black holes.
 
-Nothing in the table is an observation of a black hole's information coming out. All the Page curve results are calculations.
+## Does a black hole destroy information?
 
-## What people get wrong
+Burn a book and the words seem gone. In principle they aren't: the flames, smoke and ash carry subtle traces, and quantum theory says that a complete record of them would let you work backward. This rule, that information is never destroyed, is called unitarity. [6, 7]
 
-### "Scientists found evidence the universe is a hologram"
+Hawking's calculation seemed to break it. In the approximation used, the radiation from a black hole is purely random heat that says nothing about what fell in. If the black hole keeps radiating until it is gone, the information goes with it. [6] This is the black hole information paradox, and Hawking raised it in the mid-1970s. [6, 7]
 
-In January 2017 Southampton's release said a UK, Canadian and Italian study "provided what researchers believe is the first observational evidence that our universe could be a vast and complex hologram". [15] The paper is more careful. It tests a class of holographic models for the early universe and finds them "competitive" with the standard model, then says the standard model does better globally. [14] Fitting a model is a weaker thing than evidence for it. The press release also says the models explain "nearly all cosmological observations" with simple field theories. [15]
+A burning lump of coal shows how things normally go. The first light it gives off is linked, in the quantum sense called entanglement, with the coal that remains: neither has a complete description on its own. As the coal burns away, later light picks up what was left inside, and at the end the outgoing light holds the whole story. [7]
 
-### "The Holometer showed the universe isn't a hologram"
+In 1993 Don Page considered what follows if black holes behave the same way. The amount of entanglement between the radiation and the black hole should rise at first, peak around the middle of the black hole's life, and then fall back to zero. [5, 7] A graph of this is called the Page curve, and the turning point is the Page time. Hawking's calculation gives a line that only climbs. [7]
 
-"Rules out" is easy to read that way, and Fermilab's own feature is narrower. The Holometer ruled out "Hogan's theory of a pixelated universe", and Hogan emphasised it was just one theory. [17] The quantum jitter it hunted for belongs to one model of space-time. [16, 17] AdS/CFT and the area bound make no such prediction. My reading: the phrase "holographic noise" is shared, and the physics is different.
+![A graph over the life of a black hole. One line rises steadily. A second rises, turns over at a point marked Page time, and falls to zero.](phy-6-page.svg "What each account predicts for the entanglement of the radiation. A line that returns to zero means the information gets out. A simplified diagram, not measured data.")
 
-### "The universe is a 2D image of itself"
+Page also showed why Hawking's kind of approximation might miss this: the information could come out so slowly at first, or be so spread out, that it would never show up there. [5] Nobody has measured this. The curve is a theoretical prediction about something no one has watched happen.
 
-The bound says the number of bits is set by area. It doesn't say the world is flat, or that you can reach the boundary and see the image. In AdS/CFT the boundary theory is a different kind of theory, with no gravity in it, and not a picture of the bulk. [4, 6]
+AdS/CFT offered a way to argue the point. The boundary theory obeys unitarity, so if the two sides are equivalent, a black hole inside AdS can't destroy information either. [6, 7] In 2005 Hawking, who had argued for loss, reversed position and wrote that "Elementary quantum gravity interactions do not lose information or quantum coherence." [6] Joseph Polchinski's review in 2016 called AdS/CFT a "partial resolution": it implies the information survives, but leaves open where Hawking's original argument went wrong. The review also points to a newer puzzle about the edge of a black hole, called the firewall puzzle, as a sign "that there is much that we do not understand". [7]
 
-### "A pixel limit means a pixelated universe"
+## Islands, and an argument that's still going
 
-Fermilab's own explainer sets up the pixel analogy: "An image can only store as much data as the number of pixels allows." [17] But the bound counts how much information a region can hold. It says nothing about space being a grid, and 't Hooft's lattice picture runs into trouble with Lorentz invariance. [2] The Holometer was a test of a grid-like idea and found nothing. [16]
+In 2019 new calculations got the Page curve by working with the geometry of the black hole itself. [8, 9]
 
-### "The information paradox was solved"
+The method finds the entropy by comparing candidate surfaces in the spacetime and taking the one that gives the lowest value. [10] Geoffrey Penington showed that in an evaporating black hole in AdS, the winning surface jumps to a new place, just inside the horizon, at exactly the Page time. [8] After the jump, part of the black hole's interior counts as belonging to the radiation. [8, 9] Ahmed Almheiri and colleagues named such regions "islands". [9]
 
-It depends who you ask. Hawking argued in 2005 that information is preserved. [6] Polchinski's 2016 review lists a firewall puzzle that "shows that there is much that we do not understand". [7] The 2019 island results are a major step, and in 2026 their meaning is still argued in print. [12, 13]
+![Two views of a black hole and its radiation. Before the Page time the whole interior belongs to the black hole. After it, a region inside, labeled island, is shaded the same as the radiation.](phy-6-island.svg "Before the Page time the interior counts with the black hole. Afterward a region inside it, the island, counts with the radiation, and the entropy curve turns down. A simplified diagram.")
 
-## People and story
+This is a large step, with limits its authors state. A 2020 review by Almheiri and colleagues says the method gives the radiation's entropy but not its exact quantum state, so it doesn't tell you how to read out what fell in. The derivations also rest on a mathematical technique that isn't yet precisely defined for gravity. The authors think these gaps are technical ones that are unlikely to change the basic picture. [10]
 
-Jacob Bekenstein proposed that black holes have entropy, and Susskind says the holographic idea "rests on the profound insights" of Bekenstein's. [3] Stephen Hawking showed black holes radiate, then in 1975 argued the radiation loses information. [6] In 2005 he argued the opposite, that information is preserved. [6]
+The clearest of these calculations also use a particular setup: a black hole in AdS connected to an outside "bath" without gravity that soaks up the radiation. [9, 10, 13] Our universe has no such bath.
 
-Gerard 't Hooft proposed the dimensional reduction in 1993, and Susskind called it "The World as a Hologram" the next year, crediting 't Hooft, and also Charles Thorn and himself. [2, 3] Juan Maldacena's 1997 paper turned the idea into something calculable. [4]
+That is where the current argument starts. In 2025 Stefano Antonini, Chang-Han Chen, Henry Maxfield and Penington argued that islands don't need the bath, that they can appear in flat space too, and that the Page curve is "physically observable" in careful enough experiments on many copies of a black hole. [12]
 
-Don Page worked out the information timing in 1993. [5] Penington, Almheiri and others brought the Page curve out of gravity calculations in 2019. [8, 9] Suvrat Raju and Lisa Randall are among the authors of the 2026 critique. [13] Raju's 2021 review argues that a copy of the information inside a region is also available near its boundary, which he calls holography of information. [11]
+In February 2026 Hao Geng, Andreas Karch, Carlos Perez-Pardavila, Suvrat Raju, Lisa Randall and Marcos Riojas replied. They argue that in a standard theory of gravity, "information does not 'emerge' from a black hole in the manner suggested by the Page curve", because it was available far outside all along. [13] In their account a Page curve appears only when an observer is denied part of what could be measured, so it tracks information moving between the measured and unmeasured parts. [13] This builds on an idea Raju had reviewed in 2021 and called holography of information: in quantum gravity, a copy of the information inside a region is also available near its boundary. [11]
 
-## Existing media
+Neither group is arguing that the information is destroyed. They disagree about what the Page curve and the islands mean. [12, 13]
 
-I haven't watched or listened to any of this. This list is from memory and isn't checked.
+## Is our universe a hologram?
 
-- Popular videos and magazine pieces on "the universe is a hologram", which mostly run the 2017 Southampton story and the Holometer story together.
-- Brian Greene's popular-science books on the holographic principle, and Susskind's *The Black Hole War*, a book about his argument with Hawking over information.
-- Discussions of the simulation hypothesis that cite the information limit as a "pixel" or storage limit. I didn't find a physics source that makes this claim.
+The best-understood hologram is built for a universe unlike ours. AdS curves one way, while our universe is expanding faster and faster, which gives it a different kind of horizon. [4, 10] Polchinski put the gap plainly:
 
-Overdone: "the universe is a hologram, so reality is an illusion". Not covered as far as I know: the 2026 dispute over what the island calculations mean, and the difference between AdS and our universe.
+> "For special spacetimes, like anti-de Sitter, we have good answers to some of these questions, but it is not clear how these carry over to cosmology." [7]
 
-## What would prove it wrong
+Physicists have explored holography for universes like ours, including ones resembling de Sitter space, which expands in an accelerating way. [1] That work has no example as worked out as AdS/CFT. [7, 14] So calling our universe a hologram stretches a result from one kind of space to another. Two studies made headlines as tests, and each tested something narrower.
 
-Nothing here has an obvious yes-or-no experiment. The area bound is about Planck-scale physics, and the Holometer's own paper reaches only its own narrow family of models. [16]
+The first looked at the cosmic microwave background, the faint afterglow of the early universe. In 2017 Niayesh Afshordi, Kostas Skenderis and colleagues took a class of holographic models of the universe's first moments, compared their predictions with satellite measurements of that afterglow, and set them against the standard model of cosmology. [14]
 
-### Already tried
+The holographic models turned out "competitive". The paper also says the standard model "does a better job globally", that the holographic ones fit marginally better only when the largest patterns on the sky are left out, and that applying holography to cosmology "is conjectural". [14] The data ruled out some versions of the models and allowed others. [14]
 
-- Hogan's pixelated-space model. Ruled out by the Holometer to a high level of confidence. [17]
-- Holographic early-universe models with only fermions. The Southampton fit excluded Yang-Mills coupled to fermions only, and allowed other versions. [14]
+The University of Southampton's press release said the study provided "what researchers believe is the first observational evidence that our universe could be a vast and complex hologram", with as much support as the usual explanation. [15] A model that fits about as well as the standard one has survived a test. That is weaker than evidence that it is right.
 
-### Could still be done
+The second study was built to find a graininess in space. Craig Hogan had proposed a model in which space itself jitters very slightly. Fermilab built the Holometer to look for it: two laser instruments with 40-meter arms, side by side and independent, with their signals compared. [16, 17] A jitter belonging to space should show up in both at once, while ordinary noise in each could be tracked down and removed.
 
-- Better fits of holographic cosmology. The 2017 paper suggests lattice simulations of the dual theory could make predictions for the largest angles of the microwave background. [14]
-- Resolving the island dispute. Geng and colleagues set out where their claim and the island calculations differ, and each side says it can be checked on paper. [12, 13]
-- A model of quantum gravity in a universe like ours. Without one, AdS/CFT can't be tested against reality. [7]
+![Two laser instruments side by side, each with a jagged signal below. One panel shows the prediction, with the two signals moving together. The other shows the result, with the two signals unrelated.](phy-6-holometer.svg "Hogan's model predicted a jitter shared by both instruments. The Holometer found no such shared jitter at the predicted level. A simplified diagram, not measured data.")
 
-### Could any of them say yes?
+The shared jitter wasn't there. In December 2015 Fermilab announced that the team had "ruled out Hogan's theory of a pixelated universe", and Hogan stressed that it was only one theory. [17] The final paper in 2017 sets limits on a particular family of jitter patterns. [16] It didn't test the area limit or AdS/CFT, so it can't show that the universe isn't holographic.
 
-Not cleanly. A holographic early-universe model that fit the microwave data better than the standard model would be a real win for the idea, and that hasn't happened. [14] For the simulation link, the answer is that nothing in the list could say "yes", because none of it concerns whether anything computes the universe. That's my reading.
+## Thirty-three years in one table
 
-## Rabbit holes
+Everything here is theoretical work except the two tests from 2015 to 2017. No black hole has been seen to give its information back.
 
-- Does a finite storage limit imply a computer? My view: no. A finite limit is what any gravity with finite black hole entropy gives. Lloyd's counting of 10<sup>90</sup> bits and 10<sup>120</sup> operations is about what the universe can do, not about whether something runs it. [18]
-- 't Hooft's cellular-automaton programme is the version closest to "the world is code". It is a minority view, and I only read its abstract. [19] See [Does physics contain code?](phy-11-code-in-physics.md) for error-correcting codes, which turn up in the same research.
-- A hologram needs less storage than the volume suggests. If you were simulating a universe that obeyed the bound, would you only need to store the surface? My guess, not sourced: no, because getting the dynamics right means computing the bulk physics the surface encodes.
-- Is the Planck length a pixel? See [Digital physics](phy-10-digital-physics.md) and the test results in [Could we test whether we're in a simulation?](phy-12-tests.md).
-- For your hypotheses: a creator working from boundary data fits the compute-saving instinct of [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md), but the physics gives it no support. That reading is mine.
+| Year | Who | What they did | What came of it |
+|---|---|---|---|
+| 1993 | Page | Estimated how information could leave a black hole | It could stay hidden from simple approximations [5] |
+| 1993 | ’t Hooft | Proposed describing the world on a two-dimensional grid | A proposal, with no working model [2] |
+| 1994 | Susskind | Developed the proposal as "The World as a Hologram" | One switch per Planck area [3] |
+| 1997 | Maldacena | Conjectured AdS/CFT | A concrete example, not proven [4, 7] |
+| 2001 | Lloyd | Counted the universe's possible bits and operations | Huge but finite numbers [18] |
+| 2002 | Bousso | Reviewed and generalized the area limit | No realistic counterexample found [1] |
+| 2005 | Hawking | Recalculated in AdS | Argued information is preserved [6] |
+| 2015, 2017 | Holometer team | Original experiment on space-time jitter | One model ruled out, limits on a family [16, 17] |
+| 2017 | Afshordi and others | Original test of holographic early-universe models on sky data | Competitive, standard model better overall [14] |
+| 2019 | Penington | Gravity calculation of an evaporating black hole | The Page curve appears [8] |
+| 2019, 2020 | Almheiri and others | Introduced islands, then reviewed the method | The Page curve, not the exact state [9, 10] |
+| 2025 | Antonini and others | Argued islands don't need a bath | The Page curve is observable in principle [12] |
+| 2026 | Geng and others | Replied | The curve reflects what is left unmeasured [13] |
 
-## Content kit
+## Is a hologram the same as a simulation?
 
-### 60-second script
+The case for a connection is easy to state. The universe seems to have a finite storage capacity, like a disk. The capacity is counted in bits, and ’t Hooft's description sounds like switches being updated over time. [1, 2] A description with one dimension fewer looks like the sort of shortcut a programmer would want. And when Bousso reviewed the limit in 2002, it still had no explanation. [1]
 
-Is the universe a hologram?
+Seth Lloyd put numbers on the storage. In 2001 Lloyd calculated that the matter in the observable universe could register about 10<sup>90</sup> bits, or about 10<sup>120</sup> if gravity is counted using the holographic limit, and could have performed at most about 10<sup>120</sup> basic operations since the beginning. Lloyd noted that these also set the minimum a quantum computer would need to simulate the universe accurately. [18]
 
-Black holes have entropy, and it grows with the surface area of the hole, not its volume. Susskind and 't Hooft ran with it: the information in a region might fit on its edge. [1, 3]
+That makes the simulator's job finite, though enormous. It doesn't show that anyone is doing it. Lloyd's paper says a system's capacity to store and process information follows from the laws of physics, and it treats the idea of the universe as a computer as the more controversial reading. [18]
 
-The headlines said science found evidence. In 2017 a team fitted holographic models to the early universe and found them competitive. Their own abstract says the standard model does better overall. [14]
+The objections are stronger. The limit comes from an argument about gravity, quantum theory and the second law, and no computer appears anywhere in it. [1] A hard drive has a capacity because of how it was built, but a finite capacity alone doesn't show that something was built. Saying "a computer explains the area rule" would need a reason why a computer must follow that rule, and since a programmer could choose any rule, the idea predicts none in particular.
 
-The Fermilab Holometer was said to rule it out. It ruled out one model of pixelated space. [17]
+The hologram is also not a program. AdS/CFT says two theories describe the same physics. [4, 6] It doesn't say that either one is being run, or that the flat one is the real one and the other a display. Nobody has shown that computing the boundary version would be cheaper, so the compute-saving story is a guess.
 
-Does that mean a simulation? A storage limit looks like a hard drive. But black holes have it without anyone building them. And a hologram is a way of describing physics, not a program.
+’t Hooft has separately pursued the idea that quantum mechanics could be a way of analyzing a system that is classical, meaning not quantum, at its core. [19] That comes closer to a world running on simple rules, but it is a proposal about nature, not evidence of a designer or a machine, and it is a different claim from the area limit. Related ideas are covered on the pages about [digital physics](phy-10-digital-physics.md) and [tests of the simulation hypothesis](phy-12-tests.md).
 
-What would a simulated universe's storage limit look like if it weren't there?
+So here is what you can tell a friend. There is strong theoretical evidence, though no direct measurement, that the information a region can hold, measured in the careful way Bousso described, is limited by area and not volume. There is a well-supported but unproven example, AdS/CFT, where a world with gravity is fully described by a theory without it on the boundary. Whether our own universe works that way is open, and so is the meaning of the black hole calculations made since 2019.
 
-### Slide outline
+The link to a simulation is weak. To make it stronger, someone would need a version of the simulation idea that predicts something ordinary physics doesn't, such as a particular limit or a particular glitch, and then find it. A holographic model that beat the standard model on sky data would be a win for holography, but it still wouldn't say whether anything is computing the universe.
 
-1. Title and the two panels
-2. A black hole's entropy tracks area
-3. The information paradox
-4. 't Hooft and Susskind: the world as a hologram
-5. AdS/CFT: a working example in a different universe
-6. The Page curve and the island results
-7. The 2026 dispute
-8. The 2017 headlines: what the papers said
-9. Hologram versus simulation
-10. What would count as a test
+## Sources
 
-### Short quotes
-
-> "it is not clear how these carry over to cosmology" [7]
-
-> "ruled out Hogan's theory of a pixelated universe" [17]
-
-> "does a better job globally" [14]
-
-> "Elementary quantum gravity interactions do not lose information or quantum coherence." [6]
-
-> "It has yet to be explained." [1]
-
-### Visual ideas
-
-- The two panels at the top: a sketch I drew, so there's no image licence to check.
-- A black hole with the Page curve beneath it, rising then falling. Needs drawing.
-- Press-release headline next to the paper's abstract, side by side. Use short quotes only.
-- Photos and figures from the papers belong to their authors.
-
-## Sources and gaps
-
-What I couldn't find, open or settle:
-
-- I read parts of each paper, mostly the abstract and introduction. Sources 8, 9, 12 and 19 I read only for the abstract. The fetch tool reads the first 40 pages of a PDF, so I saw the contents of Bousso's long review but not its de Sitter section. The de Sitter point rests on its contents list and on Polchinski. [1, 7]
-- I didn't open Bekenstein's 1973 paper or Hawking's 1975 paper. What they said comes from later reviews. [1, 6]
-- I didn't find the Southampton paper's published PRL version, only the arXiv one. [14]
-- I didn't find a survey of what fraction of physicists think the universe is holographic.
-- I haven't checked work after the February 2026 paper. The state of the island dispute at the end of 2026 may have moved.
-- Lloyd's numbers are from 2001 and I didn't check them against newer estimates. [18]
-- The media list is from memory and unwatched.
+Most papers were read only in part, and four (8, 9, 12 and 19) only as abstracts. Bekenstein's and Hawking's original papers from the 1970s weren't opened, so their work is described through later reviews. The dispute over islands was active in 2026 and may have moved since.

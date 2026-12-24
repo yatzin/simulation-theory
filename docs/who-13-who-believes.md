@@ -2,10 +2,10 @@
 id: who-13
 title: Who actually believes we live in a simulation, and is it becoming a religion?
 covers: [who-13]
-updated: 2026-12-22
-phenomenon: {rating: Anecdotal, reason: "One commercial poll and a few famous quotes. No representative survey of belief exists in anything I could open."}
-link: {rating: None, reason: "Who believes it says nothing about whether it's true. Experts range from near zero to near certain, which shows nobody has decisive evidence."}
-art: {file: who-13.svg, alt: "A line from 0 to 100 percent with markers for what Randall, Schwitzgebel, Bostrom, Chalmers, Kipping, Tyson and Musk have said about the odds, and a square for a 2026 poll of US adults", caption: "Stated odds that we live in a simulation. Each person answered a different question, so treat it as a map of opinion, not a vote. Drawn for this project."}
+updated: 2026-12-23
+phenomenon: {rating: Anecdotal, reason: "One commercial poll that could be opened and a handful of well-known quotes. No representative study of belief has turned up."}
+link: {rating: None, reason: "Who believes it says nothing about whether it is true. Stated odds run from near zero to near certain, and none of them is a measurement."}
+art: {file: who-13-hero.svg, alt: "The question of how likely it is that we live in a simulation, above a scale running from no chance to certain, with several unnamed answers scattered along it", caption: "One question, very different answers. A simplified diagram, not measured data."}
 sources:
   1: {title: "Are You Living in a Computer Simulation?", who: Nick Bostrom, year: 2003, url: "https://simulation-argument.com/simulation", read: part}
   2: {title: "The Simulation Argument FAQ (version 2.0)", who: Nick Bostrom, year: 2025, url: "https://simulation-argument.com/faq", read: part}
@@ -28,265 +28,153 @@ sources:
   19: {title: "Can we hack our way out of the universe?", who: "Roman Yampolskiy, IAI", url: "https://iai.tv/articles/can-we-hack-our-way-out-of-the-universe-auid-2327", read: part}
   20: {title: "The Simulation Hypothesis: From Philosophy to Conspiracy", who: Red String, year: 2026, url: "https://red-string.ai/digital-simulation", read: part}
   21: {title: "Nick Bostrom: Simulation and Superintelligence (Lex Fridman Podcast #83, transcript)", who: Happy Scribe, url: "https://podcasts.happyscribe.com/lex-fridman-podcast-artificial-intelligence-ai/83-nick-bostrom-simulation-and-superintelligence", read: part}
+  22: {title: "If We're Living in a Simulation, Can AI Help Set Us Free?", who: "Jose Antonio Lanz, Decrypt", year: 2024, url: "https://decrypt.co/238940/living-in-simulation-break-free-ai-superintelligence", read: full}
 ---
+
 ## Hook
 
-Nobody knows how many people believe it. The only poll I could find, a 2026 commercial one, has about 1 in 5 US adults calling it at least somewhat likely. [12] Among experts the stated odds run from "effectively zero" to "one in billions" that we're in the real world. [3, 4] Whether it's turning into a religion is a live argument: one author who writes on the subject says it already is "a religion for atheists", and the philosopher who wrote the original argument says it has no direct logical link to the God of the major religions. [2, 16]
+Ask how likely it is that we're living in a computer simulation, and well-known people have given answers ranging from "effectively zero" to near certainty. [3, 4]
 
-## Verdict
+Those quotes travel widely, which can make it sound as if large numbers of people, including the experts, now believe it. Some writers go further and say the idea is turning into a religion. Both claims can be checked against what people were actually asked and what they actually said.
 
-Belief in the simulation hypothesis is real, loud and poorly measured. One commercial poll, a handful of famous quotes, and no survey of philosophers or scientists that asks the question. [12, 14, 15] That's why the phenomenon rating is Anecdotal.
+## What there is to believe
 
-The spread of expert views is the finding. Estimates from Schwitzgebel (0.1% to 1%) to Chalmers (at least 25%) to Musk (base reality is a one in billions chance) don't converge. [3, 8] My read: when serious people can't agree within a factor of hundreds, they're reporting hunches about a thought experiment, not measurements. The simulation link is None: a famous person's confidence is not evidence about the universe.
+The simulation hypothesis is the idea that our world, including you, is a computer simulation run by someone else. Picture a video game so detailed that the characters inside it have thoughts and experiences. The hypothesis says that we're those characters.
 
-The religion question has a clear answer on one side. The structure is religion-shaped: creators, an afterlife, judgement. Bostrom wrote that in 2003. [1] Whether the community behaves like a religion (rituals, congregations, a moral code) is a separate question, and I found no evidence for it. [15]
+It's easy to confuse with something narrower. In 2003 the philosopher Nick Bostrom published an argument that at least one of three things is true. Civilizations like ours almost never reach the point where they could run lifelike simulations of their ancestors. Or those that reach it almost never run many of them. Or we are almost certainly living in one. [1]
 
-## The theory
+That is called the [simulation argument](phl-1-bostrom-multiverse.md), and it doesn't say which of the three is true. Bostrom has stressed that someone can accept the argument and still reject the idea that we're simulated. [2, 21]
 
-Two different things get called "belief in the simulation".
+So "Do you believe it?" is really a question about odds. Someone who says there's a 15% chance we're simulated thinks we probably aren't, but hasn't ruled it out. A person can find the idea interesting, or even possible, without holding that it's true.
 
-The first is the argument. Bostrom's 2003 paper says at least one of three things is true: civilisations die out before they can run simulations, they choose not to, or we're almost certainly in one. [1] Bostrom accepts the argument but not the third branch as proven. In his own FAQ he assigns "substantial probability" to the hypothesis and says he'd rather not give a number. [2]
+## What the public has been asked
 
-> "I tend to refrain from providing a specific number." [2]
+The one public poll on the subject that could be opened and read comes from CivicScience, a commercial polling company. Its results for US adults were published on February 27, 2026. [12] A graphic in the article words the question this way: "How likely do you think it is that we're living in a simulation?" [12]
 
-The second is the hypothesis: we're in one. This is what Musk, Tyson and Chalmers were asked about. [3, 4, 9]
+Here is how the published answers divide up.
 
-Then there's the religion claim, which also comes in two strengths. The weak one says the simulation story has parallels with religious ideas: makers, watching, afterlife, judgement. Bostrom made this point himself, calling the simulators "like gods" in relation to the people inside. [1] The strong one is Rizwan Virk's: the idea is becoming a "religion for atheists", a new technology-flavoured narrative for what scriptures said in older metaphors. [16]
+![A single bar divided into four parts: very likely 7 percent, somewhat likely 15 percent, not at all likely 55 percent, and don't know what the concept means 23 percent.](who-13-poll.svg "CivicScience poll of US adults, published February 2026. The sample size isn't given.")
 
-## In plain words
+Adding the first two gives 22% who call it at least somewhat likely. More than half, 55%, say it's not at all likely, and 23% don't know what the concept means. [12] If you set aside the people who don't know the concept, the 22 out of the remaining 77 comes to about 29%. That last figure is a calculation from the published numbers, not one the pollster reports.
 
-Think of a football crowd. Everyone in the stadium has an opinion on who'll win. Asking "who believes the home side wins?" gets you a loud yes, but it tells you about the crowd, not the match.
+The people who answered "very" or "somewhat" likely aren't spread evenly. Adults aged 18 to 29 were the most likely to say so. Men were more inclined than women, as were people in the western US and people in cities and suburbs. [12]
 
-Simulation belief is like that. Counting believers tells you about culture: films, video games, tech founders. It can't tell you whether the universe is a program.
+The article leaves out a lot that you'd want to know. It gives no sample size and no dates for when people were asked. [12] Wikipedia says the poll ran from April 2019 through February 2026. [13] If that's right, the figures pool nearly seven years of answers and aren't a snapshot of opinion in 2026.
 
-Where it breaks: a crowd's guess about a football match gets tested on Saturday. Nothing in the simulation debate has a final whistle. [1]
+The question also asks how likely, which isn't the same as asking what someone believes. A person who ticks "somewhat likely" may only mean that they can't rule it out.
 
-## Evidence for
+A much bigger figure circulates online. A website called Red String says that a YouGov survey in July 2021 of 2,064 American adults found 41% thought it somewhat or very likely that we live in a computer simulation. [20] It gives no link, and no original YouGov publication has been traced, so the figure is unconfirmed. [20] It shouldn't be averaged with the CivicScience result or set beside it as a trend.
 
-Here, "for" means the case that belief is common and religion-like, as its supporters would put it.
+Philosophers were surveyed in 2020, in the PhilPapers Survey, but the published results show no question about simulations. The nearest one reads "External world: idealism, skepticism, or non-skeptical realism?" [14] Of 1,764 respondents counted on it, 79.54% accepted or leaned toward non-skeptical realism (roughly, the world outside your mind is real and you can know about it), 6.63% toward idealism and 5.44% toward skepticism. [14] That tells you how few philosophers lean toward doubting the outside world in general. It doesn't tell you what they think about simulations.
 
-### Famous people say it out loud
-
-At the 2016 Code Conference, Elon Musk argued that games went from Pong to photorealism in 40 years, so games will become indistinguishable from reality. He concluded the odds we're in base reality are "one in billions". [3] At the Asimov debate that year, Neil deGrasse Tyson, as moderator, put the odds at 50-50 and said "I think the likelihood may be very high." [4, 5] Chalmers wrote that the chance is "at least 25 percent or so". [8] This is the pattern behind "everyone smart believes it": the names are real. The numbers are what the next sections question.
-
-### A poll finds a fifth of Americans open to it
-
-A CivicScience poll published in February 2026 found 7% of US adults said it's very likely we're in a simulation and 15% said somewhat likely. [12] Those who said it's very or somewhat likely skewed younger, male and Western, and were likelier to be urban or suburban. [12] That's the best number I have, and the next section says why it's thin.
-
-### The religious parallels are real and were named early
-
-Bostrom's paper compared the simulators to gods that create the world, watch it, and can break its laws. It added that if nobody can be sure they're at the bottom level, everybody has reason to consider being "rewarded or punished" by their simulators. [1] His FAQ goes on to say an afterlife "would be a real possibility". [2] Chalmers says much the same: "Many of the motives of traditional religion might enter into thinking about the simulation hypothesis." [9]
-
-### People are already building religion on it
-
-Virk's paper lists a Mormon Transhumanist "New God Argument" that cites the simulation hypothesis, a group called Ziso that promotes "simulation creationism", and a Christianity Today article asking Christians whether they've heard "the good news" about it. [16, 17] The Christianity Today piece sees "a unique opportunity for Christians" in the idea. [17] A 2026 Psychology Today post also notes scholars reading the hypothesis as a "new technoscientific religious narrative", citing Virk. [15] That's people using the idea for faith purposes, which is the weak form of the religion claim.
-
-### It fits the religious pattern of explaining the unknown
-
-Virk argues that sages used the technology of their day as metaphor for ultimate reality, and that video games, AI and VR are the metaphors of ours. [16] He maps four ideas: the world as illusion, incarnation, recording angels and the Scroll of Deeds, and creation. [16] The comparison is his, not a finding, and I treat it as an argument, not data. [16]
-
-## Evidence against
-
-### Nobody has measured belief properly
-
-A literature review quoted by Psychology Today "found no validated scale or representative study of simulation belief". [15] The one 2026 poll is a commercial product with no stated sample size, and the page doesn't give its question wording. [12] Wikipedia's account says the poll ran from April 2019 through February 2026. [13] That's seven years of responses folded into one number, which isn't a snapshot of 2026.
-
-### The poll counts "possible", not "believe"
-
-In the same poll 55% said "not at all likely" and 23% didn't know what the concept means. [12] My arithmetic: of the roughly 77% who did know, 22 out of 77 is about 29%. Either way, "somewhat likely" is a long way from "I believe it". A person who says 15% chance isn't a believer.
-
-### The big numbers online don't trace to an opened source
-
-I searched for the YouGov and Pew figures that circulate, such as "41% of Americans believe it". The only place I found 41% was a site called Red String, which attributes it to a 2021 YouGov survey of 2,064 adults without a link. [20] I couldn't find the YouGov page, and the Red String page also lists facts I couldn't verify (grant totals, a company funding round). I don't use the number.
-
-### Experts don't agree, even with each other
-
-Lisa Randall, the Harvard physicist on the 2016 panel, rated the chances "effectively zero" and said she was "very interested in why so many people think it's an interesting question." [4] Schwitzgebel puts his own credence at about 0.1% to 1%. [8] Chalmers goes to 25% or more. [8] A spread that wide doesn't read like a body of evidence pointing one way. It reads like people setting a prior by taste.
-
-### Many "estimates" are interview remarks, and some are misquoted
-
-Chalmers himself says: "Basically, don't take the numbers too seriously, 25%." [9] Bostrom's FAQ refuses a number. [2] The "20%" that gets attached to Bostrom comes from an older passage PBS quotes and calls a gut feeling, not part of the argument. [11] When a figure comes with "don't take it seriously", it isn't a poll answer.
-
-### The religion claim rests on one author
-
-Virk's paper is the main source for "simulation as religion", and Virk wrote an earlier book on the simulation hypothesis, so the paper isn't independent. [16] It compares scripture metaphors and simulation language. It doesn't survey believers, and doesn't test whether people practise anything. [16] Brenner, writing in Psychology Today, points out that older traditions "usually bound the vision to an ethic, a discipline of compassion", and the simulation idea "carries no such code". [15] My reading of that gap: I saw no sign of rituals, shared practice or required conduct.
-
-### The plain explanation
-
-My own reasoning: a vivid, shareable idea from a famous film, repeated by famous people, will look like a movement even when it's mostly a conversation topic. Bostrom says that reactions to the argument often follow the form "yes, it's obvious that option n is the one", and people pick different ns. [2] Counting people who find the idea fun isn't counting people who hold it.
-
-## Existing studies
-
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| CivicScience, via Polls and Insights [12] | 2019 to 2026 | Commercial poll, one question on how likely a simulation is | Not given | 7% very likely, 15% somewhat, 55% not at all, 23% don’t know the concept | No second poll found |
-| PhilPapers Survey [14] | 2020 | Survey of philosophers. No simulation question that I found; closest is “external world” | 1,764 answered the external-world question | Lean towards skepticism 5.44%, idealism 6.63%, non-skeptical realism 79.54% | Not for simulation |
-| Kipping [7] | 2020 | Bayesian calculation, not a survey | n/a | Probability we’re simulated is below 50%, approaching 50% | Not tested |
-| Virk [16] | 2025 | Comparison of scripture and simulation writing | n/a | Argues the idea works as a new religious narrative | No survey of believers |
-| “YouGov 2021”, via Red String [20] | 2021 | Poll as reported on a secondary site | 2,064 (as claimed) | 41% somewhat or very likely (as claimed) | Original not found |
-
-The PhilPapers row is my reading of the results page, where each answer shows two percentages and I took the first as all respondents. [14] It shows how few philosophers go as far as doubting the outside world. It says nothing direct on simulations.
-
-## What people get wrong
-
-### “Musk is 99.9999999% sure we’re simulated”
-
-What Musk said at the 2016 Code Conference: given the argument about games, “it would seem to follow that the odds that we’re in base reality is one in billions.” He added “Tell me what’s wrong with that argument.” [3] The long percentage turns up in Yampolskiy’s papers, where it sits in a list of other people’s estimates. [18, 19] That’s a conversion by someone else, and it turns a debating move into a confession of faith.
-
-### “Bostrom thinks we’re simulated”
-
-Bostrom’s paper is a three-way choice, and his FAQ says one can accept the argument and reject the hypothesis. [1, 2] A podcast host says many people assume he believes it and recalls him at about 20%. [9] PBS quotes a line of Bostrom’s about the “20 percent region” and describes it as a gut feeling outside his argument. [11] Bostrom’s 2025 FAQ gives “substantial probability” and no number. [2]
-
-### “Kipping says it’s 50-50”
-
-The Scientific American headline says “about 50–50”. [6] Kipping’s abstract says the probability we’re simulated is “less than 50%”, tending towards 50% only as the number of simulations grows. [7] The 50-50 starts as an input: he gave each of two models equal weight to begin with, as a coin-flip assumption. [6] It isn’t a measurement.
-
-### “Tyson says it’s 50-50”
-
-Scientific American says Tyson “put the odds at 50-50”, and he said the likelihood “may be very high.” [4, 5] The same piece has him warning that thinking in terms of computer solutions may be a fad, “if you’re a hammer, every problem looks like a nail.” [4] He was moderating a debate, which makes it a remark on stage.
-
-### “Yampolskiy puts it near 100%”
-
-Yampolskiy’s paper lists other people’s numbers and says outright that it doesn’t weigh the evidence. [18, 19] The only 100% in it is conditional: if people commit to running many simulations of themselves, the chance of being in one “asymptotically approaches 100%”. [18]
-
-### “41% of Americans believe it”
-
-I couldn’t trace this to YouGov. [20] The poll I could open found 22% rating it at least somewhat likely, and asked about likelihood, not belief. [12]
-
-### “Is it a religion?”
-
-A comparison isn't an identity. Bostrom says the hypothesis “does not seem to have any direct logical connection” with a God who is all-knowing, all-good and all-powerful, and that it doesn’t imply such a God or rule one out. [2] Virk’s “religion for atheists” is his own description of where the narrative is going. [16]
-
-## People and story
-
-Nick Bostrom published the argument in 2003. Its last section drew the comparison with gods and afterlives, which means the religious reading came from the author, not from critics. [1] His FAQ tells of one hardcore atheist who heard the argument and called it the best argument for God’s existence he’d ever heard, and became an agnostic on the spot. [2]
-
-The public moment came in 2016. In April, Neil deGrasse Tyson moderated the Asimov Memorial Debate at the American Museum of Natural History, with Lisa Randall and Max Tegmark on the panel. [4, 5] Musk gave his “one in billions” answer at Recode’s Code Conference, and Ezra Klein wrote it up for Vox. [3] In 2017 Christianity Today ran a piece on the “good news” of the hypothesis. [17]
-
-Since then, the academic side has built out. David Kipping put numbers on the argument in 2020. [7] Chalmers made a 25% case in a 2022 book. [8, 9] Eric Schwitzgebel, a philosopher, argued in 2024 that we should hope we’re not in one, because the world’s suffering would then be the simulators’ intent or neglect. [8] Roman Yampolskiy asked in 2023 whether we could hack our way out. [18]
-
-| Person | What they said | Kind of statement | Source |
+| Year | Who was asked | What they were asked about | Result |
 |---|---|---|---|
-| Elon Musk | Odds we’re in base reality: one in billions | Conclusion of an argument, on stage | [3] |
-| Neil deGrasse Tyson | 50-50; likelihood “may be very high” | Moderator’s remark, plus a caution about fads | [4, 5] |
-| Lisa Randall | “effectively zero” | Panel answer | [4] |
-| Nick Bostrom | “Substantial probability”, no number; ~20% in an earlier line | FAQ, 2025; gut feeling quoted by PBS | [2, 11] |
-| David Chalmers | “at least 25 percent or so” | From a two-step estimate (50% times 50%), with a warning not to take it seriously | [8, 9] |
-| David Kipping | Below 50%, tending to 50% | Bayesian calculation | [7] |
-| Eric Schwitzgebel | About 0.1% to 1% | Personal credence | [8] |
-| Roman Yampolskiy | No figure of his own in the paper I read | Lists others’ numbers | [18] |
-| Rizwan Virk | The hypothesis is becoming a “religion for atheists” | Author of a book on the subject | [16] |
+| 2020 | Philosophers, PhilPapers Survey [14] | The external world, not simulations | 5.44% accept or lean toward skepticism |
+| 2021 | 2,064 US adults, as reported by Red String; original not traced [20] | Whether we live in a computer simulation; exact wording not given | 41% somewhat or very likely (unconfirmed) |
+| 2026 | US adults, CivicScience; sample size not given [12] | How likely it is that we're living in a simulation | 7% very, 15% somewhat, 55% not at all, 23% don't know the concept |
 
-Virk’s paper adds a 2025 twist: AI-made videos in which characters question whether they were created from prompts, a trend called Prompt Theory, which he treats as a new version of the idea. [16]
+## What well-known people have said
 
-## Existing media
+The answers that get quoted come from a much smaller group, and several of the best known date from 2016.
 
-I read these; I did not watch or listen to anything. The two podcast entries are transcripts. None of it is evidence.
+In April that year the American Museum of Natural History held its annual Isaac Asimov Memorial Debate on this question. The astrophysicist Neil deGrasse Tyson moderated. According to Scientific American, Tyson put the odds at 50-50 and said "I think the likelihood may be very high." [4, 5]
 
-- Vox, June 2016 (read about half): Musk’s Code Conference answer, quoted. [3]
-- Scientific American, April 2016 (read in part): the Asimov Memorial Debate, with Tyson, Randall and Chalmers. [4]
-- Scientific American, October 2020 (read in part): Kipping’s calculation for general readers. [6]
-- PBS NOVA (read in part): a plain explainer that quotes Bostrom’s 20% line. [11]
-- Clearer Thinking, Chalmers interview (transcript): the best source on how he got to 25%, and why he says not to take it seriously. [9]
-- Lex Fridman Podcast with Bostrom (transcript, read in part): Bostrom separates the simulation argument from the hypothesis. [21]
-- Philosophy Now, Chalmers (read in part): book review and interview. [10]
-- Christianity Today, 2017 (read in part): a Christian reading. [17]
-- Psychology Today, 2026 (read in part): the “old wine” skeptical take, with the poll. [15]
+The Harvard physicist Lisa Randall, on the same panel, disagreed, and rated the chances that the idea is true "effectively zero." [4] Randall objected that the argument's probabilities aren't well defined and saw no reason why a more advanced species would want to simulate us. [4]
 
-Overdone: tech founder says “we’re in a simulation” headlines, and “smart people believe it” as if that were a count.
+Two months later, at Recode's Code Conference, Elon Musk argued from video games. Forty years earlier games were two rectangles and a dot, and now they're close to photorealistic. If they keep improving at any rate at all, they'll become impossible to tell from reality, and there would be billions of machines running them. [3]
 
-Nobody has covered: any real survey; the difference between asking “how likely” and “do you believe”; where the “20%” attached to Bostrom came from.
+So, Musk concluded, "it would seem to follow that the odds that we're in base reality is one in billions." [3] "Base reality" means the real world, the one that isn't simulated.
 
-## What would prove it wrong
+Academics have given their own figures since. In a 2022 book the philosopher David Chalmers put the chance at "at least 25 percent or so". [8] Asked about it in an interview with the magazine Philosophy Now, Chalmers added: "I wouldn't say it's 'likely' we're in a simulation, I'd just say that we might be and that we can't rule it out." [10] Eric Schwitzgebel, another philosopher, wrote in 2024 of having a much lower credence (the personal odds someone would give): about 0.1% to 1%. [8]
 
-### Already tried
-
-Nothing tests the claim that the belief is spreading, because nothing measures it over time. The CivicScience poll is one number covering seven years. [12, 13] On the religion claim, I found no study of what believers do, so there’s nothing to run against.
-
-### What would move the odds
-
-My suggestions, none of them done:
-
-- A proper poll with plain wording, a probability scale and a “don’t know” option, run in several countries and repeated each year. It would tell us whether belief rises with AI video.
-- A simulation question added to the next PhilPapers-style survey of philosophers. [14]
-- A test of the religion claim: ask believers whether they pray, change their conduct or join groups because of the idea. Compare with the answers of religious and non-religious people.
-- A check of Virk’s mapping by someone who isn’t selling the idea, for example scholars of religion reading the same scriptures. [16]
-
-## Rabbit holes
-
-### Simulation theology and the problem of evil
-
-Schwitzgebel argues that if we’re simulated, “all the badness of the world would appear to reflect the gods’ intentional cruelty or callous disregard”. [8] Bostrom’s FAQ notes that some philosophers say the simulation idea gives theists a possible answer to that problem; I only saw the start of the passage. [2] This is where the religion link gets serious, because it asks what the makers owe us. [8]
-
-### Why it spread: the Chalmers numbers
-
-Chalmers gets his 25% by multiplying two “at least 50%” guesses: that human-like simulations are possible, and that if they are, enough get made. [9] Change either guess and the answer moves. That's the reason the headline numbers vary so much.
-
-### Related pages
-
-The argument itself, with its critics, is in [the simulation argument](phl-1-bostrom-multiverse.md). The “background characters” idea is in [NPCs](phl-13-npcs.md). Glitch stories and the Mandela effect are in [the Mandela effect page](gli-1-mandela-effect.md), which has the same 2026 poll. Chalmers’s book is in [Reality+](phl-5-chalmers-reality-plus.md).
-
-## Content kit
-
-### 60-second script
-
-Ask who believes we live in a simulation, and you get big names and one small poll. [3, 12]
-
-Musk said the odds we're in base reality are one in billions. Chalmers says 25%. Schwitzgebel says 0.1% to 1%. Randall says effectively zero. [3, 4, 8]
-
-The man who wrote the argument won't give a number. [2]
-
-The best poll I could open says 22% of US adults call it at least somewhat likely, and 23% didn't know what it was. [12]
-
-Is it a religion? One author says it's becoming one for atheists. Bostrom says it has no direct link to God. [2, 16]
-
-My read: it's a good idea with a lot of fans and no census. [mine]
-
-### Slide outline
-
-1. Title: who believes it?
-2. The 2016 moment: Musk, Tyson, Randall
-3. A line from 0 to 100%: who said what (the picture at the top of this page)
-4. The one poll: 7, 15, 55, 23
-5. Why that poll is thin
-6. Misquotes: Musk, Bostrom, Kipping, Yampolskiy
-7. Where the religion idea came from: Bostrom’s own last section
-8. Virk’s “religion for atheists”
-9. What’s missing: rituals, ethics, a survey
-10. Close: counting fans isn't counting evidence
-
-### Short quotes
+Bostrom, who wrote the argument, gives no figure in a 2025 set of answers to frequent questions, but assigns the hypothesis a "substantial probability". [2]
 
 > "I tend to refrain from providing a specific number." [2]
 
-> "effectively zero" [4]
+Here are the stated odds side by side. They weren't all answers to the same question or given in the same setting, so read the picture as a spread of opinion, not a vote.
 
-> "at least 25 percent or so" [8]
+![Rows on a scale from 0 to 100 percent that we are simulated: Tyson 2016 at 50; Randall 2016 near 0; Musk 2016 near 100; Kipping 2020 just under 50; Chalmers 2022 at 25 or more; Schwitzgebel 2024 at 0.1 to 1; Bostrom 2025 with no number.](who-13-odds.svg "Stated odds that we live in a simulation, oldest first. Kipping's figure is the result of a calculation, explained below.")
 
-> "religion for atheists" [16]
+A handful of prominent people also doesn't make a representative sample. These names are quoted because they spoke up, and they can't tell you what physicists or philosophers as a whole think.
 
-> "found no validated scale or representative study of simulation belief" [15]
+## Why the numbers are so far apart
 
-### Visual ideas
+None of these figures comes from measuring anything. No observation so far tells a simulated world from an unsimulated one, so each number depends on what its author assumes at the start.
 
-- The 0 to 100% line at the top of this page. Drawn for this project, so it's free to use.
-- Four bars for the poll: 7, 15, 55, 23. Needs drawing from [12].
-- A before and after of the Musk quote: what he said against the 99.9999999% version. Needs drawing.
-- No film stills or photos of the people quoted. Rights are unclear.
+Chalmers shows the workings. First, is it even possible to simulate conscious beings like us? Chalmers gives that at least a 50% chance. Second, if it is possible, would enough such simulations be made for simulated people to outnumber the others? Chalmers gives that at least 50% too. Half of a half is a quarter. [9]
 
-## Sources and gaps
+The picture shows the two steps.
 
-What I couldn't open or settle:
+![A square standing for all possibilities is first cut in half, keeping the worlds where simulating minds is possible, then cut in half again, keeping those where many simulations are made. A quarter of the square remains.](who-13-chalmers.svg "Chalmers's estimate as two halves: at least 50% times at least 50% gives at least 25%.")
 
-- No public poll besides CivicScience. The YouGov and Pew numbers that circulate online have no original I could find. A guessed YouGov address returned 404.
-- The CivicScience page gives no sample size, wording or dates. The April 2019 to February 2026 span comes from Wikipedia. [12, 13]
-- The 2020 PhilPapers write-up by Bourget and Chalmers returned 403. I only read the results page, and I found no simulation question on it. [14]
-- Musk’s Code Conference video wasn’t opened. I have only Vox’s transcript. [3]
-- The Asimov debate is known from two news reports, not the recording. [4, 5]
-- Tyson’s StarTalk remarks, and any Joe Rogan or Andrew Huberman episode with a simulation segment, weren’t opened, so none is used.
-- Bostrom’s “20 percent region” line: PBS says he wrote it. I couldn’t find the original. [11]
-- Yampolskiy’s PhilArchive paper returned 403. I read the Seeds of Science version and an IAI essay. [18, 19]
-- Chalmers’s 2022 book wasn’t opened. His “25 percent” is from Schwitzgebel quoting it and from an interview. [8, 9]
-- Robin Hanson’s writing on living in a simulation: the address I tried returned 404.
-- Virk’s other books and talks weren’t opened. Whether the 2025 journal paper was peer-reviewed isn’t something I confirmed. [16]
-- Red String reads like AI-written content, with figures I couldn’t verify, and I cite it only to show the 41% claim. [20]
+Change either guess and the answer changes with it. Chalmers warned against leaning on the figure in a July 2023 interview. [9]
+
+> "Basically, don't take the numbers too seriously, 25%." [9]
+
+The astronomer David Kipping tried a more formal route in 2020, using Bayesian statistics, a method that starts with initial odds and updates them. Kipping began with two possibilities, a world where no such simulations exist and one where they do, and gave each an even chance. That starting split was chosen because there's no evidence either way. [6]
+
+Some simulated worlds in the second possibility would run simulations of their own, and some wouldn't. Counting through them, Kipping concluded that the probability we're simulated is "less than 50%", getting close to 50% as the number of simulations grows. [6, 7] The result would shift sharply if humans ever built such simulations ourselves, making it very probable that we are in one. [7]
+
+Bostrom agreed that Kipping's result doesn't conflict with the argument but called the even split at the start "rather shaky", since carving up the possibilities another way can give any result you like. [6]
+
+## How the quotes change as they travel
+
+Musk's "one in billions" was the end of an argument made on stage, followed by "Tell me what's wrong with that argument." [3] It's often restated as a percentage. A 2023 paper by the computer scientist Roman Yampolskiy lists Musk at more than 99.9999999%, alongside other people's figures, and the introductory summary on a 2022 essay by Yampolskiy at the site IAI News says Musk "thinks it is >99.9999999% certain". [18, 19] The percentage is a conversion of the spoken remark, with a precision Musk's words didn't have.
+
+Bostrom is often assumed to believe we're simulated. The argument itself says no such thing. [1, 2] A figure of about 20% also gets attached to Bostrom, and it does have a basis. A 2012 article from the PBS science series NOVA quotes Bostrom putting it "in the 20 percent region, perhaps, maybe" and describes this as a gut feeling outside the logical argument. [11] The 2025 answers decline to give a number. [2]
+
+"Kipping says it's 50-50" comes close to the Scientific American headline, which reads "about 50–50". [6] The calculation puts the chance that we're simulated below 50%, and the even split was one of its starting assumptions. [6, 7]
+
+Tyson's 50-50 was a moderator's remark during a debate, not a study. At the same event Tyson also warned that looking for computing explanations might be a passing fashion: "if you're a hammer, every problem looks like a nail." [4]
+
+Yampolskiy's 2023 paper is sometimes presented as putting the odds near 100%. It says outright that it doesn't evaluate the evidence for or against the hypothesis. [18] Where it mentions 100%, the claim is conditional: if someone committed to running more and more simulations of our own time, the probability of being in one could be pushed toward 100%. [18] Yampolskiy's personal view is a separate matter. Asked about the chances on Lex Fridman's podcast in 2024, Yampolskiy answered "I know never to say 100%, but" they are "pretty close to that." [22]
+
+## Where the religious comparison comes from
+
+The comparison with religion didn't start with critics. Bostrom drew it in the last part of the 2003 paper. Whoever ran a simulation would have made the world its inhabitants see, could watch everything in it and could step in to override its laws. In some ways, Bostrom wrote, they would be like gods to the people inside. [1]
+
+The paper goes further. If nobody can be sure they're at the bottom level, the real one, then everybody has to consider that their simulators might reward or punish what they do, and an afterlife becomes a real possibility. [1] Bostrom's 2025 answers mention a lifelong atheist who, on hearing the argument, called it the best argument for God's existence that the atheist had ever heard, and became an agnostic on the spot. [2]
+
+Other people reached for the same ideas. At the 2016 debate James Gates, a physicist at the University of Maryland, said that if the hypothesis holds, we "open the door to eternal life and resurrection", because a program can be run again. [4] Chalmers said in 2023 that "Many of the motives of traditional religion might enter into thinking about the simulation hypothesis." [9]
+
+The parallel has limits, which Bostrom's 2025 answers spell out. Simulators would be natural beings bound by the laws of their own world, probably neither all-knowing nor all-powerful. [2] Bostrom writes that the hypothesis "does not seem to have any direct logical connection" with belief in a God who is all-knowing, all-good and all-powerful: it neither implies that such a God exists nor rules it out. [2]
+
+It can still raise old theological questions. Theologians and philosophers have long asked why a good and powerful God would allow suffering, and some philosophers have argued that simulators offer a new answer for believers: disasters and diseases might be the simulators' doing, not God's. [2]
+
+Schwitzgebel approaches it from the other side. If we're simulated, then the world's suffering would appear to reflect its makers' "intentional cruelty or callous disregard", which is one reason Schwitzgebel argues we should hope we aren't. [8] More on that question is on the page about [living in a simulation](who-8-living-in-one.md).
+
+## Who is using it religiously
+
+The writer Rizwan Virk makes the strongest version of the religion claim. In a 2025 journal article Virk argues that the hypothesis is redefining traditional religions and also "becoming a 'religion for atheists'". [16]
+
+Virk's case rests on a comparison. Religious teachers, Virk argues, described ultimate reality using the things their audiences knew, and today's equivalents are video games, virtual reality and artificial intelligence. [16] The article sets passages from Islamic, Hindu, Christian, Jewish and Buddhist sources beside four ideas: the world as illusion, the soul taking on a body, angels who record each deed in a scroll, and the creation of the world. [16]
+
+This is an argument about how ideas resemble one another. It doesn't survey anyone or show what people do, and Virk has also written a popular book on the subject. [16]
+
+Virk also points to some people who connect the idea with faith. Mormon transhumanists have put forward a "New God Argument" that refers to the simulation hypothesis, and someone named Ziso has set up an organization devoted to "simulation creationism". [16] Virk also describes a 2025 wave of AI-made videos, called Prompt Theory, in which lifelike characters wonder whether they were created from typed prompts. [16]
+
+The magazine Christianity Today ran a piece in 2017 headlined with the question of whether readers had heard "the good news" about the hypothesis. [17] Its author, Jamin Hübner, saw "a unique opportunity for Christians" to present the biblical view of the world, and thought computer comparisons could help. [17] Hübner also warned that the idea would be unwelcome if it became an all-explaining system, writing that the world needs "Jesus of Nazareth and the gospel". [17] That is a Christian using the idea as an illustration of an existing faith, not adopting a new one.
+
+## Is it becoming a religion?
+
+That depends on what you ask of a religion. If a creator, someone watching, and the possibility of an afterlife are enough, the hypothesis can supply all three, as Bostrom noticed at the start. [1] They are possibilities the idea leaves open, though, not teachings it requires.
+
+A religion is usually also something people do together. Grant Hilary Brenner, a psychiatrist writing in Psychology Today in 2026, noted that older ideas calling the self or the world into question usually came tied to an ethic, a discipline of how to live. The simulation hypothesis, Brenner wrote, "carries no such code". [15]
+
+None of the sources here describes shared rituals, regular gatherings or required conduct among people who take the hypothesis seriously. That isn't proof that none exist, because nobody appears to have studied the question. Brenner reports that a literature review "found no validated scale or representative study of simulation belief". [15]
+
+To find out, a researcher would have to ask more than how likely people think it is. You'd want to know whether it changes how they behave, whether they meet others because of it, and whether they treat it as settled or as a puzzle. Asking the same questions again in later years would show whether anything is growing. These are suggestions that follow from the gaps, not a study anyone has proposed.
+
+## What the record shows
+
+Some people do take the idea seriously. In one US poll of unknown size, 22% called it at least somewhat likely, and far more, 55%, called it not at all likely. [12] A few prominent thinkers give it substantial odds, and others give it almost none. [2, 4, 8]
+
+How widely it is believed is still unknown. There's no well-documented, representative study, and no comparable results from different years that would show whether belief is rising. [15]
+
+On religion, the parallels are real and were pointed out by the argument's own author. [1] One writer argues that a new religious narrative is forming. [16] Evidence of an organized religion, or of many people living by the idea, hasn't turned up.
+
+None of this bears on whether we are simulated. Counting believers tells you about people and culture. If every person on Earth gave the hypothesis the same odds, that agreement still wouldn't be an observation of anything outside our world, so it can't count as evidence about whether the world is a program.
+
+## Sources
+
+Several sources were read only in part, and Kipping's paper only as a summary. The debate and Musk's remarks are known here from written reports, not recordings.

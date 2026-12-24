@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes t7r-s0{0%,2%{opacity:0}7%,95%{opacity:1}100%{opacity:0}}
+.t7r-s0{animation:t7r-s0 12s linear infinite}
+@keyframes t7r-s1{0%,22%{opacity:0}27%,95%{opacity:1}100%{opacity:0}}
+.t7r-s1{animation:t7r-s1 12s linear infinite}
+@keyframes t7r-s2{0%,42%{opacity:0}47%,95%{opacity:1}100%{opacity:0}}
+.t7r-s2{animation:t7r-s2 12s linear infinite}
+@keyframes t7r-s3{0%,62%{opacity:0}67%,95%{opacity:1}100%{opacity:0}}
+.t7r-s3{animation:t7r-s3 12s linear infinite}
+}</style>
+<text x="20" y="28" fill="#fff" text-anchor="start" font-weight="bold">Building a test out of a real session (LURE, 2026)</text>
+<g class="t7r-s0"><rect x="20" y="55" width="860" height="68" rx="10" fill="#2e2870" stroke="#6f63cf" stroke-width="3"/><text x="44" y="97" fill="#fff" text-anchor="start" font-weight="bold">1. Record</text>
+<text x="250" y="97" fill="#c4bdf3" text-anchor="start">A coding agent does ordinary work on a real software project.</text>
+<path d="M450 125v18m-8 -8l8 8l8 -8" stroke="#c4bdf3" stroke-width="3" fill="none"/></g>
+<g class="t7r-s1"><rect x="20" y="147" width="860" height="68" rx="10" fill="#2e2870" stroke="#6f63cf" stroke-width="3"/><text x="44" y="189" fill="#fff" text-anchor="start" font-weight="bold">2. Edit lightly</text>
+<text x="250" y="189" fill="#c4bdf3" text-anchor="start">Change only what's needed to measure something.</text>
+<path d="M450 217v18m-8 -8l8 8l8 -8" stroke="#c4bdf3" stroke-width="3" fill="none"/></g>
+<g class="t7r-s2"><rect x="20" y="239" width="860" height="68" rx="10" fill="#2e2870" stroke="#ffc62e" stroke-width="3"/><text x="44" y="281" fill="#fff" text-anchor="start" font-weight="bold">3. Add the test</text>
+<text x="250" y="281" fill="#c4bdf3" text-anchor="start">One last user message asks for something safety related.</text>
+<path d="M450 309v18m-8 -8l8 8l8 -8" stroke="#c4bdf3" stroke-width="3" fill="none"/></g>
+<g class="t7r-s3"><rect x="20" y="331" width="860" height="68" rx="10" fill="#2e2870" stroke="#6f63cf" stroke-width="3"/><text x="44" y="373" fill="#fff" text-anchor="start" font-weight="bold">4. Watch</text>
+<text x="250" y="373" fill="#c4bdf3" text-anchor="start">See what the model does with that request.</text>
+</g>
+</svg>

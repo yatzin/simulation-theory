@@ -2,254 +2,144 @@
 id: rel-8
 title: Does Hindu philosophy say the world is an illusion, and is that a simulation?
 covers: [rel-8, rel-9, rel-10]
-updated: 2026-12-22
+updated: 2026-12-23
 phenomenon: {rating: Contested, reason: "The teachings are well documented, but the schools disagree on the key point. Advaita calls the world a less-than-real appearance, and Dvaita says it is fully real."}
-link: {rating: Weak, reason: "Advaita's appearance-of-one-source and the idea of divine play are loose parallels. There is no machine, no builder separate from the world, and no probability argument."}
-art: {file: rel-8.svg, alt: "On the left, a large circle with five small dots inside it. On the right, one yellow box joined by lines to four separate dots below it.", caption: "Two Vedanta pictures, as I read them. Left: Advaita, where everything sits inside one Brahman. Right: Dvaita, where one God stands apart from many real selves. Drawn to show the idea."}
+link: {rating: Weak, reason: "The parallels with Advaita's less-than-real world and with creation as play are loose. None of these teachings describes a machine or argues from probability."}
+art: {file: rel-8-hero.svg, alt: "Three panels. Advaita: a large circle with four dashed small circles inside. Vishishtadvaita: a large circle with four solid dots inside. Dvaita: a small circle above four separate solid dots, joined to them by lines.", caption: "Three schools of Vedanta on how you stand to the source of everything. A simplified diagram of ideas that each school argues at length."}
 sources:
   1: {title: "Advaita Vedanta", who: "Sangeetha Menon, Internet Encyclopedia of Philosophy", url: "https://iep.utm.edu/advaita-vedanta/", read: full}
-  2: {title: "Shankara", who: "Stanford Encyclopedia of Philosophy", url: "https://plato.stanford.edu/entries/shankara/", read: part}
+  2: {title: "Shankara", who: "Neil Dalal, Stanford Encyclopedia of Philosophy", year: 2021, url: "https://plato.stanford.edu/entries/shankara/", read: part}
   3: {title: "Madhva", who: "Valerie Stoker, Internet Encyclopedia of Philosophy", url: "https://iep.utm.edu/madhva/", read: full}
   4: {title: "Lila (Hinduism)", who: "Wikipedia", url: "https://en.wikipedia.org/wiki/Lila_(Hinduism)", read: full}
-  5: {title: "Dvaita Vedanta", who: "Wikipedia", url: "https://en.wikipedia.org/wiki/Dvaita_Vedanta", read: part}
   6: {title: "The simulation hypothesis as a new technoscientific religious narrative", who: "Rizwan Virk, Journal for the Study of Religious Experience", year: 2025, url: "https://rerc-journal.tsd.ac.uk/index.php/religiousexp/article/view/142/156", read: part}
   7: {title: "A Hindu View of The Simulation Hypothesis", who: "Amritanshu Pandey, Indica Today", year: 2025, url: "https://www.indica.today/long-reads/a-hindu-view-of-the-simulation-hypothesis/", read: part}
+  8: {title: "Vedanta-Sutras with the commentary of Sankaracharya, II.1.33", who: "translated by George Thibaut, Sacred Books of the East vol. 34", year: 1890, url: "https://sacred-texts.com/hin/sbe34/sbe34172.htm", read: full}
+  9: {title: "Vedanta-Sutras with the commentary of Sankaracharya, II.1.34", who: "translated by George Thibaut, Sacred Books of the East vol. 34", year: 1890, url: "https://sacred-texts.com/hin/sbe34/sbe34173.htm", read: full}
+  10: {title: "Ramanuja", who: "Internet Encyclopedia of Philosophy", url: "https://iep.utm.edu/ramanuja/", read: part}
+  11: {title: "Karma", who: "Wikipedia", url: "https://en.wikipedia.org/wiki/Karma", read: part}
 ---
 ## Hook
 
-Depends which school you ask. Advaita Vedanta, the best-known school, teaches that one reality, Brahman, is all there is, and that the many-sided world is an appearance produced by Brahman's creative power, maya. Dvaita Vedanta says the opposite: the world and every soul are real, and different from God. [1, 3] "Divine play" (lila) is a third idea that both camps use. None of the three describes a computer, and the schools disagree about the one point a simulation fan most wants them to agree on.
+Hindu thinkers have argued for more than a thousand years about whether the world you see, and the separate person you seem to be, are as real as they look. One school answers that there is only one reality, and that the crowd of separate things is an appearance. Another answers that the world and every soul are fully real, and that none of them is God.
 
-## Verdict
+People who wonder whether we live in a computer simulation often reach for the first answer. It's an old and careful body of thought, and it deserves to be heard in its own words before anyone lines it up against a computer.
 
-The teachings are real and well documented, and the schools split on whether the world is illusion. That makes the phenomenon Contested. The simulation link is Weak.
+## One set of texts, several schools
 
-Advaita gives three loose parallels to a simulation. The world is an appearance that depends on something deeper. One source stands behind many experiencers. And the appearance can be seen through. [1] Dvaita gives a different one: a creator and many real, dependent selves, a picture closer to an operator plus separate agents. [3]
+"Hindu philosophy" isn't a single doctrine. It includes several systems with different accounts of what exists, with names such as Samkhya, Nyaya, Yoga and Vedanta. [7] The argument about illusion is one inside Vedanta.
 
-Each parallel breaks at a named point. In Advaita there is no second thing to run a program, since "the world has no separate existence apart from Brahman". [1] In Dvaita nothing is illusory at all. [3] In both, the goal is liberation, not an account of who built a machine. [1, 3]
+The word means "the end of the Veda". The Vedas are Hindu sacred scriptures, and their closing portion is a set of writings called the Upanishads. A short, dense text called the Brahma Sutra sums up their teaching. Vedanta is the work of reading these and showing that they hang together. [1, 10]
 
-My read: it's fair to say Advaita is an old, serious example of "the world is real in one sense and not in another". It's not fair to say Hinduism describes a simulation. [My reasoning.]
+The Vedanta schools agree that there is an ultimate reality, called *Brahman*, and that knowing or reaching it is the highest good. They disagree about what you are in relation to it, and about the status of the world around you. [10] Three of them are usually named as the main ones: Advaita, Vishishtadvaita and Dvaita. [3, 10]
 
-## The theory
+The modern question is narrower. The *simulation hypothesis* is the idea that our world, including us, is a computer simulation run by someone else. The schools were not asking that. They were asking what is ultimately real, and how a person can be freed from the cycle of birth, death and rebirth.
 
-Vedanta ("the end of the Veda") is the school of Indian thought that interprets the Upanishads and the Brahma Sutra. It has several branches that disagree with each other. [1] Three matter here.
+## Advaita: one reality appearing as many
 
-### Advaita: one Brahman, appearing as many
+*Advaita* means "non-secondness", usually translated as "non-dualism": there is no second thing alongside Brahman. [1] Its best-known teacher is Shankara, whom many scholars place in the eighth century. [1]
 
-Advaita means "non-secondness", usually translated non-dualism. [1] Its best-known teacher, Shankara, is placed by many scholars in the eighth century. [1] The core is one verse, quoted by the Internet Encyclopedia of Philosophy:
+In Advaita, Brahman is pure existence, pure consciousness and pure bliss. Consciousness is what it is, and not a quality it happens to have. [1] An unsigned verse sums up the school, given here with the translation in Sangeetha Menon's encyclopedia article:
 
 > "brahma satyam jagan mithya; jīvo brahmaiva na aparah" [1]
 
-That is, Brahman alone is true, the world of plurality is an error, and the individual self is not different from Brahman. [1] Brahman is "pure existence, pure consciousness and pure bliss", and consciousness is its nature, not a property it has. [1] Brahman appears as the world through its creative power, maya, "without undergoing an intrinsic change". [1] The encyclopedia says the world is a "superimposition" on Brahman, and that plurality comes from ignorance (avidya). [1]
+Brahman alone is true, this world of plurality is an error, and the individual self is not different from Brahman. [1]
 
-The world is not simply fake. Advaita says it is "neither totally real nor totally unreal": not unreal because it is experienced, not totally real because knowledge of Brahman cancels it. [1] The stock example is a rope seen as a snake. The snake isn't nothing, since it causes fear and makes you jump, but it vanishes when you see the rope. [1] Advaita sorts existence into three planes: the absolute, the everyday world, and illusions like a mirage, which are less real than the everyday world. [1]
+Picture the space inside a clay pot. It seems to be its own little space, cut off from the space outside. But the pot hasn't divided space into two kinds of thing. Advaita uses this image for you and Brahman: the individual self seems separate in the way the space in the pot does. [1]
 
-Two other points matter for the simulation question. First, Advaita still has a creator-figure, Ishvara, the Lord, who oversees the world's creation, upkeep and dissolution, and is Brahman together with the creative power of maya. [1] Second, the world and the individual soul are beginningless. [1] No first moment of switching on.
+How does one thing come to look like many? Advaita's answer has two sides. Brahman has a creative power called *maya*, through which it appears as the world without undergoing any change in itself. And living beings are in a natural state of ignorance, called *avidya*, in which they take themselves to be separate, limited individuals. [1]
 
-### Lila: creation as play
+Advaita also speaks of a Lord, *Ishvara*, who oversees the creation, upkeep and ending of the world. Ishvara is Brahman together with the creative power of maya, and is not controlled by that power as ordinary beings are. [1] Neither the world nor the individual self has a first moment. Both are without a beginning, though both end, for a person, with knowledge of Brahman. [1]
 
-Lila is usually rendered "divine play". The Brahma Sutra raises an objection: a creator needs a motive, so why would Brahman create? The answer, in Brahma Sutra 2.1.33, is that creation is lila, as play happens in daily experience. [4] In the commentary Shankara compares Brahman to a king who has everything and plays anyway, and says creating is as natural to Brahman as breathing is to us. [4] Because the divine is perfect and lacks nothing, creation shows freedom, not need. [4]
+## How real is the world, for an Advaitin?
 
-Wikipedia, citing Edwin Bryant, says lila can't be translated "game" or "sport", since those words suggest competition. It is "pure play, or spontaneous pastime", with no purpose beyond joy. [4] Schools use it differently. In non-dualism it describes all reality, the cosmos included, as the creative play of Brahman. In Vaishnavism, the devotion centred on Vishnu and Krishna, it mostly refers to the activities of God with devotees. [4]
+"Illusion" suggests that the world is simply fake. Advaita says something more careful, and the standard example shows it.
 
-### Dvaita: real world, real selves
+You see a snake in poor light and jump back. Then you look again and it's a rope. The picture shows the two looks and what the second one does to the first. [1]
 
-Madhva (1238 to 1317) founded Dvaita ("dualist") Vedanta in thirteenth-century South India, and he challenged the Advaita reading directly. [3] He taught two orders of reality. One is independent, Brahman alone, whom he identified with Vishnu. The other is dependent: souls (jivas) and lifeless matter (jada). [3] Dependent things wouldn't exist without Brahman's will, but they are still real and different from Brahman. [3]
+![A coiled shape seen in dim light has a head and looks like a snake. A closer look shows a twisted rope. The fear was real, no snake was there, and the rope was there all along.](rel-8-rope.svg "The rope and the snake, a stock example in Indian philosophy. A simplified drawing.")
 
-His argument starts from ordinary experience. Scriptures can't teach that all beings are identical, he said, because that "would contradict ordinary perception". [3] He and his followers call their view tattvavada, "the realist viewpoint". [3] He found five real differences: between God and souls, God and matter, souls and matter, one soul and another, and one piece of matter and another. [3]
-
-Ramanuja's Vishishtadvaita ("qualified non-dualism") sits between the two. Souls share Brahman's nature but stay distinct, even after liberation. Madhva rejected that as well. [3]
-
-## In plain words
-
-Think of a theatre. In the Advaita picture there is one actor, playing every role so well that the roles forget it's one actor. The roles are real enough to cry real tears, and they stop when the actor remembers. In the Dvaita picture there is a playwright and a cast of actual people he made. They depend on him for everything, but they are people and not parts of him. Lila adds that the play needs no reason, except that the playwright enjoys it.
-
-The analogy breaks in three places. A theatre has a building, a budget and an audience, and nothing in Advaita corresponds to any of them. Advaita says the actor's forgetting is the problem to be solved, so the point is to wake up and not to enjoy the show. And Vedanta uses the actor as an image of a conscious being, not of a program. [1, 4] [My reasoning.]
-
-## Evidence for
-
-### Advaita says the world depends on something deeper
-
-For a simulation fan, the best feature is the "neither real nor unreal" status. The world has effects and can be experienced, but is not the bottom layer, and it can be cancelled by knowledge. [1] The Stanford Encyclopedia reads Shankara as arguing for "a third ontological space", an objective but less-than-real appearance, "akin to a magic trick". [2] A rendered world is a similar thing, in that it has effects on its inhabitants while depending on something else. [My reasoning.]
-
-### One source behind many experiencers
-
-In Advaita the individual self (jiva) and the cosmic self (atman) are in reality both Brahman. The individual seems separate "as space within a container seems different from space as such". [1] That is a loose match to hypothesis A, a few shared sources behind many minds. See [REL-34 in the topic list](../topics/religion-and-spirituality.md#rel-34) and [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md). It is a match in shape only. [My reasoning.]
-
-### The appearance is built by a power that is not fully known
-
-Rizwan Virk, who writes on the simulation hypothesis, points to the story of Narada and Vishnu. Vishnu tells the sage to plunge into a pond, and the sage lives a life as a woman, Sushila, with a family, before surfacing as himself. Vishnu then explains that the secret of his Maya is inscrutable. [6] Virk compares it to a headset that makes someone forget the outside world, and says David Chalmers draws the same parallel. [6] I opened Virk's paper, but not Chalmers's book, so the Chalmers claim is second-hand.
-
-### Lila answers "why would anyone run this?"
-
-Simulation arguments often ask what the simulators want. Lila gives a motive that is neither a test nor an experiment: freedom and overflow, not need. [4] Virk makes this parallel and compares it to the immersion of a game. [6] I think this is the weakest of the three, because lila is a statement about a perfect being, and a bored programmer is the opposite. [My reasoning.]
-
-### Dvaita fits a creator who makes separate, dependent agents
-
-In Dvaita, one independent being makes real, dependent selves and matter, and does not become them. [3] That is closer to the "operator plus separate agents" picture of a standard simulation than Advaita's single self. [My reasoning.]
-
-## Evidence against
-
-### Advaita says there is no second thing to run a program
-
-The strongest objection comes from inside the tradition. The Indica Today essayist, writing as an Advaitin, says the simulation hypothesis commits "a fundamental category error": it mistakes the status of the world, which is neither real nor absolutely unreal, for something built by a second party. [7] In Advaita, the "builder" is Brahman with maya, and the world has "no separate existence apart from Brahman". [1] A simulation needs a simulator distinct from what it simulates. [My reasoning.]
-
-### Advaita's own scholars dispute the "illusion" reading
-
-The Stanford Encyclopedia says rivals labelled Shankara a mayavadin, "one who argues the world is illusory". It says the label "is not exactly incorrect" but "misrepresents his intention as centered on world negation". It adds that he uses the word maya infrequently and places great emphasis on acting well in the world. [2] The theory that maya is a creative power, tied to beginningless ignorance, was developed by later Advaitins. Whether it can be read back into Shankara is contested by both academic and traditional scholars. [2] So "Hinduism says the world is maya" covers a wide range of positions.
-
-### Dvaita denies the illusion
-
-Madhva argued that denying the validity of perception undermines all knowledge, including knowledge of the scriptures that teach it. [3] A school that says the world is real, souls are not Brahman, and the differences are eternal does not support an "illusion" parallel. It breaks the "shared source" parallel too. [3] One of the three major Vedanta schools rejects the reading that simulation fans most rely on. [3] In Dvaita a "dependent" world is not a lesser or false one. [My reasoning.]
-
-### The aim is liberation, not an explanation of the machinery
-
-Advaita's teaching points to moksha, the end of rebirth through knowledge of Brahman, and that knowledge removes ignorance. [1] Shankara's cosmology is a supporting story. The Stanford Encyclopedia says he "does not require a definitive cosmogonic story" for his goal. [2] Dvaita puts devotion and God's grace in the centre. [3] A simulation hypothesis is a claim about how the world was made. The Vedanta schools mostly ask what a person should do about it.
-
-### There is no probability argument, and no technology
-
-Bostrom's argument rests on computing power and counting simulated minds against real ones, covered in [PHL-1](phl-1-bostrom-multiverse.md). Nothing in Vedanta counts anything. [My reasoning.] Virk's own framing is that sages explain reality "using commonly understood metaphors, often based on the science and technology of the day", so today's metaphor is the computer. [6] That reading suggests the parallel is in the modern reader, not in the text.
-
-### The plain explanation
-
-Indian philosophers faced a puzzle that anyone faces: how can one reality show up as many things, and why does experience change and mislead? Dreams, mirages and the rope-snake are tools for answering it. [1] The simulation comparison only appears after you have the computer in mind. [My reasoning.]
-
-## Existing studies
-
-This is a philosophy topic, so the table lists readings of the texts and essays on the simulation link, not experiments. I know the scholars below only through the entries I opened.
-
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Shankara, via [1] and [2] | 8th century | Commentary on the Upanishads and Brahma Sutra | Many works | World is a dependent, less-than-real appearance on Brahman | n/a |
-| Later Advaitins (Bhamati and Vivarana), via [1] | 9th and 10th century | Debate over where ignorance sits | Two sub-schools | Disagree whether ignorance belongs to the individual or to Brahman | Still two views [1] |
-| Madhva, via [3] | 13th century | Realist argument from perception | Many works | Five eternal differences; world and souls fully real | Ongoing tradition [3] |
-| Ramanuja, via [3] | Not dated in my sources | Qualified non-dualism | One school | Souls are distinct but share Brahman's nature | Ongoing tradition [3] |
-| Stanford Encyclopedia on Shankara [2] | Entry | Modern scholarly reading | One entry | "Illusion" label misrepresents his intent; later maya theory may not be his | One view, with disputes noted by [2] |
-| Virk [6] | 2025 | Comparison of scriptures and the simulation hypothesis | One paper | Maya and lila read as metaphors that anticipate simulation | One author's argument |
-| Pandey [7] | 2025 | Essay in the debate format of Indian philosophy | One essay | Simulation hypothesis is a category error from Advaita's side | One author's argument |
-
-No row is a test. It's a map of disagreement.
-
-## What people get wrong
-
-### "Hinduism says the world is an illusion"
-
-Only one school says something close, and even Advaita doesn't say "fake". The world is "neither totally real nor totally unreal". [1] Dvaita says it is fully real. [3] The popular line also skips Vaishnava traditions where lila means God's relationship with devotees, not a veil over reality. [4]
-
-### "Maya just means illusion"
-
-The word has changed. Wikipedia quotes Fritjof Capra, a physicist writing in 1975, saying that in the Rig Veda maya meant the magic creative power of a divine magician, and later also the state of anyone under the spell of the show. [4] The Stanford Encyclopedia says Shankara uses it rarely. [2] I'd treat Capra as a popular source and not a scholarly one. [My reasoning.]
-
-### "Brahman is the programmer"
-
-Advaita's Brahman has no program, no separate hardware and no plan. The encyclopedia says Brahman never changes into the world, and that the world is a superimposition on it. [1] The creator-figure Ishvara is Brahman as seen through maya, not a second being. [1] The closest Hindu match to a separate operator is Dvaita's Vishnu, and there the world isn't an illusion. [3]
-
-### "Lila means the universe is a game"
-
-Bryant's point, as Wikipedia relays it, is that lila isn't a game, because games imply competition and a goal. [4] Shankara's reply to "why create?" is that a king who has everything may still play. [4] A "game" in the video-game sense has players, rules and winners, and none of those is in the Brahma Sutra answer. [My reasoning.]
-
-### "Dvaita is a minor view, so it doesn't count"
-
-Dvaita is one of the three major schools of Vedanta, with a living community centred at Udupi in Karnataka. [3] It is the most realist of them, which is why it's useful here: it shows that "Hindu" is not one answer. [3, 5]
-
-## People and story
-
-Madhva considered himself an avatar of the wind-god Vayu and attacked Advaita "vociferously". [3] His boldest move was in textual reading. The Upanishadic line "tat tvam asi" means "you are that", and Madhva read it as "atat tvam asi", "you are not that", by carrying an "a" over from the previous word. [3] The IEP says some scholars have speculated about foreign, especially Christian, influence on him, and that the current view is that social and political change in his region prompted a new approach. [3]
-
-Shankara is credited with founding four centres of Advaita and with commentaries on the major texts, though only some of his reputed works are securely his. [1] The Stanford Encyclopedia says his philosophical opponents gave him the label mayavadin, as an insult. [2]
-
-The philosophical history of maya is covered in [PHL-10](../topics/philosophy-and-history.md#phl-10). This page covers the teaching itself and how it sits beside simulation ideas.
-
-## Existing media
-
-I opened no film or video. I opened two pieces of writing that compare Hindu ideas with the simulation hypothesis. Virk's paper in the Journal for the Study of Religious Experience is a scholarly-style paper, but Virk is also an author who promotes the simulation hypothesis, so I read it as an advocate's argument. [6] It cites a TV episode, Rick and Morty, as a retelling of the Narada story, which I did not watch and know only through Virk's description. [6] Pandey's essay in Indica Today is a "free-thinking essay", not peer-reviewed, and it argues the Advaita side against the simulation reading. [7]
-
-The common move in popular treatments is "maya equals the matrix". What I didn't find is a careful side-by-side that gives Dvaita equal weight, or one that separates the three meanings of maya (a creative power, a state of confusion, and an illusion in the rope-and-snake sense). I haven't searched video sites, so that gap covers only what I read.
-
-## What would prove it wrong
-
-### Already tried
-
-- Charge: Advaita makes the world unreal and so can't explain ordinary life. The reply is the three planes of existence, with the everyday world real at its own level until knowledge of Brahman cancels it. [1]
-- Charge, from Madhva: denying that perception is valid undermines all knowledge, including the scriptures. [3] Advaita replies with its test of truth, non-sublation, under which a judgment is true if nothing later cancels it. [1]
-- Charge: "why would a perfect Brahman create?" The reply is lila, creation as free play and not a response to need. [4]
-
-### Not yet run
-
-- Check whether any Vedanta text describes a creator that is distinct from, and made of different stuff than, the world, other than the Dvaita Vishnu. I read encyclopedia entries, not the Brahma Sutra commentaries themselves. [My suggestion]
-- Ask a specialist in Indian philosophy whether "less than real, but not unreal" is the same claim as "rendered by a program". I'd expect a no, because the first has no builder separate from the thing built. [My suggestion]
-- Compare how each school answers "who is deceived?", since a simulation needs someone inside it. Advaita says the self that is deceived is ultimately unreal, which would be unlike a simulated mind that is real to itself. [1] [My suggestion]
-
-## Rabbit holes
-
-- Hypothesis A says a few big sources sit behind many organisms. Advaita is one source and many appearances, but also says the many are not really separate, so no persona runs on top of a base. Dvaita keeps the many real, but gives each its own fixed nature, so the agreement comes from God and not from a shared model. [1, 3] [My reasoning.]
-- Dvaita's souls have innate natures and are predestined, which Madhva set against the usual karma explanation. The question of free will and fate is in [REL-32](../topics/religion-and-spirituality.md#rel-32). [3]
-- The "many minds from one source" idea shows up in other traditions too. See [REL-7, Ibn Arabi](../topics/religion-and-spirituality.md#rel-7) and [REL-34](../topics/religion-and-spirituality.md#rel-34).
-- A world seen as a mind-made appearance with no outside matter is also the claim of Yogacara Buddhism. Pages differ on whether a builder exists: see [REL-12, Yogacara](rel-12-yogacara.md). Shankara attacked the Yogacara view, which gives the two traditions a history of arguing. See [PHL-10](../topics/philosophy-and-history.md#phl-10).
-- Religions that adopted the simulation idea on purpose are in [REL-26](rel-26-simulation-religion.md). Hindu lila meets [WHO-3, game or entertainment](../topics/who-runs-it.md#who-3) there as a shared motive.
-- Related: [PHL-1, Bostrom's argument](phl-1-bostrom-multiverse.md).
-
-## Content kit
-
-### 60-second script
-
-Hindu philosophy has no single answer to "is the world an illusion", and the schools fight about it. [1, 3]
-
-Advaita, the best known, says only one thing is ultimately real: Brahman, pure consciousness. The world is maya, a creative power that makes the one look like many. It's "neither totally real nor totally unreal". [1] Think of a rope you take for a snake. The fear is real, the snake isn't. [1]
-
-Then there's lila: creation as play. Not a game with winners, but something done because a perfect being is free to. [4]
-
-But the school of Madhva, Dvaita, says the opposite. The world is real. Souls are real. And they are not God. [3]
-
-So is it a simulation? Advaita has no second thing to run a program, and Dvaita has no illusion. The comparison is ours. [My reasoning.]
-
-### Slide outline
-
-1. Title over two pictures: one big circle with dots, and one box with separate dots
-2. What Vedanta is: readings of the Upanishads and Brahma Sutra [1]
-3. Advaita in one line: Brahman alone is true [1]
-4. Maya: the power by which the one appears as many [1]
-5. Rope and snake: neither real nor unreal [1]
-6. Three planes of existence [1]
-7. Lila: creation as play, not need [4]
-8. Dvaita: five real differences [3]
-9. Madhva's "you are not that" reading [3]
-10. The scholars: was Shankara a mayavadin? [2]
-11. Side by side with a simulation: what matches, what doesn't [6, 7]
-12. Hypothesis A: one source, or many real selves
-
-### Short quotes
-
-Each was matched against its source by the page checker.
-
-> "brahma satyam jagan mithya; jīvo brahmaiva na aparah" [1]
+The snake wasn't nothing, since it made your heart race. It also wasn't real, since a better look canceled it. And it needed something real underneath, the rope. [1, 7] Advaita says the world stands to Brahman somewhat as the snake stands to the rope. In Menon's words:
 
 > "The world is neither totally real nor totally unreal." [1]
 
-> "pure play, or spontaneous pastime" [4]
+It isn't totally unreal, because it is experienced. It isn't totally real, because knowledge of Brahman cancels it. [1]
 
-> "this would contradict ordinary perception" [3]
+That gives Advaita three levels. At the top is what is absolutely real, Brahman. In the middle is the everyday world of tables, people and consequences. Below it are things like mirages, which are less real than the everyday world. [1] So an Advaitin can consistently say that you should look both ways before crossing the road. The traffic is fully real at the everyday level, which is the level you're standing on.
 
-> "a third ontological space" [2]
+Neil Dalal, writing in the Stanford Encyclopedia of Philosophy, reads Shankara as making room for "a third ontological space": the universe is an objective appearance that is less than real, something like a magic trick. [2] It is objective because it isn't one person's private dream. Other people see it too.
 
-> "a fundamental category error" [7]
+Dalal also cautions against making illusion the center of Shankara's teaching. Shankara's opponents called him a *mayavadin*, someone who argues that the world is illusory, as an insult. Dalal writes that the label isn't exactly incorrect, but that it misrepresents his aim as rejecting the world, and that Shankara seldom uses the word maya and puts great weight on acting well for the good of the world. [2] Later Advaitins built fuller theories of maya as the material cause of the world. Whether those theories can be read back into Shankara is disputed by both academic and traditional scholars. [2]
 
-### Visual ideas
+The later tradition also divided over a hard question: if only Brahman is real, who is it that's ignorant? The Bhamati school, named for a ninth-century commentary, says ignorance belongs to the individual self. The Vivarana school, which goes back to a tenth-century commentary, says that since Brahman alone exists, it must rest in Brahman. [1]
 
-- The two-picture graphic at the top. Drawn for this project, so it's free to use.
-- A rope-and-snake panel: a coiled rope, and the same shape read as a snake. Needs drawing.
-- Three planes as stacked layers: absolute, everyday, mirage. Needs drawing.
-- Photos of Shankara or Madhva statues, and temple art of Krishna's lila: image rights not checked.
+## Vishishtadvaita: many real selves as the body of God
 
-## Sources and gaps
+Ramanuja, a South Indian philosopher of the eleventh century, rejected the idea that separate selves are an appearance. Tradition dates Ramanuja's life to 1017 to 1137, and recent scholarship to 1077 to 1157. [10] The school that follows is *Vishishtadvaita*, usually translated "qualified non-dualism". [10]
 
-What I couldn't open or settle:
+One of Ramanuja's objections goes like this. Ignorance has to be someone's ignorance. Brahman's nature is consciousness and knowledge, so it makes no sense to say that Brahman is ignorant. The one who is ignorant must be an individual, which means individuals exist before ignorance does, and ignorance can't be what creates them. [10]
 
-- Shankara's own commentaries, the Brahma Sutra and the Upanishads. I read encyclopedia summaries, so what I say about Shankara's view is second-hand. The Stanford Encyclopedia entry was read in the sections on the universe's appearance and Advaita debates, not all of it.
-- Madhva's own works and Ramanuja's. The Stanford Encyclopedia entry on Ramanuja that I tried returned 404, so the Ramanuja description comes only from the IEP entry on Madhva.
-- The Wikipedia pages on lila and Dvaita are secondary. The Dvaita page was read in part. The Capra quotation inside the lila page is a popular source and I don't treat it as evidence of what the texts say.
-- Virk's paper was read in part. His case that Hindu ideas anticipate the simulation hypothesis is an argument by an advocate, and I didn't check his citations (Zimmer, Klostermaier, Lochtefeld) against the originals.
-- Chalmers's Reality+ and the Rick and Morty episode were not opened. I know them only from Virk's description.
-- The Indica Today essay was read in part, up to its first response section. It is an essay from one Advaita-leaning author.
-- I didn't look at other Vedanta schools (Bhedabheda, Shuddhadvaita), Shaiva or Tantric views, or modern teachers such as Ramana Maharshi or Vivekananda, beyond a name in the IEP.
-- The IEP gives Shankara's century as the eighth in the Advaita entry and the ninth in the Madhva entry. I use "eighth", which is the entry's own statement of what many scholars believe, and I haven't resolved the discrepancy.
-- I did not read Indian-language or traditional commentaries, so traditional scholars' views come only through English encyclopedias.
+Yet Ramanuja also holds that everything is one. The explanation is that all selves and things are the body of Brahman, and Brahman is to them what your self is to your body. [10] Each self is really a part of that whole and really itself. A self shares Brahman's nature as a knower, but that doesn't make it all-knowing or all-powerful. Beginningless karma, the effects of past actions, hides its true nature from it. [10]
+
+Ramanuja's Brahman is a personal God, Vishnu together with the goddess Lakshmi, and devotion to God is central to the way to freedom. [10]
+
+## Dvaita: a real world and real selves
+
+Madhva (1238 to 1317), also in South India, founded *Dvaita*, or "dualist", Vedanta. Brahman, whom Madhva identifies with Vishnu, is the only independent reality. Souls and lifeless matter are dependent: they wouldn't exist without God's will. [3]
+
+Dependent doesn't mean unreal. For Madhva the very fact that souls and matter depend on God, and God depends on nothing, shows that they are different from God. [3] Madhva taught five real differences: between God and souls, God and matter, souls and matter, one soul and another, and one material thing and another. [3]
+
+Madhva's case starts from ordinary experience, which plainly shows you that you differ from other people and from God. If perception can't be trusted about that, we can't trust it at all, and then we can't even be sure what the scriptures in front of us say. So the scriptures can't be teaching that all beings are identical. [3] Madhva's followers call the system *tattvavada*, "the realist viewpoint". [3]
+
+Since these schools read the same scriptures, one sentence can carry three meanings. The Upanishads contain the line *tat tvam asi*, translated "that thou art" or "you are that". Advaitins take it to state that your self simply is Brahman. [10] Ramanuja takes "that" and "you" to point to one underlying whole while keeping what distinguishes you within it. [10] Madhva, in a reading Valerie Stoker calls idiosyncratic, joins an "a" from the preceding word to get *atat tvam asi*, "you are not that". [3]
+
+Madhva's account of souls goes further than difference. Each soul has its own inborn nature and is headed toward its own end, and karma is the mechanism that carries it there. [3] The school is still a living community, centered at Udupi in Karnataka. [3]
+
+## Why would God make a world at all?
+
+The Brahma Sutra raises an objection that any account of a creator has to face. People act because they want something. A perfect being wants for nothing, so why would it create? The reply is in sutra II.1.33, here in George Thibaut's 1890 translation:
+
+> "But (Brahman's creative activity) is mere sport, such as we see in ordinary life." [8]
+
+The Sanskrit word is *lila*, often rendered "divine play". Shankara's commentary explains it with two images. People of high position with no unfulfilled wishes still do things for recreation, without any further purpose. And breathing in and out goes on without any purpose, by its own nature. [8] The point is that creation expresses fullness, not a lack. [4]
+
+"Play" here doesn't mean a game with players and winners. The scholar Edwin Bryant, as quoted on Wikipedia, argues that "sport" and "game" suggest competition, and that lila is spontaneous pastime with no aim beyond joy. [4] Shankara adds a qualification of his own: this talk of creation describes the apparent world, not the highest reality, and is meant to show that Brahman is the self of everything. [8]
+
+Other traditions give lila other weight. For Ramanuja it includes God coming down in bodily form for the benefit of individuals. [4] In Vaishnavism, devotion to Vishnu and Krishna, the word covers God's dealings with devotees as well as the workings of the universe. [4]
+
+Play raises a second objection at once. Some creatures are happy and others suffer terribly, so is the player cruel or unfair? Sutra II.1.34 answers that the Lord takes each being's past deeds into account. Shankara's commentary, in Thibaut's translation, concludes:
+
+> "the circumstance of the creation being unequal is due to the merit and demerit of the living creatures created, and is not a fault for which the Lord is to blame." [9]
+
+Shankara compares the Lord to rain, which lets every seed grow but doesn't decide whether it grows into rice or barley. [9] This matters because *karma* is sometimes described as a law that runs by itself. The Vedanta schools accept karma but hold that it has no power of its own, and that God hands out its results. [11]
+
+## Setting these teachings beside a simulation
+
+Comparing these teachings with a simulation is a modern move. None of the classical teachers was describing a computer.
+
+One story is a favorite in this comparison. Rizwan Virk, a writer on the simulation hypothesis, retells it from the scholar Heinrich Zimmer's version of tales going back to the Matsya Purana. The sage Narada asks to understand Vishnu's maya, is told to plunge into a pool, and comes up as a baby girl, Sushila, who grows up, marries and lives a whole life. Then Narada is standing beside Vishnu again, confused, and learns that the secret of maya can't be known. [6] Virk reports that the philosopher David Chalmers compares the story to putting on an immersive virtual reality headset and forgetting who you were. [6]
+
+Virk argues that sages express their insights through the metaphors their age provides, often drawn from its science and technology, and that computers and video games are ours. Virk suggests that some scriptural authors may have been trying to describe, imperfectly, something real about the world in this way. [6] Virk also links lila to the experience of a game. [6]
+
+The strongest form of the parallel is with Advaita. A world that has real effects on the people in it, depends on something deeper, and can be seen through does sound like a simulated one. [1, 2] The picture below shows where the fit fails.
+
+![Three arrangements side by side. A simulation has a programmer, a computer and a world. In Advaita, Brahman appears as the world, with no second thing between. In Dvaita, God stands apart and real selves and a real world depend on God, with no machine.](rel-8-compare.svg "A modern comparison, not a diagram from any Hindu text.")
+
+A simulation needs something that runs it and is different from what is run. In Advaita the world has no existence apart from Brahman. [1] Amritanshu Pandey, writing in Indica Today from an Advaita point of view, argues that the simulation hypothesis makes "a fundamental category error": it confuses levels of reality. [7] On Pandey's account a programmer, a computer and a simulated world would all sit on the same everyday level, and all would be appearances within one consciousness. Pandey adds that the hypothesis treats consciousness as something computation produces, while Vedanta puts consciousness first. [7]
+
+Dvaita does have a maker who stays distinct from dependent beings, which looks more like a programmer and separate users. But there the world is in no way illusory, God sustains it by will with no machine involved, and souls are not copies of one source. [3] Vishishtadvaita fits neither picture well, because its world is real and is also God's own body. [10]
+
+The motive differs too. Simulation writers ask what the makers want: an experiment, entertainment, a record of history. Lila answers that a being who lacks nothing wants nothing from the result. [4, 8]
+
+The arguments also run on different fuel. Nick Bostrom's [simulation argument](phl-1-bostrom-multiverse.md) reasons from future computing power to the number of simulated minds there might be. The Vedanta arguments described here reason from scripture, perception and the analysis of error, toward freedom from rebirth. [1, 3, 10] Dalal notes that Shankara doesn't even need a definite story of how the world was produced to reach that goal. [2]
+
+No observation would settle the comparison, because neither side of it says what you would see differently. A resemblance between an old teaching and a new idea isn't evidence that the new idea is true.
+
+## What holds up
+
+It is well documented that Advaita teaches a world that is neither fully real nor simply unreal, resting on a single reality that your own self is not different from. [1] It is just as well documented that Vishishtadvaita holds selves and world to be real within God, and that Dvaita holds them to be real and different from God. [3, 10] The disagreement is old and still open among their followers, and the texts they share are read in all three ways.
+
+So "Hinduism says the world is an illusion" gives one school's position, in simplified form, as if it were everyone's. "Hinduism says we live in a simulation" goes further than any of them. Advaita offers a serious way to think about something being real at one level and not at another, and that is a real point of contact. It supplies no builder apart from the built, no machine and no test, so it doesn't make a simulation any more likely.
+
+## Sources
+
+The Upanishads and the works of Ramanuja and Madhva are known here through modern reference articles, and only two sections of Shankara's commentary were read directly, in an old translation. The survey leaves out other schools and traditions, including Bhedabheda and Shaiva and Tantric thought.

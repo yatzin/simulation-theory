@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 310" font-family="sans-serif" font-size="20">
+<rect width="800" height="310" fill="#1d1538"/>
+<text x="400" y="34" text-anchor="middle" fill="#f3ecff" font-size="22">Information entropy: how mixed are the symbols?</text>
+<text x="590" y="68" text-anchor="middle" fill="#cbbdf0" font-size="15">bits needed per symbol, on average</text>
+<rect x="40" y="82" width="38" height="44" rx="6" fill="#2f2360" stroke="#b9a2ff" stroke-width="2"/><text x="59" y="112" text-anchor="middle" fill="#f3ecff" font-size="22">0</text>
+<rect x="84" y="82" width="38" height="44" rx="6" fill="#2f2360" stroke="#b9a2ff" stroke-width="2"/><text x="103" y="112" text-anchor="middle" fill="#f3ecff" font-size="22">0</text>
+<rect x="128" y="82" width="38" height="44" rx="6" fill="#2f2360" stroke="#b9a2ff" stroke-width="2"/><text x="147" y="112" text-anchor="middle" fill="#f3ecff" font-size="22">0</text>
+<rect x="172" y="82" width="38" height="44" rx="6" fill="#2f2360" stroke="#b9a2ff" stroke-width="2"/><text x="191" y="112" text-anchor="middle" fill="#f3ecff" font-size="22">0</text>
+<rect x="216" y="82" width="38" height="44" rx="6" fill="#2f2360" stroke="#b9a2ff" stroke-width="2"/><text x="235" y="112" text-anchor="middle" fill="#f3ecff" font-size="22">0</text>
+<rect x="260" y="82" width="38" height="44" rx="6" fill="#2f2360" stroke="#b9a2ff" stroke-width="2"/><text x="279" y="112" text-anchor="middle" fill="#f3ecff" font-size="22">0</text>
+<rect x="304" y="82" width="38" height="44" rx="6" fill="#2f2360" stroke="#b9a2ff" stroke-width="2"/><text x="323" y="112" text-anchor="middle" fill="#f3ecff" font-size="22">0</text>
+<rect x="348" y="82" width="38" height="44" rx="6" fill="#2f2360" stroke="#b9a2ff" stroke-width="2"/><text x="367" y="112" text-anchor="middle" fill="#f3ecff" font-size="22">0</text>
+<text x="590" y="116" text-anchor="middle" fill="#ffd93d" font-size="32">0</text>
+<text x="40" y="146" text-anchor="start" fill="#cbbdf0" font-size="15">all the same: nothing to learn</text>
+<rect x="40" y="156" width="38" height="44" rx="6" fill="#2f2360" stroke="#b9a2ff" stroke-width="2"/><text x="59" y="186" text-anchor="middle" fill="#f3ecff" font-size="22">0</text>
+<rect x="84" y="156" width="38" height="44" rx="6" fill="#2f2360" stroke="#b9a2ff" stroke-width="2"/><text x="103" y="186" text-anchor="middle" fill="#f3ecff" font-size="22">0</text>
+<rect x="128" y="156" width="38" height="44" rx="6" fill="#2f2360" stroke="#b9a2ff" stroke-width="2"/><text x="147" y="186" text-anchor="middle" fill="#f3ecff" font-size="22">0</text>
+<rect x="172" y="156" width="38" height="44" rx="6" fill="#2f2360" stroke="#b9a2ff" stroke-width="2"/><text x="191" y="186" text-anchor="middle" fill="#f3ecff" font-size="22">0</text>
+<rect x="216" y="156" width="38" height="44" rx="6" fill="#2f2360" stroke="#b9a2ff" stroke-width="2"/><text x="235" y="186" text-anchor="middle" fill="#f3ecff" font-size="22">0</text>
+<rect x="260" y="156" width="38" height="44" rx="6" fill="#2f2360" stroke="#b9a2ff" stroke-width="2"/><text x="279" y="186" text-anchor="middle" fill="#f3ecff" font-size="22">0</text>
+<rect x="304" y="156" width="38" height="44" rx="6" fill="#ffd93d" stroke="#b9a2ff" stroke-width="2"/><text x="323" y="186" text-anchor="middle" fill="#1d1538" font-size="22">1</text>
+<rect x="348" y="156" width="38" height="44" rx="6" fill="#2f2360" stroke="#b9a2ff" stroke-width="2"/><text x="367" y="186" text-anchor="middle" fill="#f3ecff" font-size="22">0</text>
+<text x="590" y="190" text-anchor="middle" fill="#ffd93d" font-size="32">0.54</text>
+<text x="40" y="220" text-anchor="start" fill="#cbbdf0" font-size="15">one odd one out</text>
+<rect x="40" y="230" width="38" height="44" rx="6" fill="#2f2360" stroke="#b9a2ff" stroke-width="2"/><text x="59" y="260" text-anchor="middle" fill="#f3ecff" font-size="22">0</text>
+<rect x="84" y="230" width="38" height="44" rx="6" fill="#ffd93d" stroke="#b9a2ff" stroke-width="2"/><text x="103" y="260" text-anchor="middle" fill="#1d1538" font-size="22">1</text>
+<rect x="128" y="230" width="38" height="44" rx="6" fill="#ffd93d" stroke="#b9a2ff" stroke-width="2"/><text x="147" y="260" text-anchor="middle" fill="#1d1538" font-size="22">1</text>
+<rect x="172" y="230" width="38" height="44" rx="6" fill="#2f2360" stroke="#b9a2ff" stroke-width="2"/><text x="191" y="260" text-anchor="middle" fill="#f3ecff" font-size="22">0</text>
+<rect x="216" y="230" width="38" height="44" rx="6" fill="#ffd93d" stroke="#b9a2ff" stroke-width="2"/><text x="235" y="260" text-anchor="middle" fill="#1d1538" font-size="22">1</text>
+<rect x="260" y="230" width="38" height="44" rx="6" fill="#2f2360" stroke="#b9a2ff" stroke-width="2"/><text x="279" y="260" text-anchor="middle" fill="#f3ecff" font-size="22">0</text>
+<rect x="304" y="230" width="38" height="44" rx="6" fill="#2f2360" stroke="#b9a2ff" stroke-width="2"/><text x="323" y="260" text-anchor="middle" fill="#f3ecff" font-size="22">0</text>
+<rect x="348" y="230" width="38" height="44" rx="6" fill="#ffd93d" stroke="#b9a2ff" stroke-width="2"/><text x="367" y="260" text-anchor="middle" fill="#1d1538" font-size="22">1</text>
+<text x="590" y="264" text-anchor="middle" fill="#ffd93d" font-size="32">1</text>
+<text x="40" y="294" text-anchor="start" fill="#cbbdf0" font-size="15">half and half: as mixed as it gets</text>
+</svg>

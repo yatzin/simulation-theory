@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" font-family="sans-serif" font-size="21">
+<text x="450" y="30" text-anchor="middle" fill="#fff" font-weight="bold">Three kinds of pair</text>
+<text x="150" y="70" text-anchor="middle" fill="#fff" >Identical twins</text>
+<text x="150" y="96" text-anchor="middle" fill="var(--accent)" >raised together</text>
+<path d="M25 175L150 118L275 175V235H25Z" fill="none" stroke="#c4bdf3" stroke-width="3"/>
+<g transform="translate(0,195)"><g transform="translate(85,0) scale(.95) translate(-85,0)"><rect x="37" y="0" width="13" height="22" style="fill:var(--accent)"/><rect x="53" y="0" width="13" height="22" style="fill:#c4bdf3"/><rect x="69" y="0" width="13" height="22" style="fill:var(--accent)"/><rect x="85" y="0" width="13" height="22" style="fill:var(--accent)"/><rect x="101" y="0" width="13" height="22" style="fill:#c4bdf3"/><rect x="117" y="0" width="13" height="22" style="fill:var(--accent)"/></g></g>
+<circle cx="85" cy="175" r="13" fill="#6f63cf"/>
+<g transform="translate(0,195)"><g transform="translate(215,0) scale(.95) translate(-215,0)"><rect x="167" y="0" width="13" height="22" style="fill:var(--accent)"/><rect x="183" y="0" width="13" height="22" style="fill:#c4bdf3"/><rect x="199" y="0" width="13" height="22" style="fill:var(--accent)"/><rect x="215" y="0" width="13" height="22" style="fill:var(--accent)"/><rect x="231" y="0" width="13" height="22" style="fill:#c4bdf3"/><rect x="247" y="0" width="13" height="22" style="fill:var(--accent)"/></g></g>
+<circle cx="215" cy="175" r="13" fill="#6f63cf"/>
+<text x="450" y="70" text-anchor="middle" fill="#fff" >Identical twins</text>
+<text x="450" y="96" text-anchor="middle" fill="var(--accent)" >raised apart</text>
+<path d="M335 165L385 125L435 165V230H335Z" fill="none" stroke="#c4bdf3" stroke-width="3"/>
+<path d="M465 165L515 125L565 165V230H465Z" fill="none" stroke="#c4bdf3" stroke-width="3"/>
+<g transform="translate(0,195)"><g transform="translate(385,0) scale(.95) translate(-385,0)"><rect x="337" y="0" width="13" height="22" style="fill:var(--accent)"/><rect x="353" y="0" width="13" height="22" style="fill:#c4bdf3"/><rect x="369" y="0" width="13" height="22" style="fill:var(--accent)"/><rect x="385" y="0" width="13" height="22" style="fill:var(--accent)"/><rect x="401" y="0" width="13" height="22" style="fill:#c4bdf3"/><rect x="417" y="0" width="13" height="22" style="fill:var(--accent)"/></g></g>
+<circle cx="385" cy="175" r="13" fill="#6f63cf"/>
+<g transform="translate(0,195)"><g transform="translate(515,0) scale(.95) translate(-515,0)"><rect x="467" y="0" width="13" height="22" style="fill:var(--accent)"/><rect x="483" y="0" width="13" height="22" style="fill:#c4bdf3"/><rect x="499" y="0" width="13" height="22" style="fill:var(--accent)"/><rect x="515" y="0" width="13" height="22" style="fill:var(--accent)"/><rect x="531" y="0" width="13" height="22" style="fill:#c4bdf3"/><rect x="547" y="0" width="13" height="22" style="fill:var(--accent)"/></g></g>
+<circle cx="515" cy="175" r="13" fill="#6f63cf"/>
+<text x="750" y="70" text-anchor="middle" fill="#fff" >Ordinary siblings</text>
+<text x="750" y="96" text-anchor="middle" fill="var(--accent)" >raised together</text>
+<path d="M625 175L750 118L875 175V235H625Z" fill="none" stroke="#c4bdf3" stroke-width="3"/>
+<g transform="translate(0,195)"><g transform="translate(685,0) scale(.95) translate(-685,0)"><rect x="637" y="0" width="13" height="22" style="fill:var(--accent)"/><rect x="653" y="0" width="13" height="22" style="fill:#c4bdf3"/><rect x="669" y="0" width="13" height="22" style="fill:var(--accent)"/><rect x="685" y="0" width="13" height="22" style="fill:var(--accent)"/><rect x="701" y="0" width="13" height="22" style="fill:#c4bdf3"/><rect x="717" y="0" width="13" height="22" style="fill:var(--accent)"/></g></g>
+<circle cx="685" cy="175" r="13" fill="#6f63cf"/>
+<g transform="translate(0,195)"><g transform="translate(815,0) scale(.95) translate(-815,0)"><rect x="767" y="0" width="13" height="22" style="fill:var(--accent)"/><rect x="783" y="0" width="13" height="22" style="fill:var(--accent)"/><rect x="799" y="0" width="13" height="22" style="fill:#c4bdf3"/><rect x="815" y="0" width="13" height="22" style="fill:var(--accent)"/><rect x="831" y="0" width="13" height="22" style="fill:#c4bdf3"/><rect x="847" y="0" width="13" height="22" style="fill:#c4bdf3"/></g></g>
+<circle cx="815" cy="175" r="13" fill="#6f63cf"/>
+<line x1="300" y1="60" x2="300" y2="330" stroke="#6f63cf" stroke-width="1" />
+<line x1="600" y1="60" x2="600" y2="330" stroke="#6f63cf" stroke-width="1" />
+<text x="150" y="268" text-anchor="middle" fill="#c4bdf3" >Same genes</text>
+<text x="150" y="296" text-anchor="middle" fill="#c4bdf3" >Same home</text>
+<text x="450" y="268" text-anchor="middle" fill="#c4bdf3" >Same genes</text>
+<text x="450" y="296" text-anchor="middle" fill="#c4bdf3" >Different homes</text>
+<text x="750" y="268" text-anchor="middle" fill="#c4bdf3" >About half of the</text>
+<text x="750" y="296" text-anchor="middle" fill="#c4bdf3" >varying genes shared</text>
+<text x="750" y="324" text-anchor="middle" fill="#c4bdf3" >Same home</text>
+<text x="450" y="366" text-anchor="middle" fill="#c4bdf3" font-size="19">The colored blocks stand for genes. The roofs are homes.</text>
+
+</svg>

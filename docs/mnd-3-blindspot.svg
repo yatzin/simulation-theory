@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 425" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes bs-a{0%,22%{opacity:0}26%,94%{opacity:1}100%{opacity:0}}
+.bs-a{animation:bs-a 9s linear infinite}
+@keyframes bs-c{0%,62%{opacity:0}66%,94%{opacity:1}100%{opacity:0}}
+.bs-c{animation:bs-c 9s linear infinite}
+@keyframes bs-d0{0%,32%{opacity:0;transform:translate(0,0)}33%{opacity:1}48%{opacity:1;transform:translate(0px,62px)}49%,100%{opacity:0;transform:translate(0px,62px)}}
+.bs-d0{animation:bs-d0 9s linear infinite}
+@keyframes bs-d1{0%,40%{opacity:0;transform:translate(0,0)}41%{opacity:1}56%{opacity:1;transform:translate(0px,62px)}57%,100%{opacity:0;transform:translate(0px,62px)}}
+.bs-d1{animation:bs-d1 9s linear infinite}
+@keyframes bs-d2{0%,48%{opacity:0;transform:translate(0,0)}49%{opacity:1}64%{opacity:1;transform:translate(0px,62px)}65%,100%{opacity:0;transform:translate(0px,62px)}}
+.bs-d2{animation:bs-d2 9s linear infinite}
+}</style>
+<text x="20" y="71" text-anchor="start" fill="#fff" font-size="21">Signals from the eye</text>
+<text x="20" y="97" text-anchor="start" fill="#c4bdf3" font-size="18">nothing from the blind spot</text>
+<rect x="320" y="45" width="540" height="60" rx="10" style="fill:#2e2870" stroke="#6f63cf" stroke-width="2"/>
+<rect x="330" y="66" width="200" height="18" style="fill:#fff"/>
+<rect x="650" y="66" width="200" height="18" style="fill:#fff"/>
+<rect x="530" y="45" width="120" height="60" style="fill:none" stroke="#c4bdf3" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="590" y="135" text-anchor="middle" fill="#c4bdf3" font-size="18">blind spot</text>
+<text x="20" y="211" text-anchor="start" fill="#fff" font-size="21">Higher level of model</text>
+<text x="20" y="237" text-anchor="start" fill="#c4bdf3" font-size="18">takes in a wider area</text>
+<rect x="320" y="185" width="540" height="60" rx="10" style="fill:#2e2870" stroke="#6f63cf" stroke-width="2"/>
+<g class="bs-a"><rect x="330" y="206" width="520" height="18" style="fill:#ffc62e"/></g>
+<text x="20" y="351" text-anchor="start" fill="#fff" font-size="21">Lower level of model</text>
+<text x="20" y="377" text-anchor="start" fill="#c4bdf3" font-size="18">its response</text>
+<rect x="320" y="325" width="540" height="60" rx="10" style="fill:#2e2870" stroke="#6f63cf" stroke-width="2"/>
+<rect x="330" y="346" width="200" height="18" style="fill:#fff"/>
+<rect x="650" y="346" width="200" height="18" style="fill:#fff"/>
+<g class="bs-c"><rect x="530" y="346" width="120" height="18" style="fill:#ffc62e"/><text x="590" y="410" text-anchor="middle" fill="#ffc62e" font-size="19">filled in</text></g>
+<line x1="430" y1="108" x2="430" y2="180" stroke="#fff" stroke-width="3"/><polygon points="430,180 436,169 424,169" style="fill:#fff"/>
+<line x1="590" y1="248" x2="590" y2="320" stroke="#ffc62e" stroke-width="3"/><polygon points="590,320 596,309 584,309" style="fill:#ffc62e"/>
+<text x="605" y="290" text-anchor="start" fill="#ffc62e" font-size="19">prediction sent down</text>
+<circle class="bs-d0" cx="590" cy="252" r="7" style="fill:#ffc62e" opacity="0"/>
+<circle class="bs-d1" cx="590" cy="252" r="7" style="fill:#ffc62e" opacity="0"/>
+<circle class="bs-d2" cx="590" cy="252" r="7" style="fill:#ffc62e" opacity="0"/>
+</svg>

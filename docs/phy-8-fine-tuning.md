@@ -1,11 +1,11 @@
 ---
 id: phy-8
-title: Why are the constants of nature just right for life?
+title: Are the constants of nature fine-tuned for life, and would that point to a simulation?
 covers: [phy-8]
-updated: 2026-12-22
+updated: 2026-12-23
 phenomenon: {rating: Contested, reason: "That atoms, stars and galaxies need the constants inside certain ranges is solid physics. How narrow those ranges are, and whether narrow means unlikely, is argued over case by case."}
-link: {rating: Weak, reason: "A simulator who set the dials would fit the facts, but so does every other explanation, and it pushes the question up to the simulators' own physics."}
-art: {file: phy-8.svg, alt: "Three horizontal bars, each with a yellow marker: two thin slivers at the left end and one wide block in the middle", caption: "The same kind of picture gives very different results depending on what you compare the window to. The two slivers are drawn far wider than true scale."}
+link: {rating: Weak, reason: "A simulator who set the dials would fit the facts, but so would rival explanations, and it can push the question up to the simulators' own physics."}
+art: {file: phy-8-hero.svg, alt: "Two boxes, each with a dial underneath. On the left, labeled Our settings, dots are gathered into clusters. On the right, one dial has been turned a long way and the same dots are spread thinly and evenly.", caption: "Physicists ask what a universe would be like with one of its basic numbers set differently. For some changes, matter would never gather into galaxies and stars. A simplified diagram, not a calculation."}
 sources:
   1: {title: "The Fine-Tuning of the Universe for Intelligent Life", who: Luke Barnes, year: 2012, url: "https://arxiv.org/pdf/1112.4647", read: part}
   2: {title: "The Fine-Tuning of the Universe for Life", who: Luke Barnes, year: 2021, url: "https://arxiv.org/pdf/2110.07783", read: full}
@@ -29,259 +29,216 @@ sources:
 ---
 ## Hook
 
-Turn several of nature's dials a little and you get a universe with no atoms, no stars or no galaxies. That part is mostly settled physics. What's argued over is how narrow the safe settings really are, whether narrow means unlikely, and what the answer says about why the dials sit where they do. A simulator who set them is one candidate among six, and it doesn't beat the others.
+Change some of the basic numbers of physics, and you can end up with a universe that has no atoms, no stars or no galaxies.
 
-## Verdict
+Our universe has the numbers that allow all three, and people disagree about what that means. Some say it's plain luck. Some say there are countless universes and we're in a lucky one. Some say somebody chose the settings, whether that's God or the programmers of a simulation.
 
-The phenomenon is real in a limited sense. The physics says that if some constants were off by a modest amount, nothing complex would form. Reviews by people on different sides agree on that much. [2, 4, 5] They disagree on the width of the windows. Barnes and colleagues call our universe a vanishingly small target, while Adams's 2026 review finds several of the classic cases wider than their reputation, and puts a question mark on the idea that a viable universe is fragile. [4, 5]
+Before any of those answers can be weighed, you need to know which numbers these are, how much room each one has, and whether anyone can say how unlikely our settings were.
 
-The jump from "narrow window" to "unlikely" needs a measure of how the dials could have been set, and no one has one. Adams says the underlying distributions are unknown and that the choice of distribution makes an enormous difference. [4] Hossenfelder goes further and says the probability can never be quantified. [7]
+## The numbers that theory can't predict
 
-For the simulation link, my read is Weak. A simulator who wanted life would set the dials for it, so the facts fit. They fit a multiverse, a deeper law and a plain brute fact too, and simulating doesn't answer why the simulators' own world has physics that allows minds. [12, 17]
+The laws of physics are written as equations. The equations describe how things move, pull on each other and change. Inside them sit some plain numbers, such as how heavy an electron is or how strong one force is compared with another.
 
-## The theory
+No theory we have says what those numbers should be. Physicists measure them and put them in by hand. They're called the constants of nature, or free parameters. The best current theories are one for particle physics and one for the universe as a whole, and between them they need 31 of these numbers: 25 for particles and 6 for cosmology. [5, 12] There are also a few starting conditions, such as how lumpy the early universe was.
 
-Barnes states the claim like this: of all the possible laws, constants and starting conditions, the ones that allow life are a very small set. He adds what the claim leaves out. It doesn't say our universe is the best one for life, or that life must be carbon-based. [1]
+Because the theory doesn't fix these numbers, a physicist can ask what would happen if one were different. Keep the equations, change a number, and work out what kind of universe follows. Nobody has to believe those other universes exist. It's a way of testing how much our own universe depends on each setting. [5]
 
-Physicists gave it the "free parameter" framing. The standard models of particle physics and cosmology contain numbers that the theory doesn't predict and that can only be measured. Tegmark and colleagues count 31 of them. [12] Lewis and Barnes put it as 25 from particle physics and 6 from cosmology, and the method is to change one or two and work out what happens. [5]
+You can picture the constants as a row of dials. Turn one and see whether the universe can still build anything complicated. The picture has limits. We only ever see one setting of each dial, the dials may be wired together, and nobody knows how far each could turn.
 
-### The claims, one at a time
+When the answer is that a number has to sit in a narrow range, physicists call it fine-tuned. In physics generally the phrase is a warning about a theory: the theory only fits the facts if you assume something suspiciously precise, which hints that it's missing something. [2] The version about life says that, among all the possible laws, constants and starting conditions, only a very small set would let life evolve. It doesn't say our universe is the best possible one for life, or that life has to be built from carbon. [1]
 
-The cosmological constant is the energy of empty space, the cause of the universe's accelerating expansion. Quantum field theory says each field adds a contribution, and even the electron field alone, trusted up to 100 GeV, gives a value 55 orders of magnitude too big. Taken up to the Planck scale, it's 123 orders too big. For the total to match what we measure, positive and negative contributions must cancel to 123 decimal places. [2] Make it a few orders of magnitude bigger and galaxies never form, and make it negative and the universe recollapses. [2, 5] Barnes calls it "a near-perfect storm" of a fine-tuning problem. [2]
+Physicists began studying this in the 1970s, with work by Brandon Carter and by Bernard Carr and Martin Rees, and John Barrow and Frank Tipler gathered many cases into a 1986 book. [1]
 
-The Higgs field sets the mass scale of the particles. Lewis and Barnes say that if its value were too large, no nuclei would bind and only hydrogen would exist. If too small, hydrogen would turn into neutrons and nothing would form. They put the workable window at under one part in 10<sup>16</sup> of the range up to the Planck scale. [5] Separately, particle physicists complain that the Higgs *mass* is "unnatural", because quantum corrections should be far bigger. Dine, quoted by Barnes, puts the mismatch at 34 orders of magnitude, while Hossenfelder says at least 13, because the answer depends on where you assume new physics begins. [2, 6]
+## What breaks when you turn a dial
 
-The carbon resonance is the Hoyle state, an energy level in carbon-12 that lets stars build carbon from three helium nuclei. Fred Hoyle predicted it from the fact that carbon exists. [1] In 1981 he wrote that a "superintellect has monkeyed with physics". [5] Because the reaction rate depends exponentially on that level's energy, small shifts could starve the universe of carbon. [4, 9]
+Start with the Higgs field, which fills all of space. Many particles get their mass from how they interact with it, and one number sets the strength of the field. If you doubled that number, every fundamental particle would become twice as heavy. [5]
 
-Other cases. Lewis and Barnes list the quark and electron masses (get them wrong and protons and neutrons don't form), the strengths of the forces, and the amplitude of the early density ripples, about one part in 100,000. Too small and galaxies form too late; too large and matter collapses into black holes. [5] Barnes adds that if the strong force were a few percent weaker, the deuteron would be unbound and stars wouldn't form as they do. [2] He also covers the dimension of space and the entropy at the start. [1] The last is a separate topic: see [PHY-9](../topics/physics.md#phy-9).
+That sounds harmless, but mass is a form of energy, so changing it changes which particles can fall apart into which. Make the number much larger and protons and neutrons no longer stick together. The only atom left is hydrogen, and the periodic table is gone. Make it much smaller and hydrogen atoms turn into neutrons, leaving no atoms at all. [2, 5]
 
-### Six explanations
+The masses of the particles inside ordinary matter (two kinds of quark, and the electron) have to be in suitable proportion to each other too. Some choices give particles that won't stick to anything, some give a universe of neutrons only, and some wipe out parts of the periodic table. [5]
 
-The first is chance. The dials just have these values, and the universe is a single draw. Tegmark and colleagues label this "Fluke". [12]
+Then there are the forces. A star shines steadily because gravity squeezing it inward is balanced against the energy made by nuclear reactions in its core. Make gravity relatively much stronger and most stars become unstable. Weaken the strong force, which holds atomic nuclei together, and stars may only shine briefly. [5] Luke Barnes, a physicist who has reviewed these cases at length, writes that if the strong force were a few percent weaker, stable stars couldn't form. [2] Not everyone agrees with that last one, as you'll see.
 
-The second is a deeper law. A final theory might fix the constants with no freedom. Lewis calls this naive, since we'd still want to know why that mathematics. [5] Barnes points to the same leftover question and to particle physics's blindness here, because only gravity responds to the absolute value of vacuum energy. [2]
+Another number describes the early universe. Its afterglow, still detectable today, shows faint ripples in density of about one part in 100,000. Those slightly denser patches later grew into galaxies. If the ripples had been smaller than about one part in a million, the universe would have thinned out before the first star formed. If they had been much larger, matter would have collapsed into black holes. [5]
 
-The third is selection. Observers can only exist in life-friendly places, so that's where they look. Barnes treats this as a tautology that still matters, like Malmquist bias in astronomy. [1] Hossenfelder calls the weak form scientific, and says the controversy comes from its use by multiverse believers. [8]
+Even the number of dimensions matters. With four dimensions of space instead of three, planets couldn't keep stable orbits around their stars. [2]
 
-The fourth is the multiverse. Many universes with different constants exist, and we're in one that permits observers. Lewis favours it. He also says that, as it stands, it's barely a hypothesis. [5] Barnes lists the measure problem and Boltzmann brains as unresolved. [2] See [the multiverse sections of the Bostrom page](phl-1-bostrom-multiverse.md).
+This much is solid physics, in the sense that each case is a calculation with well-tested theories. Klaas Landsman, a mathematical physicist who is skeptical of the grander conclusions, quotes an old picture from the Nobel laureate Sheldon Glashow: a television set whose many knobs can be adjusted a long way without changing the show much. Glashow said the standard theory of particles was a lot like that. Landsman's answer is that the main lesson of fine-tuning is that it isn't like that at all. [15]
 
-The fifth is design. Hoyle's remark above is the classic statement, and Barnes defends a theistic version. [5] Landsman argues design and fine-tuning are in tension. [15] Donahue also lists the universe designing itself, and laws steering toward life. [17]
+## The energy of empty space
 
-The sixth is simulation. The dials are set because the programmers wanted a universe with minds. Tegmark and colleagues put it under "design", written as "created or simulated". [12]
+One case is far more extreme than the others. The universe is expanding, and since the late 1990s astronomers have known that the expansion is speeding up. Something is pushing space apart. It behaves like an energy belonging to empty space itself, and it goes by the names dark energy and cosmological constant. It makes up about 70 percent of all the energy in the universe today. [5]
 
-### Where simulation fits
+Its amount matters enormously. Here is the same patch of universe with three different amounts of it.
 
-Donahue's dilemma is the sharpest statement I found. A simulation inside a world with fine-tuned physics explains why our local dials are set, but not why physics anywhere is tuned for life, so the question moves up a level. A simulation inside a world with non-tuned physics needs simulators who'd choose to build life-friendly physics unlike their own, and that has a low prior. [17] Donahue says the first branch is the likelier one, because simulators would probably copy the physics they know already works. [17]
+![Three boxes of dots. With a large negative value the dots fall together into one knot. With about the measured value they gather into several clusters. With ten thousand times the measured value they spread thinly apart.](phy-8-dark-energy.svg "Three settings of the dark energy, with the other constants left alone. A simplified diagram, not a simulation of real matter.")
 
-Mizrahi (2017) argues simulation is a competing explanation that weakens the step from fine-tuner to supernatural God. I couldn't open his paper and know it only through Donahue. [17] Lewis's verdict on the physics side is that most cosmologists see simulation as a quirky idea and not a solution. [5]
+A large negative value would make the universe collapse back on itself. [2, 5] A value ten thousand times larger than ours would thin matter out before any structure could form, although ten or a hundred times more would still leave a window for stars and life. [5] So the dial has some play, when you compare it with our value.
 
-## In plain words
+The puzzle is what our value is compared with. In quantum physics empty space isn't empty. Every kind of particle has a field, and each field adds its own contribution to the energy of the vacuum, some positive and some negative. [2] When physicists estimate one of those contributions, it comes out absurdly large. The electron's field alone, counted only up to energies that experiments have thoroughly tested, gives a figure about 1 followed by 55 zeros times bigger than what's measured. Count up to the Planck scale, the energy where our theories stop being trustworthy, and it's about 1 followed by 123 zeros. [2]
 
-Imagine a kitchen with 31 knobs. Turn most of them a little and you can't cook anything. That's the physics claim. The argument is about what you conclude on seeing a kitchen where the knobs happen to work.
+For the total to come out as small as it does, large positive and negative contributions have to cancel almost perfectly, to about 120 decimal places. [2, 5] Imagine adding up enormous deposits and withdrawals made by people who never talk to each other, and finding a few cents left over. The comparison stops there, because we don't know what, if anything, coordinates the real terms.
 
-The analogy breaks in three places. We can walk into other kitchens and see what normally happens, but we have one universe and can't. The knobs may be wired together, so that moving one moves the others. And no one has told us how far each knob could turn, which is what turns a narrow window into a low probability.
+This is often reported as the worst failed prediction in science. Barnes says it's something a little different. Theory doesn't predict the total that we measure. It calculates separate pieces, each far bigger than that total, and the surprise is that they cancel, which in Barnes's words is "not a straightforward case of Popperian falsification" (that is, not a theory simply proved wrong by an observation). [1] Nor can the pieces be dismissed as bookkeeping, Barnes argues, because the energy of empty space has a measured effect on electrons inside atoms. Barnes also doubts that particle physics will solve it, since particle processes respond only to differences in energy, while gravity responds to the total. [2] The case, Barnes writes, is "a near-perfect storm" of fine-tuning. [2]
 
-## Evidence for
+There is one complication. In 2025 the Dark Energy Spectroscopic Instrument (DESI) team measured the positions of more than 14 million galaxies and quasars. Combined with other data, their results favor a dark energy that changes over time over one that stays constant. The strength of that preference runs from 2.8 to 4.2 sigma, depending on which set of exploding-star data is included. [18] Sigma measures how hard a result is to put down to chance, and particle physicists usually ask for 5 before claiming a discovery. If the change is real, the puzzle takes a new form. It doesn't obviously go away, since the usual proposals for changing dark energy need much the same tuning. [1, 2]
 
-### Structure depends on the constants
+## Carbon and a lucky energy level
 
-This is the firm part. Make the Higgs value much larger or smaller, the early density ripples too small or too large, or dark energy huge, and the standard models give a universe with no nuclei, no galaxies or no stars. [5] Landsman, who is sceptical of design and multiverse alike, says this is the real upshot: the standard model isn't a television set whose knobs can be turned freely without changing the picture. [15]
+Every living thing we know is built around carbon, and the universe didn't start with any. It was made later, inside stars, from helium.
 
-### The cosmological constant cancellation is real physics
+The obvious route is blocked. Two helium nuclei can join to make a form of beryllium, but it falls apart almost instantly. Carbon appears only if a third helium nucleus arrives during that brief moment. [4, 9]
 
-Barnes argues the vacuum energy is real, because the vacuum shifts atomic energy levels (the Lamb shift), so the cancellation can't be waved off as bookkeeping. [1, 2] He also argues particle physics and quantum gravity probably won't fix it, because particle physics only responds to energy differences. [2]
+![Three stages. First, two helium nuclei meet and form beryllium-8, which falls apart almost at once. Second, a third helium nucleus hits it in time. Third, the result settles as carbon.](phy-8-carbon.svg "How stars make carbon from helium. A simplified diagram.")
 
-### An anthropic argument got one number roughly right
+That three-way meeting would be far too rare to make the carbon we see, except for one thing. A nucleus can only hold energy in certain fixed amounts, called energy levels, a bit like the rungs of a ladder. Carbon has a rung at just about the energy the colliding helium nuclei bring with them, and that match, called a resonance, speeds the reaction up enormously. Fred Hoyle predicted the rung had to exist, reasoning from the fact that carbon exists, and experimenters then found it. It is now called the Hoyle state. [1, 4, 9]
 
-Weinberg used the requirement that galaxies form to set an upper bound on dark energy of about 200 times the present mass density. He wrote that this is "a big improvement over missing by 120 orders of magnitude, but not good enough", and then used a principle of mediocrity to get a typical value. By his numbers the observed dark energy is a little low but not implausibly so, with a 5% to 12% chance of a value that small. [13] Tegmark and colleagues call the prediction of the dark energy density, given the density ripples and the dark matter amount, an "unequivocal success". [12]
+The speed of the reaction depends very steeply on exactly where that rung is. [4, 9] So how far could you move it before stars stopped making carbon? Fine-tuning arguments often rest on the answer, and the answer depends on how the stars are modeled.
 
-### Independent teams agree on which dials matter
+In 2013 Evgeny Epelbaum and colleagues used large computer calculations of atomic nuclei to link the rung to two deeper constants: the mass of the light quarks and the strength of electromagnetism. Using earlier star models that let the rung move by 100 thousand electron volts either way (a small unit of energy, written keV), they concluded that stars would still make carbon and oxygen if either constant changed by about 2 percent. They couldn't say what happens for bigger changes without more precise input. [9]
 
-Barnes, Adams, Tegmark and colleagues, and Lewis all work from standard-model calculations. Adams says only about a dozen parameters strongly affect habitability. [4] They differ on window widths, not on the list. A second line of evidence is that Epelbaum's group, using nuclear lattice calculations, find the carbon-oxygen supply survives a change of about 2% in the light quark mass or the electromagnetic coupling. [9] That's a window, not a cliff, but it's also not wide.
+Fred Adams, an astrophysicist, reviewed the question in 2026 and found much more room. Drawing on newer simulations of massive stars, Adams finds that they still produce carbon with the rung anywhere from 300 keV lower to 500 keV higher. The amount falls as the rung goes up, but it doesn't vanish within that range. [4]
 
-## Evidence against
+![Two bars on a scale of energy shifts. The range used in 2013 runs from minus 100 to plus 100. The range Adams gave in 2026 is four times as wide, from minus 300 to plus 500.](phy-8-resonance.svg "How far the carbon energy level can move in the two analyses. The wider the bar, the less delicate the case.")
 
-### There's no agreed measure
+Adams's range is 800 keV wide, while carbon's energy levels are spaced about 3,000 keV apart, so Adams argues that landing close enough to a useful level is no great coincidence. [4] Translated into quark masses, that range allows changes of around 10 percent. [4]
 
-"Unlikely" needs a probability distribution over the possible values, and none exists. Adams says the distributions are unknown, that nothing in physics lets us estimate them, and that the form chosen makes an enormous difference. [4] Barnes concedes that a log scale assumes a distribution flat in the logarithm, and argues tuning survives on log axes anyway. [1] Hossenfelder says every published fine-tuning paper postulates a distribution and gets its conclusion from that choice. [7] Díaz-Pachón and colleagues try to bound the probability with a maximum-entropy prior. [16]
+There's also a back door. If beryllium held together, stars wouldn't need the resonance at all, and that would take a smaller change to nuclear physics than the one needed to stop carbon production. [4] Adams and Evan Grohs modeled stars in such universes and found that they can turn helium into beryllium and later into carbon. [10] As Adams sums it up:
 
-### Several windows are wider than the popular version
+> The production of carbon is not as sensitive to the energy level of the carbon nucleus as is commonly thought. [4]
 
-Adams finds stars exist across several orders of magnitude of the fine-structure constant, gravity and the nuclear rates. He finds the carbon resonance can move by about 800 keV, a sizeable fraction of the 3 MeV between nuclear levels. Starving carbon production would take about 500 keV of change, and making beryllium-8 stable, which removes the need for the resonance at all, takes only 92 keV. [4] Adams and Grohs showed stars in such universes can burn helium to beryllium and then to carbon. [10] Universes with stable diprotons, a case often called lifeless, have stars that live trillions of years. [4] The 2026 review's title asks if the universe is "not fragile". [4]
+## Narrow compared with what?
 
-### Some tuning disappears when several dials move together
+Calling a range narrow means comparing it with something. Take the Higgs number again. One published estimate, which Barnes reports, says atoms can survive only if it lies between 0.78 and 3.3 in a particular tiny unit. [2] The top of that window is about four times the bottom. Put it on two different rulers and it looks like two different facts.
 
-Harnik, Kribs and Perez built a universe with no weak force that still makes elements, stars and supernovae, by adjusting several parameters at once. They say the electroweak scale isn't fixed by habitability. Whether the multi-parameter adjustment is probable depends on the underlying theory. They found no such escape for the cosmological constant. [11] This is why the Higgs and the cosmological constant belong in different columns.
+![Two rulers. On the first, running from 0 to 5 in small units, the window from 0.78 to 3.3 fills half the ruler. On the second, running from 0 to the Planck scale, the same window is a sliver too thin to see.](phy-8-compare.svg "The same life-permitting window on two rulers. Against values near ours it looks roomy. Against everything the theory allows it almost vanishes.")
 
-### Naturalness is a different argument
+The theory itself allows the number to be anything up to the Planck scale. Measured against that whole range, the window that permits any real complexity is less than one part in 10,000,000,000,000,000 (a 1 followed by 16 zeros). [5]
 
-Many claims are about "naturalness", the expectation that numbers should be of order one, and not about life. Hossenfelder's 2018 paper explicitly sets the life-based kind aside, then argues the naturalness kind is often ill-defined. [6] Giudice, writing before the LHC, treats naturalness as a working guide in particle physics. [14] Barnes says the cosmological constant is "not a straightforward case of Popperian falsification", since the observation isn't contradicting a prediction. [1] Mixing these up inflates the case on both sides.
+Barnes argues that the whole range is the right ruler. Think of a dart that lands 3 mm from the center of the board. You could say it might have landed twice as far out and still scored a bullseye, so there was plenty of room. But how good the throw was depends on the size of the bullseye compared with everywhere the dart could have gone. [1] Adams notes that smallness can be measured either way, against our own values or against a wider range of possibilities. [4] Much of the gap between "fine-tuned" and "not so delicate" comes from this choice and from which changes are counted.
 
-### The strongest critic's book was out of reach
+## When two dials move together
 
-Stenger argued that the known cases can be explained without a multiverse. [1, 19] I know it only through Barnes's long reply, which finds many of Stenger's claims "highly problematic". That reply is the opposing side's account. [1] Colyvan, Garfield and Priest challenge the assumption that the laws could have been otherwise, reported in Wikipedia. [19]
+Most early studies turned one dial and held the rest still. That can make the safe region look smaller than it is, because a change to one number can sometimes be made up for by changing another.
 
-### The plain explanation
+![A square with a diagonal shaded band and a dot labeled ours at its center. A dot that moves sideways leaves the band. A dot that moves diagonally stays inside it.](phy-8-two-dials.svg "Why it matters how many dials you turn. Moving one can ruin things, while moving two in step may not. The shape is invented to show the idea.")
 
-We have one universe. Landsman argues that fine-tuning supports neither design nor a multiverse, and that the real upshot is that the constants matter. He says those who agree are left choosing between blind chance and blind necessity, and that science can't choose between them now. [15] Hossenfelder says the observation that the constants are what they are is evidence neither for nor against God or a multiverse. [7]
+In 2006 Roni Harnik, Graham Kribs and Gilad Perez tried this on a grand scale. They described a universe with no weak force at all, one of nature's four basic forces, and adjusted several other numbers to compensate. Their calculations gave stars that burn for billions of years, make elements up to iron and explode as supernovae. They argued that the needs of life don't explain the scale that the Higgs number sets. Whether nature could plausibly make all those adjustments together depends on deeper theory that we don't have. [11]
 
-### Dark energy may not be a constant
+Dark energy is harder to rescue. With everything else fixed, it can only be raised modestly. If the early ripples are made larger too, galaxies can form earlier, and Adams finds room for dark energy up to about ten billion times our value. [4] Harnik and colleagues, citing other studies, say that changing such things doesn't loosen the limit much. [11] Both sides are far short of the 1 followed by 120 zeros that the naive estimates suggest, and Harnik's team found that no adjustment gets anywhere near it. [11]
 
-DESI's 2025 data, combined with the cosmic microwave background and supernovae, prefer evolving dark energy over a constant at 2.8 to 4.2 sigma, depending on the supernova sample. [18] If that holds, the "cosmological constant" case changes shape, though Barnes notes quintessence models need the same kind of tuning. [1] Unresolved.
+Adams also reexamines two famous "lifeless" universes. In one, the strong force is about 10 percent stronger and two protons can stick together. Many authors argued that stars would then burn through their fuel disastrously fast. Adams finds that stars regulate themselves, and the longest-lived ones could shine for trillions of years. [4]
 
-## Existing studies
+In the other, the strong force is about 10 percent weaker, so that deuterium, the first step in building heavier elements, falls apart. This is close to the case where Barnes says stable stars can't form. [2] Adams calls such claims premature, because stars have other ways to produce energy and heavy elements, though some of those routes haven't yet been calculated in detail. [4]
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Weinberg [13] | 2000 (earlier work from 1987) | Galaxy formation bound plus a typical-observer rule | One parameter | Dark energy bound of about 200 times present matter density; 5% to 12% chance of ours | Related calculations by others, assumptions challenged by Garriga and Vilenkin [13] |
-| Harnik and others [11] | 2006 | Build a universe with no weak force | Adjusts several parameters | Stars, elements and supernovae still form | Not found |
-| Tegmark and others [12] | 2006 | Constraint map across the constants | 31 constants | Dark energy "unequivocal success"; joint predictions uncertain | Not found |
-| Epelbaum and others [9] | 2013 | Lattice nuclear calculation | Light quark mass, electromagnetic coupling | Carbon and oxygen survive a change of about 2% | Adams reaches a wider window by a different method [4] |
-| Adams and Grohs [10] | 2017 | Stellar models with stable beryllium-8 | Many stellar masses | Stars still make carbon | Reviewed in [4] |
-| Barnes [1, 2] | 2012, 2021 | Literature review and reply to Stenger | Many cases | Most cases hold; strongest for the cosmological constant | Disputed by Adams, Hossenfelder, Landsman |
-| Adams [3, 4] | 2019, 2026 | Review of allowed ranges | About a dozen relevant parameters | Windows often wide; problem "not fragile" | Disputed by Lewis and Barnes [5] |
-| Díaz-Pachón and others [16] | 2021 | Maximum-entropy bound on the odds | General | Small upper bound on tuning probability | Not found |
-| DESI [18] | 2025 | Baryon acoustic oscillations | 14 million galaxies and quasars | Evolving dark energy preferred at 2.8 to 4.2 sigma | Needs other surveys |
+Adams finds that about a dozen parameters control whether structure can form, and that many of them have wide allowed ranges. The 2026 review asks in its title whether the universe is "not fragile". [3, 4] Barnes, writing with Geraint Lewis, still concludes that our universe sits in a vanishingly small volume of the possible values. [5] In the same spirit, Barnes wrote a long reply to Victor Stenger, whose book argued that the known cases can be explained without many universes, and found many of Stenger's arguments "highly problematic". [1, 19]
 
-None of these is an experiment on the constants. All are calculations or reviews, and the table covers only the sources I opened.
+## From narrow to unlikely
 
-## What people get wrong
+Suppose you settle how wide a window is. To say our universe was unlikely, you need one more thing: how likely each setting of the dial was in the first place. Physicists call this a probability distribution, or a measure.
 
-### "Scientists calculated the odds are one in 10 to the something"
+The choice can change the answer. Here is a made-up example: a dial that runs from 0.01 to 100, with life possible only between 1 and 2.
 
-Every such number comes from a chosen range and distribution. Donahue cites Barnes (2019) at 1 part in 10<sup>136</sup>. [17] Adams, on the other hand, says the probability can't be estimated yet. [4] The number is a result of the setup, so treat it as one author's calculation.
+![Two rulers from 0.01 to 100 with the window from 1 to 2 marked. With equal lengths equally likely, the window is a thin line with about a 1 percent chance. With each factor of ten equally likely, the window is much wider, about 7.5 percent.](phy-8-measure.svg "One window, two rules for how likely each setting is, two different answers. The numbers are invented for illustration.")
 
-### "Fine-tuning means the universe was made for us"
+Neither rule is obviously correct. For the real constants, Adams says the distributions are unknown, that we have no theory from which to estimate them, and that the form you choose makes an enormous difference. [4] Barnes agrees that stretching the ruler so each factor of ten gets equal space is itself an assumption about probability, and argues that for stable stars the tuning survives even then. [1]
 
-Barnes says the claim isn't that our universe is optimal for life, or that life must be carbon-based. [1] In physics, "fine-tuned" means a theory needs a suspiciously precise assumption to fit the data, which is a warning about the theory. [2] Hossenfelder notes the life version of the argument is used by some religious people, and by physicists defending the multiverse. [7]
+Sabine Hossenfelder, a theoretical physicist, goes further. You could learn the odds of a die by throwing it many times, but we have only ever seen one value of each constant. "There is no way to ever quantify this probability," Hossenfelder writes, adding that published fine-tuning arguments get their conclusion from whichever distribution they assume. [7]
 
-### "The cosmological constant prediction was wrong by 120 orders of magnitude"
+Barnes's reply is that probability doesn't have to mean counting repeated throws. In the Bayesian approach, common in physics, it measures how plausible something is given what you know, and a theory that works only for a sliver of its allowed settings is marked down for it. [2] The dispute is then over whether there's a sensible way to spread plausibility across settings when nothing tells you how.
 
-Barnes says there's no direct clash between a prediction and an observation. Theory adds up many contributions that each come out 10<sup>120</sup> times bigger than the total, and the surprise is that they cancel. [1]
+One group, Daniel Díaz-Pachón and colleagues, tried to use the least committal distribution available and calculate a ceiling on the odds. Under their assumptions, one quantity involving the strength of gravity came out finely tuned in some cases, and the size of the early ripples didn't. [16]
 
-### "Hoyle used the anthropic principle to predict the carbon resonance"
+So when you meet a figure such as one chance in 10 to the power 136, which the philosopher Miles Donahue quotes from a 2019 paper by Barnes, read it as the result of a particular setup. [17]
 
-The sources disagree. Hossenfelder calls it the best-known example of the weak anthropic principle at work. [8] Barnes, citing Smolin, argues the prediction doesn't need the "life is here" premise and would work as well for an element that isn't needed for life. [1]
+A separate argument uses much of the same vocabulary. Particle physicists say a number is "unnatural" when it's far smaller than theory would lead you to expect, and the mass of the Higgs particle is the famous example. Depending on where you assume new physics begins, the expected value overshoots by at least 13 [6] or by about 34 factors of ten. [2] That puzzle is about whether a theory looks contrived, not about whether anyone could live. Gian Giudice, writing before the Large Hadron Collider began work, treated naturalness as a useful guide. [14] Hossenfelder argues it's often ill-defined, and deliberately leaves the life question out of that analysis. [6]
 
-### "The Higgs naturalness problem is the fine-tuning for life"
+## The answers people give
 
-They're different arguments with a shared word. The Higgs mass puzzle is about a cancellation inside the theory, with numbers that depend on the assumed cutoff (13 to 34 orders). The life-based case asks what changes when the Higgs value moves. [2, 5, 6]
+### Chance
 
-### "A simulation neatly explains it"
+The dials have the values they have, and that's the end of it. Max Tegmark, Anthony Aguirre, Martin Rees and Frank Wilczek list this first among the possibilities, as a fluke best ignored. [12]
 
-It explains the local settings. If the simulators' world has life-friendly physics too, the original question comes back for that world. [17]
+### A deeper law
 
-### "Physicists have settled on the multiverse"
+A final theory might leave no free numbers, so that the constants couldn't have been otherwise. Lewis calls this a rather naive way out, because we'd still want to know why the universe runs on that mathematics and no other. [5] Barnes raises the same question. [2] The philosophers Mark Colyvan, Jay Garfield and Graham Priest come at it from the other side, challenging the assumption that the laws and starting conditions could have been different at all. [19]
 
-Lewis, a multiverse supporter, says it's not yet a theory. [5]
+### We could only be here
 
-## People and story
+Observers can only find themselves somewhere that allows observers. This is called the anthropic principle. Barnes says it's true almost by definition and still matters, the way astronomers must remember that their surveys only catch objects bright enough to see. [1] It also can't explain anything on its own. [1] If there's only one universe, saying we couldn't have seen a different one doesn't say why this one allows us.
 
-The idea has a short history in the sources I read. Carter, in 1974, and Carr and Rees, in 1979, set out the cases, and Barrow and Tipler's 1986 book gathered them. [1] Dyson wrote in 1971 that "the universe must in some sense have known that we were coming", and Hoyle wrote in 1981 about the superintellect. [5]
+Hossenfelder defends the modest version as ordinary science: we exist, so the laws must permit it, and that can narrow down what the laws are. [8] Scientists argue over the principle mostly because multiverse supporters lean on it, Hossenfelder says. The best-known example, in Hossenfelder's account, is Hoyle's carbon prediction. Barnes disagrees about the example, pointing out that the argument only needs carbon to be abundant and would work just as well for an element that has nothing to do with life. [1, 8]
 
-Weinberg's route is the one physicists point to as a success story. As he tells it, galaxy counts at first suggested a dark energy too small to be explained by his argument, and the later discovery by supernova surveys that it was larger was "encouraging". [13] Linde, by Barnes's account, dropped his 1984 idea of a zero vacuum energy and later called the anthropic route "the only known solution". [1]
+### Many universes
 
-The feud is Barnes against Stenger. Barnes's 2012 paper is written as a critique of Stenger's book, and says so. [1] More recently Barnes, who argues for theism, co-wrote a paper with Lewis, who favours the multiverse, and Goff, who favours a limited pantheistic God, setting the three explanations next to each other. [5]
+If there are many universes with different constants, some will suit life by sheer numbers, and we're bound to be in one of those. A leading proposal for where they'd come from is that the burst of rapid expansion in the early universe, called inflation, never stopped everywhere and keeps producing new regions. [2]
 
-One piece of context belongs on the record. Barnes's 2021 chapter acknowledges support from a John Templeton Foundation grant, and notes the foundation doesn't necessarily share its views. [2]
+This idea once made a prediction about dark energy. Steven Weinberg reasoned that galaxies can't form if there's too much of it, which caps what any observer could see. In the 2000 account the cap was about 200 times today's density of matter, and Weinberg wrote that this was "a big improvement over missing by 120 orders of magnitude, but not good enough". [13] (An order of magnitude is a factor of ten.) Weinberg then added that we should expect to be typical observers, not ones living at the very edge of what's possible. On that basis the value later measured looked a little low but not implausibly so, with a 5 to 12 percent chance of one that small. [13] The measured amount is a bit more than twice the amount of matter. [5]
 
-Hossenfelder is the sceptic I read most. In her 2021 video she points to her book *Lost in Math* for the full argument. [7]
+Weinberg noted that early galaxy counts had suggested a value too small for this argument to explain, and called the later discovery of a larger one "encouraging", though not proof. Weinberg also wrote that the explanation only makes sense if there really are very many universes with different values. [13] Tegmark's group later called the dark energy prediction an "unequivocal success" when the other relevant numbers are taken as given, but said wider predictions were still uncertain. [12] The physicists Garriga and Vilenkin challenged one of the assumptions, about which values are equally likely. [13] The physicist Andrei Linde, who once tried to make the dark energy exactly zero, came to call the many-universe approach "the only known solution". [1]
 
-## Existing media
+The objections are serious. Lewis favors the multiverse and still says that in its current form it is barely a hypothesis. [5] In an endless multiverse it's unclear how to compare the odds of anything, which is called the measure problem. Some versions also predict that most observers would be Boltzmann brains, minds that pop into existence by random chance, which doesn't match what we see. Whether good models can avoid this is open. [2] (The [page on Boltzmann brains](phl-6-boltzmann-brains.md) explains the idea.)
 
-I haven't watched either video. I read transcripts posted on Hossenfelder's blog.
+The philosopher Philip Goff adds another objection. Walk into a casino and see the first gambler on an enormous winning streak. A packed casino would make it likelier that someone is winning big, but not that this person is. Likewise, Goff argues, other universes don't make it any likelier that this one allows life. Others answer that the cases differ, because we couldn't have found ourselves in a dead universe. Goff disputes that answer. [5]
 
-- Hossenfelder's 2021 video "Was the universe made for us?" argues the probability can't be quantified. [7]
-- Her 2019 video on the anthropic principle defends the weak form as scientific and the strong form as useless. [8]
-- Lewis and Barnes's *A Fortunate Universe* (2016) is the book-length case. I haven't opened it, and Lewis, Barnes and Goff cite it for the technical details. [5]
-- Stenger's *The Fallacy of Fine-Tuning* is the main book on the other side. I haven't opened it. [1]
-- The Wikipedia entry summarizes the objections. [19]
+### Design
 
-Overdone: the "one part in 10<sup>120</sup>" line, repeated as if it were a probability. Not covered in anything I came across: the 2026 Adams review, and the argument that a simulation only moves the problem to the simulators' world.
+Somebody chose the settings. The physicist Freeman Dyson wrote in 1971 that "the universe must in some sense have known that we were coming", and Hoyle wrote in 1981 that a "superintellect has monkeyed with physics". [5] Barnes argues that fine-tuning strongly favors God over a universe that simply exists. Goff argues instead for a God of limited power. [5] Donahue's survey also includes the idea that the universe designed itself, and the idea that natural laws steer toward life. [17] For context, Barnes's 2021 chapter was supported by a grant from the John Templeton Foundation, and the chapter notes that the foundation doesn't necessarily share its views. [2]
 
-## What would prove it wrong
+Landsman thinks the facts cut the other way: a benevolent creator with a free hand would surely make a universe that supports life sturdily, not one that only just manages it. [15]
 
-### Already tried
+### Nothing to explain
 
-- A Higgs or weak-scale tuning requirement for habitability. Harnik and colleagues built a counterexample. [11]
-- A sharp edge for the carbon resonance. Adams's models put the allowed range at about 800 keV. [4]
-- That anthropic reasoning can't predict anything. Weinberg's dark energy estimate came out near the observed value. [13]
+Landsman holds that fine-tuning supports neither design nor a multiverse. Most people who accept that, in Landsman's view, would seem to be left choosing between blind chance and blind necessity, which science can't currently decide. Landsman's own preference is a further option: the question is misguided, and it's life that is fitted to the universe, not the universe to life. [15] Hossenfelder's conclusion is related. The fact that the constants are what they are, in this view, is evidence neither for nor against God or a multiverse. [7]
 
-### Could still be done
+## Where a simulation fits
 
-- Extend the lattice calculation of the Hoyle state to larger changes in the quark mass. Epelbaum's group say they need a more precise input to do so. [9]
-- Settle whether dark energy changes over time. [18]
-- Find a theory that fixes the constants. It would remove the free dials, though Barnes argues the question of why that theory comes back. [2]
-- Fix a measure over multiverse universes. Barnes lists the measure problem as unsolved. [2]
+The [simulation hypothesis](phl-1-bostrom-multiverse.md) is the idea that our world, including us, is a computer simulation run by someone else. It slots easily into the design answer: the dials are set because the programmers wanted a universe with minds in it. Tegmark's group treats it that way, grouping "created or simulated" together. [12] Lewis mentions it among the more outlandish ideas and says most cosmologists see them as "quirky ideas rather than potential solutions". [5]
 
-### Could any of it support a simulation?
+The case for it is that it fits the facts. Someone who wants a world with living things in it would pick settings that allow them, and running simulated worlds is something we can at least picture doing.
 
-This is my reasoning. Fine-tuning can't tell a simulated universe from a real one, because tuned physics would be there in both. A result that moved the odds would be something different: a constant that looked tuned for computation and not for chemistry, or a value that drifted over time. DESI's evolving-dark-energy hint is the nearest thing to that, and it has plain physical readings. [18] The tests that look for a simulator directly are on [the tests page](phy-12-tests.md).
+The difficulty shows up when you ask about the world outside. Donahue lays out two options. [17]
 
-## Rabbit holes
+![Two nested boxes, twice. On the left the outer world is tuned too, raising the question why theirs is tuned. On the right the outer world is not tuned, raising the question why they would build a world so unlike their own.](phy-8-nested.svg "Donahue's two options. Each leaves a question open.")
 
-- If we're simulated, who tuned the simulators' world? See [WHO-5](../topics/who-runs-it.md#who-5) on nested simulations.
-- The problem-of-evil argument Goff uses against a perfect God has a parallel for simulators. See [WHO-6](../topics/who-runs-it.md#who-6).
-- The multiverse and Bostrom's argument. See [Are we living in a simulation?](phl-1-bostrom-multiverse.md)
-- The special low-entropy start of the universe. See [PHY-9](../topics/physics.md#phy-9).
-- For your two hypotheses: carbon chemistry being tuned makes sense if someone wanted organisms, which is a precondition for [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md) and [hypothesis B](../topics/hypothesis-b-thinking-in-words.md). It says nothing about what drives them, and any designer wanting organisms would produce the same tuning. That comparison is mine.
+In the first, the simulators' world also has finely tuned physics. That would explain why our local dials are set as they are, but not why any world has physics that allows minds. The original question has just moved up a level.
 
-## Content kit
+In the second, their world isn't finely tuned, and they built ours to be. Then we have to guess that beings in an utterly alien universe would want life-friendly worlds, and would invent new physics to get them when copying their own would presumably be easier. Donahue argues that this is a far less plausible starting assumption, and that the first option is the likelier form of the idea. [17]
 
-### 60-second script
+Donahue is arguing that God explains fine-tuning better than the alternatives. Donahue also reports that another philosopher, Moti Mizrahi, argued that simulation actually comes out ahead on testability, coherence and simplicity. [17]
 
-Why are the numbers in physics just right for us?
+A simulation could still be true even if it doesn't explain fine-tuning at the deepest level. The trouble is evidence. Tuned physics is what you'd see in a simulated world with inhabitants and also in an unsimulated one with inhabitants, so it can't tell them apart. To shift the odds, you'd need a version of the idea that expects something ordinary physics doesn't, say a constant tuned to make computing cheap and not to make chemistry work. That is a line of reasoning about what would count, not an established test, and nobody has found such a constant in the studies here. Changing dark energy, if confirmed, wouldn't be enough by itself, because ordinary physics has ways to produce it. [4, 18] Proposals that look for a simulator more directly are on [the page about tests](phy-12-tests.md).
 
-Change the strength of one force a few percent, or the mass of a particle, and you can lose stars or atoms. One number, the energy of empty space, looks cancelled to 120 decimal places. [5]
+## The main studies at a glance
 
-So what's going on? Maybe it's chance. Maybe a deeper law fixes the numbers. Maybe there are many universes and we're in one that works. Or someone set the dials. One answer is a simulation.
+These are calculations, reviews and one sky survey. None is an experiment that changes a constant, because nobody can.
 
-Here's the catch. The newest big review, from 2026, says several of the famous cases have wider windows than people think. [4] And nobody can say how unlikely the numbers are, because we only get to see one set. [7]
+| Who | Year | What they did | What they found |
+|---|---|---|---|
+| Weinberg [13] | 2000, building on 1987 work | Reviewed the limit galaxies place on dark energy (theory) | Our value is a little low but plausible, if there are many universes |
+| Harnik and others [11] | 2006 | Modeled a universe with no weak force (original calculation) | Stars and elements still form |
+| Tegmark and others [12] | 2006 | Mapped limits across the constants (original calculation and review) | Dark energy prediction works; wider ones uncertain |
+| Barnes [1] | 2012 | Reviewed many cases, answering Victor Stenger | Argues the universe is fine-tuned |
+| Epelbaum and others [9] | 2013 | Computer calculations of carbon's nucleus (original) | Carbon and oxygen survive changes of about 2 percent |
+| Adams and Grohs [10] | 2017 | Modeled stars where beryllium holds together (original) | Stars can still lead to carbon |
+| Adams [3] | 2019 | Reviewed allowed ranges | Workable universes exist over ranges of values |
+| Barnes [2] | 2021 | Reviewed the arguments | Tuning is severe, above all for dark energy |
+| Díaz-Pachón and others [16] | 2021 | Put a ceiling on the odds (original statistics) | Tuned for one quantity, not for another |
+| DESI team [18] | 2025 | Surveyed galaxies and quasars (observation) | Hints that dark energy changes over time |
+| Adams [4] | 2026 | Reviewed allowed ranges again | Several famous cases are wider than often claimed |
 
-A simulation would explain our dials. It wouldn't explain the dials in the world running us. [17]
+## What we know and what we don't
 
-If you were the simulator, what would you set?
+It's well established that a universe's ability to build atoms, stars and galaxies depends on its constants. People on different sides of the argument accept that much. [2, 4, 5, 15]
 
-### Slide outline
+How much room there is remains disputed, case by case. Dark energy is the starkest case, tiny compared with theoretical estimates though with some slack compared with its measured value. Carbon looks far less delicate in recent star models than it did, and some "lifeless" universes turn out to have working stars. [4]
 
-1. Title over three bars with yellow windows
-2. A kitchen with 31 knobs
-3. Dark energy: 120 decimal places
-4. The Higgs value and the empty periodic table
-5. The carbon resonance, and the 2026 argument that it's wider than thought
-6. Six explanations on one slide
-7. Why "unlikely" needs a measure
-8. Where simulation fits, and why it moves the question up
-9. What each side concedes
-10. Close: what would you set?
+Whether our settings were unlikely is not established at all. That needs a way of saying how probable each value was, and there's no agreed one. [4, 7]
 
-### Short quotes
+Several things could change the picture. Better calculations could show how far the carbon level really moves when quark masses change a lot. [9] Astronomers may settle whether dark energy varies. [18] A deeper theory might fix some constants, or say how they're distributed, though "why that theory?" would remain. [2] And the multiverse would need to become a theory with a workable way of counting its universes. [2, 5]
 
-> "a big improvement over missing by 120 orders of magnitude, but not good enough" [13]
+For the simulation hypothesis, the link is weak. A simulator is one possible chooser of the settings, and the facts are compatible with one. They're also compatible with chance, necessity, many universes or a different kind of designer, and nothing measured so far picks the simulator out. Because a simulator could be imagined wanting almost any settings, the idea as usually stated predicts nothing about them. Fine-tuning gives you a good reason to ask why the world is this way, and no particular reason to think it's running on a computer.
 
-> "most cosmologists see these are quirky ideas rather than potential solutions to fine-tuning" [5]
+## Sources
 
-> "There is no way to ever quantify this probability" [7]
-
-> "The production of carbon is not as sensitive to the energy level of the carbon nucleus as is commonly thought." [4]
-
-### Visual ideas
-
-- The three bars at the top of this page. Drawn for this project, so free to use.
-- A kitchen of knobs. Needs drawing.
-- Two nested boxes, a simulation inside a world, with a question mark on the outer one. Needs drawing.
-- Photos of Hoyle, Weinberg or the researchers need a licence each. Check before posting.
-
-## Sources and gaps
-
-What I couldn't open or settle:
-
-- Mizrahi's 2017 paper on the fine-tuning argument and simulation. PhilArchive blocked it (error 403) and Cambridge returned error 500. I use Donahue's description of it.
-- Barnes's 2019 formulation of the argument, where the 1 in 10<sup>136</sup> figure appears. Blocked (403). I have the figure only from Donahue.
-- Weinberg's original 1987 paper. I read his 2000 account of it.
-- Stenger's book, the Lewis and Barnes book, Livio and colleagues' 1989 carbon paper, and the Colyvan, Garfield and Priest paper. Not opened, so what they say is second-hand.
-- My text extractor reads only the first 40 pages. So I didn't read Barnes 2012 on the multiverse and his conclusions, Adams 2019 beyond its first sections, or Adams 2026's summary section. I read the "bottom line" notes in Adams 2026 sections 3 to 10, and Barnes 2012 up to the carbon resonance.
-- The Díaz-Pachón paper and the DESI paper: I read the abstracts only. I didn't evaluate their statistics.
-- I did not check the size of Barnes's windows against Adams's by running anything. They use different parameter choices, so a like-for-like comparison would need both papers' details.
-- The Wikipedia article was used as an index and not as evidence for any physics claim.
-- The 2025 Synthese paper on planetary fine-tuning and the 2025 "Many Worlds in Theory Space" preprint turned up in search and I didn't open them.
+Most sources were read in part, and the Díaz-Pachón and DESI papers only as summaries. The views of Stenger, Mizrahi, and Colyvan and colleagues come from how others describe them.

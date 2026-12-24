@@ -2,10 +2,10 @@
 id: gli-3
 title: Are meaningful coincidences and psychic effects signs of a designed world, or just statistics?
 covers: [gli-3, gli-14, gli-15]
-updated: 2026-12-22
-phenomenon: {rating: Contested, reason: "Striking coincidences are certain to happen, so that part is Established. The psychic effects behind the simulation talk (remote viewing, Bem's precognition) failed the big preregistered tests."}
+updated: 2026-12-23
+phenomenon: {rating: Contested, reason: "Striking coincidences are certain to happen, so that part is Established. Of the psychic effects behind the simulation talk, remote viewing never proved useful and its lab hits were never explained, and Bem's precognition failed large preregistered repeats."}
 link: {rating: None, reason: "Chance, flexible analysis and publication habits explain the results, and a story about a designed world can't be told apart from them."}
-art: {file: gli-3.svg, alt: "A chart with a dashed line for chance at 50 percent. A yellow dot sits well above it at 53.07 percent, labelled Bem 2011. A white dot sits on the line at 49.89 percent, labelled 10 labs, 2,220 people.", caption: "The same guessing task twice: Bem's 2011 result (53.07%) against a ten-lab preregistered repeat in 2023 (49.89%). Chance is 50%."}
+art: {file: gli-3-hero.svg, alt: "On the left, a crowd of dots with a few lit up, captioned: something amazing happens to a few people every day. On the right, two closed curtains with question marks, captioned: can anyone guess which curtain hides a picture?", caption: "Two different puzzles: coincidences that happen to people, and claims of psychic power that can be tested."}
 sources:
   1: {title: "Methods for Studying Coincidences", who: "Persi Diaconis and Frederick Mosteller, Journal of the American Statistical Association", year: 1989, url: "https://www.stat.berkeley.edu/users/aldous/157/Papers/diaconis_mosteller.pdf", read: part}
   2: {title: "A universal theory of matter and mind (review of Paul Halpern's Synchronicity)", who: "Tushna Commissariat, Physics World", year: 2020, url: "https://physicsworld.com/a/a-universal-theory-of-matter-and-mind/", read: part}
@@ -29,240 +29,200 @@ sources:
   20: {title: "Law of truly large numbers", who: "Wikipedia", url: "https://en.wikipedia.org/wiki/Law_of_truly_large_numbers", read: part}
   21: {title: "What If The Universe Is Running on Code?", who: "Thays Cunha, Substack", url: "https://globalcycles.substack.com/p/what-if-the-universe-is-running-on", read: part}
   22: {title: "Glitches in Reality: When the Simulation Shows Its Seams", who: "theillusion.net", url: "https://theillusion.net/glitches-in-reality-2/", read: part}
-  23: {title: "The Men Who Stare at Goats (film)", who: "Wikipedia", url: "https://en.wikipedia.org/wiki/The_Men_Who_Stare_at_Goats_(film)", read: part}
 ---
 ## Hook
 
-Because with billions of people and endless events, "impossible" coincidences are guaranteed, and because the psychic effects that would make them mean something haven't held up under strict testing. In 2011 a Cornell psychologist reported people guessing future picture positions 53% of the time, and in 2023 ten labs found 49.89% where 50% is chance. [7, 12] Nothing here needs a designed world.
+You think of an old friend you haven't heard from in years, and within the hour your phone rings with their name on it. Moments like that feel far too neat to be an accident.
 
-## Verdict
+Some people read them as a sign that minds can reach past the ordinary senses, or that the world is a computer simulation arranging events around us. Others say it's only numbers. Part of the question can be worked out with arithmetic, and part has been tested in laboratories, including one series where people seemed to guess a hidden picture's position before it had been chosen.
 
-Coincidences are real and expected. The psychic claims that would turn coincidence into a message are Contested at best, and the biggest preregistered tests came back flat. [12, 13] The 1995 review of the US government's remote viewing programme found a lab effect that its two lead reviewers read in opposite ways, and found no use for spying. [4, 6]
+## A beetle at the window
 
-As of late 2026 the newest preregistered test I found is the 2025 PLOS ONE paper, which was mostly null. [13]
+A coincidence, as two statisticians defined it, is a surprising coming-together of events that seem meaningfully related, with no apparent causal connection. [1] Neither event made the other happen, as far as anyone can see, yet together they look like they mean something.
 
-My read: treat the coincidence part as arithmetic. Statisticians wrote in 1989 that four ordinary sources "account for much of the force of synchronicity". [1] Treat the psi part as a case study in how a flexible analysis can produce a publishable result from nothing, which the 2012 to 2025 replications showed in detail. [9, 10, 12]
+The most famous example comes from Carl Jung, the founder of a school of psychology called analytical psychology. A patient was telling him about a dream in which she was given a golden scarab, a kind of beetle, when he heard tapping at the window behind him. He opened it and caught a rose-chafer, the nearest thing to a golden scarab found in that part of the world. [3]
 
-The simulation link is None. A system that "tracks meaning" is a story that predicts the same events chance does, and I found no one who has tied it to a test. [21, 22]
+Jung coined a name for events like this, "synchronicity", in the late 1920s. [3] He proposed that alongside cause and effect there is a second way events can be linked, through their meaning, and called it "a hypothetical factor equal in rank to causality as a principle of explanation". [1, 3]
 
-## The theory
+He developed the idea with Wolfgang Pauli, a leading physicist, and in 1952 they published a book together. [3] Pauli had first gone to Jung for therapy, during a period of personal trouble, and kept a detailed journal of his dreams. [2] Pauli was known for savage put-downs of ideas he found foolish, yet he took this one seriously. [2] He did object to Jung's experiments involving astrology. [3]
 
-Carl Jung, founder of analytical psychology, coined "synchronicity" in the late 1920s for events that coincide in time, look meaningfully related, and have no discoverable causal link. [3] He developed it with the physicist Wolfgang Pauli, and the two published together in 1952. [3] Jung's own example is a patient telling him a dream about a golden scarab while a rose-chafer beetle tapped at the window. [3] He proposed an acausal connecting principle, "a hypothetical factor equal in rank to causality as a principle of explanation". [1]
+The weakness of synchronicity as a scientific idea is that nothing could count against it. A reviewer in *Physics World* called it "neither testable nor falsifiable", meaning that no observation could show it to be wrong. [2] Before deciding that a beetle at a window needs a new principle of nature, you'd want to know how often things like that should happen anyway.
 
-Two further claims ride on the same idea. One is that information can arrive without ordinary channels, so a trained "remote viewer" can describe a distant target. The US government funded that idea for over two decades, starting at the Stanford Research Institute in 1972. [5, 6] The other is Daryl Bem's 2011 claim that a future event can influence an earlier response, tested in nine experiments with more than 1,000 people. [7]
+## Why astonishing things are bound to happen
 
-Simulation fans add one more step. A Substack piece argues synchronicities "could be side effects of a system tracking your intentions or optimising for narrative coherence", like a game engine adapting to the player. [21] Another site calls such moments "scripted", as if reality followed narrative logic. [22] I'll call this the narrative-engine story.
+Suppose something so unlikely that it happens to one person in a million on any given day. In a country of 250 million people, you should expect about 250 of them today, and close to 100,000 in a year. [1] For each of those people it feels like a miracle. For someone counting the whole country it's an ordinary day.
 
-A further version says the simulation "reuses seeds", meaning the same random starting values come up again and make similar events repeat. That is not in either piece. I searched for it and found no source linking a reused random seed to meaningful coincidence, so I treat it as speculation and say more under Rabbit holes.
+The statisticians Persi Diaconis and Frederick Mosteller put this as a rule in 1989: with enough people and enough events, "almost any outrageous event is bound to occur". [1] It's often called the law of truly large numbers, though it's a nickname for an observation and not a theorem of mathematics. [20]
 
-## In plain words
+They gave a real case. A newspaper reported that a woman had won the New Jersey lottery twice and put the odds at 1 in 17 trillion. [1] That figure answers the question of one person buying exactly one ticket in each of two particular drawings. [1]
 
-Imagine a lottery that runs every day in every country. Nobody is surprised that someone, somewhere, wins twice. Now imagine you are that winner. From your seat it looks like a message. From the seat of the person counting all the tickets it looks like Tuesday.
+The better question is the chance that somebody, somewhere in the United States, wins a lottery twice, given that millions of people play and many buy lots of tickets. Over a seven-year stretch, the odds of that are better than even. [1]
 
-Psychic testing is closer to a fishing trip. If you can pick the bait, the spot and the hour after you see the catch, you will eventually pull something out. Preregistration means writing down the spot before you cast.
+A smaller version of the same surprise is called the birthday problem. In a room of just 23 people, it's about a 50-50 chance that two of them share a birthday. [1] That sounds wrong until you stop counting people and count pairs, because any two of them could be the match. The 23 people make 253 different pairs (23 × 22 ÷ 2).
 
-The picture breaks in one place. A lottery winner has no pattern in their win beyond the number. A coincidence people call meaningful usually has a story attached, and a story is the one thing a statistician can't count. That is why the narrative-engine story is so hard to test.
+![Twenty-three dots in a circle. Lines are drawn between every pair until the circle is filled with them, then one pair lights up as a match.](gli-3-birthday.svg "23 people make 253 pairs, so there are many chances for a match even though each pair's chance is small.")
 
-## Evidence for
+Now loosen what counts as a match. If birthdays a day apart are close enough, you need only 14 people for an even chance, and if within a week is close enough, you need only seven. [1]
 
-This is the best case that something odd is going on, strongest first. It isn't proof of a designed world.
+![Three rows of people: 23 for the same day, 14 for within a day, 7 for within a week.](gli-3-near.svg "The more near misses you accept as hits, the fewer people it takes to get one.")
 
-### The government's reviewers agreed the lab hits beat chance
+Real life is very loose about this. A dream of a golden scarab and a real beetle of a different kind still count as a hit, and so might a phone call "within the hour". Diaconis and Mosteller list this counting of near matches as one of four ordinary sources of coincidence, next to sheer large numbers. [1]
 
-The 1995 American Institutes for Research (AIR) draft says "a statistically significant laboratory effort has been demonstrated in the sense that hits occur more often than chance." [4] The statistician Jessica Utts wrote for the same review that "psychic functioning has been well established", that the effect was small to medium, and that similar results had come from other labs. [4] Raymond Hyman, the sceptic on the panel, called Utts's conclusion that ESP was proven "premature, to say the least", and said the findings had yet to be replicated independently. [6]
+The other two are hidden causes and the way minds work. [1] A hidden cause means the events were linked after all: you and your friend both saw the same news item about your old school, say, and it put you in each other's thoughts.
 
-### Bem's nine experiments
+As for minds, we notice and remember what stands out to us. [1] You remember the call that came as you were thinking of someone, and forget the hundreds of times you thought of someone and nothing happened. Memory can also be reshaped afterwards, which is a subject of its own, as in the case of [shared false memories](gli-1-mandela-effect.md).
 
-Bem's 2011 paper reported 9 experiments with more than 1,000 people, a mean effect size (d) of 0.22, and all but one significant. [7] Participants who scored high on "stimulus seeking" reached 0.43. [7] The designs were ordinary psychology tasks run backwards, such as recalling words before practising them. [7]
+Diaconis and Mosteller don't deny the experience. Coincidences "delight, confound, and amaze us", and some lead to real discoveries. [1] Their conclusion is that these four sources account for much of the force of synchronicity. [1] "Much" is not "all", and no sum can settle whether your particular phone call meant something.
 
-### A 90-experiment meta-analysis
+A claim that people have powers is different. If someone says a mind can pick up information that the senses can't, you can set up a test.
 
-In 2016 Bem and three co-authors pooled 90 experiments from 33 labs in 14 countries and reported an effect size of 0.09 and a combined result of "greater than 6 sigma". [11] They report that seven of eight tests found no sign that missing studies or selective reporting explained it. [11]
+## How you test for a psychic power
 
-### One odd result survived a retest
+The general name for these claimed powers is "psi": information or influence passing in ways that no known physics or biology explains. [7] It includes telepathy (mind to mind) and precognition (knowing something before it happens). [7, 11]
 
-In a 2025 follow-up with 26,483 participants, an unexpected result in the first study (hits slightly below chance, 49.48%) was re-tested in a second study and held (49.65%, p = 0.013). [13] The authors call that "a rare example in psi research" of an exploratory result confirmed by a pre-set protocol. [13]
+The basic test is a guessing game where you know exactly how well luck should do. If a picture is hidden behind one of two curtains, chosen at random, blind guessing should succeed 50% of the time. A lasting score well above that needs an explanation.
 
-### The experience of meaning is common
+The catch is that luck wobbles. Toss a coin 20 times and you might easily get 12 heads, which is 60%. Toss it thousands of times and the share settles much closer to 50%. So researchers ask how often pure luck would produce a score at least as lopsided as theirs. If the answer is less than about 1 time in 20, they customarily call the result "statistically significant".
 
-Jung's scarab case and the many similar stories are why the idea has lasted. [3] Diaconis and Mosteller don't deny the experience: coincidences "delight, confound, and amaze us", and some point to real discoveries. [1]
+That phrase only means "hard to get by luck alone, if the test was run properly". It doesn't say what caused the result. A faulty test, a clue leaking to the guesser or a generous way of counting could all do it, which is why other people repeating a test matters so much.
 
-## Evidence against
+## The government's remote viewers
 
-### The strictest test came back at chance
+The longest-running attempt to use psi was paid for by the US government. It started in 1972 at the Stanford Research Institute in California, ran for more than two decades, and was known by the end as Stargate. [5, 6] The claim being tested was "remote viewing": that a person can describe a distant place or object they have never seen. [4]
 
-The Transparent Psi Project repeated Bem's first experiment in ten labs with a design agreed in advance by backers and doubters of Bem's hypothesis. [12, 15] It found 49.89% correct guesses where Bem had 53.07% and chance is 50%. [12] That's 2,220 people and 37,836 trials, tested in person. [15] The authors' plain summary says the paradigm "is probably not useful for detecting ESP". [14]
+A typical laboratory trial worked like this. The "viewer" sketched and described a hidden target, often a photograph from *National Geographic*. A judge then got the description along with a set of pictures, usually five, only one of which was the real target, and ranked them by how well they matched. [4] With five pictures, luck puts the right one first 1 time in 5.
 
-### The first results used flexible analysis
+![Three steps: a viewer sketches an unseen target, a judge compares the sketch with five photos, and a hit is scored if the real target is ranked first.](gli-3-judge.svg "One common form of remote-viewing trial. The score comes from a judge's matching, so anything that helps the judge can raise it.")
 
-Wagenmakers and colleagues reanalysed Bem's data and found the analysis was "partly exploratory" and that the evidence for psi was "weak to nonexistent". [8] Ritchie's team notes that Bem's effect size shrank as the number of participants grew, which fits stopping a study when it looks good. [9] The 2011 "False-positive psychology" paper showed how such flexibility can make "anything" look significant. [18]
+In 1995 the CIA commissioned the American Institutes for Research to review the program. [4, 5] Two experts were picked to represent both sides: Jessica Utts, a statistics professor who had written favorably about psi, and Raymond Hyman, a psychology professor known as a skeptic. [4] Hyman had earlier investigated the performer Uri Geller for the government at Stanford and reported him a "complete fraud". [5] Utts was no pushover either, having co-written a 1992 critique calling another laboratory's remote-viewing experiments some of the poorest ESP work published in years. [6] (ESP, short for extrasensory perception, is another common name for this kind of power.)
 
-### Direct repeats failed, and journals didn't want them
+The review, which survives as a draft, agreed on one thing: in the laboratory, hits occurred more often than chance. [4] The two experts then parted ways.
 
-Ritchie, Wiseman and French ran three preregistered repeats of one experiment (150 people, p = .83). [9] Galak and colleagues ran seven more (3,289 people) and found the average effect "no different from 0". [10] Several journals turned down the Ritchie paper because it was a replication. [16]
+Utts wrote that "psychic functioning has been well established". The effect was small to medium, Utts said, similar results had come from other laboratories, and flaws in method couldn't explain them. [4] Hyman answered that calling ESP proven was "premature, to say the least", because the findings had not yet been replicated independently. [6]
 
-### The 90-experiment result is a weaker proof than it looks
+The review itself said it was unclear whether the hits came from a psychic ability or from something about the judges, the targets or the methods. Because the same viewers, the same judge and the same photographs were used together, their effects couldn't be separated. [4]
 
-My reasoning, from the paper's own table: the authors include Bem, and only 31 of the 90 are exact repeats, with 2,106 people in total. [11] The 38 modified repeats have an effect of 0.05. [11] A single large, preregistered, exact repeat is a cleaner test than a pile of varied ones, and that repeat found nothing. [12]
+That worry wasn't abstract. In early remote-viewing work, a judge who had already matched one location could mark it down for later descriptions, and clues such as how long a drive to a site took could help a viewer. [4] Critics of the original Stanford experiments also found that the transcripts given to judges contained hints about the order of the sessions. [6] Later work tried to close such holes. [4]
 
-### Coincidences are expected
+The question of usefulness had a clearer answer. The reports were "vague and ambiguous", and in no case had one been used to guide an intelligence operation. [4] The reviewers concluded that continuing was "not warranted", and the program was ended. [4, 5]
 
-Take a one-in-a-million coincidence. In a country of 250 million people it should happen about 250 times a day, and close to 100,000 times a year. [1] A newspaper's "1 in 17 trillion" double lottery winner was the right answer to the wrong question. Someone, somewhere in the US, winning twice in seven years was better than even odds. [1] Diaconis and Mosteller list four ordinary sources of coincidence: hidden cause, memory and perception, counting near matches, and large numbers. [1]
+So the popular summaries "the CIA proved it works" and "the CIA found it was all fake" are both wrong. It found an unexplained excess of hits in the lab and nothing a spy could use. To get further, someone would need a test that didn't depend on a judge's opinion at all.
 
-### Remote viewing never worked on the job
+## Bem's experiments: can the future reach backwards?
 
-The AIR draft says the viewing reports were "vague and ambiguous", and that in no case had they guided an intelligence operation. [4] Its authors conclude continued use "is not warranted". [4] Utts herself co-wrote a 1992 critique that called one remote-viewing lab's experiments "undoubtedly some of the poorest quality ESP experiments published in many years". [6]
+In 2011 Daryl Bem, a social psychologist at Cornell University, published such tests in a leading psychology journal: nine experiments with more than 1,000 people. [7, 16] His method was to take well-established psychology experiments and run them backwards, so that the person responded before the thing that was supposed to influence them had happened. [7]
 
-### Synchronicity can't be tested
+In the first, you sit at a computer showing two curtains. You're told a picture is behind one, and you click your guess. Only after that does the computer choose, at random, which side the picture is on. [12] So there is nothing to see or sense when you guess, and a score above 50% would mean that a future event was somehow affecting a present choice.
 
-A Physics World reviewer calls it "neither testable nor falsifiable". [2] Jung himself said the events were chance occurrences from a statistical point of view, and ran no empirical studies of them. [3]
+![Three steps: you pick a curtain, then the computer randomly chooses the winning side, then the curtain opens on a picture or a gray blank.](gli-3-curtains.svg "The order is the whole point: the answer doesn't exist yet when you make your guess.")
 
-## Existing studies
+Some of the hidden pictures were erotic and some weren't, and the effect showed up with the erotic ones. People guessed their position correctly 53.07% of the time, where luck gives 50%. [12]
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Diaconis and Mosteller [1] | 1989 | Statistical review of coincidence, with the birthday problem and a lottery case | Not a data study | Four ordinary principles account for much of the force of synchronicity | Not applicable |
-| Utts, Hyman and the AIR panel [4] | 1995 | Review of government lab work (SRI, SAIC) and of use in intelligence | Not given in the part I read | Lab effect above chance; cause unclear; no use for intelligence | Disputed: Utts says yes, Hyman says not independently [4, 6] |
-| Bem [7] | 2011 | Nine "time-reversed" experiments | More than 1,000 people | Mean d = 0.22, eight of nine significant | See the rows below |
-| Wagenmakers and others [8] | 2011 | Bayesian reanalysis of Bem's data | Bem's data | Evidence for psi "weak to nonexistent" | Not applicable |
-| Ritchie, Wiseman and French [9] | 2012 | Three preregistered repeats of one experiment | 150 | No effect, combined p = .83 | Is a replication |
-| Galak and others [10] | 2012 | Seven repeats of two experiments | 3,289 | Average d = 0.04 | Is a replication |
-| Bem, Tressoldi, Rabeyron and Duggan [11] | 2016 | Meta-analysis of 90 experiments, 33 labs | 12,406 people | g = 0.09, z above 6 | Authors include Bem; later repeat did not support it [12] |
-| Kekecs and co-authors [12, 14] | 2023 | Preregistered ten-lab repeat of Bem's first experiment, with outside auditors | 2,220 people, 37,836 trials [15] | 49.89% against Bem's 53.07% | Is a replication |
-| Walleczek and others [13] | 2025 | Three more studies with the same procedures | 26,483 people, 420,472 critical trials | Study 1 null; Study 2 slightly below chance and significant; Study 3 null | Study 3 did not repeat Study 2 |
-| Open Science Collaboration [19] | 2015 | 100 psychology studies repeated (context, not psi) | 100 studies | 36% of repeats were significant against 97% of originals | Not applicable |
+Another experiment turned a memory test around. You see a list of 48 words, then type as many as you can remember. After the test is over, the computer picks half the words at random and has you practice them. [9] Bem reported that people had already remembered more of the words they were later going to practice. [7, 9]
 
-Only the Ritchie, Galak, Kekecs and Walleczek rows are direct repeats of Bem's tasks. Nothing I found tests the narrative-engine idea itself.
+![Three steps: see 48 words, recall them, and only afterwards practice 24 chosen at random.](gli-3-recall.svg "Practice normally helps you remember. Here the practice comes after the memory test, so it shouldn't be able to help.")
 
-## What people get wrong
+Across all nine experiments, eight gave statistically significant results. [7] The average effect size, a measure of how big a difference is compared with the ordinary spread between people, was 0.22. [7] By the usual rule of thumb that's small. [4] It would still be astonishing, since it would mean causes can run backwards in time.
 
-The popular version on the left, and what the sources I opened say.
+Bem discussed the findings on television, including *The Colbert Report*. [16] Other psychologists faced an awkward choice. Either precognition was real, or the methods that their whole field relied on could produce convincing evidence for something that wasn't there.
 
-| The claim | What the source shows | Source |
-|---|---|---|
-| "The CIA proved remote viewing works." | The review found hits above chance in the lab, said it was unclear that the cause was paranormal, and ended the programme because the reports had no operational use. | AIR draft [4]; Wikipedia [5] |
-| "The CIA found it was all fake." | The same review did not say the lab effect was an artefact. It said the effect could come from the judges, the targets or the method, and that the sources were unknown. | AIR draft [4] |
-| "A one-in-a-trillion event can't be chance." | The famous double lottery win was the right answer to the wrong question. Across all players, a double winner somewhere was better than even odds in seven years. | Diaconis and Mosteller [1] |
-| "Jung and Pauli showed physics backs synchronicity." | Pauli took the idea seriously, but objected to Jung's astrology experiments, and Jung ran no empirical studies of synchronicity. | Wikipedia [3]; Physics World [2] |
-| "Bem's result was a fluke nobody could explain." | Critics gave specific reasons: partly exploratory analysis, one-sided p values, and effect sizes that shrank as samples grew. | Wagenmakers and others [8]; Ritchie and others [9] |
-| "Psi was replicated across 90 experiments." | The authors include Bem, only 31 of the 90 are exact repeats, and a later ten-lab exact repeat found 49.89%. | Bem and others [11]; Kekecs and others [12] |
-| "Scientists won't publish psi." | Bem's paper ran in a top journal and he went on The Colbert Report. The reverse complaint is also documented: several journals refused the Ritchie replication because it was a replication. | Wikipedia [16]; French [14] |
-| "A simulation would reuse random seeds, which explains coincidences." | I found no source making this claim. The two simulation pieces I read talk about narrative and tracking intent, not seeds. | [21, 22] |
+## How luck can look like a discovery
 
-## People and story
+A researcher analyzing an experiment has many small decisions to make. Which measurements count? Which people get excluded? Is the answer in all the pictures, or only one kind? When do you stop collecting data? Each choice can be reasonable on its own.
 
-Jung and Pauli met when Pauli, who by the 1930s was in personal and health trouble, went to Jung for therapy, and kept a detailed dream journal. [2] Jung was then developing synchronicity, and the two worked on it together into the 1950s. [2, 3] Pauli, known for brutal put-downs, took the idea seriously but objected to Jung's astrology work. [2, 3]
+The trouble starts when the choices are made after seeing the results. In 2011 three researchers showed, using computer simulations and real experiments, how this kind of freedom makes it unacceptably easy to get statistically significant evidence for something false. [18]
 
-Jessica Utts (statistics, UC Davis) and Raymond Hyman (psychology, University of Oregon) were chosen for the 1995 AIR panel to cover both sides of the question. [4] Hyman had been asked by a US defence research official to investigate the Israeli performer Uri Geller at SRI, and reported Geller a "complete fraud". [6] Utts co-wrote the 1992 critique of the PEAR lab. [6] So neither reviewer was a simple cheerleader or a simple sceptic.
+Stopping is the easiest one to picture. Suppose you check your score as you go, and you're free to end the study whenever it looks good. The chart below is a made-up run of pure coin guessing, picked to show the trap. The score drifts into the zone that looks like a real effect, then sinks back to 50% when the guessing continues.
 
-Daryl Bem is a Cornell social psychologist who published in a top journal and appeared on The Colbert Report. [14, 16] He told Slate in 2017 that he was "all for rigor, but I prefer other people do it". [16] Stuart Ritchie, Richard Wiseman and Chris French ran the first replication and had it turned down by several journals. [9, 16]
+![A line showing the share of correct guesses over 400 coin guesses. It climbs into a shaded significant zone after 72 guesses, then drifts back to about 50%.](gli-3-stopping.svg "A simulation with no psychic effect at all. Stopping at the high point would look like a finding. An illustration, not data from any study.")
 
-Zoltan Kekecs led the Transparent Psi Project, which was designed by a panel that included both backers and opponents of Bem's idea. [12] Patrizio Tressoldi and Dean Radin argued from inside parapsychology that the design was too strict or tested the wrong people. [15] The statistician Andrew Gelman declined an invitation to take part, saying preregistration would not fix small effects and poor measurement. [15]
+With 400 guesses there are a lot of moments where you could stop, and you only need one good one. [17] Nobody has to cheat on purpose. "Let's run a few more and see" or "that looks clear enough" will do it.
 
-## Existing media
+Critics pointed to specific signs of this in Bem's work. Eric-Jan Wagenmakers and colleagues found the analysis "partly exploratory", meaning that some of it was chosen while looking at the data. [8] Bem had also counted only departures in the predicted direction, which makes the standard luck calculation look stronger. [8, 9] When the team reanalyzed the numbers with a stricter method, the evidence for psi was "weak to nonexistent". [8]
 
-I haven't watched or read any of these. What I know about them comes from the pages I opened, which are not evidence.
+Others noticed that Bem's effects were smaller in the experiments with more people. That pattern is a warning sign of studies being stopped when they looked good, though it doesn't prove it happened. [9]
 
-The Men Who Stare at Goats (2009) is a satirical comedy film loosely based on a 2004 book by Jon Ronson, about attempts by the US military to use psychic powers. [23] Wikipedia says the film got mixed reviews. [23] Chris French's 2023 Skeptic article argues the Transparent Psi Project's null result drew almost no press coverage compared with Bem's original. [14] The Psi Encyclopedia entry covers the same project from the parapsychology side. [15]
+The cure is called preregistration. Before collecting any data, you publicly write down how many people you'll test, what you'll measure and how you'll analyze it. Then you can't move the target after seeing where the arrows landed.
 
-For the simulation angle, I found a Substack post and an essay on theillusion.net, both saying synchronicity may be a glitch or a clue. [21, 22] Neither cites a test.
+## Running Bem's experiments again
 
-Overdone, in my view: "the CIA spent 20 million dollars on psychics" as a punchline. [6] What I couldn't find is any piece that sets Utts and Hyman's disagreement beside the 2023 ten-lab result and the "four principles" of coincidence in one place. I haven't searched video sites.
+Stuart Ritchie, Richard Wiseman and Chris French took the memory experiment, which had given Bem's largest effect, and repeated it three times at three British universities. [9] They registered their plans in advance, used Bem's own software, and had spelling mistakes in the typed words corrected by people who didn't know which words had been practiced. [9]
 
-## What would prove it wrong
+With 150 people in total, there was no effect. [9] Publishing that was a struggle: several journals turned the paper down, on the grounds that it merely repeated an earlier study. [16]
 
-### Already tried
+A second group, led by Jeff Galak, ran seven repeats of Bem's memory experiments with 3,289 people. [10] Again they found nothing, and when they combined all the attempted repeats, the average effect was "no different from 0". [10]
 
-- Repeat Bem's first experiment under a design that backers and doubters sign off on in advance. Ten labs, 37,836 trials, 49.89%. [12, 15]
-- Repeat Bem's "recall" experiments with preregistration. Three attempts plus seven more, no effect. [9, 10]
-- Check the effect with a Bayesian reanalysis of the original data. The evidence came out "weak to nonexistent". [8]
-- Test remote viewing against real intelligence tasks. No report guided an operation. [4]
+A believer could answer that these repeats differed in some small way that mattered. The Transparent Psi Project, led by the psychologist Zoltan Kekecs, was built to remove that answer. Before any data came in, a panel of 29 experts, 15 who favored the psychic explanation and 14 who doubted it, reached agreement that the design was sound. [12]
 
-### Not yet run
+The team repeated the curtain experiment. The data went straight to a public repository as they were collected, outside auditors checked the work, and the analysis and the meaning of each possible result were fixed in advance. [12] Ten laboratories tested people in person between 2020 and 2022. [15]
 
-- Count first, then judge. Pre-register how "meaningful" will be scored, collect coincidence reports from a large group, and compare the count to what chance predicts from the group's size, as Diaconis and Mosteller's birthday models do. [My suggestion; [1] gives the maths.]
-- A double-blind, preregistered remote-viewing trial with independent judges, with one set of viewers, judges and targets per trial. The AIR draft says using the same viewers, judge and target photographs made it impossible to separate their effects. [My suggestion; [4] gives the problem.]
-- A simulation-specific test: if a "narrative engine" tracks meaning, it should make some events more meaningful than chance predicts, scored blind by people who didn't live them. [My suggestion. No such study exists.]
-- Another exploratory result confirmed by a preregistered protocol, like 2025 Study 2, followed by a third that holds. [13]
+If Bem was right, the hit rate should have come out above 50%. It was 49.89%, from 37,836 guesses by 2,115 people. [12] That result was 72 times more likely if the guesses were succeeding at random than if people were doing better than chance. [12]
 
-## Rabbit holes
+The authors concluded that the original result was probably produced by flaws in method or by chance, and that this kind of test is "probably not useful for detecting ESP effects if they exist". [14] They left room for an effect that is very rare, very small or dependent on conditions they hadn't captured. [15]
 
-- What would a seed-reuse model predict? My speculation: if a simulation reused random seeds, you'd expect repeats of the same random outcomes, not repeats of meaning. A coin that lands heads ten times is the same event whether you find it meaningful or not. I found no one who has worked this out.
-- If a simulation had a flawed random-number source, Bem-style tasks, where a computer picks the picture after the choice, would be the first place to see it. The 2023 result of 49.89% says no such flaw showed up there. [12]
-- 2025 Study 2 (49.65%, p = 0.013) still has no explanation. The authors say a false positive is the more plausible one. [13]
-- Physics World says Pauli thought synchronicity a credible way to explain paranormal phenomena "from entanglement to telepathy". [2] Compare with [PHY-3](phy-3-bell-tests.md) on what Bell tests show and [PHY-12](phy-12-tests.md) on tests of the simulation idea.
-- [GLI-1](gli-1-mandela-effect.md) covers shared false memories, which feed coincidence stories after the fact. [MND-8](mnd-8-near-death.md) covers another claim where people report an experience science can't yet check.
-- Hypothesis A, a language model driving a persona: models link things by meaning, as human pattern-finders do. See [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md). The link is my speculation.
+Some researchers who study psi objected. Patrizio Tressoldi argued that the study tested ordinary people in an ordinary state of mind, when better results come from selected people in special states. [15] Dean Radin argued that such tightly controlled procedures can themselves smother a delicate effect. [15] A statistician, Andrew Gelman, had declined to join for the opposite reason: preregistration couldn't rescue a project chasing a tiny, poorly measured effect. [15]
 
-## Content kit
+In 2025 a team led by Jan Walleczek, which included Kekecs, published three more rounds of the curtain test with 26,483 participants. [13] They also ran the machinery with no participants, to see whether the equipment itself was biased, and it gave only the expected chance results. [13]
 
-### 60-second script
+The first round found no precognition. On a second look, its hit rate was slightly below 50% (49.48%), which nobody had predicted. [13] So they wrote down that new prediction, tested it on fresh data, and it held: 49.65%, a result that luck alone would rarely produce. [13] A third round, larger still, got 50.07%. [13]
 
-Ever think of someone and then they call? Some people say that's the simulation talking.
+![A dot chart of hit rates. Bem's 53.07 percent stands well right of the 50 percent line, while the later large tests all sit within about half a point of it.](gli-3-results.svg "The curtain task in Bem's study and in the large later tests. Follow-up study 2 sat slightly below chance, and study 3 didn't repeat it.")
 
-In 1989 two Harvard statisticians worked out the maths. [1] If a coincidence happens to one person in a million each day, a country of 250 million sees about 250 a day. [1]
+The team called the second round a rare case in psi research of an unplanned finding surviving a planned retest. [13] Its source is still unidentified. Because it failed to appear the third time and no accepted theory predicts it, they judged a statistical false alarm the more plausible explanation. [13]
 
-Then there's psychic stuff. In 2011 a Cornell psychologist reported people guessing which curtain hid a picture 53% of the time. [7, 16] In 2023 ten labs, with the rules agreed in advance, found 49.89%. Chance is 50%. [12]
+Bem's case was one part of a wider shake-up in psychology. [17] In 2015 a large collaboration repeated 100 published psychology studies. While 97% of the originals had reported significant results, only 36% of the repeats did. [19]
 
-The CIA ran remote viewing for over two decades. [4, 5] Its 1995 review found hits above chance in the lab and no use in the field. [4]
+## The best case that something is still there
 
-Is a designed world sending messages? Nothing here needs one. That's a story, not a result.
+Defenders have a serious reply, and it rests on adding studies together. A meta-analysis pools many experiments to detect an effect too small for any one of them to show reliably.
 
-### Slide outline
+In 2016 Bem, Tressoldi and two colleagues pooled 90 experiments from 33 laboratories in 14 countries, covering 12,406 people. [11] They found a small effect, 0.09, that was far beyond what luck alone would produce. [11]
 
-1. Title over the two-dot chart
-2. The scarab story: Jung and Pauli [3]
-3. A one-in-a-million event, 250 times a day [1]
-4. The lottery double winner [1]
-5. Stargate: 1972 to 1995 [5, 6]
-6. Utts versus Hyman [4, 6]
-7. Bem 2011: nine experiments [7]
-8. The failed replications [9, 10]
-9. The ten-lab test: 49.89% [12]
-10. The 90-experiment meta-analysis and its limits [11]
-11. What psychology changed [17, 18, 19]
-12. Rating: Contested, simulation link None
+It doesn't all come from Bem. Leaving out his own experiments, attempts by others to repeat them still showed an effect of 0.06. [11] The 31 that copied his procedures exactly, with 2,106 people, showed 0.08. [11] The authors also checked for missing unsuccessful studies and for selective reporting, and seven of eight tests found no serious problem. [11]
 
-### Short quotes
+The case is weaker than "90 experiments" sounds, for two reasons. The pile mixes different kinds of test, including 38 altered versions of Bem's designs. The authors noted that preregistration was one newer safeguard they hadn't been able to apply, though they argued that exact copies, with procedures fixed beforehand, give much the same protection. [11] A pool can inherit whatever habits tilted the studies inside it, and statistical checks for those habits can miss some.
 
-Each is matched against its source by the page checker.
+The second reason is timing. The curtain task was the kind with the largest pooled effect. [11, 12] That is the one the Transparent Psi Project then tested under locked-down rules with far more trials, and the effect was gone. [12]
 
-> "almost any outrageous event is bound to occur" [1]
+Neither side of this has to claim the other is lying. The disagreement is about which you should trust more: many smaller, looser studies that lean the same way, or a few large, strict ones that don't. Most of the logic of preregistration favors the second.
 
-> "neither testable nor falsifiable" [2]
+## Where the designed world comes in
 
-> "vague and ambiguous" [4]
+The simulation hypothesis is the idea that our world, including us, is a computer simulation run by someone else. Some writers connect it to coincidences. One suggests synchronicities "could be side effects of a system tracking your intentions or optimising for narrative coherence", the way a video game adjusts itself to the player. [21] Another describes such moments as feeling "scripted", as though reality were following a story. [22]
 
-> "psychic functioning has been well established" [4]
+The strongest thing to be said for this is that a simulation could have any rules its makers liked, including one that nudges events to fit a person's life. Nothing in the failed psi tests rules that out. A simulated world has no particular need to contain psychic powers, so their absence doesn't count against simulation either.
 
-> "premature, to say the least" [6]
+But "could have" is all there is. To turn the story into a claim you could check, someone would need to say what makes an event meaningful, how often the system steps in, and how the result would differ from what large numbers, near matches and memory already produce. Neither piece says. [21, 22] A story that fits whatever happens predicts nothing, so no coincidence can be evidence for it.
 
-> "weak to nonexistent" [8]
+You could also imagine a simulation reusing its random "seeds", the starting numbers from which a computer generates a chance-like sequence, so that the sequence repeats. That would repeat the same random outcomes, though, and nothing about it would make them meaningful to anyone. There's no evidence of it.
 
-> "no different from 0" [10]
+Psi is linked to this only loosely. Had Bem's effect held up, it would have been a major puzzle for science, but it still wouldn't have told us that the cause was a computer.
 
-> "the paradigm used in the original study is probably not useful for detecting ESP" [14]
+A version of the idea could be tested. Suppose it says meaningful coincidences happen more often than chance allows. You would first write down how "meaningful" will be scored, then collect reports from a large group, have them scored by people who don't know the reporters, and compare the count with what chance predicts for a group that size. Working out that chance figure is the hard part, though the birthday-style models of Diaconis and Mosteller offer a start. [1] None of the research described above has run such a study on the narrative story, and even a positive result would still need to show why the excess points to a simulation. Other proposals for checking the broader hypothesis are [tests aimed at physics](phy-12-tests.md).
 
-> "side effects of a system tracking your intentions or optimising for narrative coherence" [21]
+## What we know, and what's still open
 
-### Visual ideas
+Astonishing coincidences are expected. With enough people, enough events and a forgiving idea of what counts as a match, they are guaranteed, and hidden causes and selective memory add more. [1] This doesn't prove that no coincidence has ever meant anything. It shows that the mere strangeness of one is no evidence that it did.
 
-- The two-dot chart at the top. Drawn for this project, so it's free to use.
-- A world map with 250 dots per day for a one-in-a-million event. Needs drawing; uses [1].
-- A timeline of Stargate from 1972 to 1995. Needs drawing; uses [5, 6].
-- A funnel for Bem's meta-analysis: 90 experiments, 69 independent, 31 exact repeats. Needs drawing; uses [11].
-- Journal figures and photos belong to their publishers. Ask before reusing.
+The psychic claims are in worse shape than their early headlines. Stargate's laboratory hits were never explained to both experts' satisfaction and were never useful. [4] Bem's results didn't survive strict repeats. [9, 10, 12] The pooled analysis and a few oddities, such as the below-chance round of 2025, are still argued over. [11, 13] No test can rule out an effect too tiny or too rare to detect, but that is a possibility and not a finding.
 
-## Sources and gaps
+As support for a designed world, these add up to nothing. Coincidences are what an undesigned world would produce too, the psi results don't stand firmly enough to need explaining, and the simulation story makes no prediction that would tell the two worlds apart. Your friend's phone call can still delight you. It just can't tell you what the world is made of.
 
-What I couldn't open or settle:
+The main studies, oldest first:
 
-- I didn't open Hyman's rejoinder or Utts's full report. The AIR draft text I fetched stopped after about 40 pages, so only Utts's abstract and the draft's own summary are used. Hyman's "premature, to say the least" comes from Wikipedia, which is secondary. The ics.uci.edu copies of both reports didn't open.
-- PubMed and the PLOS ONE page for Ritchie did not open. Bem 2011, Wagenmakers, Galak, Simmons and the Open Science Collaboration were read as abstracts through Europe PMC's search tool, so I haven't read their methods or full results. Ritchie was read in the full-text feed, in part.
-- The Bem 2016 meta-analysis was read in the full-text feed (abstract and one table), not in full. I haven't read the criticism of it, and I don't know whether it has been formally rebutted.
-- The 2025 Walleczek paper was read from the abstract in the full-text feed. The Kekecs 2023 paper's participant and trial counts come from the Psi Encyclopedia, not from the paper's abstract, and I didn't read its results section.
-- The Physics World review is partly behind a login. I read the free part only and haven't read Halpern's book or Jung's.
-- The "law of truly large numbers" is a colloquialism, not a theorem, and Wikipedia credits it to Diaconis and Mosteller. [20]
-- The Slate quote from Bem, the Colbert Report and the journal rejections come from Wikipedia, which cites other pages I didn't open.
-- I found nothing that ties reused random seeds to coincidence. I opened no film, book or video.
-- Status for 2026: I found no psi replication or meta-analysis newer than the 2025 paper. That could be a gap in my search.
+| Who | Year | What they did | What they found | Original or repeat? |
+|---|---|---|---|---|
+| Diaconis and Mosteller [1] | 1989 | Analyzed the mathematics of coincidences | Four ordinary sources account for much of their force | Analysis, not an experiment |
+| American Institutes for Research, with Utts and Hyman [4] | 1995 | Reviewed government remote-viewing work | More hits than chance in the lab, cause unclear, no use for spying | Review |
+| Bem [7] | 2011 | Nine backwards-in-time experiments | Eight showed significant effects | Original |
+| Wagenmakers and others [8] | 2011 | Reanalyzed Bem's numbers | Evidence "weak to nonexistent" | Reanalysis |
+| Ritchie, Wiseman and French [9] | 2012 | Three repeats of one memory experiment, 150 people | No effect | Repeat |
+| Galak and others [10] | 2012 | Seven repeats of the memory experiments, 3,289 people | No effect | Repeat |
+| Open Science Collaboration [19] | 2015 | Repeated 100 psychology studies (not about psi) | 36% of repeats significant, against 97% of originals | Repeat |
+| Bem, Tressoldi and others [11] | 2016 | Pooled 90 experiments | A small effect | Pooled analysis, includes Bem's own work |
+| Kekecs and others [12] | 2023 | Ten-lab repeat of the curtain experiment with rules agreed in advance | 49.89% where luck gives 50% | Repeat |
+| Walleczek and others [13] | 2025 | Three further rounds of the curtain experiment | No precognition; one below-chance result that didn't recur | Repeat, sharing an author with the 2023 project |
+
+## Sources
+
+Several papers, including Bem's 2011 report and the responses by Wagenmakers and Galak, were available only as summaries, and several of the longer ones were read in part. The 1995 government review is a draft, and Hyman's view comes here from an encyclopedia account of it.

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 345" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes opn-6-p1{0%{opacity:0}6%,96%{opacity:1}100%{opacity:0}}
+.opn-6-p1{animation:opn-6-p1 12s linear infinite}
+@keyframes opn-6-p2{0%,22%{opacity:0}28%,96%{opacity:1}100%{opacity:0}}
+.opn-6-p2{animation:opn-6-p2 12s linear infinite}
+@keyframes opn-6-p3{0%,44%{opacity:0}50%,96%{opacity:1}100%{opacity:0}}
+.opn-6-p3{animation:opn-6-p3 12s linear infinite}
+}</style>
+<text x="20" y="30" font-size="23" fill="#fff" text-anchor="start" font-weight="bold">Taking away entanglement between two regions</text>
+<g class="opn-6-p1"><path d="M45 150C45 90 110 80 150 105C190 80 255 90 255 150C255 210 190 220 150 195C110 220 45 210 45 150Z" fill="#2e2870" stroke="#c4bdf3" stroke-width="3"/><path d="M95 120Q150 132.0 205 120" fill="none" stroke="#ffc62e" stroke-width="3"/><path d="M95 132Q150 139.2 205 132" fill="none" stroke="#ffc62e" stroke-width="3"/><path d="M95 144Q150 146.4 205 144" fill="none" stroke="#ffc62e" stroke-width="3"/><path d="M95 156Q150 153.6 205 156" fill="none" stroke="#ffc62e" stroke-width="3"/><path d="M95 168Q150 160.8 205 168" fill="none" stroke="#ffc62e" stroke-width="3"/><path d="M95 180Q150 168.0 205 180" fill="none" stroke="#ffc62e" stroke-width="3"/><text x="150" y="260" font-size="20" fill="#ffc62e" text-anchor="middle" >lots of entanglement</text><text x="150" y="290" font-size="20" fill="#c4bdf3" text-anchor="middle" >one connected space</text></g>
+<g class="opn-6-p2"><path d="M330 150C330 95 395 90 420 130C435 145 465 145 480 130C505 90 570 95 570 150C570 205 505 210 480 170C465 155 435 155 420 170C395 210 330 205 330 150Z" fill="#2e2870" stroke="#c4bdf3" stroke-width="3"/><path d="M385 135Q450 148.0 515 135" fill="none" stroke="#ffc62e" stroke-width="3"/><path d="M385 165Q450 152.0 515 165" fill="none" stroke="#ffc62e" stroke-width="3"/><text x="450" y="260" font-size="20" fill="#ffc62e" text-anchor="middle" >much less</text><text x="450" y="290" font-size="20" fill="#c4bdf3" text-anchor="middle" >pulled apart, thin neck</text></g>
+<g class="opn-6-p3"><ellipse cx="672" cy="150" rx="48" ry="55" fill="#2e2870" stroke="#c4bdf3" stroke-width="3"/><ellipse cx="828" cy="150" rx="48" ry="55" fill="#2e2870" stroke="#c4bdf3" stroke-width="3"/><text x="750" y="260" font-size="20" fill="#ffc62e" text-anchor="middle" >none</text><text x="750" y="290" font-size="20" fill="#c4bdf3" text-anchor="middle" >pinched off</text></g>
+<text x="450" y="328" font-size="19" fill="#c4bdf3" text-anchor="middle" >Yellow threads stand for entanglement</text>
+</svg>

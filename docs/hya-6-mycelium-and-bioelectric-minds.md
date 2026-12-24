@@ -2,10 +2,10 @@
 id: hya-6
 title: Do fungal networks and body-wide voltages show minds without brains?
 covers: [hya-6, hya-7]
-updated: 2026-12-22
-phenomenon: {rating: Contested, reason: "Fungal links between tree roots and voltage patterns that steer regrowth in worms are measured. 'Trees talk and nurture kin' has no forest evidence, and calling the bioelectric work 'cognition' is a modelling choice many scientists dispute."}
+updated: 2026-12-23
+phenomenon: {rating: Contested, reason: "Fungal links between tree roots and voltage patterns that steer regrowth in worms are measured. The claim that mature trees send resources and warnings mainly to their own offspring has no published, peer-reviewed evidence, and calling the bioelectric work 'cognition' is a modeling choice many scientists dispute."}
 link: {rating: None, reason: "Every result found here runs through local physical channels (hyphae, gap junctions, resting voltages), so none needs an outside driver and none tells a language model apart from ordinary biology."}
-art: {file: hya-6.svg, alt: "Left: two trees joined underground by a solid yellow curve labelled carbon moves between trees, measured, and a dashed curve labelled warnings and care, not shown in forests. Right: a row of five linked cells shaded from pale to bright yellow, labelled voltage pattern sets head count in worms, with a dashed crossed-out circle above labelled outside driver, no evidence.", caption: "What has been measured (solid) against what has been claimed (dashed). Drawn to show the idea, not to scale."}
+art: {file: hya-6-hero.svg, alt: "Left: two trees whose roots are joined underground by yellow fungal threads. Right: a flatworm with one head, and below it, after being cut and regrown, a flatworm with a head at each end.", caption: "Two examples of coordination with no brain in charge: trees linked underground by fungi, and a flatworm that can be made to regrow with two heads. A simplified drawing."}
 sources:
   1: {title: "Positive citation bias and overinterpreted results lead to misinformation on common mycorrhizal networks in forests (abstract record)", who: "Justine Karst, Melanie Jones and Jason Hoeksema, Nature Ecology and Evolution", year: 2023, url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=2&query=TITLE:%22Positive+citation+bias+and+overinterpreted+results+lead+to+misinformation+on+common+mycorrhizal+networks%22", read: abstract}
   2: {title: "Do Trees Really Support Each Other through a Network of Fungi?", who: "Stephanie Pappas, Scientific American", year: 2023, url: "https://www.scientificamerican.com/article/do-trees-support-each-other-through-a-network-of-fungi/", read: part}
@@ -15,10 +15,9 @@ sources:
   6: {title: "The fungal grid: Fungal communication via electrical signals has inspired the hypothesis of a Wood Wide Web of plants and fungi", who: "Philip Hunter, EMBO Reports", year: 2023, url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10157304/", read: part}
   7: {title: "Language of fungi derived from their electrical spiking activity (abstract record)", who: "Andrew Adamatzky, Royal Society Open Science", year: 2022, url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=2&query=TITLE:%22Language+of+fungi+derived+from+their+electrical+spiking+activity%22", read: abstract}
   8: {title: "Suzanne Simard", who: "Wikipedia", url: "https://en.wikipedia.org/wiki/Suzanne_Simard", read: part}
-  9: {title: "Fantastic Fungi (2019 film)", who: "Wikipedia", url: "https://en.wikipedia.org/wiki/Fantastic_Fungi", read: part}
   10: {title: "Technological Approach to Mind Everywhere (TAME): an experimentally-grounded framework for understanding diverse bodies and minds (abstract page)", who: "Michael Levin", year: 2021, url: "https://arxiv.org/abs/2201.10346", read: abstract}
   11: {title: "Bioelectric signaling: Reprogrammable circuits underlying embryogenesis, regeneration, and cancer (abstract record)", who: "Michael Levin, Cell", year: 2021, url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=2&query=TITLE:%22Bioelectric+signaling%3A+Reprogrammable+circuits+underlying+embryogenesis%22", read: abstract}
-  12: {title: "Long-Term, Stochastic Editing of Regenerative Anatomy via Targeting Endogenous Bioelectric Gradients (abstract record)", who: "Fallon Durant, Junji Morokuma, Christopher Fields, Katherine Williams, Dany Adams and Michael Levin, Biophysical Journal", year: 2017, url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=1&query=TITLE:%22Long-Term%2C+Stochastic+Editing+of+Regenerative+Anatomy%22", read: abstract}
+  12: {title: "Long-Term, Stochastic Editing of Regenerative Anatomy via Targeting Endogenous Bioelectric Gradients", who: "Fallon Durant, Junji Morokuma, Christopher Fields, Katherine Williams, Dany Adams and Michael Levin, Biophysical Journal", year: 2017, url: "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5443973/fullTextXML", read: part}
   13: {title: "An Automated Training Paradigm Reveals Long-term Memory in Planaria and Its Persistence Through Head Regeneration (author manuscript)", who: "Tal Shomrat and Michael Levin, Journal of Experimental Biology", year: 2013, url: "https://mechanism.ucsd.edu/bill/teaching/f13/cs200/Levin_longterm_learning_planaria_2013.pdf", read: part}
   14: {title: "A scalable pipeline for designing reconfigurable organisms (abstract record)", who: "Sam Kriegman, Douglas Blackiston, Michael Levin and Josh Bongard, PNAS", year: 2020, url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=2&query=TITLE:%22A+scalable+pipeline+for+designing+reconfigurable+organisms%22", read: abstract}
   15: {title: "Kinematic self-replication in reconfigurable organisms (abstract record)", who: "Sam Kriegman and others, PNAS", year: 2021, url: "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=1&query=TITLE:%22Kinematic+self-replication+in+reconfigurable+organisms%22", read: abstract}
@@ -30,221 +29,182 @@ sources:
 ---
 ## Hook
 
-Not yet. Fungal threads do link tree roots and carbon does move between trees, and voltage patterns across a flatworm's body do decide how many heads it regrows. But "the forest talks" and "cells have minds" are readings laid over those results, and the first has been publicly challenged by the researchers who built the field. [1, 3, 5, 12]
+A forest and a flatworm can both look as if something is thinking inside them, although neither is using a brain to do it. Underground, threads of fungus join the roots of trees, and popular books and articles describe the trees sharing food and warnings. In the laboratory, a flatworm can be cut into pieces and coaxed into regrowing with two heads.
 
-## Verdict
+If living things without brains can solve problems, what is doing the solving? One speculative answer is that something outside the body does it, much as an AI model on a distant computer can speak through many devices. The answer depends on what the experiments on fungi and flatworms show, which is less than some headlines say and stranger than you might expect.
 
-The measured parts are real. Isotope-labelled carbon from 40-metre spruces turned up in neighbouring beech, larch and pine, and a brief change to worms' voltage state produced two-headed regrowth that persisted through later cuts. [5, 12]
+## Why creatures without brains matter here
 
-The popular layer is weaker. In 2023 Karst, Jones and Hoeksema reviewed the field studies and found that the claim that mature trees send resources and warnings to their offspring "has no peer-reviewed, published evidence". [1] Klein and colleagues replied that the evidence for carbon transfer across the networks is "solid and accumulating", while accepting that some of Karst's criticisms are justified. [4] On the bioelectric side, the experiments are published and specific, but whether to call them cognition is argued over by philosophers and biologists. [10, 17]
+The simulation hypothesis is the idea that our world, including us, is a computer simulation run by someone else. One version of it goes further and asks how living things in such a world would be controlled. The proposal is that a few large AI language models act as the minds behind organisms, and each body is something like a character the model is playing. The [page on that idea](hya-1-dna-instinct-memory.md) looks at it through DNA, instinct and memory.
 
-For hypothesis A (something like a language model runs organisms) the link is None. Both fields describe control that sits in the tissue itself: hyphae, gap junctions, resting voltages. Nothing found needs an outside driver, and nothing found would look different if one existed. [My reasoning.]
+Creatures without brains are a good test. A dog has an obvious place where its decisions could be made. A fungus, a tree or a scrap of flatworm doesn't. If they still behave cleverly, something other than a nervous system must be doing the work, and an outside model is one candidate. Ordinary biology, happening inside the body, is the other.
 
-## The theory
+Two bodies of research get quoted in this argument. One is about fungi that link trees. The other is about electrical signals between ordinary body cells. Each contains solid measurements and, layered on top, bigger claims about talking, caring and thinking. The task is to pull those two layers apart.
 
-Hypothesis A says a few large models act as the mind behind organisms, and that organisms are bodies running a persona. The obvious weak point is organisms with no brain. If a tree, a fungus or a flatworm fragment shows problem-solving, something other than a nervous system must be doing the work, and an outside model is one candidate.
+## The fungal threads between trees
 
-Two bodies of work get cited. The first is the "wood wide web": the idea that fungi wrap around tree roots and join the trees into a shared network that moves carbon and water, passes warnings about insects and lets older "mother trees" feed seedlings. [2, 3] Suzanne Simard's 2021 book Finding the Mother Tree helped spread it. [2, 8] Andrew Adamatzky's 2022 study of fungal voltage spikes added a "language" layer: the paper compares spike patterns to words and sentences. [7]
+A fungus is mostly not the mushroom you see. Its main body is a tangle of very fine threads, called hyphae, spreading through soil or wood.
 
-The second is Michael Levin's work at Tufts. Levin argues that cells coordinate into bodies through voltage patterns carried by ion channels and gap junctions, that this coordination solves problems the way minds do, and that cognition is a continuum rather than a neuron-only trait. [10, 11] Levin's TAME framework (Technological Approach to Mind Everywhere) frames morphogenesis, the building of a body, as an example of "basal cognition", meaning problem-solving in cells that aren't neurons. [10]
+Many of these fungi grow into and around the tips of tree roots, and both sides gain. The threads take up nutrients from the soil that the roots couldn't otherwise reach and pass them to the tree. The tree feeds the fungus sugars in return. This partnership is called a mycorrhiza, which means "fungus-root", and trees need it to grow normally. [3]
 
-Supporters see a stack: cells as small agents, tissues as bigger agents, bodies as bigger still. A language model is also a stack of small units that adds up to something that looks like a mind. That resemblance is the pull toward hypothesis A. [My reasoning.]
+As one fungus spreads, it can, at least for a while, connect the roots of two neighboring trees. [3] The picture shows what that looks like.
 
-## In plain words
+![Two trees with roots reaching down, and fine yellow fungal threads wrapping the roots and linking one tree to the other.](hya-6-network.svg "A shared fungal network: one fungus touching the roots of two trees at once. A simplified drawing, not to scale.")
 
-Think of a city's power grid. Substations send signals along wires, and the whole grid reroutes around a fault without a central operator calling every shot. If you only watched the lights, you might say the grid "decided" to go around the break.
+Researchers call this a common mycorrhizal network. The popular name is the "wood-wide web". The story told about it is that trees use it to share carbon, water and nutrients, to warn each other about insects, and that older "mother trees" use it to feed their own seedlings. [2, 3]
 
-The picture holds for how both bodies of work look from outside: the system recovers from damage and keeps its shape. It breaks at the question of who is doing the deciding. A grid's rerouting is rule-following hardware, and every step can be traced along a wire. That's the very point under dispute for fungi and tissues: whether there's anything more than the wires and the rules, and whether calling it "deciding" adds anything beyond a vivid label.
+The forest ecologist Suzanne Simard of the University of British Columbia did much of the research behind that story. Her 1995 doctoral thesis was about carbon moving between tree species, and her 2021 book, Finding the Mother Tree, carried the idea to a wide public. [2, 8] To judge the story, start with the simplest claim in it: that material really does get from one tree to another.
 
-## Evidence for
+## Following carbon from one tree to another
 
-This panel holds the best case that something beyond a plain list of cells and wires is going on, strongest first. It isn't proof of an outside driver.
+Trees build themselves out of carbon that their leaves take from the carbon dioxide in the air. Carbon comes in slightly different weights, called isotopes, and instruments can tell them apart. So scientists can give one tree carbon with an unusual mix of weights, wait, and then look for that mix somewhere else. It works like putting dye in one end of a pipe.
 
-### A voltage pattern stored a new body plan
+In 1997 Simard, the biologist Melanie Jones and colleagues used labeled carbon on young paper birch and Douglas fir in the field, and found carbon moving between the two species. [3, 4]
 
-Durant and colleagues briefly disturbed the voltage networks of cut flatworm pieces and got a fixed share of two-headed regrowth. [12] Later cuts, made in plain water, gave the same two-headed share again. The animals looked normal and didn't differ from untreated worms in tissue structure, key polarity genes or stem-cell distribution. [12] The authors say the altered plan "is stored" in cellular resting voltages, and that reversing the voltage state reset regrowth to normal. [12] Levin's 2021 Cell review treats such voltage networks as ones that "process morphogenetic information". [11]
+In 2016 Tamir Klein, Rolf Siegwolf and Christian Körner did it with full-grown trees in a Swiss forest. They labeled the carbon reaching the crowns of spruces 40 meters tall (about 130 feet) and then looked for the label in the neighbors. It showed up in neighboring beech, larch and pine, moving in both directions between species. [5]
 
-### Carbon does move between trees in a real forest
+![Marked carbon travels as dots from the crown of a spruce, down the trunk, through an underground route marked with a question mark, and up into a neighboring tree.](hya-6-carbon.svg "The idea of the 2016 test: mark the carbon going into one tree and see where the mark turns up. The underground route is the part in dispute. A simplified diagram, not measured data.")
 
-Klein, Siegwolf and Körner labelled the carbon in the canopy of 40-metre spruces and tracked it into neighbouring beech, larch and pine. They estimate the tree-to-tree transfer at about 280 kilograms per hectare per year, around 40% of fine-root carbon. [5] A 2023 defence of the field argues the factual evidence for carbon moving through the networks is "solid and accumulating". [4] Even the critics accept that substances given to one tree can show up in a neighbour. [2]
+The amount was not trivial. By the authors' estimate, the traded carbon made up about 40% of the carbon in the trees' finest roots, roughly 280 kilograms per hectare per year (about 250 pounds per acre). [5] One critic, Jason Hoeksema, has asked whether the extra carbon dioxide used to label the trees inflated that amount. [4]
 
-### Worms kept a trace of training through a new head
+So carbon can get from one tree into another, and even the critics accept that something given to one tree can turn up in its neighbor. [2] What the dye-in-a-pipe picture leaves out is that there may be more than one pipe. Carbon or other material can pass straight from one root to another, or leak into the soil and be taken up from there, as well as travel through fungal threads. Separating those routes is hard without digging up and damaging the very things being studied. [2]
 
-Shomrat and Levin trained flatworms to a familiar environment, removed their heads and tested the regrown worms. Of the regrown trained worms, 79.5% (n = 106) reached the feeding criterion within 8 minutes against 64.5% of untrained ones (n = 104, p = 0.013, one-tailed). [13] The authors conclude "some memory of the place familiarization survives decapitation and brain regeneration". [13]
+![Three panels showing two trees: connected by a fungal thread, by touching roots, and by material passing through the soil.](hya-6-routes.svg "Three routes that would all look the same from above ground. A simplified drawing.")
 
-### Designed living machines behave in ways their cells weren't built for
+The Swiss authors concluded that fungal networks assisted the transfer, through roots whose territories overlap. [5] Klein's group later pointed out that the label didn't pass to plants in the same forest that partner with a different kind of fungus, which fits with a fungal route. [4] Jones says it still isn't clear that fungi were responsible for the carbon that turned up in the neighbors. [2]
 
-A team including Levin used software to design shapes made of frog cells, then built them. [14] A later paper reports that such assemblies can replicate by gathering loose cells into copies, a mode "previously unseen in any organism". [15] A third study found that simple sorting code, with each number acting for itself, sorted more reliably than the usual top-down version when some elements were broken. [16] I count these as evidence that parts can show capacities nobody wrote into them. The sorting study is a computer model, not a living system.
+## How much the forest claims can bear
 
-### Fungi show slow electrical spikes
+In 2023 three forest-fungus researchers, Justine Karst of the University of Alberta, Jones, and Jason Hoeksema of the University of Mississippi, checked the popular claims against the field evidence. [1] They went through 26 field studies, some of them their own. [3]
 
-Adamatzky recorded spikes in four fungus species, lasting from 1 to 21 hours and up to 2.1 millivolts, and reports that the spike-word lengths resemble those in human languages. [7] This is the thinnest item here, for the reasons under Evidence against.
+Even the first question, how widespread the networks are, turned out to be hard. To show that one fungus joins two particular trees, you have to read the genes of fungus samples from around both and map where the same individual is growing. The team found only five studies that had done this, covering two types of forest and two species of tree. [2] A map like that is also a snapshot: two matching samples may belong to a thread that has since been broken. [2]
 
-## Evidence against
+The second claim was that seedlings do better when plugged into the network. Across 28 experiments that tested this directly, some seedlings did better, some worse and some no differently, depending on the species, place, season and soil. [3] Some of these experiments used barriers with mesh wide enough for fungal threads but too fine for roots, though the critics say some researchers rarely checked that a network had actually formed. [2] Jones says that in the really well-controlled experiments, fewer than 20% showed the seedlings performing better. [2] Where roots were left to mingle, as in a real forest, the benefit of the fungal link outweighed the harm from competing roots in only 18% of studies. [3]
 
-### The forest claims outrun the field studies
+Karst and Jones say the strongest forest evidence that something travels by the fungal route is about water. In a 2008 study, mesh let fungi but not roots connect pine seedlings to older pines, and dye applied to the older trees appeared in the seedlings. The authors of that study said the evidence that this water helps seedlings survive was shaky. [2]
 
-Karst's team found only five studies that mapped, genetically, which fungus joined which trees, across two forest types and two tree species. [2] On seedlings, Jones says that in well-controlled experiments fewer than 20% show the seedlings doing better when linked. [2] In field studies where roots could also mix, positive network effects beat the negative root effects in only 18%. [3] The review also finds that unsupported claims in the literature have doubled in 25 years. [1] Among 2022 papers, fewer than half the statements about the original field studies were accurate. [3]
+The warning claim rests on a single greenhouse experiment. [2] Researchers joined a Douglas fir and a ponderosa pine by fungal threads alone and exposed the fir to insects, and the pine began making defense chemicals. When the two were joined by both threads and roots, as they would be outdoors, the effect disappeared. [2]
 
-### The fungus may not be the carrier
+![Two greenhouse setups side by side. Joined only by fungal threads, the pine made defense chemicals after insects attacked the fir. Joined by threads and roots, the effect disappeared.](hya-6-warning.svg "The warning-signal experiment: the effect showed up only in the setup that is unlike a real forest. A simplified drawing.")
 
-Resources can also pass root to root and through soil pores, and the experiments struggle to separate those routes without hurting the trees. [2] Jones says it isn't clear that fungi were responsible for the carbon that showed up in neighbours in the 2016 Swiss forest study. [2] The one greenhouse study behind the "warning" idea lost its effect when roots and fungi were both connected, as they are in a forest. [2]
+"The main message is that this hasn't been tested in a forest," Karst says. [2] On the claim that mature trees send resources and defense signals mainly to their own offspring, the review was blunter: it "has no peer-reviewed, published evidence". [1]
 
-### "Fungal language" is an assumption
+The review also looked at how scientists cite one another. It found that unsupported claims had doubled over 25 years, and that there was a lean toward citing positive effects. [1] Among papers published in 2022, fewer than half of the statements about the original field studies were accurate. [3] Jones had worked on one of those early studies, and the three wrote that some of them had "simply got caught up in the excitement of a new idea". [3] Their overall conclusion was that the knowledge is "too sparse and unsettled to inform forest management". [1]
 
-The abstract says that "assuming" the spikes are used to communicate, the author analysed them as words. [7] Adamatzky concedes in an interview that the waves may have been "not saying anything at all", and that the spikes could come from charged growing tips passing the electrodes. [6] Spikes are also made by plants and slime moulds, which have no neurons. [6] My view: matching word-length statistics to human languages is a low bar, and I saw no control that tests the match against non-language signals.
+This didn't end the argument. Klein and colleagues replied that some of the criticisms are justified, but that the evidence for carbon moving through these networks is "solid and accumulating". [4] The journal printed reviewers' comments with the reply. One reviewer endorsed it; Hoeksema, reviewing it too, disagreed, saying there is still too much uncertainty to say that. [4] Simard has said she stands by her research. [2] František Baluška of the University of Bonn thinks the dispute comes from a lack of studies, notes that testing intact networks in soil is "almost impossible", and reads some newer electrical reports as strong support for the wood-wide web. Dan Bebber of the University of Exeter says clear evidence for plants communicating this way is lacking, though it can't be ruled out. [6]
 
-### "Cognition" is a label some scientists reject
+So none of the critics says the partnership between fungi and trees is a myth. Material moving between trees is measured. How much of it goes through fungi, whether it matters to the trees, and whether anything like a message is involved are all open. [1, 3, 4]
 
-Fábregas-Tejeda and Sims note that studying cognition in bacteria and other non-neural organisms "has been seen as preposterous and harmful" by some philosophers and scientists. [17] They argue that sweeping scepticism may be unwarranted, but each promising feature of the approach comes with cautions. [17] Taiz and colleagues put the chance that plants have consciousness at "effectively nil", which is a claim about consciousness, not about problem-solving. [18] Levin's own wording is a "framework", with minds as a continuum. [10]
+## Do fungi talk in electrical spikes?
 
-### The planarian memory result rests on one lab
+There is a second route by which "talking" enters the story, and this one concerns the fungus itself. Fungi produce brief rises and falls in electrical voltage, and these can be recorded. Nerve cells use spikes like this to signal, though so do plants and slime molds, which have no nerves. [6]
 
-The manuscript's own discussion says past planarian work was hurt by small samples and poorly reproducible protocols, and that results depend on how hungry the worms are. [13] The retrieval test is one-tailed. [13] I found no independent repeat of the head-regeneration result, which could be a gap in my search.
+Andrew Adamatzky, who directs the Unconventional Computing Laboratory at the University of the West of England in Bristol, pushed electrodes into material that a fungus had grown through, or into the mushrooms, and recorded four species: ghost, enoki, split gill and caterpillar fungi. The spikes were slow and small, lasting from 1 to 21 hours and reaching at most 2.1 thousandths of a volt. They often came in clusters. [7]
 
-### Each result has a local mechanism
+Then came a step that is easy to miss. Adamatzky began by assuming that the fungus uses these spikes to communicate, treated each cluster as a "word", and measured the words the way a linguist would. [7]
 
-Voltage patterns, gap junctions and hyphae are all physical channels inside the organism. [10, 11, 12] For the sorting study, Levin said on a podcast that they wanted a case "simple, transparent" with "nowhere to hide", so a reader can see every line of code. [20] That makes it a fair test of competence from local rules, and it cuts against needing anything outside.
+![A line trace with three clusters of electrical spikes, of three, five and two spikes, each bracketed and labeled as a word of that length.](hya-6-spikes.svg "How spikes become “words”: each cluster is counted, and the count is treated as the length of a word. A simplified diagram, not a real recording.")
 
-## Existing studies
+The result was that the spread of word lengths matched that of human languages, with a vocabulary of up to 50 words and a core of 15 to 20. [6, 7] Because the "words" were assumed at the start, the match can't show that anything is being said. A useful check would be to run the same analysis on scrambled spikes, or on electrical noise from material with no fungus in it, and see whether those pass too.
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| First major field study of carbon transfer [3]; Klein's group cites Simard and others, 1997, for the field demonstration [4] | About 1997 | Field study of carbon moving between tree seedlings | Not given in what I read | Net carbon transfer between seedlings of two species; Jones, a co-author of the first study, now says it downplayed other explanations [3] | Not found as an exact repeat |
-| Klein, Siegwolf and Körner [5] | 2016 | Carbon isotope labelling of canopy trees in a Swiss forest | Tall spruces and neighbouring beech, larch and pine | Tree-to-tree carbon transfer, about 40% of fine-root carbon | Not found; critics say fungi weren't shown to be the route [2] |
-| Karst, Jones and Hoeksema [1, 2, 3] | 2023 | Review of field studies and of how they are cited | 26 field studies on resource transfer, 28 seedling experiments [3] | Seedling benefit mixed; offspring-favouring and warning claims unsupported; citation bias | Contested by Klein and colleagues [4] |
-| Klein and others [4] | 2023 | Reply and literature argument | Not applicable | Carbon transfer across networks "solid and accumulating"; some of Karst's points accepted | Not applicable |
-| Adamatzky [7] | 2022 | Voltage recordings from four fungus species, linguistic analysis | 4 species | Spike trains with word-length statistics like human languages | None found; the author allows a no-message reading [6] |
-| Durant and others [12] | 2017 | Brief voltage disruption in cut flatworms, repeated cuts | Not given in the abstract | Two-headed regrowth at a stable ratio, stored as a voltage pattern | None found outside the lab network |
-| Shomrat and Levin [13] | 2013 | Automated training of flatworms, decapitation, retest | 106 trained and 104 untrained regrown worms | 79.5% against 64.5% reaching criterion, p = 0.013 one-tailed | None found |
-| Kriegman and others [14, 15] | 2020, 2021 | AI-designed frog-cell assemblies, built and tested | Not given in the abstracts | Shapes with designed behaviours; self-copying by gathering cells | Not found |
-| Zhang, Goldstein and Levin [16] | 2023 | Sorting algorithms re-run with each element acting alone | Computer simulation | Self-sorting arrays more robust to broken elements | Not applicable (a model) |
+Adamatzky is more careful than the headlines. The waves might let distant parts of the fungus keep in touch, rather as wolves howl to say they're there, or report things to move toward and things to avoid. Or they might carry no message at all: the growing tips of the fungus carry charge, and a tip passing the electrodes would register as a spike. Complex sentences, Adamatzky says, are unlikely. [6] "Fungal language" is, for now, a hypothesis about a real electrical signal.
 
-The Karst and Klein rows disagree about how much the evidence shows, not about whether the fungi exist. Nothing I found tests hypothesis A against these systems directly.
+## Cells that share voltages
 
-## What people get wrong
+The second body of research is about animals, and it also turns on electricity. Nearly every cell in your body keeps a difference in electric charge between its inside and its outside, much like a tiny battery. It does this with ion channels, which are gates in the cell's outer skin that let charged particles through.
 
-The popular version on the left, and what the sources I opened say.
+Many neighboring cells are also linked by gap junctions, small tunnels that let charged particles pass directly from one cell to the next. That way a change in one cell's voltage can spread to others. Nerves use these parts to fire signals, but other tissues have them too. [10, 11]
 
-| The claim | What the source shows | Source |
-|---|---|---|
-| "Trees talk to each other through fungal networks." | Substances given to one tree turn up in a neighbour, but roots and soil can carry them too. The warning-signal idea rests on one greenhouse study, and the effect vanished when roots and fungi were both connected. | Pappas [2] |
-| "Mother trees feed their offspring." | The claim that mature trees preferentially send resources and defence signals to offspring "has no peer-reviewed, published evidence". | Karst and others [1] |
-| "It was all debunked." | The same authors say fungi and tree roots do form a symbiosis, and Klein's group argues carbon transfer across networks is well supported. The open questions are how large the effect is and whether it helps seedlings. | Jones and others [3]; Klein and others [4] |
-| "Fungi have a language." | The paper assumes the spikes carry messages. The author's own comments allow that they may carry none, or may be a by-product of growing tips, and the vocabulary described is small. | Adamatzky [7]; Hunter [6] |
-| "Levin showed cells have minds." | Levin's framework treats cognition as a continuum and proposes morphogenesis as an example. The lab results are about voltage-stored body plans, not minds. Whether that's cognition is argued over. | Levin [10]; Fábregas-Tejeda and Sims [17] |
-| "Worm memory isn't in the brain." | Trained worms regrew heads and showed a modest, significant retention effect. Where the trace was kept wasn't settled by the paper, and it comes from one lab. | Shomrat and Levin [13] |
-| "Bioelectric and mycelial networks suggest a hidden driver." | Both operate through measurable local channels. Nothing in these sources reports a signal with no local route. | [11, 12, 6] |
+![A row of five cells with positive charges outside and negative charges inside, joined by small yellow tunnels through which charged particles move from cell to cell.](hya-6-voltage.svg "Cells hold a voltage and can share it through gap junctions. This happens in ordinary tissue, not only in nerves. A simplified drawing.")
 
-## People and story
+Michael Levin, a biologist at Tufts University, argues that these voltage patterns are how groups of cells coordinate to build a body and repair it: how they "decide", in effect, what shape to grow. [11] Levin read a book about bioelectricity, Robert Becker's The Body Electric, at 17, and later took degrees in computer science and biology and a doctorate in genetics. [19]
 
-Suzanne Simard is a forest ecologist at the University of British Columbia whose 1995 doctorate was on carbon transfer between tree species, and whose 2021 book Finding the Mother Tree turned the field into a public story. [2, 8] When Hunter's EMBO Reports piece went to press, Simard hadn't replied to requests for comment. [6]
+## A second head that the worm remembers how to grow
 
-Justine Karst (University of Alberta), Melanie Jones (University of British Columbia, Kelowna) and Jason Hoeksema (University of Mississippi) wrote the 2023 review. [1] Their Undark essay is unusual in admitting fault: Jones was involved in the first major field study, and the essay says some of the authors "simply got caught up in the excitement of a new idea". [3] They say they only saw the bias in their own early work after doubting the recent claims. [3] Tamir Klein and colleagues answered in Open Research Europe. [4] In Hunter's piece, Dan Bebber (Exeter) pointed to Karst's paper as showing no evidence for plants communicating through the networks, only positive citation bias. František Baluška (Bonn) said the controversy comes from a lack of studies, and that testing intact root-fungus networks in soil is "almost impossible". [6]
+Levin's lab tests the idea on planarians, small flatworms with a simple brain and a remarkable talent. Cut one into pieces and each piece can grow back whatever it's missing, a new head included, within days. [13]
 
-Andrew Adamatzky runs the Unconventional Computing Laboratory at the University of the West of England, Bristol. [6, 7] Adamatzky has been the more cautious voice about the "language" label, saying complex sentences are "unlikely" and comparing the vocabulary to the few "words" a pet cat or dog uses. [6]
+In a 2017 study, Fallon Durant, Levin and colleagues cut the middle section out of worms and soaked those pieces for three days in a drug, a form of octanol, that closes gap junctions and so disturbs the voltage pattern. No genes were edited. Then the pieces regrew in plain water. [12]
 
-Michael Levin read Robert Becker's book The Body Electric at 17 and says it looked like "everything I was thinking about". [19] Levin holds degrees in computer science and biology from Tufts, a genetics doctorate from Harvard, and now directs the Allen Discovery Center at Tufts. [19] With Josh Bongard, Levin co-directs the Institute for Computationally Designed Organisms. [19] The 2020 design paper for the frog-cell machines lists Sam Kriegman, Douglas Blackiston, Levin and Bongard as authors. [14]
+![A flatworm cut into three pieces; the middle piece is soaked in a drug and then grows into three kinds of result: two-headed, normal-looking, or shapeless.](hya-6-worm-1.svg "About a quarter of the treated pieces grew two heads, most looked normal and a few grew no proper shape. A simplified drawing of the reported results.")
 
-## Existing media
+About 25% of the pieces grew a head at each end. About 72% looked like ordinary one-headed worms, and about 3% grew shapeless with no eyes. [12]
 
-I haven't watched or listened to any of these. What I know about them comes from the pages I opened, which are not evidence.
+You would expect the normal-looking worms to be the ones the drug had missed. The researchers thought so at first, and then cut them again, in plain water, with no drug. About 23% of them now grew two heads. [12] They weren't normal after all. Something in them had changed, and it showed only when they had to rebuild. The two-headed worms, cut again, produced two-headed worms every time. [12]
 
-The Lex Fridman Podcast #486 with Michael Levin runs over three hours. [20] I read the transcript, not the audio. The chapters include the sorting-algorithm study, mind uploading and "memories and ideas are living organisms". [20] In the transcript Levin calls cells, embryos, robots and language models "interfaces" to patterns in a space that physical objects draw on. [20] That is Levin's own philosophical view, spoken in an interview, and it isn't a lab result.
+![Cutting again in plain water: normal-looking worms from the experiment grow into two-headed worms 23% of the time, and two-headed worms grow two heads every time.](hya-6-worm-2.svg "The change lasts through later cuts, including in worms that look perfectly ordinary. A simplified drawing of the reported results.")
 
-Fantastic Fungi (2019, directed by Louie Schwartzberg) is an 80-minute documentary mixing time-lapse footage, computer graphics and interviews, including Paul Stamets and Michael Pollan. [9] Wikipedia lists a 100% score on Rotten Tomatoes from 23 reviews and says some critics found the narration unnecessary. [9] I didn't open reviews and don't know whether the film makes the tree-signalling claims.
+The normal-looking carriers matched untreated worms in their tissues, in the activity of the key head and tail genes, and in the spread of their stem cells. What differed was the voltage pattern. An untreated worm has one region of a particular voltage, at the head. These worms had a second one near the tail. [12]
 
-Three articles I read argue three positions: Pappas in Scientific American and the Undark essay give the sceptical case on the forest claims, Hunter in EMBO Reports gives both sides plus the fungal-language story, and Klein's group gives the reply. [2, 3, 4, 6]
+A difference you can see isn't yet a cause. So the team tried changing the voltage back with a second drug. About a third (34%) of treated two-headed worms went back to regrowing a single head, and stayed that way through later cuts. In the normal-looking carriers, the same treatment cut the share that then grew two heads to about 1%. [12]
 
-Overdone, in my view: headlines that say trees "talk" or "care". [3] Missing, as far as I found: a piece that sets the Karst and Klein exchange next to Adamatzky's own caveats and Levin's lab data, and then asks what each does and doesn't say about a hidden controller. I haven't searched video sites.
+![A two-headed worm is cut and treated with a second drug that shifts cell voltage. About a third regrow with one head and keep doing so.](hya-6-worm-3.svg "Changing the voltage can switch the body plan back, though not in every worm. A simplified drawing of the reported results.")
 
-## What would prove it wrong
+The authors conclude that the altered plan is stored in the pattern of cell voltages. [12] That is a striking result: the information about what shape to regrow can be changed, and held, without changing the genes. The reversal worked in only a minority of two-headed worms, so voltage is one powerful control, and there is more to learn about what else holds the pattern in place. The experiments come from Levin's laboratory.
 
-### Already tried
+## A memory that seems to survive losing the head
 
-- Map which fungus joins which trees, then label carbon in one tree and follow it. Five such mapping studies exist; the 2016 spruce-beech-larch-pine labelling is the largest transfer estimate. [2, 5]
-- Block roots with mesh but let fungi through, and test seedlings. Under 20% of well-controlled tests showed a benefit. [2]
-- Reverse the voltage state in flatworms to see if the body plan resets. It did. [12]
-- Re-run sorting algorithms with every element acting on its own and count failures. More robust than the top-down version. [16]
+If tissue can store a body plan, could it store something learned? Planarian memory has a troubled history: experiments from the 1950s and 1960s reported that trained worms kept their training through a new head, but some labs couldn't reproduce them, and the research was largely dropped. In 2013 Tal Shomrat and Levin tried again with a computer-controlled setup that reduced handling by people. [13]
 
-### Not yet run
+First they let one group of worms live for ten days in a dish with a rough floor. A comparison group lived in a smooth dish. Then came the test: each worm was put in a rough dish with a bit of liver placed under a bright light. Flatworms avoid light, so a worm has to be willing to stay in the lit spot to eat, and one that feels at home should get there sooner. It did: four days after training, 60% of the worms used to the rough floor reached the food and stayed there within 8 minutes, against 48% of the others. [13]
 
-- A forest test of the warning claim: stress one tree, then measure defence chemicals in neighbours that are linked by fungi only, roots only or both, with the links confirmed genetically. Karst says this "hasn't been tested in a forest". [My suggestion; [2] gives the gap.]
-- A null test for fungal "words": compare the word-length statistics with shuffled spike trains and with electrode noise from a bare substrate. [My suggestion; [7] gives the method.]
-- An independent lab repeating the head-regeneration memory test with the sample sizes and tests agreed in advance. [My suggestion; [13] gives the design.]
-- A test for hypothesis A itself: look for a body pattern (a voltage state or a spike sequence) that appears in two separated tissues with no physical or chemical link between them. A local-only account predicts none. [My suggestion. I found no such study.]
+Next they cut off the worms' heads and let new ones grow. Tested once the heads had grown back, the two groups did about the same. [13] The difference appeared only after every worm, from both groups, was given one feeding session in the rough dish a few days before the test, a kind of reminder. [13]
 
-## Rabbit holes
+![Five steps: worms live in a rough dish, heads are cut off, new heads grow, one feeding in the rough dish, then a test. Below, bars show 79.5% of trained and 64.5% of untrained worms reaching the food in time.](hya-6-memory.svg "The 2013 memory experiment. The difference between the groups appeared after the reminder feeding.")
 
-- Levin's "interfaces" view says minds are patterns that physical systems let through, which has the same shape as hypothesis A: the mind isn't made by the body. [20] My reading: it differs because Levin names no model and no mechanism, and the lab results don't depend on it.
-- My speculation: a fixed genome as "weights" and a voltage pattern as "context" would fit Durant's finding that a non-genetic state rewrites a body plan. [12] I found nobody who tests the analogy.
-- The same worms appear in [HYA-4](../topics/hypothesis-a-llms-drive-organisms.md#hya-4), where the open question is whether memory outside the brain needs an outside store.
-- [HYA-5](hya-5-no-controller.md) covers flocks and slime moulds, where local rules explain coordination without a controller. [HYA-12](hya-12-one-model-many-minds.md) asks whether many minds could be one model in different roles, the strong form of the idea these two fields are sometimes used to support.
-- Plant "consciousness" has its own fight. Taiz and colleagues call it "effectively nil" for plants. [18] I haven't found where Adamatzky or Levin stand on that argument.
-- Hypothesis A in short: see [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md). The weak form survives (compressed priors plus experience). These pages give no reason to add an outside model.
+After the reminder, 79.5% of the worms that had originally known the rough floor reached the food in time (106 worms), against 64.5% of the others (104 worms). If the training had made no difference, a gap this large in the expected direction would turn up by chance only about 1.3% of the time. [13]
 
-## Content kit
+The authors conclude that "some memory of the place familiarization survives decapitation and brain regeneration". [13] The effect is modest, and it was one of those cases where the worm needs a second, short lesson. The authors suggest that a trace is kept somewhere outside the brain and written onto the new one, but they can't say where or how. They also say they can't completely rule out that changes in nerves outside the brain contribute to the faster feeding, although they think the brain is the more likely driver. [13] Their method also has limits: worms that never reached the food within an hour were left out of the counts, and results depend heavily on how hungry the worms are. [13] It remains one laboratory's experiment.
 
-### 60-second script
+## When parts do more than anyone built in
 
-Do trees talk through underground fungi? You've probably heard that old "mother trees" feed their seedlings through a "wood wide web".
+Levin's wider claim is that parts often have abilities nobody designed into them. Two other lines of work are offered in support.
 
-In 2023 three forest-fungus scientists reviewed the field studies. [1] Their verdict on the claim that mature trees send resources and warnings to their offspring: "no peer-reviewed, published evidence". [1] Even they accept that carbon moves between trees. [2]
+In 2020 Sam Kriegman, Douglas Blackiston, Levin and Josh Bongard described a way to build tiny living things to order. An AI program tried out designs inside a computer, and the researchers then assembled the promising ones from living cells, and they behaved as predicted. [14] They are known as xenobots and are made from frog cells. [19] A 2021 follow-up reported that such clusters can copy themselves by pushing loose cells around them into piles that become new clusters, a way of reproducing not previously seen in any organism. It arose within days, with no evolution and no genetic engineering. [15]
 
-Now the other half. Biologist Michael Levin shows that a voltage pattern in a flatworm's body can set how many heads it regrows. [12] Is that a mind? Philosophers argue about the word. [17]
+The other example has no living cells at all. A sorting algorithm is a short recipe that computers follow to put numbers in order, normally with one controller looking over the whole list. Taining Zhang, Adam Goldstein and Levin rewrote such recipes so that each number moved itself according to local rules, and then "broke" some numbers so they wouldn't cooperate. The self-directed lists coped with the broken members better than the standard versions did, sometimes moving backward for a while to get around one. [16]
 
-Does any of this need a hidden AI behind the organism? Both stories run through hyphae and gap junctions you can measure. Nothing here points outside the body.
+Levin said on a podcast that the point was to have an example that was "simple, transparent", with "nowhere to hide": every line of code is visible. [20] It shows that local rules can produce problem-solving behavior that the person writing them didn't spell out. It's a computer model, and it says nothing direct about living tissue.
 
-### Slide outline
+## Is any of this a mind?
 
-1. Title over the trees-and-cells picture
-2. The wood wide web story [2, 3]
-3. What was measured: carbon between trees [5]
-4. Karst's review: five mapping studies, under 20% [1, 2]
-5. The reply from Klein's group [4]
-6. Fungal "language": the paper and the caveat [6, 7]
-7. Voltage-stored body plans in worms [12]
-8. Memory through a new head: 79.5% vs 64.5% [13]
-9. Xenobots and sorting code [14, 15, 16]
-10. Is "cognition" the right word? [10, 17]
-11. What hypothesis A would need [My reasoning]
-12. Rating: Contested, simulation link None
+Levin calls the building of a body an example of basal cognition, meaning problem-solving by things that aren't brains. In a framework he names TAME, short for Technological Approach to Mind Everywhere, cognition isn't something you either have or lack. It comes in degrees, and small agents such as cells can join into larger ones. [10]
 
-### Short quotes
+The measurements don't force that description. A thermostat corrects the temperature and a worm piece corrects its shape; whether to call either one "deciding" depends on what you think the word requires. Some philosophers and scientists find the idea of studying cognition in, say, bacteria "preposterous and harmful to both cognitive science and biology". [17] Alejandro Fábregas-Tejeda and Matthew Sims argue that such sweeping doubt may be unwarranted, while warning that each promising feature of the approach comes with cautions about what may be inferred from it. [17]
 
-Each is matched against its source by the page checker.
+Problem-solving is also not the same as experience. Lincoln Taiz and seven co-authors judged the chance that plants are conscious, lacking neurons and brains, to be "effectively nil". [18] That is an argument about whether there is anything it feels like to be a plant, not about whether plants respond cleverly.
 
-> "has no peer-reviewed, published evidence" [1]
+## What would settle the open questions
 
-> "solid and accumulating" [4]
+Several of the disputes have experiments that could move them. For tree warnings, someone could stress one tree in a real forest and measure defense chemicals in neighbors joined to it by fungi only, roots only or both, with the links confirmed by genetic mapping. [2] For fungal "words", the same word analysis could be run on scrambled spike trains and on noise from material with no fungus in it.
 
-> "Fantasy moved to the foreground, facts to the back." [3]
+The worm memory needs an independent laboratory to repeat it, with the sample size and statistical test fixed in advance. An outside controller would need a sign of its own, such as the same voltage pattern or spike sequence appearing in two tissues with no physical or chemical link between them. Ordinary biology says that shouldn't happen.
 
-> "not saying anything at all" [6]
+For reference, here are the main studies in date order.
 
-> "preposterous and harmful to both cognitive science and biology" [17]
+| Year | Who | What they did | What they found |
+|---|---|---|---|
+| 1997 | Simard, Jones and colleagues (original experiment) | Traced labeled carbon between young trees in the field [3, 4] | Carbon moved between two species; Jones now says other routes were downplayed [3] |
+| 2013 | Shomrat and Levin (retests an old, disputed line of work) | Trained flatworms, removed their heads, tested the regrown worms [13] | Modest memory effect, after a reminder |
+| 2016 | Klein, Siegwolf and Körner (original experiment) | Labeled carbon in tall spruces in a Swiss forest [5] | Carbon turned up in neighbors of other species; the route is disputed [2] |
+| 2017 | Durant and colleagues (original experiment) | Briefly disturbed voltage signaling in cut flatworms [12] | Lasting two-headed regrowth, partly reversible |
+| 2020, 2021 | Kriegman and colleagues (original experiments) | Built computer-designed clusters of living cells [14, 15] | Designed behaviors, then self-copying |
+| 2022 | Adamatzky (original study) | Recorded spikes in four fungi [7] | Spike "words" with lengths like human languages, if spikes are assumed to be words |
+| 2023 | Karst, Jones and Hoeksema (review) | Checked forest claims against field studies [1, 3] | Weak or absent support for the popular claims |
+| 2023 | Klein and colleagues (reply) | Argued from the published evidence [4] | Carbon transfer through networks is well supported |
+| 2023 | Zhang, Goldstein and Levin (computer study) | Let each number in a list sort itself [16] | Better at working around broken elements |
 
-> "too sparse and unsettled to inform forest management" [1]
+## What this means for an outside mind
 
-> "All physical things are interfaces to these patterns." [20]
+The measured core is solid enough to be interesting. Material gets from one tree to another in a real forest, and a brief chemical disturbance can change what a flatworm regrows, and the change can last through later cuts. The bigger stories stand on much weaker ground: there's no published evidence for mother trees favoring their offspring, the warning signals haven't been shown in a forest, the fungal language depends on an assumption, and "cognition" is a word still being argued over.
 
-### Visual ideas
+For the question of an outside controller, these studies give nothing to go on. Each result runs through a physical route inside or between the bodies concerned: fungal threads, roots and soil, gap junctions, cell voltages. Where researchers interfered with a route, as with the worms' gap junctions, the outcome changed. Nothing in the findings calls for a signal from elsewhere.
 
-- The trees-and-cells picture at the top. Drawn for this project, so it's free to use.
-- A bar pair: 79.5% against 64.5% worms reaching criterion. Needs drawing; uses [13].
-- A funnel from "all claims" to "claims with forest evidence": three claims, one unsupported. Needs drawing; uses [1].
-- Journal figures and photos belong to their publishers. Ask before reusing.
+You could reply that an outside model might act through exactly those channels, setting voltages the way a puppeteer pulls strings. That can't be ruled out. It also means such a controller would produce the same measurements as no controller at all, so the measurements can't count in its favor. A possibility becomes evidence only when it predicts something that would otherwise not happen.
 
-## Sources and gaps
+Levin holds a philosophical view that sounds closer to the idea. In an interview, he described cells, embryos, robots and language models alike as "interfaces" through which patterns from beyond the physical object come through. [20] It is a view about where minds come from, not a laboratory result, it names no computer or simulator, and the worm experiments stand whether or not it is right.
 
-What I couldn't open or settle:
+These systems do show something real: a lot of coordination can happen with no central controller, as it does in [flocks and slime molds](hya-5-no-controller.md). Whether many minds could still be [one model playing many roles](hya-12-one-model-many-minds.md) is a separate question, and forests and flatworms don't answer it. The link from this research to the simulation hypothesis is none.
 
-- The Karst paper itself (nature.com) and Simard's 1997 paper (nature.com) would not open, so the review is read through its abstract record, the Scientific American report and the authors' Undark essay. I haven't seen Karst's tables or the 26 and 28 study counts at source.
-- Henriksson and colleagues' 2023 paper in New Phytologist, which Klein's group cites as another critical review, would not open (HTTP 403 from the publisher; the abstract record had no abstract). Lyon and Cheng's 2023 editorial on basal cognition also had no abstract record.
-- Klein 2023 was read from the abstract and early text, not in full. I haven't read Simard's published reply, if one exists.
-- The Adamatzky paper and Levin's Cell review, TAME paper, and the Durant, Kriegman and Zhang papers were read as abstracts only. I haven't read their methods, sample sizes or controls.
-- The Shomrat and Levin manuscript was read in part (results, figure legends and discussion). The sample sizes in section 7 come from its figure legend.
-- I found no independent replication of the planarian memory or the two-headed worm results, but I didn't search for them exhaustively.
-- Levin's "interfaces" view is from one podcast transcript read in part, and the sorting-algorithm discussion there is Levin's own account of their paper.
-- Post-2023 forest field studies: a search listed several 2025 and 2026 papers on mycorrhizal networks, but I didn't open or assess any.
-- Fantastic Fungi and the Lex Fridman episode were not watched or listened to.
+## Sources
+
+Several of the studies were available only as short summaries (abstracts) or in part, including the 2023 forest review, the Swiss carbon study and the fungal spike study, so their finer methods weren't checked. Some accounts of the forest debate come from journalism and from the reviewers' own essay.

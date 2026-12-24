@@ -2,10 +2,10 @@
 id: agn-4
 title: Did physicists prove in 2025 that we can't be in a simulation?
 covers: [agn-4, agn-10]
-updated: 2026-12-22
+updated: 2026-12-23
 phenomenon: {rating: Speculation, reason: "The logic theorems are solid. The step the paper needs, that nature itself does something no algorithm can do, is assumed, and nobody has measured it."}
-link: {rating: None, reason: "The paper argues against a simulation and its argument fails, so it gives no reason either way."}
-art: {file: agn-4.svg, alt: "Two panels. The left shows three rules and a large question mark. The right shows a small pattern of squares moving across three frames.", caption: "A rule set can leave some facts unprovable and still run. The pattern on the right is a glider from Conway's Game of Life."}
+link: {rating: None, reason: "The paper argues against a simulation from a premise nobody has shown. Its authors say undecidable results in physics already support that premise, while critics such as Redden and Hossenfelder say the argument fails because proving is not the same as running and the premise is assumed. It gives no reason either way."}
+art: {file: agn-4-hero.svg, alt: "On the left, a grid of squares labeled a computer following rules. On the right, a galaxy among stars labeled our universe. A large question mark between them asks whether they are the same kind of thing.", caption: "The question behind the headlines: could everything in our universe be produced by a computer following rules?"}
 sources:
   1: {title: "Consequences of Undecidability in Physics on the Theory of Everything", who: "Mir Faizal, Lawrence Krauss, Arshid Shabir and Francesco Marino", year: 2025, url: "https://arxiv.org/pdf/2507.22950", read: full}
   2: {title: "Consequences of Undecidability in Physics on the Theory of Everything (arXiv listing)", who: "Faizal, Krauss, Shabir and Marino", year: 2025, url: "https://arxiv.org/abs/2507.22950", read: abstract}
@@ -27,220 +27,157 @@ sources:
 ---
 ## Hook
 
-No. A 2025 paper claimed to show it with Gödel's theorems, and a university press release called it a mathematical proof. The paper itself has one short passage on simulation, and it works only if you already assume that nature does something no computer can do. A physicist's video, a comment posted on arXiv and a skeptic's blog all say so. [1, 3, 6, 8, 9]
+In the autumn of 2025, headlines announced that physicists had used some of the deepest results in mathematics to prove that our universe can't be a computer simulation. [3, 4, 5]
 
-## Verdict
+That would be a remarkable thing to settle. The idea that we live inside someone's computer has usually been treated as something you can argue about forever and never test.
 
-The mathematics in the paper is standard: Gödel, Tarski and Chaitin are real theorems about what formal systems can prove. What the paper needs is a different claim, that the universe itself runs on something no algorithm can capture. It states that claim and offers no measurement for it. [1]
+The mathematics the physicists used is sound. The trouble is the step from that mathematics to the universe.
 
-The headline word "proven" comes from the press release and the outlets that copied it. The paper's own word is "implies", and in its last passage it goes further: "logically impossible". [1, 3, 4, 5]
+## The paper and the headlines
 
-My read: the paper tells us something about what a theory of everything can prove, and nothing about whether anyone is running us. The separate charge that the simulation idea isn't science is a fair hit on its loosest forms, and a weaker one against specific versions with testable claims. [10, 17]
+The simulation hypothesis is the idea that our world, including you, is a computer simulation run by someone else.
 
-## The theory
+In 2025 four researchers, Mir Faizal, Lawrence Krauss, Arshid Shabir and Francesco Marino, posted a physics paper about the limits of any "theory of everything". Near the end, it says those limits rule out the simulation hypothesis. [1] The paper was published in the *Journal of Holography Applications in Physics*. [2]
 
-The authors say a theory of quantum gravity (the missing theory that would join gravity and quantum physics) would be a set of rules plus mechanical steps for deriving results from them. Spacetime would come out of that as a result. [1]
+In October, the University of British Columbia Okanagan, where Faizal is an adjunct professor, put out a press release. It said the research "has mathematically proven" that a simulated universe isn't just unlikely but impossible. [3] Science news sites repeated the claim in their headlines. [4, 5]
 
-Three theorems then apply. Gödel's first theorem says any such rule set that is consistent and can do arithmetic has true statements it can't prove. Tarski's says the system can't define its own truth. Chaitin's says statements that are complicated enough lie beyond its reach. [1]
+To judge it, you need two ideas first: what a computer can do, and what a famous theorem says rules can't do.
 
-From these the paper concludes that a theory of everything that is purely algorithmic is impossible. To fix this, the authors add what they call a "Meta-Theory of Everything", with an outside "truth predicate" that no computer procedure can reproduce. [1]
+## What a simulation would have to be
 
-The simulation step is short. Any simulation is a finite algorithm, so it can copy only the computable part of reality and would leave out the rest. The paper's own wording of the ending:
+An *algorithm* is a recipe that can be followed mechanically: a list of exact steps that needs no insight or guesswork. A recipe for long division is one. Every computer program is one too.
+
+So a computer simulation of a universe would be an algorithm. It would hold a description of how things are now, apply its rules to work out how they are next, and repeat.
+
+That gives a clear way to attack the simulation hypothesis. If you could show that something in our universe can't be produced by any algorithm, then no ordinary computer could be producing it. This is the route the paper takes. [1]
+
+## What Gödel showed about rules
+
+The paper starts from the hunt for a theory of quantum gravity. That's the missing theory that would join gravity with quantum physics, the physics of very small things. The authors say such a theory would be a set of basic statements plus mechanical steps for deriving results from them, and that space and time would come out as results. [1]
+
+Mathematicians call that kind of package a *formal system*. Picture a rulebook: a few starting statements, and strict rules for getting new statements from old ones. A proof is a chain of those steps.
+
+You might hope that a good enough rulebook could settle every question it can express. In 1931 the logician Kurt Gödel showed that it can't. Take any rulebook that never contradicts itself, whose rules can be applied mechanically, and that is rich enough to do basic arithmetic. There will be statements in its own language that it can neither prove nor disprove. [11]
+
+Roughly, the trick is to build a sentence that amounts to "this sentence can't be proved from these rules". If the rules proved it, they'd have proved something false. So a trustworthy rulebook can't prove it, which means the sentence is true. [3, 11]
+
+You can't fix this by adding the missing statement to the rulebook. The bigger rulebook has new statements it can't settle, and so on without end. [11]
+
+![A large box holds all the true statements about whole numbers. A smaller shape inside it holds what one set of rules can prove. One true statement lies outside the smaller shape.](agn-4-godel.svg "Whatever consistent rulebook you choose for arithmetic, some true statements fall outside what it can prove. A simplified diagram.")
+
+The paper adds two related results. Alfred Tarski showed that such a system can't define, in its own language, what it means for its statements to be true. The paper also cites a theorem by Gregory Chaitin, which it reads as putting sufficiently complicated statements out of the system's reach. [1]
+
+These are theorems about what can be proved inside a set of rules. Nothing so far mentions the universe.
+
+## The paper's argument
+
+The authors' first conclusion is that a theory of everything made purely of algorithms is impossible, because some facts would always escape it. Their example is the fine detail of what goes on inside a black hole. [1]
+
+To cover the missing facts, they add something to the rulebook. They call the result a "Meta-Theory of Everything". It contains an outside judge of truth (their term is a *truth predicate*) that certifies statements no computer procedure could. They say this judge would be a real feature of nature, the way the geometry used by Einstein's theory of gravity is. [1]
+
+The step to simulation is then short. The authors point out that arguments for the simulation hypothesis assume every physical truth can be produced by running a finite algorithm. [1] That's a real assumption, and a fair one to question. A simulation is an algorithm, so it could copy only the part of reality that rules can capture. It would leave out whatever the outside judge supplies. [1] In the paper's words:
 
 > "Since it is impossible to simulate a complete and consistent universe, our universe is definitely not a simulation." [1]
 
-The press release adds the same step in plain language: any simulation "must follow programmed rules", the base of reality isn't like that, so the universe "cannot be, and could never be, a simulation". [3]
+The abstract says the framework "implies" this. The closing passage goes further and calls the simulation hypothesis "logically impossible". [1]
 
-## In plain words
+Here is the whole argument as three links in a chain.
 
-Imagine a rulebook for a board game. A mathematician could show that some questions about that game, such as "will this position ever repeat?", can't be answered from the rules in any fixed number of steps. The paper's move is to say that means the game can't be played on a computer.
+![Three boxes in a chain. Box 1: a fixed rulebook can't prove every truth in it. Box 2: nature does something no computer can do. Box 3: so no computer could simulate our universe.](agn-4-chain.svg "The paper's argument, one link at a time. The first link comes from Gödel and others. The second is what the authors add to reach the third.")
 
-That's where it breaks. Nobody needs to answer those questions to play. You move a piece, apply the next rule, and the game goes on. Redden's example is Conway's Game of Life, a grid game that can compute anything a computer can, full of unanswerable questions, and which runs perfectly well. [6, 12]
+The last link does follow from the middle one. If nature really does something that no algorithm can do, then an ordinary computer can't reproduce it. Everything hangs on how you get from the first box to the second.
 
-## Evidence for
+## Proving something and running it are different
 
-These are the best points for the paper's side, strongest first.
+Evan Redden of Western Governors University wrote a short comment on the paper. It says Gödel-type limits affect "what can be proven within that description, not whether the universe can be simulated." [6]
 
-### The logic theorems are real
+Redden's example is the Game of Life, devised by the mathematician John Conway. It's played on a grid of squares, each either alive (filled) or empty. On each turn, every square looks at its eight neighbors and follows the same short rule. [12]
 
-Gödel's theorems are among the best-established results in mathematics. A finite, consistent set of rules that can do arithmetic has true statements it can't prove. The Stanford Encyclopedia of Philosophy sets out the results and their reach. [11]
+Watch five filled squares follow that rule. The shape they make, called a glider, changes form and crawls across the grid.
 
-### Undecidability does turn up in physics
+![The rules of the Game of Life beside a grid. Five filled squares change shape turn by turn and move diagonally across the grid.](agn-4-life.svg "A glider in Conway's Game of Life. Every four turns it regains its shape, one square further down and to the right. Nothing is needed to move it except the rule.")
 
-Physicists have shown some properties of idealised physical systems to be undecidable, for example whether a local quantum system has an energy gap. A 2025 review in *Physics Reports* surveys the many-body and quantum cases. The paper leans on these. [1, 13]
+This little system is more powerful than it looks. With a large enough starting pattern, it can carry out any calculation an ordinary computer can. [12] That brings a famous limit with it. There is no general method that can tell, for every starting pattern, whether it will eventually settle down. Computer scientists call questions like this *undecidable*. [6, 12]
 
-### The authors aim the argument at a real assumption
+So the Game of Life has exactly the kind of unanswerable questions the paper is worried about. It runs perfectly well anyway. To get the next turn, you only apply the rule to the current one. You never have to know how the story ends. [6]
 
-Bostrom-style arguments assume that everything about our world can be produced by running a program. The paper at least names that assumption and asks whether it holds. [1] That's a fair question, and my own view is that the answer rests on whether nature uses uncomputable steps.
+That is the gap between the first box and the second. "No rulebook can prove every truth about this system" doesn't mean "no computer can run this system". Gödel's theorems are about proof, and they don't say a program can't run. [6, 11]
 
-## Evidence against
+![The same three boxes. The first is marked proven mathematics. The arrow to the second is broken, and the second is marked assumed, not shown. The third is marked only as strong as box 2.](agn-4-chain-gap.svg "The same chain with its weak link marked. A simulation only has to run the rules, not prove every truth about them.")
 
-### Provable and runnable are different things
+The paper tests a simulation against a universe that is "complete and consistent". [1] But whoever ran a simulation wouldn't need a complete theory of everything that happens inside it, or a proof of every true statement about it. They'd need rules that produce the next moment. We don't have to prove everything about physics for physics to carry on.
 
-Redden's comment says incompleteness limits "what can be proven within that description, not whether the universe can be simulated." A system can apply its rules step by step without ever settling its own undecidable questions. His proof of concept is the Game of Life. [6]
+## What nature would have to do
 
-The paper's answer would have to be that nature does need those answers to move forward, which means hypercomputation, physical processes that compute what no Turing machine can. Redden points out that no such process has been shown to exist. [6]
+The paper's side has a possible answer. Suppose nature can't work out its next moment without first solving one of those unsolvable questions. Then no ordinary computer could keep up.
 
-### The key premise is assumed
+That would be *hypercomputation*: a physical process that computes what no ordinary computer can, even with unlimited time. Redden points out that none has been shown to be physically possible. [6]
 
-Hossenfelder's version, in her words:
+The paper's evidence is that undecidability already appears in physics. [1] It does. A 2025 review surveys a growing body of such results, mostly about systems of many interacting particles and about quantum information. [13] One example the paper gives is that no algorithm can decide, in every case, whether a certain kind of quantum system has an "energy gap", a minimum jump in energy needed to lift it out of its lowest state. [1] Results like this are a whole [branch of physics](agn-5-undecidable-physics.md).
+
+Look at the words "in every case". The theorem says there's no single method that works for every system you could describe. It doesn't say that any particular lump of matter is doing something a computer couldn't copy. [1, 16] The paper moves from the first to the second, arguing that because there's no general way to decide whether a many-particle system will settle into an even temperature, the routes from deep physics to ordinary space must include steps beyond any algorithm. [1]
+
+The physicist Sabine Hossenfelder, in a video about the paper, put the problem this way:
 
 > "It sounds like a clever argument. Unfortunately, it assumes its major premise." [8]
 
-Her point is that we have never measured any quantity that is provably uncomputable. The undecidable cases in the literature, she says, need an infinite limit, such as infinitely many atoms. [8] The paper says the appearance of undecidable phenomena in physics "already offers empirical backing" for its meta-theory. [1] I only read the abstract of the review the paper leans on, so I can't check her point against it. [13]
+A premise is a starting assumption. Hossenfelder's point is that nobody has ever measured a quantity that is provably impossible to compute. The cases discussed so far rely on an idealization taken to infinity, such as infinitely many atoms. Assuming we can measure such a thing, Hossenfelder says, amounts to assuming from the start that we aren't simulated. [8]
 
-She turns the argument round: if nothing measured has ever been uncomputable, maybe that is a hint that we are algorithms. I read that as a way of showing the original is circular, and I don't think it's strong evidence either way. She rates the paper 9 out of 10 on her "bullshit meter" because she thinks it's "just logically wrong". [8]
+The paper takes the opposite view: the undecidable results in physics already give "empirical backing", meaning support from observation, for its outside judge of truth. [1] A result about an idealized infinite system is a theorem, though, and not a measurement.
 
-### A weak claim dressed as a strong one
+Hossenfelder also turns the argument around: if we never measure anything an algorithm couldn't compute, maybe that's because we are algorithms. [8] This shows how the reasoning can be run either way. It isn't evidence that we're simulated, because not having seen something uncomputable is a long way from showing that there's nothing of the kind.
 
-A blogger working in the skeptic tradition reads the argument the same way: if the universe is algorithmic, there will be truths we can't reach, but "so what?" Unreachable truths don't stop a simulation from looking convincing. [9] That blog is not a technical rebuttal. It's useful as a check that a non-specialist reader finds the same gap. [9]
-
-### It borrows the Lucas–Penrose argument
-
-The paper builds on the Lucas–Penrose argument, the idea that human minds can see truths that no machine can prove, and it thanks Roger Penrose for it. [1] That argument has been criticised for decades. The Stanford Encyclopedia says it also requires that the mind can always tell whether a formal theory is consistent, and calls that "highly implausible". [11] Hossenfelder makes the same comparison to Penrose. [8]
-
-### A simulator doesn't need a complete theory
-
-This is my reasoning. The paper tests a simulation against a theory that is "complete and consistent". A simulator would run a set of rules. It needn't hold a complete axiom system for everything that happens in it, and nothing says it must be able to prove every true statement about its own world. We don't prove everything about our own physics either. [1, 6]
-
-### The conclusion goes past the paper's own body
-
-The paper's argument is about a theory of quantum gravity. Simulation gets one passage at the end, and its key sentence says that reality "is produced by MToE", the authors' own construct. [1] That step is stated, not argued. The press release then turns it into "mathematically proven". [3]
-
-### Another formal result points the other way
-
-David Wolpert (Santa Fe Institute, per [15]) uses the physical Church–Turing thesis, the assumption that anything physical can be computed, and proves it is possible for a universe to be a simulation, even one run by us. [14] It rests on a different assumption from the Faizal paper, so the two don't contradict each other in mathematics. A Science Reader piece sets the two side by side and says both are internally consistent but rest on different assumptions. [15] My view: both are conditional on a physics assumption, and neither settles anything about our universe.
-
-## Existing studies
-
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Faizal, Krauss, Shabir, Marino [1, 2] | 2025 | Argument from logic theorems | 13 pages, no experiment | A wholly algorithmic theory of everything is impossible, so no simulation | No independent confirmation found |
-| Redden [6, 7] | 2025, revised 2026 | Comment, Game of Life example | 3 pages | Incompleteness doesn't forbid execution | Similar objections in [9] and [16] |
-| Hossenfelder [8] | 2025 | Video critique | 7 minutes | Assumes its main premise | One person's view |
-| Wolpert [14] | 2024, revised 2026 | Computer science proofs | 47 pages of text | Possible to be simulated, even by ourselves | Not checked |
-| Perales-Eceiza and others [13] | 2025 | Review of undecidable problems in physics | Survey | Many idealised cases | Review of published work |
-| Beane, Davoudi, Savage [17] | 2012 | Tested a grid-like simulation against cosmic rays | One model | A bound on grid spacing | Not checked |
-
-Beane and colleagues are listed because they show what a testable version looks like. They pick one simulation design and compare it with data. [17]
-
-## What people get wrong
-
-### "Physicists mathematically proved it"
-
-The press release says the work "has mathematically proven" the idea. ScienceDaily and SciTechDaily ran it under headlines to match. [3, 4, 5] The paper rests on an assumed physical premise. [1, 6, 8]
-
-### "Gödel says computers can't simulate things"
-
-Gödel's theorems are about what a formal system can prove. They don't say a program can't run. [6, 11]
-
-### "A peer-reviewed paper is a settled paper"
-
-The paper is in the *Journal of Holography Applications in Physics*. [2] I don't know how widely that journal is read among physicists, and publication there doesn't answer the objections above. The main rebuttals I found are arXiv comments, a video, and blogs. [6, 8, 9]
-
-### "Hossenfelder says we aren't in a simulation" or "she says we are"
-
-Neither. In her 2021 piece she writes "This doesn't mean it's wrong". Her complaint is that believing it is a matter of faith. [10] On the Faizal paper she says it's logically wrong, and that her turned-round version (maybe we are algorithms) is an inversion to show the circularity. [8]
-
-### "Not science means false"
-
-The charge is that the idea can't be tested, and that says nothing about whether it's true. She also says that "That we live in some kind of computation in and by itself is not unscientific." Her target is the extra claim that a hidden controller sits outside. [10]
-
-## People and story
-
-Mir Faizal is an adjunct professor at UBC Okanagan, and Lawrence Krauss is listed at the Origin Project Foundation. The press release carries quotes from both. [1, 3] The paper has a long reference list of earlier work by Faizal and colleagues on Gödel, Tarski and quantum gravity. [1]
-
-The acknowledgements say Stephen Hawking's discussion of Gödel's theorems "motivated" the work, and thank Roger Penrose for the Lucas–Penrose argument. [1]
-
-The press release says the work "brings it firmly into the domain of mathematics and physics". [3] The irony is worth saying aloud: if someone could prove the simulation false, the idea would be testable. That is the reverse of the "unfalsifiable" charge. This is my reading.
-
-Evan Redden, who wrote the main written rebuttal I found, is at Western Governors University and says the comment was a personal project, not tied to any research program. He also says he used Google Gemini for formatting and language. [6]
-
-## Existing media
-
-I haven't watched any video. I read transcripts and articles.
-
-- Hossenfelder's video "Physicists Prove That Universe is not a Simulation", 7m 37s, November 2025. I read a transcript on a third-party site, generated from captions, so wording may be slightly off. It's the clearest short rebuttal. [8]
-- Hossenfelder's Big Think article, "Why the simulation hypothesis is pseudoscience", from a video transcript, first published 2021, updated 2023. [10]
-- Skeptophilia's post "The incomplete algorithm", a blogger's reaction. [9]
-- Science Reader's "Can Math Finally Prove We Live in a Simulation? It's Complicated", which sets Wolpert's paper beside this one. [15]
-- The UBC Okanagan press release, which is the source of most of the headlines. [3]
-
-Overdone: "scientists prove" headlines. Not covered in anything I found: a plain explanation of why the Game of Life already answers the argument, with a picture. That would make a short video.
-
-## What would prove it wrong
-
-### The Gödel argument
-
-It fails if nature never needs an uncomputable step. The test is to find a physical process that is provably uncomputable and actually measure it. Nobody has, by Hossenfelder's account. [8] If someone did, the paper's premise would get its first evidence. Even then, a simulation made by a base world with different physics could include that step. That last point is my reasoning.
-
-### The unfalsifiability charge
-
-A specific version can be tested, as Beane and colleagues showed for a grid. [17] A version where the controller can hide or change the rules can't be tested by anything inside. [10] My view: the idea is a family of claims, some testable and many not.
-
-## Rabbit holes
-
-- Could the simulator live in a universe with different physics? See [AGN-11](../topics/case-against.md#agn-11).
-- Undecidability that physicists have actually proved, the spectral gap. See [AGN-5](../topics/case-against.md#agn-5). [13]
-- Tests people have proposed, and what they found: [Could we test whether we're in a simulation?](phy-12-tests.md)
-- Whether a simulation costs too much energy: [AGN-1](../topics/case-against.md#agn-1), and the tests page above.
-- For your two hypotheses: neither [A](../topics/hypothesis-a-llms-drive-organisms.md) nor [B](../topics/hypothesis-b-thinking-in-words.md) needs this paper. A claim that reality has a non-algorithmic base says nothing about language models or thinking in words. That's my view.
-
-## Content kit
-
-### 60-second script
-
-Did physicists prove we're not in a simulation? A university said so. The paper says less.
-
-The paper uses Gödel's theorem. Any rule set has true things it can't prove. So it says no computer could ever run the universe.
-
-Here's the catch. Conway's Game of Life is a grid game. It's full of questions no one can answer from the rules. It still runs fine. Not being able to prove something isn't the same as not being able to run it.
-
-For the argument to work, nature itself has to do something uncomputable. Nobody has ever measured that. Sabine Hossenfelder gave the paper nine out of ten on her bullshit meter.
-
-So are we in a simulation? This paper doesn't tell us.
-
-### Slide outline
-
-1. Title over the two panels
-2. The claim and the headline
-3. What Gödel actually proved
-4. The paper's step from proof to simulation
-5. The Game of Life: unanswerable and running
-6. The missing premise: uncomputable things in nature
-7. The Penrose parallel
-8. "Not science": what Hossenfelder says
-9. Status in late 2026
-10. Close: provable versus runnable
-
-### Short quotes
-
-> "Since it is impossible to simulate a complete and consistent universe, our universe is definitely not a simulation." [1]
-
-> "Hence, this universe cannot be a simulation." [3]
-
-> "It sounds like a clever argument. Unfortunately, it assumes its major premise." [8]
+Hossenfelder's verdict on the paper was blunt:
 
 > "I give this paper a 9 out of 10 on the meter because I think it's just logically wrong." [8]
 
-> "That we live in some kind of computation in and by itself is not unscientific." [10]
+The blogger Gordon Bonnet, who isn't offering a technical rebuttal, landed on the same gap. Even if a simulation had truths its inhabitants couldn't reach, it could still look entirely convincing to them. [9] Micah Blumberg, in a self-published post, makes Redden's point as well: a limit on deciding questions about a process isn't a limit on the process running. [16]
 
-### Visual ideas
+## The appeal to the human mind
 
-- The two panels at the top: a rule list with a question mark, and a glider moving through three frames. Drawn for this page.
-- A headline wall: "proven" in three outlets next to the paper's own word "implies". Quote the headlines only.
-- A thumbnail of Hossenfelder's video belongs to her channel, so check rights before using.
+The paper has a second support. It draws on the Lucas–Penrose argument, which says that human mathematicians can see the truth of Gödel's unprovable sentences, so our minds must be doing something no computer does. The authors thank Roger Penrose in their acknowledgments. [1] Hossenfelder also likens the paper's reasoning to Penrose's. [8]
 
-## Sources and gaps
+This argument has been disputed for decades. The catch is in the word "trustworthy" from earlier. Gödel's sentence is true only if the rulebook never contradicts itself. To "see" that the sentence is true, a mind would have to be able to tell whether any given rulebook is consistent. The Stanford Encyclopedia of Philosophy calls that "highly implausible". [11]
 
-What I couldn't find, open or settle:
+So the paper can't lean on human insight to show that something non-algorithmic exists in nature. That claim is itself unsettled, with the standard criticism running against it. [1, 11]
 
-- The journal's own pages (jhap.du.ac.ir) wouldn't open with the logging tool because of a certificate error. I read the paper on arXiv, and the arXiv listing gives the journal reference. [2]
-- A search turned up two 2026 commentary letters in the same journal, one by Aatif Kaisar Khan (March 2026) and one by Weicheng Cui (June 2026). I read their abstract pages with another tool that doesn't log, so I haven't cited them. By that reading, both are supportive in broad terms, and one wants to drop the "complete" requirement. I did not read the full text.
-- No reply from the authors to Redden or Hossenfelder turned up.
-- The Phys.org copy of the press release and a philosophy-archive paper by Benjamin James returned 403. A Preprints.org paper returned a blank page.
-- I read Hossenfelder's video only through a third-party transcript made from captions. I haven't watched it. [8]
-- Blumberg's piece is a self-published Substack post. I read only part and used it as a third voice making Redden's point. [16]
-- I didn't check how the 2026 revision of Redden's comment differs from the first version, beyond the abstract text. [6, 7]
-- I couldn't check the claim in the paper that undecidability results have "empirical backing", beyond reading the review's abstract. [13]
-- I didn't read Wolpert's full paper. [14]
+## A proof that points the other way
+
+The computer scientist and physicist David Wolpert, of the Santa Fe Institute, has also applied theorems to the question. [14, 15] Wolpert starts from an assumption called the physical Church–Turing thesis: anything that happens physically can, in principle, be computed. From there the paper proves that our universe could be a simulation, even one that we ourselves are running. [14]
+
+This doesn't collide with the Faizal paper as mathematics. One assumes that nature is computable, and the other says it isn't. Each conclusion rests on its starting point. [1, 14, 15]
+
+Neither starting point has been established for our universe. A proof that something is possible, given an assumption, isn't evidence that it has happened.
+
+## Can the simulation idea be tested at all?
+
+The UBC press release says the research moves the question into "mathematics and physics". [3] That touches an old complaint, that the simulation hypothesis can't be tested and so isn't science. [8] If someone really could prove we aren't simulated, the idea would have been testable after all.
+
+Hossenfelder made a version of that complaint in 2021, before this paper existed. Saying the universe is "computing" its own laws is not unscientific, Hossenfelder said. The trouble begins with the extra claim that a hidden controller sits outside and can interfere. Believers also don't explain how an algorithm could reproduce the known laws of physics. That makes it a matter of faith, though, in Hossenfelder's words, "This doesn't mean it's wrong." [10] "Unscientific" and "false" are different charges.
+
+Some specific versions can be checked. In 2012 Silas Beane, Zohreh Davoudi and Martin Savage asked what we'd see if the universe were computed on a three-dimensional grid stepped through time, like a finely pixelated world. They worked out that the highest-energy particles arriving from space limit how coarse such a grid could be, and that those particles might reveal the grid by favoring some directions over others. [17] That tests one design, one of several [proposed tests](phy-12-tests.md), and says nothing about other ways of building a simulation.
+
+A version where the controller can hide, or rewrite the rules at will, can't be tested from inside. So "the simulation hypothesis" is better seen as a family of claims, some of which stick their necks out and many of which don't.
+
+## Where that leaves the question
+
+The mathematics doesn't deliver the proof that the headlines announced. Gödel's and Tarski's theorems are established results about formal systems. [11] The paper's conclusion also needs nature to do something no algorithm can, and that is asserted rather than demonstrated. [1, 6, 8]
+
+The paper's title is about theories of everything, and simulation gets one short passage at the end. That passage states that the universe is produced by the authors' own Meta-Theory, without a separate argument for it. [1] Publication in a journal doesn't answer the objections, and "mathematically proven" is much too strong. [3, 6, 8]
+
+What stays open is the real question underneath: does anything in nature go beyond computation? Nobody has shown that it does. Nobody has shown that it can't. A provably uncomputable process, actually measured, would give the paper's premise its first support. Even then, it would rule out only computers like ours. A world running the simulation might have different physics and more powerful machines, a reply with [its own problems](agn-11-replies-to-the-skeptics.md).
+
+So the paper gives you no reason to believe we're simulated and no sound reason to believe we aren't. It is a good example of where the question turns: on facts about nature that a theorem alone can't supply.
+
+| Who | Year | What they did | What they concluded | Kind of work |
+|---|---|---|---|---|
+| Beane, Davoudi and Savage [17] | 2012 | Worked out signs of a grid-based simulation | Cosmic particles limit how coarse the grid could be | Original study of one design |
+| Wolpert [14] | 2024, revised 2026 | Computer science proofs | Being simulated is possible, if physics is computable | Original theory |
+| Faizal, Krauss, Shabir and Marino [1, 2] | 2025 | Argument from logic theorems, no experiment | The universe can't be a simulation | Original theory |
+| Perales-Eceiza and others [13] | 2025 | Surveyed undecidable problems in physics | A wide range of such problems is known | Review of published work |
+| Redden [6, 7] | 2025, revised 2026 | Comment using the Game of Life | Limits on proof don't stop a simulation running | Reply to the paper |
+| Hossenfelder [8] | 2025 | Video critique | The paper assumes what it needs to show | Reply to the paper |
+
+## Sources
+
+The review of undecidability in physics, Wolpert's paper and the 2012 grid study were read only as summaries. Hossenfelder's video was read as a transcript made from its captions.

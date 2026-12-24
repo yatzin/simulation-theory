@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes ro-s0{0%,2%{opacity:.1}6%,96%{opacity:1}100%{opacity:.1}}
+.ro-s0{animation:ro-s0 12s linear infinite}
+@keyframes ro-s1{0%,10%{opacity:.1}14%,96%{opacity:1}100%{opacity:.1}}
+.ro-s1{animation:ro-s1 12s linear infinite}
+@keyframes ro-s2{0%,18%{opacity:.1}22%,96%{opacity:1}100%{opacity:.1}}
+.ro-s2{animation:ro-s2 12s linear infinite}
+@keyframes ro-r0{0%,28%{opacity:.1}32%,96%{opacity:1}100%{opacity:.1}}
+.ro-r0{animation:ro-r0 12s linear infinite}
+@keyframes ro-s3{0%,44%{opacity:.1}48%,96%{opacity:1}100%{opacity:.1}}
+.ro-s3{animation:ro-s3 12s linear infinite}
+@keyframes ro-s4{0%,52%{opacity:.1}56%,96%{opacity:1}100%{opacity:.1}}
+.ro-s4{animation:ro-s4 12s linear infinite}
+@keyframes ro-s5{0%,60%{opacity:.1}64%,96%{opacity:1}100%{opacity:.1}}
+.ro-s5{animation:ro-s5 12s linear infinite}
+@keyframes ro-r1{0%,70%{opacity:.1}74%,96%{opacity:1}100%{opacity:.1}}
+.ro-r1{animation:ro-r1 12s linear infinite}
+}</style>
+<text x="20" y="32" text-anchor="start" fill="#fff" font-weight="bold">Notes made after the families meet</text><text x="20" y="227" text-anchor="start" fill="#fff" font-weight="bold">Notes made before anyone searches</text><g class="ro-s0"><rect x="20" y="55" width="190" height="80" rx="10" fill="none" stroke-width="2" stroke="#c4bdf3"/><text x="115" y="89" text-anchor="middle" fill="#c4bdf3" >Child</text><text x="115" y="115" text-anchor="middle" fill="#c4bdf3" >speaks</text></g><path class="ro-s1" d="M218 95h24m-9-8l9 8-9 8" fill="none" stroke="#c4bdf3" stroke-width="3"/><g class="ro-s1"><rect x="250" y="55" width="190" height="80" rx="10" fill="none" stroke-width="2" stroke="#c4bdf3"/><text x="345" y="89" text-anchor="middle" fill="#c4bdf3" >Families</text><text x="345" y="115" text-anchor="middle" fill="#c4bdf3" >meet</text></g><path class="ro-s2" d="M448 95h24m-9-8l9 8-9 8" fill="none" stroke="#c4bdf3" stroke-width="3"/><g class="ro-s2"><rect x="480" y="55" width="190" height="80" rx="10" fill="none" stroke-width="5" style="stroke:var(--accent)"/><text x="575" y="89" text-anchor="middle" fill="#c4bdf3" >Notes</text><text x="575" y="115" text-anchor="middle" fill="#c4bdf3" >written</text></g><g class="ro-s3"><rect x="20" y="250" width="190" height="80" rx="10" fill="none" stroke-width="2" stroke="#c4bdf3"/><text x="115" y="284" text-anchor="middle" fill="#c4bdf3" >Child</text><text x="115" y="310" text-anchor="middle" fill="#c4bdf3" >speaks</text></g><path class="ro-s4" d="M218 290h24m-9-8l9 8-9 8" fill="none" stroke="#c4bdf3" stroke-width="3"/><g class="ro-s4"><rect x="250" y="250" width="190" height="80" rx="10" fill="none" stroke-width="5" style="stroke:var(--accent)"/><text x="345" y="284" text-anchor="middle" fill="#c4bdf3" >Notes</text><text x="345" y="310" text-anchor="middle" fill="#c4bdf3" >written</text></g><path class="ro-s5" d="M448 290h24m-9-8l9 8-9 8" fill="none" stroke="#c4bdf3" stroke-width="3"/><g class="ro-s5"><rect x="480" y="250" width="190" height="80" rx="10" fill="none" stroke-width="2" stroke="#c4bdf3"/><text x="575" y="284" text-anchor="middle" fill="#c4bdf3" >Families</text><text x="575" y="310" text-anchor="middle" fill="#c4bdf3" >meet</text></g><g class="ro-r0"><text x="800" y="90" text-anchor="middle" fill="#c4bdf3" >Memories can</text><text x="800" y="116" text-anchor="middle" fill="#c4bdf3" >shift before</text><text x="800" y="142" text-anchor="middle" fill="#c4bdf3" >they are fixed</text></g><g class="ro-r1"><text x="800" y="285" text-anchor="middle" fill="#c4bdf3" >Statements fixed</text><text x="800" y="311" text-anchor="middle" fill="#c4bdf3" >before the</text><text x="800" y="337" text-anchor="middle" fill="#c4bdf3" >answer is known</text></g>
+</svg>

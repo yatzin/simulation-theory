@@ -37,6 +37,18 @@ def test_contents_matches_sections():
     assert all(f'id="{i}"' in h for i in ids)
 
 
+def test_body_figure_is_inlined(tmp_path):
+    (tmp_path / "f.svg").write_text('<svg viewBox="0 0 1 1"></svg>', encoding="utf-8")
+    f = tmp_path / "p.md"
+    f.write_text('---\nid: x\n---\n## Hook\nH.\n\n## Setup\nLook below.\n\n![Two slits](f.svg "The basic setup.")\n\nAfter.\n',
+                 encoding="utf-8")
+    meta, sections = build.load(f)
+    meta.update(META)
+    out = build.render(meta, sections, TEMPLATE)
+    assert '<figure class="fig"><svg role="img" aria-label="Two slits"' in out
+    assert "<figcaption>The basic setup.</figcaption>" in out and "FIGURE-" not in out
+
+
 def test_left_out_section_leaves_no_heading():
     h = page()
     assert "Existing studies" not in h and "The theory" not in h

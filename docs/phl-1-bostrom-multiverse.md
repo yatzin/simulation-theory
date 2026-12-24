@@ -2,10 +2,10 @@
 id: phl-1
 title: Are we living in a simulation?
 covers: [phl-1, phl-2, phl-3, phl-4, opn-17]
-updated: 2026-12-21
-phenomenon: {rating: Contested, reason: "The three-way claim holds up if computers can have minds. The step from counting minds to setting your own odds is still disputed."}
+updated: 2026-12-23
+phenomenon: {rating: Contested, reason: "The three-way claim largely holds up if computers can have minds and advanced civilizations get enough computing power. The step from counting minds to setting your own odds is still disputed."}
 link: {rating: Moderate, reason: "It's the best-known case for a simulation, and it stops at “one of three”."}
-art: {file: phl-1.svg, alt: "A thousand dots, one of them a different colour", caption: "999 simulated minds and one original. The numbers are made up to show the idea."}
+art: {file: phl-1-hero.svg, alt: "Three boxes side by side. One: almost no civilizations like ours get powerful enough. Two: those that do almost never run many simulations of people like their ancestors. Three: we are almost certainly living in a simulation. Below them: at least one of the three is true.", caption: "The argument's conclusion is a choice of three. It doesn't say which one is right."}
 sources:
   1: {title: "Are You Living in a Computer Simulation?", who: Nick Bostrom, year: 2003, url: "https://simulation-argument.com/simulation", read: full}
   2: {title: "The Simulation Argument FAQ, version 2.0", who: Nick Bostrom, year: 2025, url: "https://simulation-argument.com/faq", read: full}
@@ -31,312 +31,225 @@ sources:
   22: {title: "Errors in the Bostrom/Kulczycki Simulation Arguments (post and comments)", who: "R. Dustin Wehr, LessWrong", year: 2017, url: "https://www.lesswrong.com/posts/2AJkGLgHG3z8Shr3a/errors-in-the-bostrom-kulczycki-simulation-arguments", read: full}
   23: {title: "Parallel Universes", who: Max Tegmark, year: 2003, url: "https://arxiv.org/abs/astro-ph/0302131", read: abstract}
   24: {title: "First Observational Tests of Eternal Inflation", who: Stephen Feeney and others, year: 2011, url: "https://arxiv.org/abs/1012.1995", read: abstract}
-  25: {title: "Behind the scenes on simulation theory doc A Glitch in the Matrix", who: BFI, year: 2021, url: "https://www.bfi.org.uk/interviews/glitch-matrix-simulation-theory-rodney-ascher", read: part}
-  26: {title: "World on a Wire", who: Wikipedia, url: "https://en.wikipedia.org/wiki/World_on_a_Wire", read: part}
-  27: {title: "Reality+ (book page)", who: David Chalmers, year: 2022, url: "https://consc.net/reality/", read: part}
   28: {title: "Bostrom’s Response to My Discussion of the Simulation Argument", who: Eric Schwitzgebel, year: 2011, url: "https://schwitzsplinters.blogspot.com/2011/09/bostroms-response-to-my-discussion-of.html", read: part}
   29: {title: "Innocence Lost. Simulation Scenarios: Prospects and Consequences", who: Barry Dainton, year: 2002, url: "https://simulation-argument.com/dainton.pdf", read: part}
 ---
 ## Hook
 
-Maybe, but the famous argument doesn’t say so. It says one of three things is true: civilizations like ours nearly always die out first, or they grow up and almost never run simulations of people like us, or we’re almost certainly in one. Nobody knows which.
+A philosopher's short argument says that at least one of three things about our future and our own world has to be true, and one of them is that you're living inside a computer. The philosopher is Nick Bostrom, who published it in 2003. [1]
 
-## Verdict
+It's often reported as proof that we're simulated. It isn't that. Bostrom's three options are that almost no civilizations like ours ever get powerful enough to simulate minds, that those which do almost never bother, or that we're almost certainly in a simulation. [1] He doesn't say which one is true, and nobody knows.
 
-Bostrom’s argument is better than its reputation and proves less than its fans claim. If a computer can have a mind, and future computers get as powerful as physics seems to allow, then “one of three” is hard to avoid. [1, 5]
+## What the argument takes for granted
 
-Getting from there to “so I’m probably simulated” takes two more steps. You have to rule out the first two options, and nobody has evidence that does. You also have to accept that counting minds tells you your own odds, and philosophers still disagree about that. [3, 4, 6]
+Think about where computers might end up. A civilization that lasts long enough could build nearly every technology that today's science says is physically possible, including computers vastly more powerful than ours. Bostrom calls such a civilization "posthuman". [1]
 
-My read: take the three-way choice seriously and ignore anyone’s percentage. Every number in circulation, from “effectively zero” to “billions to one”, comes from what the speaker assumed at the start.
+One thing its members might do with those machines is run detailed simulations of their ancestors, or of people like them: whole worlds with people inside who think, feel and remember. Bostrom calls these ancestor simulations. [1]
 
-## The theory
+For that to work, a mind has to be able to run on a computer. The assumption is that if a program copies the workings of a human brain in fine enough detail, down to the connections between brain cells, the program has experiences just as the brain does. Philosophers call this substrate independence, meaning the material doesn't matter. Bostrom says the idea is widely accepted but not beyond dispute, and he takes it as a starting point. [1]
 
-In 2003 the philosopher Nick Bostrom asked what happens if computers keep improving. He started with two assumptions. A mind can run on a computer, if the program copies a brain in enough detail. And a mature civilization would have far more computing power than we do. [1]
+The other assumption is about raw power. Bostrom estimates that all the thinking done by every human who has ever lived would take between 10<sup>33</sup> and 10<sup>36</sup> basic operations to reproduce (10<sup>36</sup> is a 1 followed by 36 zeros). By our arithmetic, the factors in his own footnote (100 billion people, 50 years each, 30 million seconds a year, 10<sup>14</sup> to 10<sup>17</sup> operations a second) multiply out to about 10<sup>34</sup> to 10<sup>37</sup>, ten times his stated range. He cites an estimate that a computer with the mass of a large planet could do 10<sup>42</sup> operations every second. [1]
 
-His numbers are deliberately cautious. He estimates that simulating every thought in human history would take 10<sup>33</sup> to 10<sup>36</sup> operations, and that a planet-sized computer could do 10<sup>42</sup> a second. One such machine could run all of our mental history with less than a millionth of its power for one second. [1]
+On those figures, one such computer could run our species' whole mental history using less than a millionth of one second's work. These are rough numbers, and Bostrom says the conclusion survives even if they're off by several factors of ten. A posthuman civilization could also build many such machines. [1]
 
-So if even a few civilizations bothered, simulated people would swamp the original ones. That leaves three options, and at least one has to be true: [1]
+The simulation wouldn't need to compute every atom in the universe, either. It only has to look right to the people inside, so fine detail could be filled in when somebody looks. [1, 2] Whether that shortcut shows up anywhere in real physics is [a separate question](opn-4-level-of-detail.md).
 
-1. **They die out first** Almost no civilization at our level survives long enough to get that computing power.
-2. **They don’t bother** Almost none of the survivors run many simulations of people like their ancestors.
-3. **We’re in one** Almost everyone with experiences like ours is simulated, so we almost certainly are too.
+Bostrom had tried a rough version of the idea on colleagues over coffee for a couple of years, without much result. Then one evening, when he was teaching at Yale, he was walking to the gym and saw how to make it rigorous. [2] A draft appeared in 2001 and the paper in 2003. [21]
 
-Bostrom doesn’t pick. He gives the simulation option a “substantial probability” and avoids naming a figure, partly because a number would look more precise than it is. [2]
+## Counting the people
+
+The argument is mostly counting. Here is an example with made-up numbers.
+
+Start with 1,000 civilizations at about our stage, each with the same number of people in its history. Suppose only 10 of them reach the posthuman stage, and only 1 of those 10 ever runs ancestor simulations. That sounds like very bad odds for simulations.
+
+Now suppose that single civilization runs a million of them. You have 1,000 original histories and 1,000,000 simulated ones. The simulated share is 1,000,000 out of 1,001,000, or about 99.9%.
+
+![A chain from left to right. 1,000 civilizations like ours lead to 10 that reach the posthuman stage, then 1 that runs simulations. Its simulations keep appearing until a box reads 1,000,000 simulated histories against 1,000 original ones.](phl-1-chain-runs.svg "Even if only 1 civilization in 1,000 runs simulations, its simulated histories far outnumber the original ones. The numbers are made up to show the logic.")
+
+To get the simulated share down to one half, you'd need simulated and original histories to be equal in number. With each simulating civilization running a million, that means only about one civilization in a million can ever run them. Computers of the kind Bostrom describes could run far more than a million, so the fraction would have to be far smaller still.
+
+So there are only two ways to stop simulated people from swamping original ones. The first is that practically no civilization gets the computers. The plainest route is extinction, and the paper's opening summary words option one that way: humanity is very likely to die out before reaching that stage. It doesn't have to mean a sudden catastrophe, and a civilization that collapsed could also stay primitive indefinitely. [1]
+
+![The same chain, cut off after the first box. The box for civilizations that reach the posthuman stage is nearly empty, so there are no simulated histories.](phl-1-chain-exit1.svg "Way out number one: almost no civilization ever gets there, so there's nobody to run simulations.")
+
+The second is that civilizations get the computers and almost none use them this way. Maybe they ban it, maybe they lose interest. To work, this has to hold across nearly every advanced civilization and nearly every individual with the means to do it. [1]
+
+![The same chain, cut off after the second box. Civilizations reach the posthuman stage, but almost none run many simulations.](phl-1-chain-exit2.svg "Way out number two: they could run simulations, and almost none of them do.")
+
+If neither of those holds, then almost everyone with experiences like ours is simulated. That gives the three options: [1]
+
+Option one: almost no civilizations at our stage reach the posthuman stage.
+
+Option two: almost no posthuman civilizations run many ancestor simulations.
+
+Option three: almost all people with our kind of experiences live in simulations.
+
+At least one has to be true. This is the **simulation argument**. The claim that we actually are in a simulation is a different thing, usually called the **simulation hypothesis**, and you can accept the argument while rejecting the hypothesis. [2]
+
+## From "most people" to "you"
+
+Option three is about people in general. It takes one more step to say something about you.
+
+Bostrom asks you to imagine that some percentage of people carry a particular stretch of DNA that has no effect anyone can see. You haven't had yours tested. The sensible confidence that you carry it equals that percentage: if 60% of people have it, call it 60%. He says being simulated is the same kind of case, as long as nothing you observe tells the two kinds of people apart. [1]
+
+You can also think of it as a bet. If nearly everyone is simulated and everyone bets "I'm simulated", nearly everyone wins. If everyone bets "I'm original", nearly everyone loses. [1]
+
+His other argument is a sliding scale. If 100% of people were simulated, you'd know for certain that you were. So at 99.9999% you should be nearly certain. It would be strange for your confidence to drop to nothing because of one exception somewhere. [1, 4]
+
+One natural reply is that maybe we're early, living before anyone has built a simulation. Bostrom answers with the same bet. If simulated people will eventually far outnumber original ones, and everyone guesses "I'm one of the early originals", nearly all of them are wrong. [2]
+
+None of this tells you which of the three options is true. In the 2003 paper Bostrom used the word "credence", meaning how confident you are, and wrote:
 
 > "In the dark forest of our current ignorance, it seems sensible to apportion one’s credence roughly evenly between (1), (2), and (3)." [1]
 
-“Credence” means how confident you are, on a scale from 0 to 100%.
-
-### Where the multiverse comes in
-
-A multiverse is the idea that ours is one of many universes. In 2004 the physicist Paul Davies joined the two ideas. If there are vast numbers of universes, some are all but certain to contain civilizations that build conscious machines and simulated worlds. Each could run any number of them. [8]
-
-> "fake universes greatly outnumber real ones" [8]
-
-Davies didn’t mean this as good news for simulations. He was arguing against the multiverse, as you’ll see below.
-
-## In plain words
-
-Picture one original painting and 999 perfect copies, hung at random in a thousand museums. You’re standing in front of one. You can’t tell which it is, so the smart bet is “copy”.
-
-Now add the part that usually gets dropped. You don’t know whether anyone ever made the copies. Maybe the painter died young. Maybe nobody wanted any. The bet on “copy” is only smart if the copies exist.
-
-The picture breaks in two places. We know paintings can be copied, and nobody has shown that a mind can be. And you aren’t the visitor in this story. You’re the painting, trying to work out from the inside whether you’re the original.
-
-## Evidence for
-
-### The counting is hard to escape
-
-Suppose you knew that almost everyone with experiences like yours is simulated. If everyone bets “I’m simulated”, almost everyone wins. If everyone bets “I’m original”, almost everyone loses. [1]
-
-Bostrom adds a second push. If 100% of people were simulated, you’d be certain that you were. So at 99.9999% you should be nearly certain, because it would be odd for your confidence to crash to zero over one exception. [1, 4]
-
-### It starts from ordinary beliefs
-
-Older puzzles, like Descartes’ demon, only say you can’t rule something out. This one takes science at face value, follows it forward, and arrives somewhere strange. It says the world is a particular way, and gives reasons. [2, 4]
-
-### The known mistake was repairable
-
-In 2011 Bostrom and the mathematician Marcin Kulczycki reported an error in the 2003 formula. It assumed that civilizations which run simulations have about as many people beforehand as those that don’t. [5]
-
-Here’s my own example of why that matters. One civilization has 1,000 billion people and dies out. Another has 1 billion, then runs its history 100 times. The old formula says 98% of people are simulated. The real figure is 9%.
-
-The repair is to assume the two population sizes don’t differ by an astronomical amount, or to compare only people at our stage of history. The authors say either one restores the conclusion. [5]
-
-### A multiverse makes lucky escape harder
-
-In a single universe, you could hope that no civilization ever happens to run simulations. Across enough universes, somebody does. [8]
-
-It helps less than it sounds, and this part is my own reasoning. Bostrom’s first two options are about fractions. If only one civilization in a trillion ever runs simulations, that’s still one in a trillion across a billion universes, and the original people multiply along with the simulated ones. A multiverse rules out “it never happens anywhere”. It doesn’t change the balance.
-
-## Evidence against
-
-### Nobody knows if a simulated mind would feel anything
-
-The argument needs computers to be able to have conscious minds. Bostrom says he takes that as given. [1] If it’s wrong, you could have endless simulated people, none of whom experiences anything, and you’d know you weren’t one of them. By my reading, all three options could then be false.
-
-The physicist Don Page calls this the weakest link, and compares us to islanders who built runways after the war and waited for cargo planes to land: we’ve copied what we can see without knowing what makes it work. [9]
-
-> "It seems to me that we are at a similar primitive stage concerning what conditions are sufficient for consciousness" [9]
-
-Philosophers are split. In a 2020 survey, 39% leaned towards some future AI systems being conscious and 27% leaned against. [14]
-
-### It trusts physics and doubts your hands
-
-Jonathan Birch’s objection is the one I find hardest to answer. To say what future computers can do, the argument trusts what science tells us. To say you can’t tell whether you’re simulated, it has to treat your evidence that you have a real body as worthless. Birch asks why the exotic evidence should be better than the everyday kind. [6]
-
-Bostrom’s answer: if we aren’t simulated, the science is sound and the three options follow. If we are, the third option is already true. Either way, one of three holds. [2]
-
-Birch’s reply is that this saves the slogan and loses the odds. If you might be simulated, you can’t know what real computers can do. Then you have no reliable count to base a probability on. [6]
-
-### Counting may not set your odds
-
-Brian Weatherson granted that most human-like minds may turn out to be simulated, and still rejected the last step. He tested four versions of the rule “your odds equal the share of people like you”. Two are false, he says, one doesn’t give Bostrom’s result, and one needs an extra assumption we have no reason to believe. [3]
-
-That assumption is that nothing in your experience counts either way. Weatherson’s point is that having no reason to think it counts is different from having a reason to think it doesn’t. [3]
-
-Bostrom replied that the rule sets only your starting odds, before other evidence, and that Weatherson had misread it. He needs our other evidence to be weak, and he thinks it is. [4]
-
-My read is that the reply deals with the first three versions. The fourth is still open, because it turns on whether seeing your own hands is evidence that they’re real.
-
-Eric Schwitzgebel makes the same worry easier to feel. If 10,000 deluded people think they’re Napoleon, should Napoleon doubt it? [28]
-
-### The first two options are alive
-
-Ruling them out would take evidence about civilizations nobody has seen. Keith Harris goes further and defends option two. Anyone who might be simulated has a good reason not to run simulations, because stacking worlds inside worlds could overload the machine they live on, or get them shut down by whoever runs it. [12]
-
-Bostrom’s comment is that a tiny minority ignoring the danger would be enough to break this. [21]
-
-### If we can’t build one, are we at the bottom?
-
-Sean Carroll points out that each simulated world has less computing power than the one running it. If simulations nest, most people should live at the bottom layer, where no convincing simulations can be made. But the argument started from the idea that they’re easy to make. [13]
-
-David Kipping thinks the puzzle can be softened: people at the bottom could still make simulations good enough to suggest the idea. [7]
-
-### The multiverse version undermines itself
-
-This was Davies’ real point. If our universe is a fake, its physics needn’t apply anywhere else. But that physics is the reason we believed in other universes. So the multiverse, followed far enough, removes its own support. [8] It’s Birch’s objection on a larger scale.
-
-### The plain explanation
-
-The world seems real and physical because it is. In the 2020 survey, 80% of philosophers leaned towards the view that there’s an outside world and we can know about it. [14]
-
-## Existing studies
-
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Bostrom [1] | 2003 | Probability argument | n/a | At least one of three claims is true | Repaired in 2011 [5] |
-| Weatherson [3] | 2003 | Philosophical critique | n/a | The counting rule fails on all four readings | Disputed by Bostrom [4] |
-| Bostrom and Kulczycki [5] | 2011 | Correction | n/a | An error in the formula, with two repairs | Disputed by Wehr [22] |
-| Birch [6] | 2013 | Philosophical critique | n/a | It trusts some evidence and doubts the rest | Bostrom answers in his FAQ [2] |
-| Kipping [7] | 2020 | Bayesian calculation | n/a | Odds of being simulated stay below 50% | Starting odds disputed by Bostrom [16] |
-| Harris [12] | 2024 | Philosophical critique | n/a | Civilizations have reason not to run simulations | Bostrom says almost everyone would have to agree [21] |
-| Vazza [19] | 2025 | Energy calculation | n/a | A universe with our physics couldn’t simulate this one | Bostrom says it misses the point [2] |
-| PhilPapers [14] | 2020 | Survey of philosophers | 1,785 | 39% lean towards conscious future AI, 27% against | One survey |
-
-Seven of the eight are arguments or calculations. The survey asked about minds and machines, and never asked about simulations. Nobody has run an experiment that settles the question.
-
-## What people get wrong
-
-### “Bostrom proved we’re in a simulation”
-
-He says otherwise about his own paper.
-
-> "it does not seek to establish that we are probably living in a computer simulation." [4]
-
-He’s also met plenty of people who are sure which option is right. They just don’t agree on which.
+More recently he has said he gives the simulation hypothesis a "substantial probability" and prefers not to name a number, partly because a number would look more precise than it is. [2] He also notes that people who accept the argument often think it's obvious which option is right, but they pick different ones.
 
 > "Many if not all of these people are overconfident." [2]
 
-### “It’s billions to one”
+This is also what sets the argument apart from old puzzles about whether an evil demon might be fooling you. Those ask whether you can rule something out. Bostrom's starts by taking science at face value and argues that it gives you a positive reason to change your mind about something. [2, 4]
 
-Elon Musk said this in 2016, reasoning from how fast games had improved since Pong. [18] He gets there by assuming the first two options are false. “How can you assume that?” is Kipping’s response. [16]
+## The mistake in the formula
 
-### “A scientist worked out that it’s 50–50”
+The counting above assumed every civilization has the same number of people. The 2003 paper made that assumption too, without saying so. In 2011 Bostrom and the mathematician Marcin Kulczycki reported it as an error. [5]
 
-Kipping’s paper treats “there are simulations” and “there aren’t” as equally likely before doing any maths. The answer then lands just under 50% for being simulated. [7] Bostrom calls that starting point “rather shaky”, since you could just as well give each of his three options a third. [16] By my arithmetic, doing that puts the answer just under 33%. The result mostly hands back what you put in.
+A second made-up example shows why it matters. One civilization has 1,000 billion people and dies out. Another has 1 billion people, gets the computers, and runs its own history 100 times. That makes 100 billion simulated people and 1,001 billion original ones, so about 9% are simulated. The 2003 formula, fed the same facts, says 98%.
 
-### “Déjà vu and glitches are evidence”
+![Two bars comparing the same made-up case. The true count shows 100 billion simulated people against 1,001 billion original ones, about 9 percent simulated. The 2003 formula reports 98 percent.](phl-1-patch.svg "The 2003 formula goes wrong when the civilizations that never run simulations are much bigger than the ones that do. Made-up numbers.")
 
-Bostrom is “very skeptical”. Reports like these would turn up whether or not we’re simulated, because human minds misremember and misperceive. And anyone able to build this world could hide the errors. [2] The cosmologist John Barrow disagreed with that last part, and expected small flaws to build up and show themselves in the laws of nature. [10]
+Bostrom and Kulczycki offered two repairs. One assumes the two kinds of civilization don't differ in population by an astronomical amount. The other compares only people at our own stage of history, such as those born near the dawn of computing. The authors say either one restores the three-way conclusion. [5] In the real argument, a posthuman civilization's astronomical number of simulations would swamp an ordinary difference in size like the one in the example.
 
-### “A simulation would have to compute every atom”
+The repairs haven't gone unchallenged. R. Dustin Wehr has written a technical paper arguing that they have errors of their own. [22]
 
-It would only need to fool the people inside. Bostrom’s version fills in fine detail when somebody looks. [1, 2]
+## Can a computer feel anything?
 
-## People and story
+Everything so far depends on the simulated people being conscious. If a simulation only behaves like a person, with nobody experiencing anything, then you, who do experience things, aren't one of its characters. In that case there could be countless simulations and the argument would say nothing about you.
 
-Bostrom spent years studying how to reason about your own place in the world, and separately, where technology might lead. He tried a rough version of the idea on colleagues over coffee at conferences. They’d say it was interesting and change the subject. [2]
+The physicist Don Page, discussing this line of argument, names substrate independence as the weakest assumption. Page recalls the South Pacific "cargo cults", in which islanders built airfields and towers like the ones they had seen during the Second World War, expecting cargo planes to arrive. Page's point is that we don't know which features are enough to produce consciousness, so copying the ones we can see might not do it. [9]
 
-Then one evening, while he was teaching at Yale, he was walking to the gym and saw how to make it rigorous. By the end of the workout he had the structure. He got a coffee, went to his office and wrote it up. [2] A draft was online in 2001 and the paper came out in 2003. [21]
+> "It seems to me that we are at a similar primitive stage concerning what conditions are sufficient for consciousness" [9]
 
-Weatherson’s reply opened with The Sims, the computer game, and made it into the same journal the same year. [3, 21] Bostrom answered in 2005. [4]
+Philosophers are split. A 2020 survey asked whether future AI systems would be conscious. Of those who answered, 39% accepted or leaned toward yes, 27% leaned against, and the rest gave other answers. [14] That question is about AI, not about copies of human brains, and [whether a simulated mind could feel anything](mnd-2-simulated-minds.md) is still open.
 
-The oddest turn came in 2011. For eight years, critics had argued over philosophy while an error sat in the maths. Bostrom was one of the two people who reported it. [5]
+One wrinkle cuts the other way. Barry Dainton argued in 2002 that even if computers can't be conscious, there may still be a "strong likelihood" that we're living simulated lives. A simulator could tamper directly with real brains to produce the experiences. [29] That rescues a version of the idea, though no longer Bostrom's argument as he built it.
 
-The mathematics didn’t end there. R. Dustin Wehr wrote a paper saying the repairs have errors of their own. Wehr says a journal turned it down after one very positive review and one negative one, and suspects Bostrom or Kulczycki wrote the negative one. [22] That’s Wehr’s account, and I found no response to it.
+## Can counting people set your odds?
 
-The public moment was 2016. In April a panel at the American Museum of Natural History argued it out. Neil deGrasse Tyson said 50–50 and Lisa Randall said “effectively zero”. [17] In June, Musk said “one in billions” on stage. [18]
+The step from "most people are simulated" to "I'm probably simulated" sounds automatic. Several philosophers have argued that it isn't.
 
-Where people have put their odds of being simulated:
+Brian Weatherson was willing to grant that simulated minds may come to far outnumber human ones. The objection was to the last step. Weatherson set out four ways of reading the rule "your odds equal the share of people like you". Two are false, the paper argued, the third doesn't deliver Bostrom's result, and the fourth needs an extra assumption. [3]
 
-| Who | Their figure |
-|---|---|
-| Lisa Randall, physicist | “Effectively zero” [17] |
-| Eric Schwitzgebel, philosopher | Maybe 0.1% to 1% [11] |
-| David Chalmers, philosopher | At least 25% [15] |
-| Neil deGrasse Tyson, astrophysicist | 50–50 [17] |
-| Elon Musk, businessman | All but certain [18] |
-| Nick Bostrom | “Substantial”, no number [2] |
+That assumption is that nothing in your experience counts either way. Weatherson's point is that lacking a reason to think your experience favors one side is different from having a reason to think it doesn't. Seeing your own hands, for instance, might simply be evidence that you have hands. [3]
 
-## Existing media
+Bostrom replied that Weatherson had misread the rule. It sets your confidence before other evidence comes in, and relevant evidence should change it. Bostrom only needs our evidence about being simulated to be weak, and he thinks it is. [4] As for hands: if you walk into a hall of trick mirrors where people often seem to have three, you shouldn't believe you've grown one. If almost everyone is simulated, he argues, we're in that kind of hall when it comes to what our bodies are made of. [4]
 
-I’ve read about these and haven’t watched or read them in full, except where noted.
+The reply clears up much of the disagreement. What's left turns on whether seeing your hands is evidence that they're physically real, and philosophers haven't agreed on that.
 
-- *Reality+* by David Chalmers (2022) is a book arguing that a simulated world would still be a real one, with real tables and people. [27]
-- *A Glitch in the Matrix* by Rodney Ascher (2021) is a documentary built around people who believe it, shown as animated avatars. It includes a man who believed he was in a simulation and killed his parents. Ascher put that in to show what can follow from deciding other people aren’t real. [25]
-- *The Matrix* and *The Thirteenth Floor* both came out in 1999. *World on a Wire* (1973) is a two-part West German TV film by Rainer Werner Fassbinder, from a 1964 novel. It beat them by 26 years. [21, 26]
-- *Permutation City* by Greg Egan (1995) is a novel on Bostrom’s own list of fiction about simulations. [21]
-- For video there’s Kurzgesagt’s “Is Reality Real?” (2017), PBS Space Time with Tyson (2017), and long interviews with Bostrom by Joe Rogan (2019), Lex Fridman and Sean Carroll (both 2020). [21] Rogan spent much of his arguing that we might simply be early, before any simulations exist. [2]
+Eric Schwitzgebel puts the worry in a form that's easy to feel. Suppose 10,000 deluded people think they're Napoleon. Should the real Napoleon start doubting that he's Napoleon? His own grounds are different from theirs, and their number arguably shouldn't shake him. Schwitzgebel grants that the cases differ, but thinks the argument has a gap here. [28]
 
-Overdone: Pong, Musk, red pill and blue pill, and “scientists say”.
+Jonathan Birch found a different strain. To say what future computers can do, the argument trusts scientific evidence gathered from the world around us. To say you can't tell whether you're simulated, it has to treat your evidence that you have a real body as settling nothing. Why should the exotic knowledge about the limits of computing survive when the everyday knowledge about your own hands doesn't? [6] Birch allows that there are unusual circumstances where such selective doubt would be reasonable, and argues that we aren't in them. [6]
 
-I didn’t come across a popular version of any of these, though I haven’t searched video sites properly:
+Bostrom's answer is to split the cases. If we aren't simulated, the science is sound and the three options follow. If we are, then we're already in the third case. Either way, one of the three holds. [2]
 
-- the 2011 error and its repair, which makes a good detective story
-- Birch’s “you trust physics but not your hands”
-- Davies turning the idea against the multiverse
+Birch had examined a move like this. Being simulated doesn't show that most people are: your simulators' real computers might be far weaker than the physics you see suggests, too weak to run many worlds. You can rescue a weaker list of possibilities, Birch argued, but it no longer tells you how confident to be that you're simulated. [6]
 
-## What would prove it wrong
+## Are the first two options really unlikely?
 
-No single test would. Any evidence that we’re not in a simulation could itself be simulated, as Chalmers says. [17] But some findings would shift the odds.
+Many people accept the three-way choice and simply pick option one or two. Ruling either out would take evidence about advanced civilizations, and we have none.
 
-### Already tried
+Keith Harris argues for option two. A civilization that doesn't know whether it's simulated has a reason not to run simulations of its own. Worlds stacked inside worlds could use more computing power than the machine at the bottom can supply, or could lead whoever runs it to shut things down. If every advanced civilization sees this, none of them takes the risk. [12]
 
-- Physicists worked out what a simulation run on a simple grid would do to the most energetic cosmic rays. The rays we do see set a limit on how coarse such a grid could be. [20] Bostrom doubts that anyone advanced would use such a crude method. [2]
-- Franco Vazza calculated the energy needed and found it impossible for a universe with our physics to simulate this one, even in low resolution. [19] A universe with different physics escapes that.
-- For the multiverse, a team searched satellite maps of the early universe’s leftover light for marks of collisions with other universes. The data gave no reason to add them. [24]
+A note on Bostrom's website answers that the agreement would have to be extremely strong. If even a tiny fraction of civilizations, or a few members of them, ran simulations anyway, most people like us could still be simulated. [21]
 
-### What would move the odds
+The physicist Sean Carroll found a problem inside option three. A simulated world has less computing power to work with than the world running it. So if simulations nest, there's a bottom level where nobody can build a convincing one. That bottom level should hold most of the people, so we'd expect to be there. But the argument began by assuming that convincing simulations are easy to make. [13]
 
-- We build a simulation with conscious people in it. Bostrom and Kipping agree this would make it very likely that we’re in one. [1, 7]
-- We learn that some danger destroys nearly every advanced civilization. That favours option one. [2]
-- We learn that computers can’t be conscious. That would sink the argument in its usual form.
-- A window pops up in front of you saying “You are living in a computer simulation”. That’s Bostrom’s own example. [2]
+![Four boxes nested inside one another, each smaller than the one around it. The outermost is the original world. The innermost, labeled bottom level, is too weak to run a convincing simulation of its own.](phl-1-nesting.svg "Carroll's puzzle: if most people are at the bottom, they can't build the simulations that got the argument started. A simplified diagram.")
 
-## Rabbit holes
+David Kipping suggests the puzzle can be partly dissolved. People at the bottom might still build very detailed simulations that fall short of producing conscious minds, which would be enough to raise the question. [7] Bostrom has also said that most civilizations may well be dead ends of this sort, simulated but never running real simulations of their own. [2]
 
-- Should we even look? One worry is that finding proof would spoil the experiment and get it switched off. Bostrom agrees we probably shouldn’t run a decisive test. [2] See [WHO-9, termination risk](../topics/who-runs-it.md#who-9).
-- Could it be only you? Bostrom considers simulations with one real mind and a cast of extras. You’d need about 100 billion of those for every full one before that became the better bet. [1] See [PHL-13, shadow-people](../topics/philosophy-and-history.md#phl-13).
-- Does it work without conscious computers? Barry Dainton argued in 2002 that there could still be “a strong likelihood that we are living simulated lives”, for example if somebody tampered directly with real brains to produce the experiences. [29] See [MND-2, substrate independence](../topics/mind-and-perception.md#mnd-2).
-- Can you count people in a multiverse at all? Physicists call it the measure problem. Tegmark says it has to be solved before most multiverse theories can predict anything. [23] Bostrom suggests counting by density. [2] See [OPN-17](../topics/new-themes.md#opn-17).
-- Some theories imply that most minds are random flickers in empty space, called Boltzmann brains. Cosmologists mostly take that as a sign the theory is wrong. [21] Should they say the same about simulations? See [PHL-6](../topics/philosophy-and-history.md#phl-6).
-- For your two hypotheses: nothing here supports a central model steering every living thing. Bostrom’s simulators copy whole brains and let them run. The one-mind-plus-extras version comes closest to [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md). For [hypothesis B](../topics/hypothesis-b-thinking-in-words.md), the question is what level a mind has to be copied at. Bostrom’s guess is individual brain connections, well below words. [1]
+## Where many universes come in
 
-## Content kit
+A multiverse is the idea that ours is one of many universes. The term covers several different theories. Max Tegmark sorts them into four levels, from distant regions of space we can never see to other mathematical structures with different basic laws. [23]
 
-### 60-second script
+In 2004 the physicist Paul Davies joined this to simulation. If there are vast numbers of universes, it's all but inevitable that some contain civilizations able to build conscious machines and simulated worlds. Each could run any number of them, so that [8]
 
-You’ve heard that some philosopher proved we’re living in a simulation. He didn’t. And what he did say is stranger. [1, 4]
+> "fake universes greatly outnumber real ones" [8]
 
-Nick Bostrom said one of three things has to be true.
+Davies meant this as a problem for the multiverse, not as good news about simulations. If a typical observer lives in a fake universe, ours is probably fake. A fake universe's physics needn't hold anywhere else. Yet that physics was the reason for believing in other universes. The idea, followed far enough, removes its own support. [8]
 
-One: civilizations like ours almost always die out before they get really powerful computers.
+Does a multiverse at least make simulation more likely? It does close one hope, that no civilization anywhere ever runs a simulation: with enough universes, somebody presumably will. But Bostrom's first two options are about fractions. If only one civilization in a trillion runs simulations, adding a billion universes multiplies the simulators and the original people alike. By the arithmetic, more universes don't change the balance.
 
-Two: they get the computers, and almost none of them ever simulate people like us.
+Infinite numbers make things harder. If there are infinitely many simulated and original people, "what share is simulated" has no obvious answer. Tegmark calls the general difficulty the measure problem and says it must be solved before three of the four kinds of multiverse can make testable predictions. [23] Bostrom suggests comparing densities, meaning the share within a region as the region grows without limit. [2]
 
-Three: they do. In that case simulated people vastly outnumber real ones, and you’re almost certainly one of them. [1]
+One kind of multiverse has been checked against the sky. A team searched the WMAP satellite's map of light left over from the early universe for marks of collisions with other "bubble" universes. The data gave no reason to add them to the standard picture. [24] That was a test of one multiverse theory, not of simulation.
 
-So pick one. We’re doomed, or everybody in the future loses interest, or none of this is what it looks like.
+A related puzzle asks whether you're more likely to be a momentary brain thrown together by chance than either a born or a simulated person. These are called [Boltzmann brains](phl-6-boltzmann-brains.md).
 
-There’s a catch. It only works if a computer can actually feel something, and nobody knows whether it can. [9]
+## What would change the odds
 
-When people tell you the odds, a billion to one, fifty-fifty, ask what they assumed first. Bostrom won’t give you a number. [2]
+No single experiment would settle this. Bostrom doubts that there's any simple test that would tell us which of the three options is true. [2] David Chalmers has pointed out that you can't prove we're *not* in a simulation, because any evidence you found could itself be simulated. [17]
 
-So which of the three would you rather be true?
+The reverse is easier. Bostrom's example is a window popping up in front of you that says you're living in a computer simulation. [2]
 
-### Slide outline
+Short of that, evidence about options one and two would shift the odds on option three. If we found that some danger destroys nearly every advanced civilization, option one would gain. If we came close to technological maturity with no such danger in sight, the other two would gain. [2] And if we ourselves ran ancestor simulations with conscious people in them, Bostrom and Kipping agree it would become very likely that we're in one too. [1, 7]
 
-1. Title over a field of a thousand dots, one a different colour
-2. What everyone thinks he said: “We’re in a simulation”
-3. What he said: one of three
-4. Option one: they die out first
-5. Option two: they don’t bother
-6. Option three: we’re in one
-7. Why the third would follow: count the minds
-8. The catch: can a computer feel anything? Philosophers lean 39% to 27% [14]
-9. The better catch: you trust physics but not your own hands? [6]
-10. Everyone’s odds side by side, from “effectively zero” to “billions to one”
-11. Close: which one would you rather be true?
+What about glitches? Bostrom is very skeptical of reports of them. People would report strange experiences whether or not we're simulated, because memory and perception fail in ordinary ways, and a capable simulator could hide its errors. [2] The cosmologist John Barrow expected the opposite: simulators wouldn't know the laws of nature perfectly, so flaws would build up unless patched, and we might see sudden glitches or slow drifts in the constants of physics. [10]
 
-### Short quotes
+Physicists have tried looking for one particular design. In 2012 Silas Beane, Zohreh Davoudi and Martin Savage asked what we'd see if the universe were computed on a grid of points, like pixels in three dimensions plus time. The most energetic cosmic rays, particles arriving from space, could show the grid's directions. Their observed energies already set a limit on how coarse such a grid could be. [20] Bostrom doubts that an advanced simulator would use anything so crude. [2]
 
-Each was matched against its source by the page checker.
+In 2025 Franco Vazza estimated the energy a simulation would need. Vazza concluded that a universe with the same physics as ours couldn't simulate ours, or even a low-resolution version of Earth, and that only very different physics could. [19] Bostrom's response is that this misses the point, since a simulation only needs to produce what its observers see. [2]
 
-> "we have reason to think we are in a simulation with constraints against the creation of further simulations." [12]
+Some argue we shouldn't try too hard to find out. If a clear discovery made our world behave unlike the history the simulators wanted to study, they might switch it off. Bostrom agrees that a decisive test, if one existed, is probably best not run. [2]
 
-> "There is thus no good reason to believe its conclusion." [6]
+## Where the odds people quote come from
 
-> "There’s a one in billions chance we’re in base reality," [18]
+You'll often hear a confident number. Each one rests on what the speaker assumed at the start.
 
-> "It’s just not based on well-defined probabilities." [17]
+In 2016 Elon Musk reasoned from how quickly video games had improved since Pong that the chance we're in the original world is "one in billions". [18] That works only if options one and two are false. Kipping's response: "How can you assume that?" [16]
 
-### Visual ideas
+The same year, a panel at the American Museum of Natural History debated the question. The moderator, Neil deGrasse Tyson, put it at 50-50, and the physicist Lisa Randall said "effectively zero". [17]
 
-- The dot field at the top of this page. Drawn for this project, so it’s free to use.
-- Three doors, one per option. Needs drawing.
-- A thousand identical paintings with a visitor in front of one. Needs drawing.
-- Worlds inside worlds, each blurrier than the last, for Carroll’s point. Needs drawing.
-- Stills from The Matrix or World on a Wire belong to the studios. Get permission or use your own drawings.
-- Photos of Bostrom, Musk or Tyson need a licence each. Check before posting.
+"A scientist calculated it's about 50-50" refers to Kipping's 2020 paper. Kipping merged options one and two into "there are no simulations" and gave that and "there are simulations" equal starting odds. If there are simulations, you're very likely in one. Half multiplied by "very likely" gives just under 50%. [7]
 
-## Sources and gaps
+Bostrom called the equal split "rather shaky": you could just as well give each of his three original options a third. [16] Kipping's paper doesn't run that version, but the same arithmetic gives just under 33%, since one third multiplied by "very likely" is a bit less than one third. The answer mostly hands back what you put in.
 
-What I couldn’t open or settle:
+![Two bars. Starting with two options at one half each gives just under 50 percent for being simulated. Starting with three options at one third each gives just under 33 percent.](phl-1-odds.svg "The final odds follow the starting split. The first bar is Kipping's result; the second applies the same arithmetic to a three-way split.")
 
-- Wehr’s paper on the 2011 repair. The archive blocked it (error 403), so I’ve used Wehr’s own post about it.
-- Lyle Crawford’s 2013 paper on simulations and Boltzmann brains, and Peter Lewis’s 2013 paper defending the argument. Both blocked.
-- The printed versions of Weatherson, Schwitzgebel and Harris. I read the authors’ own online drafts, which may differ slightly.
-- No survey turned up that asks philosophers or the public whether we’re in a simulation. The PhilPapers figures are about neighbouring questions.
-- Musk’s, Tyson’s and Randall’s figures come from news reports of live events. I didn’t check recordings.
-- Two sentences near the end of the online version of Kipping’s paper seem to have “base reality” and “simulated” swapped. I’ve followed the equations and the abstract, which agree with each other.
+Here is where several people have put their confidence that we're simulated.
+
+| Year | Who | Their figure |
+|---|---|---|
+| 2015 | Eric Schwitzgebel, philosopher | Perhaps 0.1% to 1% [11] |
+| 2016 | Neil deGrasse Tyson, astrophysicist | 50-50 [17] |
+| 2016 | Lisa Randall, physicist | "Effectively zero" [17] |
+| 2016 | Elon Musk, businessman | All but certain [18] |
+| 2022 | David Chalmers, philosopher | At least 25% [15] |
+| 2025 | Nick Bostrom | "Substantial", no number [2] |
+
+## What you can take away
+
+The three-way choice is the solid part. Grant that computers can host minds and that advanced civilizations would have something like the computing power Bostrom describes, and it's hard to avoid, once the formula is repaired. [1, 5] It isn't a claim that we're simulated. Bostrom says of his own argument:
+
+> "it does not seek to establish that we are probably living in a computer simulation." [4]
+
+Getting to "I'm probably simulated" takes two more things. You have to rule out options one and two, and nobody has evidence that does. You also have to accept that counting people tells you your own odds, which philosophers still dispute. [3, 4, 6]
+
+As for the world being real: the plain view is that it looks physical because it is. In the 2020 survey, about 80% of philosophers leaned toward the view that there's an external world and we aren't stuck doubting it. [14] That wasn't a question about simulations, and some argue that [a simulated world would still be a real one](phl-5-chalmers-reality-plus.md).
+
+Still open are whether a simulated mind could be conscious, how to count people in an infinite cosmos, and whether your own experience counts as evidence. As a link to the simulation hypothesis, the argument is the best-known serious case there is, and it stops at "one of these three". Studies of the question so far:
+
+| Year | Who | What they did | What they concluded |
+|---|---|---|---|
+| 2003 | Bostrom [1] | Argument from probability | At least one of three claims is true |
+| 2003 | Weatherson [3] | Philosophical critique | The step to your own odds fails |
+| 2004 | Davies [8] | Cosmology and philosophy | Simulations turn the multiverse against itself |
+| 2011 | Bostrom and Kulczycki [5] | Correction to the math | An error, with two repairs |
+| 2012 | Beane, Davoudi and Savage [20] | Physics analysis | Cosmic rays limit how coarse a grid could be |
+| 2013 | Birch [6] | Philosophical critique | The argument trusts some evidence and doubts other evidence |
+| 2020 | Kipping [7] | Probability calculation | Odds of being simulated stay below 50% |
+| 2020 | PhilPapers [14] | Survey of philosophers, not about simulations | Split on whether future AI will be conscious |
+| 2024 | Harris [12] | Philosophical critique | Civilizations have reason not to simulate |
+| 2025 | Vazza [19] | Energy calculation | A universe like ours couldn't simulate ours |
+
+## Sources
+
+Some papers and pages were read only in part, and four only as their published summaries; the source list marks which. The figures from Musk, Tyson and Randall come from news reports of live events.

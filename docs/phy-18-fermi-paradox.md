@@ -1,11 +1,11 @@
 ---
 id: phy-18
-title: Is the universe empty because only our patch is rendered?
+title: Could a silent sky mean only our part of the universe is filled in?
 covers: [phy-18]
-updated: 2026-12-22
-phenomenon: {rating: Contested, reason: "The silent sky is observed. Whether it's a puzzle at all is argued: one 2018 analysis says being alone is a likely outcome of our ignorance, and critics say that result comes from modelling choices."}
+updated: 2026-12-23
+phenomenon: {rating: Contested, reason: "The silent sky is observed. Whether it's a puzzle at all is argued: one 2018 analysis finds a substantial chance that we are alone, so silence is unsurprising, and a critic says that result comes from modeling choices."}
 link: {rating: Weak, reason: "A scoped-down simulation would give an empty sky for free, but so does plain rarity of life, and nothing observed separates the two."}
-art: {file: phy-18.svg, alt: "A dark field of violet dots with one yellow dot inside a dashed circle at the left", caption: "One lit patch in a field of background points. Drawn for this project."}
+art: {file: phy-18.svg, alt: "A dark field of violet dots with one yellow dot inside a dashed circle at the left", caption: "The idea in one picture: a single patch that is fully there, inside a sky of background points. A sketch, not a map of real stars."}
 sources:
   1: {title: "Dissolving the Fermi Paradox", who: "Anders Sandberg, Eric Drexler and Toby Ord", year: 2018, url: "https://arxiv.org/pdf/1806.02404", read: part}
   2: {title: "The Great Filter - Are We Almost Past It?", who: Robin Hanson, year: 1998, url: "https://mason.gmu.edu/~rhanson/greatfilter.html", read: part}
@@ -32,243 +32,168 @@ sources:
 ---
 ## Hook
 
-We expect a crowded galaxy and see a silent one. One answer is that only our patch is "rendered": the sky is backdrop, and the simulators never filled it with neighbours. That answer fits, but it has a rival that needs no simulators. A 2018 Oxford paper argues that once you admit how little we know about how life starts, an empty galaxy is a likely result and nothing needs explaining. Critics say that result comes from the modelling choices. Either way, the silence alone can't tell a rendered sky from a plain empty one.
+Our galaxy has hundreds of billions of stars, and apart from our own Sun, not one has ever been caught hosting anyone who talks, builds or visits. [4, 12]
 
-## Verdict
+One answer borrows an idea from video games. A game only builds in detail what the player can get close to, and the far distance is painted on. Maybe our patch of the universe is the built part, and the sky is scenery that nobody filled with neighbors.
 
-The phenomenon is Contested. The silence is a fact: nobody has found a signal, a probe or a built structure. [2, 12] What's argued is whether it's surprising. Sandberg, Drexler and Ord say it isn't, because the Drake equation (a seven-factor estimate of how many civilizations should exist) hides huge uncertainty when it's run on single best guesses. [1] Fodor and a LessWrong reimplementation accept the maths but dispute that this "dissolves" anything. [9, 10]
+That answer can explain a silent sky. So can several others that need no game designer at all.
 
-For the simulation link, my read is Weak. A simulator who scoped the world to one inhabited patch would produce an empty sky, so the idea fits the facts. [5] But it fits only as well as "life is rare" does, it adds an unobservable builder, and it's usually described as speculative and hard to test. [1, 3] Nothing in the 2024 to 2026 data moves it either way. The JWST claims about K2-18 b are the nearest thing to a test, and they're still disputed. [17, 18, 22]
+## A galaxy that looks empty
 
-## The theory
+In 1950 the physicist Enrico Fermi was walking to lunch at Los Alamos with three colleagues, chatting about flying saucers and faster-than-light travel. Later, over lunch, Fermi suddenly asked something like "Where is everybody?" The others understood that he meant extraterrestrials. [12]
 
-The Fermi paradox is the clash between two things. The galaxy is old and holds hundreds of billions of stars, so even a small chance of intelligence per star should give many civilizations. And we see none. [1] The story goes that Enrico Fermi asked "Where is everybody?" at lunch at Los Alamos in 1950. [12] Gray, cited on the Wikipedia page, argues Fermi's question was really about whether interstellar travel is feasible. [12]
+The puzzle behind the question works like this. The Milky Way, our galaxy, holds an estimated 200 to 400 billion stars. [4, 12] Many are far older than the Sun. If even a small share of them produced intelligent life, some of it would have had a very long head start on us. [12]
 
-Frank Drake wrote his equation in 1961 to organize the unknowns. [4, 15] Hanson's Great Filter turns the silence into an argument. If life should spread through space and hasn't, then at least one step on the path from dead matter to a spreading civilization must be very improbable. [2] The step could be behind us (life starting, say) or ahead (surviving long enough to spread). [2, 13]
+Yet searches have turned up nothing confirmed. Decades of listening with radio telescopes have found no unusually bright or repeating artificial signal, and there's no accepted sign of alien structures or visiting probes. [12] This clash between what we might expect and what we see is called the **Fermi paradox**.
 
-### The "rendered patch" answer
+The popular lunch story may overstate what Fermi meant. The researcher Robert Gray argues that Fermi was doubting whether travel between stars is feasible, not whether advanced life exists elsewhere. [12] The first appearance of the question in print was a footnote by Carl Sagan in 1963, and in 1975 Michael Hart examined the puzzle in detail and concluded that "we are the first civilization in our Galaxy." [12]
 
-The simulation answer says the silence is built in. There are two versions, and people blur them.
+## Counting civilizations by multiplying guesses
 
-Baxter's planetarium hypothesis (2001) says a Type III civilization, one that controls the energy of a whole galaxy, has built an illusion so that the universe looks empty. [3, 4] The builders are aliens, and they're hiding. Baxter, as quoted in a Universe Today article, says the illusion is "designed to give us the illusion that the universe is empty". [4] That article also reports Baxter's energy estimates: containing a civilization like ours is within reach of such builders, but a culture spread over about 100 light-years would exceed any conceivable simulation. [4] I haven't opened Baxter's paper.
+How many neighbors should we expect? In 1961 Frank Drake was preparing an agenda for the first scientific meeting on searching for alien signals, at Green Bank in West Virginia. Drake wrote down the things you'd need to know, and saw that you could multiply them together. [15]
 
-Bostrom's simulation argument (2003) is a different claim. It says at least one of three things is true: civilizations die out before running simulations, they don't bother, or we're almost certainly in one. [7] It doesn't mention aliens or the Fermi paradox. [7] Ćirković's 2009 review supplies the link: under Bostrom's idea the Fermi paradox is "trivial", because other civilizations are likely "beyond the scope of the simulation", the way a model of the Sun's interior ignores other stars. [5]
+The result is the **Drake equation**. It starts with how fast stars form, then asks what fraction have planets, how many of those planets could support life, what fraction actually get life, what fraction of those get intelligence, what fraction of those send out detectable signals, and how long they keep sending. [1, 4] Multiply all seven and you get an estimate of the number of civilizations in the galaxy we could detect.
 
-So "only one world is rendered" can mean "aliens are hiding the sky from us" (Baxter) or "the simulators never built any neighbours" (Ćirković's reading of Bostrom). The page treats both, and says which when it matters.
+The equation is a good list of questions. The trouble is that several of the answers are unknown. Nobody knows how often dead chemistry turns into living things, because we have only one example: us.
 
-### Competing answers
+## Why being alone may not be surprising
 
-The main rivals, from the sources I read:
+In 2018 three researchers at Oxford, Anders Sandberg, Eric Drexler and Toby Ord, argued that the paradox comes from how people do this multiplication. [1] They showed it first with a made-up example.
 
-- We're alone, or nearly: life or intelligence is very rare. [1, 12]
-- A Great Filter lies ahead: civilizations tend to die before they spread. [2]
-- They exist but can't or won't spread: travel is too hard, or advanced civilizations turn inward. Ćirković argues for the second, saying advanced civilizations are more likely to optimize than expand. [6]
-- Zoo: they know about us and stay away. Hanson cites Ball (1973) for it, and Wikipedia lists a "laboratory" variant where Earth is an experiment. [2, 14]
-- Planetarium or simulation, above.
+Suppose life capable of intelligence needs nine lucky things, and for each one your best guess is a chance of 0.1, or one in ten. Multiply nine of those and each star has a one in a billion chance. With 100 billion stars, you'd expect about 100 civilizations, and an empty galaxy would be almost impossible. [1]
 
-Hanson also argues that "loud" expanding aliens may already control much of the universe, and we haven't noticed because we're early. [11]
+![Nine boxes each reading 0.1, multiplied to give one in a billion per star, and about 100 civilizations among 100 billion stars.](phy-18-step-single.svg "With a single best guess for every factor, an empty galaxy looks practically impossible. A made-up example from Sandberg, Drexler and Ord.")
 
-## In plain words
+But you don't really know that each number is 0.1. Suppose all you know is that each lies somewhere between 0 and 0.2. Now draw a random value for each of the nine, work out the galaxy that results, and repeat many times. About 21 in every 100 of those trial galaxies come out empty. [1]
 
-Think of a video game with a big sky. The designers draw one detailed town and paint stars on the ceiling. Nobody asks why the stars aren't inhabited, because they were never more than paint.
+![The same nine factors, each now a range from 0 to 0.2, above a grid of 100 trial galaxies filling in row by row. 21 of them are empty.](phy-18-step-ranges.svg "With a range for every factor, about one trial galaxy in five is empty. The squares are an illustration of that share, not the actual simulation.")
 
-The analogy breaks in three places. First, our astronomers keep pointing new instruments at those "painted" stars and finding planets, so the backdrop has to hold up under scrutiny and not just look nice. Second, a game budget is a known thing, and we know nothing about the simulators' budget, so the "saving resources" motive is a guess. Third, an empty stage doesn't need a designer. A real, empty universe looks the same from inside.
+The average guess for each factor is the same in both pictures. What changed is that several factors can turn out small at once, and then the product is tiny. A single best guess hides that possibility, because it acts as if you were certain. [1]
 
-## Evidence for
+The authors then ran the real seven-factor equation with ranges, in two ways. One way mixed together the values that earlier writers had published. It gave about a 30% chance that we're alone in the Milky Way, and about 10% that we're alone in the whole observable universe, meaning everything whose light has had time to reach us. [1] The other way used the authors' own judgment of how uncertain science is. It gave about 52% and 38%. [1]
 
-### The silence is real
+The difference comes mostly from one factor, the chance that life gets started. The authors argue that current knowledge leaves it uncertain across hundreds of **orders of magnitude**, where each order of magnitude is a factor of ten. [1]
 
-This is the base of the whole topic. Hanson's essay says the part of the universe we can see looks like the product of "dead" physical processes and not advanced life. [2] The Wikipedia page on the paradox lists decades of searches for radio signals, built structures and visiting probes without a confirmed result. [12] If the sky had shown a clear technosignature, this page wouldn't exist.
+Then they added the evidence of the silence itself. If we've looked and seen no one, crowded galaxies become less believable. Depending on which kind of searching you count, the chance of being alone rose to between 53% and 99.6% for the galaxy, and between 39% and 85% for the observable universe. [1]
 
-### A planetarium would be reliable by design
+So their answer to Fermi is that there may well be nobody nearby to hear from, and that this shouldn't shock us. It doesn't show that we are alone. In the authors' words about their starting estimate:
 
-Sandberg and colleagues make a point against most "they're hiding" answers. The hiding mechanism has to work for nearly every civilization: if even 1 in 100 behaves differently, the paradox returns. [1] A zoo or a mass die-off has to be nearly universal, and that's a strong claim about alien motives. [1] A planetarium doesn't face that problem, because one builder controls the whole sky. This is my reading, not something those authors say about planetaria.
+> "It is a statement about our state of knowledge, rather than a new measurement." [1]
 
-### Scoping a simulation is a plain engineering choice
+## Is the puzzle really gone?
 
-Ćirković's example is that present-day simulations of the Sun's interior leave out the other stars. [5] My extension: a simulation of our evolutionary history doesn't need working neighbours either. If the real constraint on a simulator is compute, a sky that's rendered only when looked at is cheaper than a living galaxy. [4, 5] That's the best case the idea has. It makes the silence unsurprising, though it doesn't predict it.
+Not everyone accepts that the paradox has been dissolved. James Fodor, in a 2020 essay on his own site, argued that the result depends on how the start-of-life factor was modeled. [9] Sandberg's team treated that one factor differently from the other six, allowing it an enormous range.
 
-## Evidence against
+Fodor reran the numbers. With Fodor's preferred choices, the chance that we're alone in the Milky Way fell to 6%, and the chance that we're alone in the universe fell to effectively zero. [9] Fodor adds that multiplying many uncertain fractions tends to push results toward very small numbers, and can't defend these particular choices with great confidence. [9]
 
-### Being alone may not need an explanation
+The Oxford authors had tried one version of this worry. Making the start of life vastly more likely in their typical case (by ten orders of magnitude) changed little, because their range stretched so far toward the unlikely end. [1] The dispute is about whether a range that wide is justified.
 
-Sandberg, Drexler and Ord redo the Drake calculation with ranges in place of single numbers. [1] They report two results, one from the spread of past published estimates and one from their own judgement of the science:
+A writer on the forum LessWrong, posting as Shmi, objected on different grounds after working through the toy example. Knowing that empty galaxies are fairly likely doesn't tell you why ours looks empty: "Fermi's question, 'Where is everybody?' remains open." [10] Neither critique is a peer-reviewed journal reply.
 
-- Spread of past estimates: about a 30% chance that we're alone in the Milky Way, and about 10% that we're alone in the whole observable universe. [1]
-- Their own ranges: about 52% alone in the galaxy and 38% alone in the observable universe. [1]
-- After accounting for the silence: 53% to 99.6% alone in the galaxy and 39% to 85% in the observable universe, depending on the evidence used. [1]
+## Other ways to explain the silence
 
-The driver is the origin-of-life factor, where the authors argue the uncertainty spans hundreds of orders of magnitude. [1] They say the result is "a statement about our state of knowledge" and doesn't prove we're alone. [1] If it holds, "life is rare" explains the sky with no simulators.
+If the silence does need explaining, one useful way to organize the answers comes from the economist Robin Hanson. In an essay first written in 1996 and last updated in 1998, Hanson listed the steps from dead matter to a civilization spreading among the stars. Nothing we can see has made it all the way, so at least one step must be very improbable. Hanson called that barrier the **Great Filter**. [2, 13]
 
-### The "dissolved" result is itself contested
+The picture below shows Hanson's steps, with the barrier in two possible places.
 
-Fodor says the result is driven by how the origin-of-life factor is modelled, and that small changes to the modelling give a different answer. He adds that multiplying many uncertain fractions is biased toward very low numbers. [9] The LessWrong reimplementation reproduces the toy model but says the paper doesn't answer practical questions: "Fermi's question, 'Where is everybody?' remains open." [10] This criticism helps the simulation idea a little, since it keeps the silence a puzzle. It doesn't help it much, because the other rivals come back too.
+![Two matching ladders of nine steps from the right kind of star system to colonization of space. On the left the barrier sits before the present day; on the right it sits just after.](phy-18-filter.svg "The Great Filter. If the hard step is behind us, we are a rare success. If it is ahead, something usually stops civilizations like ours. The ladders show two examples of where it could be.")
 
-### The idea is usually described as untestable
+A filter behind us is good news for our future: the hard part might be the origin of life, and we're through it. A filter ahead is bad news. That's why Hanson wrote that finding evidence of extraterrestrials would likely be bad news. The easier it was for others to reach our stage, the more likely the barrier is still in front of us. [2] Sandberg and colleagues conclude that the unlikely step is more probably in the past, though that could change if the early steps turned out to be much better understood than they are now. [1]
 
-Wikipedia reports that some authors call the planetarium hypothesis speculative and "next to useless in any practical scientific sense". [3] Ćirković's 2008 paper sets the zoo, planetarium and simulation answers aside as "too speculative". [6] His 2009 review says solipsist solutions are either untestable or testable only over very long scales, so they fall outside science as usually understood. [5]
+Other answers say the neighbors exist. Perhaps advanced civilizations don't spread. The astronomer Milan Ćirković argued in 2008 that they're more likely to make the most of a small territory than to build empires. [6]
 
-### Bostrom's simulation doesn't need the aliens to be absent
+Or perhaps they know about us and keep away, which is the **zoo hypothesis**, associated with John Ball in 1973. [2, 14] Ball also raised a "laboratory" version, in which Earth is an experiment, and called it "morbid". [14]
 
-Bostrom's argument is about descendants simulating their ancestors. [7] A simulation of that kind could include neighbours. Nothing in it says the sky is empty. [7] Kipping's Bayesian treatment finds the chance that we're simulated is below 50% once the unproven feasibility of such simulations is counted, and doesn't discuss aliens at all. [8] So the "one world rendered" step is an extra assumption on top of the simulation argument, not a result from it. That's my reading.
+Hanson and three coauthors proposed a different picture in 2021. Humanity seems to have appeared unusually early in cosmic history, and they explain this with "loud" aliens who expand quickly and change the look of the places they take over. Their model estimates that such civilizations may already control 40% to 50% of the universe's volume. [11]
 
-### A second living world would hurt the strict version
+Hiding answers share a weakness. They have to work almost every time. If 99 out of 100 civilizations stayed quiet or destroyed themselves, the hundredth could still be visible, so these explanations need to assume something about nearly all aliens. [1]
 
-If a second biosphere or a technosignature were confirmed, "only one inhabited world is rendered" would fail in its strict form. Baxter's version and any simulation with many inhabited worlds would survive. That's why the K2-18 b claims matter here, and why the disagreement over them (below) matters more than it looks.
+## The idea that only our patch is filled in
 
-## Existing studies
+One hiding answer gets around that. Instead of every civilization choosing to be quiet, a single builder controls what we see. "Rendered" is the games word for drawing a scene, and the rendered-patch idea comes in two versions.
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Sandberg, Drexler, Ord [1] | 2018 | Monte Carlo on Drake-equation ranges | 7 factors, two ways of setting ranges | 30% to 52% alone in the Milky Way before updating on the silence | Re-run by others with other settings: see Fodor and LessWrong [9, 10] |
-| Fodor [9] | 2020 | Blog critique and re-estimate | Re-runs the 2018 models | Different modelling gives a different answer | Not peer reviewed |
-| Hanson and others [11] | 2021 | Hard-steps model fitted to Earth's history | Three-parameter model | "Loud" aliens may already control 40% to 50% of the universe's volume | I read the abstract only; not checked |
-| Kipping [8] | 2020 | Bayesian model averaging | Bostrom's three options | Chance we're simulated below 50% | Not found |
-| Madhusudhan and others [16] | 2025 | JWST MIRI spectrum of K2-18 b | One planet | DMS and/or DMDS at 3 sigma | Contested by [17, 18, 20] |
-| Schmidt and others [17] | 2025 | Re-analysis, many pipelines | 60 data treatments, over 250 retrievals | No reliable evidence for CO2 or DMS | Agrees with [18, 20]; the Madhusudhan group disagrees [22] |
-| Luque and others [18] | 2025 | Joint fit of three instruments | Three pipelines, two retrieval codes | "Insufficient evidence" for DMS or DMDS; ethane fits as well | Agrees with [17] |
-| Hu and others, as reported [21] | 2025 | Four new transits, three teams | Joint analysis | DMS tentative at about 2.7 sigma; non-biological chemistry can make it | I have only a magazine's account |
-| Pica-Ciamarra and others [22] | 2026 | Search over 661 molecules | MIRI and NIRSpec data | Only DMS consistently preferred; near-infrared depends on detector offsets | Same group as [16] |
+The first is the **planetarium hypothesis**, proposed by the science fiction writer Stephen Baxter in 2001. [3] A planetarium shows you a sky that isn't really there. Baxter's version has a civilization powerful enough to handle the energy of a whole galaxy, which surrounds us with an illusion. [3] Baxter described our world as perhaps a kind of virtual reality
 
-None of these tests the simulation idea. The first rows are about whether the silence is surprising. The K2-18 b rows are about whether life has been found at all, and I don't know a published test of the planetarium hypothesis.
+> "designed to give us the illusion that the universe is empty." [4]
 
-### Where K2-18 b stands
+According to a summary of Baxter's paper, such builders could enclose a civilization like ours in a perfect simulation, but one spread across about 100 light-years would be beyond any conceivable simulated reality. [4] (A light-year is the distance light travels in a year.)
 
-K2-18 b is a planet about 120 light-years away. [21] In April 2025 one team reported a mid-infrared spectrum with distinct features that DMS or DMDS fit, at 3 sigma. [16] On Earth, DMS is made by marine microorganisms. [21] Several groups then weighed in. Schmidt's team ran a re-analysis and found no reliable evidence for CO2 or DMS, and said an oxygen-poor mini-Neptune without an ocean or life explains the data. [17] Luque's team did a joint fit of all three instruments and found no statistical significance for DMS or DMDS. [18] Fernández-Rodríguez's team found the tentative DMS detection vanished in their most comprehensive models. [20] A team led by Hu, which Madhusudhan joined, combined new transits and still got only a tentative signal, and said non-biological chemistry can make DMS. [21] A draft dated April 2026 from the Madhusudhan group reports a broad search and said only DMS was consistently preferred, with the near-infrared result depending on detector offsets. [22] Even before the DMS claim, Wogan's team (2024) had shown that a lifeless gas-rich mini-Neptune fits the original JWST spectrum, and said they favour it because it needs no biosphere. [19] The honest summary is that nothing here counts as a detection of life, and I couldn't open a 2026 peer-reviewed result that says otherwise.
+In this version we aren't alone, because at the very least the builders are out there.
 
-## What people get wrong
+![Left: Earth inside a ring marked as a screen, with other civilizations outside it. Right: the view from Earth, showing only stars.](phy-18-step-planetarium.svg "The planetarium version: there are others, but what reaches Earth has been edited. A simplified diagram.")
 
-### "The Fermi paradox proves aliens are hiding"
+The second version starts from a different argument. In 2003 the philosopher Nick Bostrom argued that at least one of three things is true: humans will almost certainly die out before reaching a far more advanced "posthuman" stage; almost no civilization at that stage runs many simulations of its own past; or we are almost certainly living in a simulation. [7] Bostrom's [simulation argument](phl-1-bostrom-multiverse.md) doesn't say which, and it doesn't mention aliens or Fermi. [7]
 
-The paradox is a clash between a prior that depends on very uncertain numbers and an observation. [1] Sandberg and colleagues say the clash comes from treating those numbers as certain, and that the silence mainly raises our credence that life is rare. [1] Hiding is one of many answers, not the conclusion.
+It does discuss how a simulator could save work. Only what's needed to stop the simulated people noticing anything odd has to be computed. [7]
 
-### "Fermi proved it with a single question"
+> "Distant astronomical objects can have highly compressed representations" [7]
 
-Wikipedia says the question was remembered by Konopinski from a 1950 lunch, and the paradox first appeared in print in a 1963 footnote by Sagan. [12] Gray argues the popular reading misreads Fermi's point, which was about whether interstellar travel is feasible. [12]
+A compressed representation is a shorthand, like storing a forest as a flat picture instead of every leaf. Bostrom says the detail need only cover what we can observe from our planet or from spacecraft in our solar system. [7] That is the closest thing in that paper to the painted sky.
 
-### "The planetarium hypothesis is the simulation hypothesis"
+Ćirković connected this to Fermi in 2009. If we're in such a simulation, Ćirković wrote, other civilizations are likely to be "beyond the scope of the simulation", much as a computer model of the Sun's insides leaves out all the other stars. [5] Here the neighbors were never made.
 
-They're related, not the same. Universe Today describes the planetarium as "humanity is in a simulation, and the aliens are the ones running it". [4] Baxter's builders are an alien civilization hiding the sky. [3] Bostrom's argument is about descendants simulating ancestors and doesn't mention aliens or the Fermi paradox. [7] Ćirković is the one who ties them together, and he calls the answer "trivial". [5]
+![Left: Earth inside a detailed patch, with only rough scenery outside. Right: the view from Earth, showing only stars.](phy-18-step-backdrop.svg "The unfilled-backdrop version: nothing is hidden, because nobody was put out there. A simplified diagram.")
 
-### "Sandberg and colleagues proved we're alone"
+Now compare both with the plain alternative, a real universe in which intelligent life is very rare.
 
-They didn't. The paper says its result isn't a new measurement, and its authors give a 38% chance of being alone in the observable universe before updating on the silence. [1]
+![Left: Earth among real stars with nobody else. Right: the view from Earth, showing only stars.](phy-18-step-empty.svg "No simulation at all: the view from Earth is the same as in the other two pictures.")
 
-### "A Great Filter means doom is coming"
+## How good is the simulated-sky answer?
 
-Only if the filter is ahead of us. Hanson's essay says the filter could be behind us, and that the worrying case is evidence of easy early life, which would push the filter into the future. [2] Sandberg and colleagues find the unlikely step is probably in the past, in the origin of life. [1]
+Its strength is that it fits. A builder who only wanted to simulate us would have no reason to add talking neighbors, and one builder can keep the whole sky quiet without needing millions of civilizations to cooperate. Skipping them might also save computing, though that is a guess, since we know nothing about any builder's budget or goals.
 
-### "JWST found signs of life on K2-18 b"
+Fitting the facts isn't the same as being supported by them. "Life is rare" fits the same silence and adds no unseen builder. The builder also brings an assumption about motives, which is the very thing that makes the zoo answer weak.
 
-One team reported a 3-sigma hint of a gas that on Earth comes from life. [16, 21] Three independent re-analyses find no reliable evidence, and a combined multi-team analysis found only a tentative signal. [17, 18, 20, 21] Hu said DMS "may not be a definitive sign of life on this planet". [21]
+Bostrom's argument doesn't deliver an empty sky either. It concerns descendants simulating their ancestors, and nothing in it requires those ancestors to be alone. [7] "Only one inhabited world" is an extra assumption added on top. The argument's own odds are disputed too: the astronomer David Kipping, in 2020, allowed for the chance that such simulations may be impossible and found the probability that we're simulated to be below 50%. [8] Kipping's paper doesn't discuss aliens.
 
-## People and story
+Then there's testing. Some authors call the planetarium hypothesis speculative, even "next to useless in any practical scientific sense". [3] Ćirković himself set the zoo, planetarium and simulation answers aside in 2008 as too speculative, and wrote in 2009 that most answers of this kind are either untestable or testable only over very long times. [5, 6]
 
-The question has a messy origin. Wikipedia's account says Fermi blurted it out at lunch in 1950 with Konopinski, Teller and York, that Sagan first printed it in 1963, and that Michael Hart's 1975 paper made it a full argument, concluding "we are the first civilization in our Galaxy". [12] Drake wrote his equation for a 1961 meeting at Green Bank. [4]
+Astronomers keep looking at the supposed scenery with better instruments and finding more in it, including planets and the gases around them. A simulator could answer by adding detail exactly where we look. But a backdrop that sharpens to match every new observation predicts nothing that a real sky wouldn't.
 
-The zoo idea comes from John Ball, who also floated a "laboratory" version he called morbid. [14] Hanson wrote his Great Filter essay in 1996 and last updated it in 1998. [13] He doesn't think the zoo is likely: he calls his own "common zoo" version one of the most plausible scenarios he could build without extra physics, offered "not because I find it especially plausible". [2]
+## A possible sign of life that hasn't held up so far
 
-Baxter is a science-fiction writer, and the planetarium idea came from him in 2001. [3, 4] Ćirković mentions a fictional treatment by Reynolds (2004) and dismisses the whole family as too speculative. [5, 6]
+One place where the scenery is being examined closely is a planet called K2-18 b, about 120 light-years away. [21] If life were found there, "nobody else was made" would be in trouble.
 
-The 2018 paper came from Oxford's Future of Humanity Institute. [1] So did Hanson's 2021 hard-steps paper, which lists the same institute on its title page. [11] That's a small coincidence: two of the best-known attempts to reason about the silence came from the same corridor, and they reach different shapes of answer (a rare-life prior, and a loud-aliens-already-out-there prior).
+Astronomers can't see its surface. They wait for the planet to pass in front of its star, when a little starlight filters through its atmosphere. Each gas blocks its own pattern of colors, so sorting the light by color can show which gases are there. [16, 17]
 
-Fodor's critique is a blog essay and LessWrong's is a reimplementation by a hobbyist, so neither carries the weight of a journal reply. [9, 10] I found no published response from Sandberg, Drexler or Ord in what I opened.
+![Left: a planet crosses its star, with light passing through the thin ring of its atmosphere. Right: a line graph of how much light is blocked at each color, with two bumps.](phy-18-transit.svg "How a gas can be detected on a distant planet. The graph is a made-up illustration, not K2-18 b data.")
 
-The K2-18 b dispute is its own feud. The same data set has produced a claim, a re-analysis that finds nothing, and a joint analysis that finds something tentative, within about a year. [16, 17, 18, 21]
+In April 2025 a team led by Nikku Madhusudhan, using the James Webb Space Telescope to look in the mid-infrared, a band of longer wavelengths, reported features that fit dimethyl sulfide (DMS) or a close relative, dimethyl disulfide (DMDS). [16] On Earth, DMS is made by marine life. [21] The team rated the evidence "3 sigma" and said more observations were needed. [16] Sigma is a score for how hard a result is to explain as a fluke, and the usual bar for claiming a detection is 5. [21]
 
-## Existing media
+Other groups then reworked the data. Stephen Schmidt's team, studying earlier observations in the near-infrared (light just beyond the red your eyes can see), found no reliable evidence for DMS. [17] Rafael Luque's team, fitting all three instruments together, found no statistical significance, and showed that ethane, a simple carbon gas, explains the data equally well. [18] Gareb Fernández-Rodríguez's team saw the earlier hint vanish in their most detailed models. [20]
 
-I haven't watched or listened to anything for this page. I read one article, and the list below is what I came across.
+A group led by Renyu Hu of NASA, which included Madhusudhan, added four new observations and still found only a tentative signal, at about 2.7 sigma. [21] It also found that chemistry without life can make DMS on such a planet. In Hu's words, DMS "may not be a definitive sign of life on this planet." [21] Madhusudhan's view is that if the planet has a shallow atmosphere over an ocean, life is still the only known explanation. [21]
 
-- Universe Today's 2020 article on the planetarium hypothesis. It covers Baxter's idea, Kardashev's scale and Kipping's paper, and it blurs Baxter's idea with Bostrom's. [4]
-- Baxter's 2001 paper in the Journal of the British Interplanetary Society. I haven't opened it; I know it through [3, 4].
-- Hanson's essay, which is short enough to read in one sitting and is the source for the Great Filter. [2]
-- Reynolds's fiction is named in Ćirković's review. I haven't read it. [5]
+So nothing here counts as a detection of life. The studies are listed below. All of them concern one planet and lean on shared telescope data, so they aren't independent discoveries.
 
-Overdone: "Where is everybody?" as an opener, and the Drake equation shown as if it gave a number. Not covered anywhere I looked: why the sky must hold up to better instruments if it's backdrop, and what a confirmed second biosphere would do to the "one rendered world" idea specifically.
+| Year | Who | What they did | What they found |
+|---|---|---|---|
+| 2024 | Wogan and others | Modeled the first Webb data | A lifeless gas-rich planet with no surface fits it [19] |
+| 2025 | Madhusudhan and others | New mid-infrared observation | A 3 sigma sign of DMS or DMDS [16] |
+| 2025 | Schmidt and others | Reanalysis of near-infrared data | No reliable evidence for DMS [17] |
+| 2025 | Luque and others | Joint reanalysis of three instruments | Not enough evidence for DMS or DMDS [18] |
+| 2025 | Hu and others, as reported | Added four new observations | A tentative DMS signal; lifeless chemistry can make it [21] |
+| 2025 | Fernández-Rodríguez and others | Reanalysis of the first data | The DMS hint vanishes in the fullest models [20] |
+| 2026 | Pica-Ciamarra and others (Madhusudhan's group) | Searched 661 possible molecules | Only DMS preferred throughout, partly depending on how instrument data are aligned [22] |
 
-## What would prove it wrong
+## What could tell the explanations apart
 
-### Already tried
+A silent sky can't separate a rendered universe from an empty one, because both predict silence. Collecting more silence won't change that. Other findings could still shift the balance, though the suggestions here are reasoning rather than tests anyone has proposed for the rendered-sky idea.
 
-- Radio and optical searches for signals and built structures. They have found nothing confirmed, which fits the planetarium, the rare-life answer and the others equally. [12]
-- Models of how fast a civilization would spread. Sandberg and colleagues show that a lack of settlement is strong evidence about the number of civilizations, but they can't say why. [1]
+Finding microbes elsewhere would sink the strictest version, in which only one living world was made. It wouldn't settle anything about hidden civilizations. Even confirming the gas claim on K2-18 b would take a while. Luque's team estimated that one of Webb's instruments would have to watch about 25 more passes of the planet to show at 3 sigma that its mid-infrared spectrum isn't simply flat, if DMS-like features are really there. [18]
 
-### Could still be done
+Finding clear technology would be a bigger blow, since both versions exist to explain why we see none. Someone could still say the builder chose to let it through, which shows how easily the idea bends.
 
-- Confirm or reject a biosignature on a planet like K2-18 b. Luque's group estimate about 25 more MIRI transits would be needed for a 3-sigma rejection of a flat spectrum relative to DMS features. [18] A confirmed second biosphere would end the strict "only one inhabited world" idea. It wouldn't touch Baxter's version, which is about hidden aliens. This is my reasoning.
-- Narrow the origin-of-life factor. Sandberg's result rests on how wide that uncertainty is. [1] Laboratory or theory results that cut it down would bring the paradox back. That's my inference from their argument.
-- Look for large-scale artifacts or arcs on the sky. Hanson and colleagues predict long circular arcs if loud aliens are subtle. [11]
+Learning how often life starts would matter for the ordinary explanations. If it turned out to be common, the paradox would come back with force. If it turned out to be extremely rare, the silence would be explained with no builder needed. [1]
 
-### Could any of it support a simulation?
+Hanson's team also offers something to look for: if expanding aliens change the look of their territory only subtly, there should be many long circular arcs in the sky. [11] That tests their model, not the simulation idea. Proposals that look for a simulator directly are on [the tests page](phy-12-tests.md).
 
-This is my reasoning. A silent sky can't tell a rendered universe from an empty one, and no survey of the silence can either, since both predict the same thing. A test would need to be about the rendering itself: something that looked cut off, like a missing level of detail where instruments get better. I don't know of such a result. The tests that look for a simulator directly are on [the tests page](phy-12-tests.md).
+## What the silence tells us
 
-## Rabbit holes
+We have no confirmed sign of anyone else. [12] Whether that is strange depends on numbers we don't have, above all the odds of life starting. One 2018 analysis says being alone is quite plausible, and a critic gets the opposite answer by making other choices. [1, 9]
 
-- If the sky is backdrop, are the people real? The same cost-saving logic is behind the NPC question. See [Are other people simulated?](phl-13-npcs.md)
-- If the sky's emptiness is a design choice, who chose it, and who runs the simulators' world? See [WHO-5](../topics/who-runs-it.md#who-5) on nested simulations.
-- The multiverse and Bostrom's argument. See [Are we living in a simulation?](phl-1-bostrom-multiverse.md)
-- Anthropic reasoning also shows up in the fine-tuning debate. See [Why are the constants of nature just right for life?](phy-8-fine-tuning.md)
-- The loud-aliens model predicts a specific sky pattern. Is there a catalogue where it could be checked? [11]
-- For your two hypotheses: a sparse sky says nothing about what drives organisms or about thinking in words, so I don't see a link to [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md) or [hypothesis B](../topics/hypothesis-b-thinking-in-words.md). That's my judgement.
+The simulated sky is a possible explanation. A builder could leave the neighbors out, or hide them, and Bostrom's paper even notes that far-off objects could be drawn in shorthand. [7] Nothing observed points to that over plain rarity, the Great Filter or neighbors who stay put. As evidence that we're in a simulation, the quiet sky is weak.
 
-## Content kit
+## Sources
 
-### 60-second script
-
-Why is the sky so quiet?
-
-The galaxy has hundreds of billions of stars. Even a tiny chance of life per star should mean company. Yet nobody has called. [1]
-
-One answer says only our patch is rendered. The rest is backdrop. A simulation that skips the neighbours is cheaper to run. [5]
-
-Here's the catch. In 2018 three Oxford researchers redid the maths with honest error bars. They found a good chance we're alone, with no simulator needed. [1] Critics say that depends on how you model the start of life. [9]
-
-And the nearest real test, a possible life gas on a planet called K2-18 b, is still disputed. [17, 18, 21]
-
-So the silence fits a rendered sky. It fits an empty one just as well. What would tell them apart?
-
-### Slide outline
-
-1. Title over a field of dots with one lit patch
-2. Fermi's lunch question, and why the story is shakier than you'd think
-3. The Drake equation as a way to organize ignorance
-4. The Great Filter: behind us or ahead of us
-5. The planetarium answer, and how it differs from Bostrom's
-6. What a "design economy" would predict, and what it wouldn't
-7. The 2018 "dissolving" result and its critics
-8. K2-18 b: a claim and three re-analyses
-9. Why the silence can't separate a rendered sky from an empty one
-10. Close: what would you look for?
-
-### Short quotes
-
-> "designed to give us the illusion that the universe is empty" [4]
-
-> "beyond the scope of the simulation" [5]
-
-> "evidence of extraterrestrials is likely bad (though valuable) news" [2]
-
-> "there is no statistical significance for DMS or DMDS" [18]
-
-### Visual ideas
-
-- The dotted sky at the top of this page. Drawn for this project, so free to use.
-- A game-style town with a painted ceiling of stars. Needs drawing.
-- A funnel of boxes from "right star" to "colonization explosion", with one box shaded as the filter. Needs drawing, using Hanson's list. [2]
-- NASA's artist impression of K2-18 b is credited to NASA, ESA, CSA and Joseph Olmsted. Check the licence before posting. [21]
-
-## Sources and gaps
-
-What I couldn't open or settle:
-
-- Baxter's 2001 planetarium paper. I describe it through Wikipedia and Universe Today, and the Universe Today article blurs the planetarium and simulation ideas, so I haven't relied on it for Bostrom's claims. [3, 4]
-- Madhusudhan's 2025 MIRI paper in full. The PDF link returned an error, and a version-2 link returned 404. I read the arXiv abstract only. [16]
-- The 2025 Hu-led joint analysis. I know it only through Astronomy magazine, and I couldn't find its arXiv number. A 2026 Astronomy & Astrophysics paper on K2-18 b's atmosphere returned error 403. [21]
-- A search result mentioned a September 2026 news report of a stronger K2-18 b detection. I didn't open it and found no paper behind it, so I haven't used it.
-- Kipping's paper says nothing about aliens, and I found no other Kipping paper linking simulation and the Fermi paradox. The topic entry's question about that has no answer from sources I opened.
-- Hart's 1975 paper, Ball's 1973 zoo paper and the Sandberg supplement. Not opened.
-- My text extractor reads only the first 40 pages of a PDF. The Sandberg paper's main text came through to its conclusion, but its supplements weren't read. Hanson and others (2021) I read as an abstract and the first lines of the introduction.
-- I didn't test Fodor's or LessWrong's re-runs. I reported what they say.
-- Wikipedia articles are used for history and for who said what, not as evidence for any physics claim.
+Many papers were read only in part. For Hanson's 2021 study, the April 2025 DMS report and the K2-18 b studies by Wogan and Fernández-Rodríguez, only the summaries were relied on. Baxter's own paper and Ball's weren't opened, so both are described through other accounts. The work led by Hu is known here only through a magazine report. Wikipedia is used for history and for who said what, not to settle any physics.

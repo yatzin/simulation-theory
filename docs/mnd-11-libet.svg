@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" font-family="sans-serif" font-size="21">
+<style>@media (prefers-reduced-motion: no-preference){
+@keyframes mnd-11-lb-d{0%,5%{stroke-dashoffset:1}55%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.mnd-11-lb-d{stroke-dasharray:1;animation:mnd-11-lb-d 10s linear infinite}
+@keyframes mnd-11-lb-a{0%,5%{opacity:0}8%,93%{opacity:1}100%{opacity:0}}
+.mnd-11-lb-a{animation:mnd-11-lb-a 10s linear infinite}
+@keyframes mnd-11-lb-b{0%,38%{opacity:0}41%,93%{opacity:1}100%{opacity:0}}
+.mnd-11-lb-b{animation:mnd-11-lb-b 10s linear infinite}
+@keyframes mnd-11-lb-c{0%,55%{opacity:0}58%,93%{opacity:1}100%{opacity:0}}
+.mnd-11-lb-c{animation:mnd-11-lb-c 10s linear infinite}
+@keyframes mnd-11-lb-e{0%,64%{opacity:0}67%,93%{opacity:1}100%{opacity:0}}
+.mnd-11-lb-e{animation:mnd-11-lb-e 10s linear infinite}
+}</style>
+<text x="20" y="30" text-anchor="start" fill="#fff" font-weight="bold">Brain activity before a spontaneous movement</text><line x1="40" y1="230" x2="860" y2="230" stroke="#6f63cf" stroke-width="3"/><text x="860" y="225" text-anchor="end" fill="#c4bdf3">time →</text><path class="mnd-11-lb-d" pathLength="1" d="M40 210H150C400 205 650 150 810 70" fill="none" stroke="#c4bdf3" stroke-width="5"/><g class="mnd-11-lb-a"><line x1="150" y1="60" x2="150" y2="230" stroke="#ffc62e" stroke-width="3" stroke-dasharray="6 5"/><text x="150" y="285" text-anchor="middle" fill="#fff">buildup</text><text x="150" y="312" text-anchor="middle" fill="#fff">starts</text></g><g class="mnd-11-lb-b"><line x1="570" y1="60" x2="570" y2="230" stroke="#ffc62e" stroke-width="3" stroke-dasharray="6 5"/><text x="570" y="285" text-anchor="middle" fill="#fff">person first wants</text><text x="570" y="312" text-anchor="middle" fill="#fff">to move</text></g><g class="mnd-11-lb-c"><line x1="810" y1="60" x2="810" y2="230" stroke="#ffc62e" stroke-width="3" stroke-dasharray="6 5"/><text x="810" y="285" text-anchor="middle" fill="#fff">hand</text><text x="810" y="312" text-anchor="middle" fill="#fff">moves</text></g><g class="mnd-11-lb-e"><path d="M150 335V345H566V335M574 335V345H810V335" fill="none" stroke="#fff" stroke-width="2"/><text x="360.0" y="375" text-anchor="middle" fill="#ffc62e" font-weight="bold">about 350 ms</text><text x="690.0" y="375" text-anchor="middle" fill="#ffc62e" font-weight="bold">about 200 ms</text></g>
+</svg>

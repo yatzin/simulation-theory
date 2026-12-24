@@ -2,10 +2,10 @@
 id: hya-8
 title: Do people share patterns because they run on the same underlying model?
 covers: [hya-8, hya-9, hya-10]
-updated: 2026-12-22
+updated: 2026-12-23
 phenomenon: {rating: Established, reason: "Shared patterns are real: identical twins raised apart, discoveries made twice, stories found in many cultures. How much is inherited, and whether Jung's shared pool exists, is argued, and the pool itself is Speculation."}
 link: {rating: None, reason: "Shared genes, shared culture and shared problems predict the same patterns. A shared model behind every mind adds nothing to them that anyone has tested."}
-art: {file: hya-8.svg, alt: "Three horizontal bars. Identical twins raised together reach 0.86, identical twins raised apart 0.76 and ordinary siblings 0.47, on a scale where 1.0 means identical IQ scores.", caption: "How alike two people's IQ scores are, as a correlation: 0.86 for identical twins raised together, 0.76 raised apart, 0.47 for ordinary siblings. Figures from a 2006 textbook as reported on Wikipedia, so second-hand."}
+art: {file: hya-8-hero.svg, alt: "Two people, each with the same gold star beside them for the same idea. A dashed box above them asks whether one hidden source explains the match, and a line below asks whether ordinary causes they have in common explain it.", caption: "Two people end up with the same thing. Is something hidden feeding them both, or do they simply have ordinary causes in common?"}
 sources:
   1: {title: "Collective unconscious", who: "Wikipedia", url: "https://en.wikipedia.org/wiki/Collective_unconscious", read: part}
   2: {title: "Jungian archetypes", who: "Wikipedia", url: "https://en.wikipedia.org/wiki/Jungian_archetypes", read: part}
@@ -24,236 +24,197 @@ sources:
 ---
 ## Hook
 
-Because the ordinary causes are enough. Identical twins raised apart match on many traits because they share genes. Two scientists land on the same idea because they read the same papers. Stories repeat across cultures because people share bodies, families and some common ancestry of tales. [6, 3, 12] Nothing in the sources I opened needs one underlying model behind every mind.
+Two brothers separated as babies meet again at 39 and learn that each has married and divorced a Linda, then married a Betty, and that each has owned a dog named Toy. [11]
 
-## Verdict
+People match in larger ways too. Two inventors file patents for the telephone on the same day. Stories and customs turn up in places far apart. It's tempting to think that something hidden must be feeding all of us the same material, as if every mind were running on one shared program.
 
-The patterns are real. IQ scores of identical twins raised apart correlate at 0.76, against 0.86 for twins raised together and 0.47 for ordinary siblings. [8] Merton thought "multiples" (the same discovery made twice) were the common pattern in science. [3] The folktale record shows many stories travelling down family trees of cultures. [12]
+That is a real question with a way to answer it. You have to work out what else could produce the same match.
 
-The shared-pool reading is where it falls apart. Jung's collective unconscious is a hypothesis that its critics call unfalsifiable, and the empirical work on archetypes I found is small. [1, 2] Twin results are strong on direction and argued over on size. [7, 8, 10]
+## What "one underlying model" would mean
 
-My read: three different "shared" stories got bundled here. Twins are about genes, multiples are about shared problems and shared reading, and archetypes are about whatever is shared by every human life. I'd treat the simulation link as None. If Hypothesis A were true, genes would play the part of a prompt, and the prediction would match what genetics already says.
+The programs behind AI chatbots are called language models. One model can hold many separate conversations at once, playing a different character in each. The conversations never see each other, yet they can come out alike, because the same thing is producing all of them.
 
-## The theory
+The simulation hypothesis is the idea that our world, including us, is a computer simulation run by someone else. One speculative version of it says that a small number of AI models plays every living creature. On that picture, two people with matching lives would be like two conversations with one model. The full proposal is on the page about [one model playing many minds](hya-12-one-model-many-minds.md).
 
-Carl Jung proposed a second layer under the personal unconscious: "a second psychic system of a collective, universal, and impersonal nature which is identical in all individuals". [1] It isn't learned. He said it is inherited and made of "pre-existent forms, the archetypes", which "give definite form to certain psychic contents". [1] The hero and the trickster are standard examples of recurring archetypal figures. [2] Jung said the archetype itself is an empty form, like the axis of a crystal, and only its images show up in a life. [2]
+It isn't a worked-out scientific theory. It doesn't say what the model contains, or what it should make people do that their genes and upbringing wouldn't. What it does offer is a hunch that can be checked against ordinary explanations.
 
-Two other patterns get pulled in alongside it. One is simultaneous invention: Robert Merton defined "multiples" as similar discoveries made independently by people unaware of each other, with calculus (Newton and Leibniz), oxygen and evolution (Darwin and Wallace) as the usual examples. [3] The other is the reared-apart twin study, led by Thomas Bouchard at the University of Minnesota from 1979, which followed identical and fraternal twins separated in infancy. [6, 11]
+## Four ways two people can end up matching
 
-The simulation reading, as its fans would put it, is that a common source feeds many separate minds. In Hypothesis A, an AI model plays each organism, so separate lives that match look like two sessions of one model. I'll call this the same-model reading. I found no one who states it as a testable claim, so the wording is mine. See [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md).
+A match on its own doesn't show a link. Two people can arrive at the same result without ever touching, if something feeds into both of them.
 
-## In plain words
+The first ordinary route is inheritance. Two people who carry the same genes got them at the start, and can turn out alike for that reason decades later.
 
-Think of two cooks given the same recipe book and the same market. Their dinners look alike. You don't need a hidden head chef to explain it. The book, the ingredients and the oven did the work.
+![One source labeled the same genes sends a dot down to each of two people, who end up with the same gold star.](hya-8-route-genes.svg "Route 1. The same genes go to both people at birth. A simplified diagram.")
 
-Twins are the same recipe cooked in two kitchens. Multiples are two cooks reaching for the same ingredient because it's the one in season. Archetypes are the claim that every kitchen on earth has the same hidden recipe card, written before anyone cooked.
+The second is shared surroundings. People read the same books, sit through the same kind of schooling and hear the same stories.
 
-The picture breaks on the third one. Cooks do share a lot: hunger, fire, the need to eat. Jung's card has to be more than that, and "more than that" is the part nobody has found a way to test. It also breaks on twins, because kitchens aren't truly different. Reared-apart twins may have grown up in similar kinds of homes, a point I come back to below. [8]
+![One source labeled the same books, schools and stories sends a dot down to each of two people.](hya-8-route-info.svg "Route 2. Both people take in the same material. A simplified diagram.")
 
-## Evidence for
+The third is a shared problem. If two people face the same situation and only a few answers work, they may well land on the same one.
 
-This is the best case that something shared sits behind these patterns, strongest first. It supports "inherited and shared", which is a long way short of "one model".
+![One source labeled the same situation to deal with sends a dot down to each of two people.](hya-8-route-problem.svg "Route 3. Both people face the same problem, which has only a few good answers. A simplified diagram.")
 
-### Twins raised apart stay alike
+The fourth route is the one the simulation idea needs: one hidden source that both minds draw on.
 
-The 1990 Minnesota study put more than 100 sets of twins or triplets, separated in infancy, through a week of testing. [6] It reported about 70% of IQ variance tied to genetic variation, and said that on personality, interests and social attitudes, identical twins raised apart "are about as similar as are monozygotic twins reared together". [6] The textbook figures behind the picture at the top say the same thing in numbers: 0.86 together, 0.76 apart, 0.47 for siblings. [8]
+![A dashed box labeled one model behind both minds, never observed, sends a dot down to each of two people.](hya-8-route-hidden.svg "Route 4. One hidden model feeds both people. The dashed lines mark it as a proposal. A simplified diagram.")
 
-### The result is broad, not one study
+All four routes end in the same place. So a match can only count for the fourth one if the first three can't produce it.
 
-A 2015 meta-analysis pooled 17,804 traits from 2,748 publications and about 14.6 million twin pairs. [10] It reported an average heritability of 49%, and found that for 69% of traits the twin correlations fit a simple model where resemblance comes only from additive genes. [10]
+## Twins raised apart
 
-### Multiples are common
+Twins are the obvious place to start, because one kind of twin lets you hold inheritance fixed. Identical twins come from a single fertilized egg and carry the same genes. Fraternal twins come from two eggs and, like ordinary siblings, share on average about half of the genes that differ between people. [9]
 
-Merton believed multiples, not lone discoveries, were the usual pattern in science. [3] Elisha Gray and Alexander Graham Bell filed telephone patents on the same day in 1876, and Charles Cros described the phonograph in 1877 before Edison built one in 1878. [4] Lamb and Easton argued the same holds in art, with novelists reaching the same core themes independently. [3]
+Usually twins also grow up together, so their genes and their home are tangled up. When identical twins are separated as infants, you get the same genes in two different homes.
 
-### Some patterns turn up in every culture
+![Three pairs side by side: identical twins under one roof, identical twins under two roofs, and ordinary siblings under one roof. Colored blocks show the identical twins' genes matching exactly and the siblings' only partly.](hya-8-twin-design.svg "Comparing these pairs helps separate what genes do from what a shared home does. A simplified diagram.")
 
-Donald Brown's list of human universals runs to hundreds of features of culture, society, language and mind "for which there are no known exception". [13] Evolutionary psychologists treat universals as candidates for inherited adaptations. [13]
+The psychologist Thomas Bouchard began studying separated twins at the University of Minnesota in 1979. [6, 11] His team brought in identical and fraternal pairs for a week of intensive psychological and physical testing each. By 1990 more than 100 sets of twins or triplets had been through it. [6]
 
-### Separate AI models drift toward the same representations
+The team reported two main results for identical twins raised apart. About 70% of the differences in IQ went along with genetic differences. On personality, temperament, interests and social attitudes, they were "about as similar as are monozygotic twins reared together". [6] Monozygotic is the technical word for identical.
 
-A 2024 paper argues that the ways different neural networks represent data are becoming more aligned as models grow, "toward a shared statistical model of reality". [14] This is not about people. I include it because it's the nearest thing to a measured "many minds converge on one model" result, and the authors discuss possible selective pressures behind it. [14]
+The brothers with the dog named Toy are Jim Springer and Jim Lewis, and Bouchard studied them. [11] They are the reason many people have heard of this research, but they are a poor guide to it. Bouchard has said the two happened to be unusually alike, and that most twins show more differences. [11] In his words, "identical twins raised separately are about 50 percent similar", which "defeats the widespread belief that identical twins are carbon copies". [11]
 
-### The odd-match stories
+## How alike is "alike"?
 
-Jim Springer and Jim Lewis, twins separated at birth and reunited at 39, each married a Linda, divorced, remarried a Betty, and owned a dog named Toy. [11] This is why most people have heard of reared-apart twins. It's a story, not a measurement, and Bouchard himself called the pair "unusually alike". [11]
+To compare thousands of pairs, researchers use a number called a correlation. Picture each pair as one dot, placed across by the first person's score and up by the second person's. If the two always matched, the dots would sit on a straight line, and the correlation would be 1.0. If one score told you nothing about the other, the dots would be a shapeless cloud, and the correlation would be 0.
 
-## Evidence against
+![Two scatter plots of made-up pairs. At a correlation of 0.86 the dots cluster tightly along the diagonal. At 0.47 they spread much more widely.](hya-8-correlation.svg "What a high and a middling correlation look like. The dots are made up to show the idea, not measured data.")
 
-### Reared apart doesn't mean different environments
+A correlation of 0.86 is therefore a tight cluster, and 0.47 is a loose one. Neither means that two people are 86% or 47% the same.
 
-The idea that the correlation between reared-apart twins directly measures heritability "makes an assumption of uncorrelated environments between twins, which may not be the case". [8] Some researchers argue twins experience similar education, which would lift their IQ resemblance. [8] The wider "equal environments" assumption in twin studies is still debated. [8, 9]
+A 2006 textbook gives these figures for IQ: 0.86 for identical twins raised together, 0.76 for identical twins raised apart and 0.47 for siblings. [8] Separated identical twins come out much closer than siblings who shared a home.
 
-### The Minnesota study itself is disputed
+![Three bars on a scale up to 1.0: identical twins raised together 0.86, identical twins raised apart 0.76, ordinary siblings 0.47.](hya-8.svg "How alike two people's IQ scores are, as correlations from a 2006 textbook as reported on Wikipedia, so second-hand.")
 
-Bouchard's 2023 paper replies to a critique by Joseph, who argued for a re-evaluation of the 1990 study. [7] Bouchard says the accusations of questionable research practices are "unsubstantiated" and that the critic was misled by sampling error and the "garden of forking paths". [7] I read the reply, not Joseph's critique, so I can't judge either side's detail. Bouchard applied to the Pioneer Fund for a grant to study the Jim twins in 1981, which some readers will weigh. [11]
+An earlier review of 111 American studies shows the same kind of ladder: 0.86 for identical twins, 0.47 for siblings, 0.31 for half-siblings and 0.15 for cousins. [8] The more genes two relatives share, the closer their scores, though closer relatives also tend to share more of their lives.
 
-### Half the variation is not genes
+The word for the genetic share of the differences is heritability. It describes a group, not a person: it is the portion of the variation among people that goes with genetic variation among them. A heritability of 70% does not mean that 70% of your IQ came from your genes, and the figure can change if the surroundings people grow up in change. [8]
 
-The 49% average in the meta-analysis means a large share of differences between people isn't explained by genes. [10] Even in the Minnesota study, Bouchard says identical twins raised apart are only "about 50 percent similar" overall. [11] The authors of the 1990 paper suggest genes act "largely indirectly, by influencing the effective environment of the developing child", which is an ordinary mechanism. [6]
+The largest summary of twin research is a 2015 analysis that pooled 2,748 publications, covering 17,804 traits and about 14.6 million twin pairs (some pairs appearing in more than one study). Across all traits, average heritability was 49%. For 69% of traits, the pattern fitted a simple picture in which twins resemble each other only because of genes whose effects add together. [10]
 
-### Multiples have ordinary causes
+So inheritance does a lot. It also leaves about half of the differences, on average, to be explained by something else. Genes and surroundings aren't fully separate either. The 1990 authors suggested that genes may act mostly indirectly, by shaping the surroundings a developing child ends up in. [6] A child inclined to enjoy reading, for instance, may grow up among more books. [9]
 
-Wikipedia links the rise in multiples since the 17th century to better roads, printing, postal services and later the internet, which let many people read the same material, though that section is flagged as an editor's essay. [3] Two people holding the same papers and the same open problem will often take the same next step. A philosophy-of-science paper argues that the frequency of multiples does not support the view that discoveries are inevitable, and that background knowledge complicates reading them as a sign of something real behind the science. [5] It calls that view the "inevitabilist insight". [5]
+## What the twin studies can't settle
 
-My reasoning: nobody has counted the misses. Lists of multiples collect hits, and a list can't say how often two people with the same information do not converge. Without that denominator, "so many!" is not a result. The topic file asked for exactly this null model and I found none.
+"Raised apart" doesn't mean raised in unrelated worlds. Treating the 0.76 as a clean measure of genes assumes the two homes had nothing in common, and that may not be so. Some researchers argue that separated twins get similar education, which would push their IQ scores closer. [8]
 
-### Jung's own test isn't met
+Separated twins are also an unusual group. They were mostly split up through adoption, adoptive families have all been approved by child protection authorities, and only some separated twins volunteer for research. [9] If the homes on offer are alike, the twins had less chance to be pushed apart.
 
-Jung wrote that stronger proof would need a case where the symbol "is neither a common figure of speech nor an instance of cryptomnesia", meaning a forgotten memory resurfacing. [1] The critic Ray Scott Percival argues the strongest claims are not falsifiable, and that common patterns can come from common environments, since everyone has families, plants, animals and night and day. [1] He also says Jung's view leaves no room for ideas that "cannot be predicted, even in principle". [1]
+Twin studies that compare identical with fraternal pairs rest on a related assumption: that both kinds of twin are treated about equally alike. Researchers still argue about it. [8, 9] One check uses parents who believed their identical twins were fraternal. Across a range of psychological traits, those twins stayed as alike as identical twins whose parents knew. [9]
 
-### The empirical archetype work is small
+The Minnesota work itself has a critic, a researcher named Joseph, who argued that the 1990 study should be re-evaluated. Bouchard replied in 2023 that the accusations of questionable research practices are unsubstantiated, and that the critic had been misled by the chance swings of small samples and by the many possible ways of slicing the data. [7] He also argued that how far apart the twins were and how much contact they'd had don't explain their similarity in IQ, and that earlier critics failed to show any effect of similar social surroundings. [7] That is one side of the argument, from the person whose study is under attack.
 
-Wikipedia lists a few studies: 151 participants rating archetypal images, 20 autobiographical interviews, and reviews. [2] One of them, Roesler in 2012, asked whether archetypes are inherited biologically or passed on by culture, and argued there was insufficient scientific evidence to support his hypothesis. [2] The page's summaries are brief and in places garbled, so treat them as pointers only.
+The broad result, that identical twins resemble each other more than other pairs do, shows up across a very large body of research. [10] How big the genetic share is, and how cleanly it can be measured, is still disputed.
 
-### Stories travel down family trees
+For the simulation question, the point is that genes are a known, physical thing that both twins received. A version of the idea could say the genome works like the instructions typed to a model, a possibility taken up on the page about [DNA as instructions](hya-1-dna-instinct-memory.md). Twin results would fit that. They fit ordinary genetics just as well, so they can't choose between them.
 
-A 2016 study found that the spread of a number of Indo-European folktales fit the family tree of the peoples telling them, and did not fit geographic closeness. [12] One tale, "The Smith and the Devil", may go back to the Bronze Age. [12] That is shared stories explained by descent, with no pool needed.
+## When two people make the same discovery
 
-### Shared model convergence has a shared cause
+Twins share genes. Strangers who hit on the same idea usually don't, so this kind of match needs a different explanation.
 
-The abstract puts the convergence of AI models down to selective pressures. [14] My reasoning: the likely candidates are shared training data and shared goals, the same kind of explanation as the ordinary one for people, and it doesn't need a single hidden model.
+The sociologist Robert Merton called these events "multiples": similar discoveries made by scientists working independently of each other. He thought they were the common pattern in science, more common than one-off discoveries. [3] They needn't happen at the same moment, since sometimes a scientist finds something that, unknown to them, "somebody else has made years before". [3]
 
-## Existing studies
+Elisha Gray and Alexander Graham Bell filed patents for the telephone independently on the same day in 1876. Charles Cros described the principles of the phonograph in 1877, and Thomas Edison built one independently in 1878. [4]
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Bouchard, Lykken, McGue, Segal and Tellegen [6] | 1990 | Reared-apart twins and triplets, a week of tests | More than 100 sets | About 70% of IQ variance linked to genes; personality as alike as for twins raised together | Authors say it extends earlier smaller studies; critics dispute [7, 8] |
-| Bouchard [7] | 2023 | Reply to Joseph's critique of the 1990 study | Not a data study | Calls criticisms unsubstantiated and the studies "constructive replications" | Disputed, I did not read Joseph |
-| Polderman and others [10] | 2015 | Meta-analysis of twin studies | 17,804 traits, 2,748 publications, 14,558,903 twin pairs | Average heritability 49%; 69% of traits fit a simple additive-gene model | Pools many studies; not a repeat of one |
-| Kaufman and Lichtenberger, as cited on Wikipedia [8] | 2006 | Textbook summary of IQ correlations | Not given | 0.86 identical together, 0.76 apart, 0.47 siblings | Second-hand; I did not open the textbook |
-| Bouchard and McGue, as cited on Wikipedia [8] | 1982 | Review of 111 US family-resemblance studies | 111 studies | Identical twins 0.86, siblings 0.47, half-siblings 0.31, cousins 0.15 | Second-hand |
-| da Silva and Tehrani [12] | 2016 | Phylogenetic comparison of folktales and Indo-European populations | Not given in the abstract | Tale spread tracks population descent, not geography | None found |
-| Tambolo and Cevolani [5] | 2021 | Philosophical argument about multiples | Not a data study | Frequency of multiples does not show discoveries are inevitable | Not applicable |
-| Huh, Cheung, Wang and Isola [14] | 2024 | Survey and tests of AI model convergence | Not given in the abstract | Models' representations are becoming more alike | None found |
+Isaac Newton and Gottfried Leibniz both developed calculus, and fought about who had it first. The two had exchanged information about their methods in the 1670s. In 1712 Britain's Royal Society appointed a committee, and the report backing Newton was written by Newton. It's now accepted that each arrived at calculus independently. [3]
 
-No row tests the same-model reading itself. I found no cross-cultural test of archetypes that could fail, and no count of multiples against a no-contact baseline.
+In June 1858 Charles Darwin received a letter from Alfred Russel Wallace, a younger naturalist he had been corresponding with, setting out the same theory of natural selection. Friends of Darwin arranged for work by both to be presented together on 1 July. [3]
 
-## What people get wrong
+Routes 2 and 3 do a lot of work here. These were people inside the same fields, able to read much of the same material and chasing open problems. When the pieces needed for the next step are lying in view, more than one person may pick them up. Better means of communication, from printing to postal services to the internet, have been suggested as one reason multiples became more frequent from the 17th century on. [3]
 
-The popular version on the left, and what the sources I opened say.
+Does that make discoveries inevitable, as if the answers were waiting to be handed out? The philosophers Luca Tambolo and Gustavo Cevolani argue not. In their view, the sheer number of multiples doesn't show that science had to turn out the way it did, and the large part played by shared background knowledge complicates reading them as a sign that the answers were forced on us by reality. [5]
 
-| The claim | What the source shows | Source |
-|---|---|---|
-| "Jung proved a shared mind." | Jung proposed it. Critics call the strongest claims unfalsifiable and the empirical work I found is small. | Wikipedia [1, 2] |
-| "Identical twins raised apart are carbon copies." | Bouchard says they are about 50 percent similar, and each is "a unique individual". | Wikipedia on Bouchard [11] |
-| "Reared-apart twins share only genes." | The method assumes uncorrelated environments, which may not hold, and shared education is one suggested leak. | Wikipedia [8] |
-| "Twin studies say genes explain everything." | The 2015 meta-analysis puts average heritability at 49%. | Polderman and others [10] |
-| "The Minnesota study has been debunked." | Joseph criticised it and Bouchard replied that the criticisms are unsubstantiated. I read only the reply, so the dispute is open. | Bouchard [7] |
-| "So many simultaneous inventions means ideas come from somewhere else." | A philosophy-of-science paper says frequency does not show inevitability, and shared background knowledge explains much. | Tambolo and Cevolani [5]; Wikipedia [3] |
-| "Everyone's myths are the same." | Some features appear in all known cultures on Brown's list, but relativist scholars dispute how many, and folktale spread follows descent. | Wikipedia [13]; da Silva and Tehrani [12] |
-| "If we're run by one model, twins and multiples are what you'd see." | True, and also what genes, shared reading and shared problems predict. No source separates the two. | My reasoning |
+There is also a catch in the way multiples are collected. A list records the times two people converged. It doesn't record the many times people with the same information went different ways or got nowhere.
 
-## People and story
+![A grid of pairs of people. Most pairs have different results and a few have two matching stars. The unmatched pairs then fade away, leaving only the matches.](hya-8-misses.svg "A list of multiples keeps the hits and drops the misses. The proportions here are made up, because the real ones aren't known.")
 
-Carl Jung gave a lecture called "The Concept of the Collective Unconscious" to the Abernethian Society at St. Bartholomew's Hospital in London on 19 October 1936. [1] He credited Freud's idea of "archaic remnants" as a starting point and set his own aim of finding a case where a symbol could not have been read, heard and forgotten. [1] Ray Scott Percival, a Popperian critic, is the sceptic the topic file cites. [1]
+A long list of hits sounds impressive, but it only means something next to the number of chances there were. Without that count, you can't say whether multiples happen more often than shared reading and shared problems would produce.
 
-Robert Merton drew the contrast between "multiples" and "singletons" in science. [3] The standard multiples come with feuds attached. Newton and Leibniz argued over calculus: in 1712 the Royal Society named a committee, and the report asserting Newton's priority was written by Newton himself. [3] Darwin and Wallace went the other way. After Wallace's letter arrived in June 1858, friends arranged a joint paper at the Linnean Society on 1 July 1858. [3] Wikipedia flags that section as needing better sources, so treat the detail as a pointer.
+## Stories and customs that turn up everywhere
 
-Thomas Bouchard began studying twins raised apart in 1979 at the University of Minnesota. [6, 11] He arranged to study Jim Springer and Jim Lewis after they met at 39, and applied to the Pioneer Fund for a grant in 1981. [11] He later said the Jim twins were "unusually alike" and that most pairs show more differences. [11] In 2023 he published a reply to a critic named Joseph, accusing the critique of "elision and erroneous statistical/scientific reasoning". [7]
+Some patterns are far wider than a pair of people. The anthropologist Donald Brown listed hundreds of human universals, features of culture, language, behavior and the mind "for which there are no known exception". [13] They include figures of speech and words that are opposites of each other. [13]
 
-## Existing media
+Some anthropologists and sociologists question whether such universals exist. Evolutionary psychologists, on the other hand, see universal behavior as a good candidate for something we evolved and inherit. [13] Common surroundings are another explanation, since everyone deals with families, animals and night and day. [1]
 
-I opened no film, video, podcast or article that I'd count as media, so I name none here. The Wikipedia pages and papers above are sources, and they are not media.
+Stories are a case where you can partly trace the route. A tale can be handed down from ancestors to the peoples descended from them. If so, related peoples should know it even when they now live far apart.
 
-What I'd call overdone, in my view: the Jim twins' matching names and dog, which turn up whenever twins are mentioned. What I couldn't find, because I didn't look beyond text, is a piece that puts twin studies, simultaneous invention and Jung's archetypes side by side and asks what each would predict if minds shared a source. I haven't searched video sites.
+![A map of eight peoples. A tale starts with shared ancestors and appears among their four descendants, who are scattered across the map.](hya-8-spread-family.svg "Inheritance down a family of peoples: relatives share the tale wherever they live. A simplified diagram, not real peoples.")
 
-## What would prove it wrong
+A tale can also pass sideways, from one village to the next. Then neighbors should share it whether or not they are related.
 
-### Already tried
+![The same map of eight peoples. The tale starts in one place and spreads to nearby peoples, related or not.](hya-8-spread-neighbors.svg "Passing between neighbors: nearby peoples share the tale whether or not they are related. A simplified diagram, not real peoples.")
 
-- Check whether twins' environments really are equal. Where parents wrongly believed their twins were non-identical, the children stayed as alike as twins raised as identical. [9]
-- Test whether stories spread by place or by descent. Tale distributions followed population descent, not geographic closeness. [12]
-- Look for a case where an archetypal symbol cannot be a forgotten memory. Jung named the test. I found no result that meets it. [1]
-- Compare reared-apart with reared-together twins on personality. They came out about as similar. [6]
+In 2016 Sara Graça da Silva and Jamshid Tehrani tested this with folktales from societies speaking Indo-European languages, a large family that shares a common ancestral language. For a number of tales, which peoples knew them matched the family tree of those peoples and did not match how close they lived to each other. The authors found evidence that one tale, "The Smith and the Devil", goes back as far as the Bronze Age. [12]
 
-### Not yet run
+That is a shared story with a traceable ordinary history. It was passed down by people, and it didn't need to be in anyone's mind at birth.
 
-- Count first. Pick a set of open problems, record who knew what, and count how often people with the same information fail to converge, then compare with the number of multiples. [My suggestion. No such count turned up.]
-- Preregister an archetype test. Name in advance a motif and the cultures with no known contact, control for shared descent as the folktale study did, and see whether the motif still shows up. [My suggestion; the method is from [12].]
-- Define what a same-model reading predicts beyond genes. If it can't name a result that genetics and shared environment would not produce, it can't be tested. [My suggestion. I found no such definition.]
-- Re-run reared-apart comparisons on adoptees matched to their twin's home type, to see how much of the match survives similar upbringing. [My suggestion; [8] raises the confound.]
+## Jung's idea of a mind everyone shares
 
-## Rabbit holes
+The best-known claim that we do carry shared material from birth comes from Carl Jung, a Swiss psychiatrist. [2] In a 1936 lecture in London he proposed that under our personal unconscious, the buried part of one's own experience, lies "a second psychic system of a collective, universal, and impersonal nature which is identical in all individuals". [1] This collective unconscious, he said, is inherited and not learned. [1]
 
-- Hypothesis A predicts genes work like a prompt. Twins are the same prompt in two contexts, and a prompt is what a genome is on that view. My speculation: the twin data then fit A, but they fit plain genetics equally well, so nothing distinguishes them. See [hypothesis A](../topics/hypothesis-a-llms-drive-organisms.md).
-- Do language models reproduce "archetypal" stories because they were trained on the same text? My reasoning: yes, probably, and that is a shared-text cause, not a shared pool. I found no study that tests it.
-- Does AI-assisted research raise the rate of multiples? If many researchers use the same model, they might get the same suggestions. I found no data.
-- The Platonic representation paper says models converge as they scale. [14] Whether human minds converge the same way, or for the same reason, is an open question I can't answer from these sources.
-- [GLI-3](gli-3-coincidence-and-psi.md) covers Jung's other idea, synchronicity, and the case that coincidences are statistics. [HYA-5](hya-5-no-controller.md) asks whether any single controller coordinates groups of organisms. [HYA-11](hya-11-made-up-explanations.md) covers made-up reasons in people and models.
-- The "Smith and the Devil" tale may be a Bronze Age story. [12] A story that old, passed down by retelling, is the plainest alternative to a shared pool.
+![Three people, each with their own awareness and their own buried experiences, above one wide band labeled collective unconscious that runs under all of them.](hya-8-layers.svg "Jung's proposal: the upper layers differ from person to person, and the bottom layer is the same in everyone.")
 
-## Content kit
+What it holds are archetypes, "pre-existent forms" that shape our experience. [1] The mother, the child and the trickster are examples. [2] Jung didn't mean that we inherit finished pictures. He compared an archetype to the pattern that decides how a crystal will grow although it has no physical existence itself: the form is empty, and each person's life and culture fill it in. [2]
 
-### 60-second script
+His evidence was recurring images. Snakes, he pointed out, appear often in dreams, even among city-dwellers who have probably never seen a real one. [1]
 
-Two men, separated at birth, meet at 39. Both married a woman named Linda, then a Betty. Both named a dog Toy. [11]
+Jung saw the weak spot. A dreamer might have met an image in a book or a saying and forgotten it, so that it resurfaces feeling new. That is called cryptomnesia. Stronger proof, he wrote, would need a case where the symbol "is neither a common figure of speech nor an instance of cryptomnesia". [1] For a city-dweller who dreams of snakes, that means ruling out every picture and story of a snake they ever met.
 
-Spooky? The man who studied them said they were unusually alike, and that most identical twins raised apart are only about 50 percent similar. [11]
+Jung also had a separate idea about meaningful coincidences, which belongs with [coincidence and psychic effects](gli-3-coincidence-and-psi.md).
 
-Same story with inventions. Gray and Bell filed telephone patents on the same day in 1876. [4] Some say that means ideas come from one shared source. A simpler reason: they read the same papers and chased the same problem. [3, 5]
+## Has anyone shown Jung was right?
 
-And Jung said every human carries inherited "archetypes". [1] His own test for it was a symbol that couldn't be a forgotten memory. Nobody has met it. [1]
+The critic Ray Scott Percival argues that Jung's strongest claims can't be falsified, meaning no observation could show them to be wrong. He also argues that common patterns of mind can come from common surroundings. [1] And he objects to Jung's suggestion that major scientific discoveries come out of the collective unconscious, because it leaves no room for ideas that "cannot be predicted, even in principle". [1]
 
-Is there one model under all of us? Genes, culture and shared problems already predict what we see. That's a story, not a result.
+Some researchers have tried to study archetypes directly, on a small scale. One study had 151 people respond to images with archetypal themes and concluded that the themes affect emotional reactions. A 2006 study of 20 life-story interviews concluded that archetypes may structure how people experience their lives. [2]
 
-### Slide outline
+Neither result shows where the effect comes from, since a person raised among these images could respond in the same way. The author of the 2006 study, Roesler, returned in 2012 to whether archetypes are inherited or picked up through culture, and concluded that there wasn't enough scientific evidence for the hypothesis. [2]
 
-1. Title over the twin-correlation bars
-2. The Jim twins: Linda, Betty and a dog named Toy [11]
-3. What reared-apart studies found: 0.86, 0.76, 0.47 [8]
-4. 49% heritability across 17,804 traits [10]
-5. The twin-study catch: environments may not be uncorrelated [8]
-6. The Minnesota study and its critic [6, 7]
-7. Multiples: Newton and Leibniz, Gray and Bell [3, 4]
-8. Why multiples happen: shared reading, shared problems [3, 5]
-9. Jung's collective unconscious and the cryptomnesia test [1]
-10. Stories that follow family trees [12]
-11. Do AI models converge on one model? [14]
-12. Rating: Established patterns, simulation link None
+Jung's idea has not been disproved. It also hasn't been shown, and in its strongest form it is hard to see what could show it either way.
 
-### Short quotes
+## Do separate AI models grow alike?
 
-Each is matched against its source by the page checker.
+There is one place where "many minds drifting toward the same model" has been looked for directly, and it is in machines. A neural network stores things in its own internal layout, which decides what it treats as similar to what.
 
-> "identical in all individuals" [1]
+In 2024 Minyoung Huh and colleagues argued that these layouts are becoming more alike across different networks. As vision models and language models get larger, the two kinds increasingly agree with each other about which things are close together and which are far apart. The authors propose that the models are heading "toward a shared statistical model of reality", discuss several pressures that might push them there, and also discuss counterexamples. [14]
 
-> "neither a common figure of speech nor an instance of cryptomnesia" [1]
+Notice what this does and doesn't show. These are different models growing similar, so likeness can arise without one model being copied into many places. The obvious candidate explanations are the ordinary ones again: similar data about the same world, and similar tasks. The paper is about AI, not about people.
 
-> "cannot be predicted, even in principle" [1]
+## How you could test for a hidden source
 
-> "somebody else has made years before" [3]
+A hidden source would have to show up as a match that the three ordinary routes can't produce. Some checks on the ordinary routes have already been made: the mistaken-parents check for twins, and the family-tree test for folktales. [9, 12] Others could be run.
 
-> "inevitabilist insight" [5]
+For discoveries, you could pick a set of open problems, record who knew what, and count how often people with the same information fail to converge. That supplies the missing number of misses.
 
-> "about as similar as are monozygotic twins reared together" [6]
+For archetypes, you could name in advance a motif and a set of cultures with no known contact, allow for shared ancestry as the folktale study did, and see whether the motif still appears. Writing the prediction down first stops anyone picking the hits afterwards.
 
-> "constructive replications" [7]
+For the simulation idea itself, someone would first have to say what one shared model predicts that genes, shared surroundings and shared problems don't. A believer might name matches in arbitrary details between unrelated people with no possible contact, at rates above chance. Until a version of the idea commits to something like that, there is nothing for a study to look for.
 
-> "makes an assumption of uncorrelated environments between twins, which may not be the case" [8]
+## The main studies side by side
 
-> "reported heritability is 49%" [10]
+| Year | Who | What they did | What they found | What kind of work |
+|---|---|---|---|---|
+| 1982 | Bouchard and McGue [8] | Pooled 111 American studies of relatives' IQ | Closer relatives have closer scores | Review of earlier studies, reported second-hand |
+| 1990 | Bouchard and colleagues [6] | Tested more than 100 sets of separated twins and triplets | About 70% of IQ differences linked to genes | Original study, extending smaller earlier ones |
+| 2006 | Kaufman and Lichtenberger [8] | Textbook summary of IQ correlations | 0.86, 0.76 and 0.47 | Summary, reported second-hand |
+| 2006 | Roesler [2] | 20 life-story interviews | Archetypes may structure experience | Original, small |
+| 2012 | Roesler [2] | Asked whether archetypes are inherited or learned | Not enough evidence for the hypothesis | Assessment by the same author |
+| 2015 | Polderman and colleagues [10] | Pooled 2,748 twin publications | Average heritability 49% | Analysis of earlier studies, not a replication |
+| 2016 | da Silva and Tehrani [12] | Compared folktales with population family trees and distances | A number of tales follow family trees | Original |
+| 2021 | Tambolo and Cevolani [5] | Argued about what multiples show | Frequency doesn't show discoveries were inevitable | Philosophical argument |
+| 2023 | Bouchard [7] | Replied to a critic of the 1990 study | Rejects the criticisms | Reply, one side of a dispute |
+| 2024 | Huh and colleagues [14] | Surveyed and tested AI models | Their internal layouts are growing alike | Original, about machines |
 
-> "about 50 percent similar" [11]
+## What we can say
 
-> "shared statistical model of reality" [14]
+The patterns are real. Identical twins raised apart stay alike on many traits, discoveries do get made more than once, and some features of human life turn up very widely.
 
-### Visual ideas
+Much of this has known routes. Genes account for a large part of twin resemblance. Shared reading and shared problems can put two researchers on the same step. Descent can carry a story for thousands of years. These explanations don't account for every detail: the genetic share is argued over, multiples haven't been compared against their misses, and why a given universal is universal is often open.
 
-- The bar chart at the top. Drawn for this project, so it's free to use. The numbers are second-hand from [8].
-- A timeline of Newton and Leibniz, 1670s to 1726. Needs drawing; uses [3].
-- A family-tree picture of one folktale spreading with a people's descent. Needs drawing; uses [12].
-- Journal figures and photos belong to their publishers. Ask before reusing.
+A gap in an ordinary explanation isn't evidence for a hidden one. The best that can be said for the simulation link is that nothing here rules out one model behind every mind, and that such a model could produce shared patterns. The objection is that it could also produce differences, by saying the model is playing different characters. An idea that fits both matching and mismatched lives predicts neither.
 
-## Sources and gaps
+So these findings tell us something about people and very little about whether we're simulated. That would change if someone found a match that inheritance, contact and common problems couldn't produce, and that the shared-model idea had predicted in advance.
 
-What I couldn't open or settle:
+## Sources
 
-- I didn't read Joseph's critique of the Minnesota study. All I know of it comes from Bouchard's reply, which is the other side. A search of Europe PMC for Joseph's paper returned only an unreadable stub.
-- The 1990 Science paper, the 2015 meta-analysis and the Tambolo and Cevolani paper were read as abstracts through Europe PMC's search tool. I haven't read their methods or full results.
-- The IQ correlations (0.86, 0.76, 0.47) come from Wikipedia's account of a 2006 textbook, and I didn't open the textbook. They also differ from the "about 70% of variance" in the 1990 abstract, because they are different measures.
-- Wikipedia's Collective unconscious, Jungian archetypes and Multiple discovery pages carry "citation needed" and "better source needed" flags in places. The empirical-archetype summaries read as garbled. I didn't open Jung's Collected Works, Merton's papers or Percival's.
-- I didn't open Ogburn and Thomas's 1922 paper on simultaneous invention.
-- I found no cross-cultural test of archetypes that could fail, no null model for multiples, and no source that states the same-model reading as a testable claim.
-- The Platonic representation paper was read as an abstract only, and it is about AI models.
-- I opened no film, video or podcast.
+Several of the research papers, including the 1990 Minnesota study, the 2015 analysis, the folktale study and the AI paper, are used only as far as their published summaries go. The accounts of Jung, multiple discoveries and several twin findings come from Wikipedia, some of whose pages are flagged as needing better references.

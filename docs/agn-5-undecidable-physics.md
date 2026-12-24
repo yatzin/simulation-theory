@@ -1,11 +1,11 @@
 ---
 id: agn-5
-title: Do maths results show physics can't be fully computed or put on a grid?
+title: Do math results show physics can't be fully computed or put on a grid?
 covers: [agn-5, agn-6, agn-7]
-updated: 2026-12-22
+updated: 2026-12-23
 phenomenon: {rating: Contested, reason: "The theorems are solid (a 2D lattice gap problem no program can always settle, a no-go result for chiral fermions on a lattice). Whether nature itself does anything a computer can't is open."}
 link: {rating: None, reason: "The results limit particular ways of computing physics, and the loopholes are known. They give no reason to think we are, or aren't, simulated."}
-art: {file: agn-5.svg, alt: "A square grid on the left joined by a thick line to a dot and the words gapped or gapless, with the note that no program always knows.", caption: "The spectral gap problem: a grid of identical quantum sites, and a yes-or-no question about it that no single program can answer for every rule. Drawn for this page."}
+art: {file: agn-5-hero.svg, alt: "Two panels. On the left, a grid with the same rule repeated in every square feeds a computer, which shows a question mark. On the right, one spinning particle is placed on a grid and a second particle with the opposite spin appears beside it.", caption: "Two places where the math pushes back: a question about a grid that no program can always answer, and a grid that hands you an extra particle you didn't ask for. A simplified diagram."}
 sources:
   1: {title: "Undecidability of the Spectral Gap (full version, PDF)", who: "Toby Cubitt, David Perez-Garcia and Michael Wolf", year: 2022, url: "https://arxiv.org/pdf/1502.04573", read: part}
   2: {title: "Undecidability of the Spectral Gap (full version, arXiv listing)", who: "Cubitt, Perez-Garcia and Wolf, Forum of Mathematics, Pi", year: 2022, url: "https://arxiv.org/abs/1502.04573", read: abstract}
@@ -29,231 +29,226 @@ sources:
 ---
 ## Hook
 
-Can maths prove that some physics can't be computed, or can't sit on a grid? Partly. A 2015 Nature paper showed that no program can decide, for every rule in a family of grid-based quantum models, whether the system has an energy gap. [3] A 1981 theorem says a grid can't hold a chiral fermion without extra tricks, and the Standard Model is chiral. [9] Neither result says nature does something a computer can't. Both say that certain ways of computing it hit a wall.
+You can write down the complete rule for a grid of tiny quantum parts and still face a question about it that no computer program can answer for every such rule. That was proved in 2015. [3]
 
-## Verdict
+A second proof, from 1981, says that if you try to put certain kinds of matter on a grid, extra particles appear that you never asked for. [9] Our universe contains exactly that kind of matter.
 
-The three results are real mathematics, and they sort into two kinds. The spectral gap theorem (AGN-5) and the Nielsen-Ninomiya theorem (AGN-7) are proved. [1, 9] The claim that nature uses non-computable processes (AGN-6) is open, and the best-known example needs initial data that may not be physically possible. [6]
+If we were living in a simulation, something would have to be computing our physics, perhaps on a grid. So do these results rule that out? They do limit something, and the useful part is working out what.
 
-My read: each result closes one door and leaves the house standing. The gap result limits what anyone can predict from a rule, not what a rule can do when it runs. The lattice result limits one familiar way of putting fermions on a grid, and workarounds exist. [11, 12] The 2025 review's own warning fits: an undecidable problem "must necessarily conceal an infinite somewhere". [4]
+## What it means to compute physics
 
-The simulation link is None. A host that runs the rules doesn't have to decide anything about them, and a host needn't use a cubic grid. For the grid, see also [PHY-10](phy-10-digital-physics.md); for a Gödel-style argument that went further than its proof, see [AGN-4](agn-4-godel-proof.md).
+Physics gives you rules. Tell it how things stand now, apply the rules, and you get how they'll stand later, or what properties a material will have. To compute physics is to have a program do that work, following its instructions one step at a time.
 
-## The theory
+In the 1930s Alan Turing described an imaginary machine that captures this kind of step-by-step work. It reads and writes symbols on a strip of tape, following a fixed table of instructions, and it can have as much tape as it needs. It's now called a Turing machine, and your laptop can't compute anything that it can't.
 
-This page takes the case against: the claim that mathematics itself limits how fully physics can be computed or placed on a grid. Three results carry it.
+The Church-Turing thesis says that whatever can be worked out by a mechanical step-by-step method can be worked out by a Turing machine. [4, 6] It was a claim about a person following rules with pencil and paper. [6] It's widely accepted, though it can't be proved like a theorem. [4]
 
-The first is the spectral gap theorem. The spectral gap is the energy needed to lift a quantum material from its lowest-energy state to the next one. Cubitt, Perez-Garcia and Wolf built families of quantum models on a 2D square lattice, with the same nearest-neighbour rule at every site, for which "gapped or gapless?" depends on whether a given Turing machine halts. [1, 2] Turing proved in the 1930s that no program can answer the halting question for every machine, so no program can answer the gap question for every model in the family. [1, 4]
+Whether nature obeys the same limit is a separate question. One "physical" version of the thesis says it does:
 
-The second is the physical Church-Turing thesis. The original thesis says anything an effective step-by-step procedure can compute, a Turing machine can compute. [4] The physical version asks whether nature can compute more. The Stanford Encyclopedia states a strong form, the Deutsch-Wolfram thesis: every finite physical system can be simulated to any specified accuracy by a universal Turing machine. [6] Marian Pour-El and J. Ian Richards found a case that might break it: computable starting data for the 3D wave equation whose solution is not computable. [4, 6, 7] Hypercomputation is the study of machines that would compute what Turing machines can't. [5]
+> "Every finite physical system can be simulated to any specified degree of accuracy by a universal Turing machine." [6]
 
-The third is fermion doubling. In 1981 Holger Nielsen and Masao Ninomiya proved that under locality, hermiticity, translation invariance and a quantized, exactly conserved charge, a lattice theory of fermions comes with equal numbers of left- and right-handed ones. [9] The Standard Model treats left and right differently (it is chiral), so it can't be put on a lattice in the naive way. [9]
+Philosophers call this the Deutsch-Wolfram thesis, after the physicists David Deutsch and Stephen Wolfram, and whether it's true is an open question. [6]
 
-The Evidence for section below is the evidence for this case against. The Evidence against section is the evidence that the case is weaker than it sounds.
+If it's true, an ordinary computer of enough size could in principle reproduce any finite chunk of our world as closely as you like. Math could get in the way in three places. There might be questions about physical rules that no program can answer, physical processes that no program can copy, and particular ways of building the computation, such as a grid, that can't hold our kind of matter.
 
-## In plain words
+## A question no program can answer
 
-Think of a recipe that says "keep stirring, and add one pinch of salt each time the pot goes quiet". You can follow it. You can't always say, before you start, whether the pot ever goes quiet. For some recipes the only way to find out is to cook forever.
+Some programs finish and some don't. A program that counts down from ten stops when it reaches zero. A program told to count upward until it finds a number smaller than zero will run forever.
 
-The spectral gap theorem says there are physics "recipes" like this. You can write down the full rule for every site, and no general method tells you the large-scale outcome. [1]
+![Two programs run side by side. The first counts down from 3 and stops at 0. The second counts upward and never stops.](agn-5-halting.svg "One program stops and one never does. Here you can tell which is which by reading the instructions. For some programs you can't.")
 
-The picture breaks at one point. Cooking forever isn't something a kitchen does. A real pot has a finite number of atoms, and for a finite problem some answer always exists and can be found by brute force. [4] The unsolvable part lives in the limit of an infinitely large lattice, which no experiment reaches.
+For those two you can tell which is which by reading them. Is there a single checking program that could do this for every program, always answering "stops" or "runs forever" correctly?
 
-## Evidence for
+Turing proved there isn't. [1, 4] The idea of the proof is a trap. Suppose you had such a checker. You could write a new program that asks the checker about itself and then does the opposite: if the checker says it will stop, it loops forever, and if the checker says it will loop, it stops. The checker is wrong either way, so it can't exist.
 
-These are the strongest points for the claim that maths limits how fully physics can be computed or put on a grid, strongest first.
+This is called the halting problem, and a question with no general method of solving it is called undecidable. The word is precise. It doesn't mean that nobody has found the method yet. It means no method exists.
 
-### The spectral gap theorem is a full proof
+It also doesn't mean that every case is hopeless. You've just sorted two programs. What's impossible is one procedure that handles all of them. You can't simply run a program and wait, either, because if it hasn't stopped after a billion years, it might stop tomorrow.
 
-The long version, 150 pages, was published in Forum of Mathematics, Pi in 2022, seven years after the Nature letter. [2, 3] The models are nearest-neighbour and translation-invariant, the gap is either at least the local interaction strength or the spectrum is continuous, and the result holds for arbitrarily small quantum perturbations of a classical system. [1] So the undecidability isn't hiding in a contrived or fragile corner of the family.
+## The energy gap
 
-### Finite systems can mislead
+The physics question that runs into this wall concerns energy. A quantum system, such as the atoms in a lump of material, can only sit at certain energies, a bit like rungs on a ladder. The lowest rung is called the ground state.
 
-The authors point out a practical sting. Solving bigger and bigger lattices numerically can fail for some models: the gap shrinks steadily as the lattice grows, then at some threshold size jumps to a large value. [1] They write that "the threshold size itself is an uncomputable number". [1] A simulation that stops early would report the wrong phase.
+In some materials there's a clear jump from the bottom rung to the next one. In others there are rungs as close to the bottom as you care to look. The size of that first jump is the spectral gap, and the two kinds of material are called gapped and gapless.
 
-### Many earlier results point the same way
+![Two energy ladders. The gapped one has a large empty space between the lowest rung and the next. The gapless one has rungs crowding right down to the lowest.](agn-5-ladder.svg "Gapped: it takes a definite amount of energy to leave the lowest state. Gapless: any amount, however small, will do. A simplified diagram.")
 
-The 2025 review lists a trail of earlier cases: Pour-El and Richards on the wave equation (1981), Fredkin and Toffoli's billiard-ball computer (1982), Omohundro's cellular automaton in partial differential equations (1984), and later results on many-body and quantum information problems. [4] Wolfram conjectured in 1984 that many problems in statistical physics would turn out undecidable. [1]
+The gap matters because it controls how a material behaves at very low temperatures. When a material changes from insulator to superconductor, for example, that dramatic change comes from its gap closing. [19]
 
-### A computable-looking equation with a non-computable answer
+Physicists often study such questions with a model: a grid of identical sites, each able to be in a handful of states, with one rule for how neighboring sites affect each other. The rule is short enough to write down completely. The gap, though, is defined by what happens as the grid grows without limit. [1] You're asking about the infinitely large version.
 
-Pour-El and Richards found computable initial conditions for the three-dimensional wave equation whose solution is not computable, which the Stanford Encyclopedia says falsifies the Deutsch-Wolfram thesis if such conditions can occur. [4, 6] Penrose used it as a test case, and Freeman Dyson used it to argue that analog life could beat digital life. [7]
+## Hiding a computer inside a grid
 
-### The Standard Model is hard to put on a grid
+In 2015 Toby Cubitt, David Perez-Garcia and Michael Wolf announced in *Nature* that the question "is it gapped or gapless?" is undecidable for a family of these grid models. [3] The full proof, about 150 pages, was published in 2022. [2]
 
-The Nielsen-Ninomiya theorem has been proved several ways. Friedan gave a differential-geometry proof, and the Euclidean version follows from the Poincare-Hopf theorem, because the space of momenta on a lattice is a torus whose Euler characteristic is zero. [9] A general version says no regularization scheme can satisfy all of the listed conditions at once. [9] A 1995 review said no one had a lattice definition of the complete Standard Model. [17]
+Their method was to design rules that make the grid run a computer program. All the models have the same basic form, on a flat square grid with each site affecting only its neighbors. [1] What differs between them is a number, call it *n*, written into the strengths of the interactions. [1]
 
-## Evidence against
+The lowest-energy arrangement of the grid then behaves like a record of a computation: it reads *n* out of those strengths and runs a universal Turing machine (one that can imitate any other) with *n* as its input. [1, 3] The rules are arranged so that the outcome of the program settles the gap. If the program stops on input *n*, the model is gapped. If it runs forever, the model is gapless. [1]
 
-These are the points that weaken the case, strongest first, including the plain explanation.
+![A chain of four boxes. A number n is written into the rule. The grid of sites acts out a program run on n. If the program stops the model is gapped, and if it runs forever it is gapless.](agn-5-machine.svg "How the proof links two questions. Anyone who could always say whether these models have a gap could also solve the halting problem. A simplified diagram.")
 
-### Undecidable in general isn't unsolvable in particular
+Now suppose you had a program that could take any of these rules and say "gapped" or "gapless". You could feed it the rule carrying *n*, read the answer, and know whether the machine stops on *n*. That would solve the halting problem, which Turing showed is impossible. So the gap program can't exist. [1, 3]
 
-One of the authors said so in the press release: "It's possible for particular cases of a problem to be solvable even when the general problem is undecidable." [19] The paper adds that the results are "still a long way from proving" that any named open problem, such as the Yang-Mills mass gap, is undecidable. [1] A simulator that runs one given system doesn't need to decide the gap of all systems.
+The authors made the result hard to dodge in two ways. Every model is promised to be clearly one thing or the other, so there are no borderline cases to blame. [1, 2] And the quantum part of the rule can be made as small as you like compared with the ordinary, non-quantum part. [1]
 
-### The infinity is in the model, not in the lab
+The result reaches into logic too. Choose any consistent set of mathematical axioms (starting assumptions), and there is a model of this kind for which neither "gapped" nor "gapless" can be proved from them. [1, 3]
 
-The review's wording: "an undecidable problem must necessarily conceal an infinite somewhere", whether infinitely many particles or infinite precision. [4] It adds that this doesn't mean physical systems solve problems beyond mathematical reasoning, only that models are often idealisations. [4] The theorem is about the thermodynamic limit. [1]
+The models are still artificial. They were built for the proof, and at the time of the announcement the authors were still looking at whether anything similar happens in realistic materials. [19] Their paper in *Nature* said that was yet to be determined. [6]
 
-### Pour-El and Richards depends on data that may not exist
+## Why bigger and bigger simulations can mislead
 
-The Stanford Encyclopedia says "it is an open question whether these initial conditions are physically possible". [6] Penrose himself concluded the non-smoothness of the initial data makes it implausible that a device could exploit the effect. [7] I only read secondary descriptions of the 1981 paper.
+The usual way to study a grid model is to solve a small grid on a computer, then a bigger one, then a bigger one, and see where the trend is heading. For some models this fails badly. [1]
 
-### No usable hypercomputer is known
+The gap can shrink steadily as the grid grows, so that everything suggests a gapless material. Then at some size it suddenly jumps to a large value. [1] The paper also builds models that do the reverse. [1]
 
-The proposals are notional or fail on physics. Infinitely accelerating machines are discussed without evidence they can be built, and the shrinking-machine version is ruled out by the atomic nature of matter. [5] Randomness and infinite-precision real numbers don't count as usable computing. [5] A standard quantum computer can be simulated by a classical one in polynomial space, so it adds speed, not new computable functions. [8] Martin Davis called the field "a myth" and summed it up: "if non-computable inputs are permitted, then non-computable outputs are attainable". [8]
+![A plot of gap size against grid size. The points fall steadily toward zero, then at one grid size jump up to a high level and stay there.](agn-5-threshold.svg "The gap seems to be closing, then opens at a certain grid size. A simplified diagram of the behavior the authors describe, not calculated data.")
 
-### Fermion doubling has known ways round
+You can see why from the construction. A small grid has only room for the first steps of the hidden program. If the program eventually stops, the gap appears only once the grid is large enough to hold the whole run. No program can tell you in advance how large that is, or you could use it to solve the halting problem. In the authors' words, "the threshold size itself is an uncomputable number". [1]
 
-Lattice theorists have a list of workarounds: Wilson, staggered, Ginsparg-Wilson, overlap, domain-wall and others, each giving up one assumption of the theorem. [16] Luscher showed in 1998 that the Ginsparg-Wilson relation gives an exact lattice chiral symmetry, and "a contradiction with the Nielsen-Ninomiya theorem is avoided" because the symmetry takes a different form from the one the proof assumed. [11] Kaplan proposed domain-wall fermions in 1992 that decouple the doublers. [12]
+So a simulation that stopped one size too early would report the wrong answer. That sounds like a serious problem for anyone computing a world. It's a smaller one than it sounds.
 
-### The hard case is shrinking
+A grid of any definite size has a definite gap, and a large enough computer could calculate it. The review of this field, whose authors include all three of the gap paper's, puts it this way: since finite problems can be settled by listing the possibilities, an undecidable problem "must necessarily conceal an infinite somewhere". [4] It might be infinitely many particles or infinite precision, and no experiment reaches either. [4]
 
-In 2024 Kaplan wrote that chiral fermions with an exact gauge symmetry can appear on the boundary of a higher-dimensional lattice, "without any light mirror partners", and that this "can likely be achieved on a lattice". [14] The 2D version has been done for a chiral gauge theory called "3450". [15] A full four-dimensional Standard Model on a lattice hasn't been shown, so I'd say this is still unsettled, not refuted. [14, 15]
+The same authors are careful about what belongs to nature and what belongs to the description:
 
-## Existing studies
+> "undecidability is not a feature of the physical system; it is a feature of the mathematical model we use to describe that physical system." [4]
 
-| Who | Year | Method | Size | Result | Replicated? |
-|---|---|---|---|---|---|
-| Nielsen and Ninomiya [9] | 1981 | Two proofs (homotopy theory, differential topology) | Not applicable | Equal numbers of left- and right-handed lattice fermions under the stated assumptions | Re-proved by Friedan in 1982 [9] |
-| Pour-El and Richards [4, 6] | 1981 | Maths, 3D wave equation | Not applicable | Computable initial data with a non-computable solution | Not opened; I read secondary accounts only |
-| Gandy [6] | 1980 | Argument from axioms for discrete deterministic machines | Not applicable | Such machines are Turing-computable, given a size floor and a speed limit | Discussed in [6]; not tested |
-| Kaplan [12] | 1992 | Proposal: zero modes on a defect | Not applicable | Doublers decoupled in a gauge-invariant way | Followed up in [13, 14] |
-| Shamir [10] | 1993 | Proof of a vector-like spectrum under three conditions | Not applicable | Chiral gauge theory blocked on a regular lattice under those conditions | Not tested |
-| Luscher [11] | 1998 | Proof for the Ginsparg-Wilson relation | Not applicable | Exact chiral symmetry on the lattice for Yukawa models, no doubling | Not tested |
-| Beane, Davoudi and Savage [18] | 2012 | Bounds on a cubic-lattice universe with unimproved Wilson fermions | Not applicable | Inverse lattice spacing above about 10^11 GeV; QED only because chiral gauge theories "have not yet been successfully latticized" | Not tested; my reading is the bound is for a very specific grid |
-| Cubitt, Perez-Garcia and Wolf [2, 3] | 2015, 2022 | Proof by reduction from the halting problem | Not applicable | Gap problem undecidable for a 2D lattice family | I found no refutation; I didn't search for independent checks |
-| Grabowska and Kaplan [13] | 2016 | Proposal: domain walls plus gradient flow | Not applicable | Non-perturbative chiral regulator, with mirror fermions that must be anomaly-free | Not tested in full |
-| Berkowitz, Cherman and Jacobson [15] | 2023 | Lattice construction in 2D | Not applicable | Chiral gauge theory with exact symmetry on a lattice, in two dimensions | Not tested in four |
-| Perales-Eceiza and others [4] | 2025 | Review of the field | Not applicable | Surveys many-body and quantum undecidability | Not applicable |
+A real sample, when measured, gives some definite value. [4] That doesn't mean the material has solved an unsolvable problem, only that a model with an infinite grid is an idealization. [4]
 
-All rows are mathematics or proposals. No row is an experiment.
+So the Deutsch-Wolfram thesis, which speaks of finite systems, is left standing. The theorem limits what anyone can predict from a rule alone. Cubitt said this means a general method "cannot exist", which limits how far we can predict the behavior of quantum materials. [19]
 
-## What people get wrong
+It also doesn't settle any particular famous case. One open problem is whether the theory of the strong nuclear force has a gap, known as the Yang-Mills mass gap, with a $1 million prize for a proof. [19] Cubitt noted that "It's possible for particular cases of a problem to be solvable even when the general problem is undecidable". [19] The paper says its results are still a long way from showing that any specific conjecture like this is beyond proof. [1]
 
-The popular version on the left, and what the sources I opened say.
+The wider point does stand. Wolf said the work challenges the idea that knowing the small-scale parts is enough, because the difficulty lies in deriving large-scale behavior from the microscopic description. [19] Perez-Garcia pointed to the upside: in these models, adding even one particle to a large lump of matter could in principle change its properties dramatically. [19]
 
-| The claim | What the source shows | Source |
-|---|---|---|
-| "Physicists proved the universe can't be computed." | The gap theorem is about whether a program can decide a property for every model in a family. It doesn't say nature does anything no computer can. | Cubitt and others [1, 3] |
-| "So the Yang-Mills mass gap prize is unwinnable." | The authors say it's "still a long way" from showing that, and that a particular case can be solvable. | [1, 19] |
-| "Undecidability means a simulation would get stuck." | A running simulation evolves one system. The theorem concerns predicting the large-scale outcome for all systems in a family. This is my reasoning. | [1, 4] |
-| "Pour-El and Richards proved physics beats Turing machines." | The initial data are non-smooth, whether they are physically possible is open, and Penrose thought it implausible a device could use them. | [6, 7] |
-| "Hypercomputers are just a matter of engineering." | Every design I read is notional or runs into known physics. | [5, 8] |
-| "A lattice can't hold the Standard Model, full stop." | The theorem blocks a naive lattice, and several constructions avoid it. A full chiral gauge theory in four dimensions on a lattice is the open part. | [9, 11, 14, 15] |
-| "The Nielsen-Ninomiya theorem rules out a grid universe." | It only constrains lattice fermion theories with the listed assumptions. Beane and colleagues assumed a Wilson-fermion grid and got bounds, not a ruling-out. | [9, 18] |
+## Could nature outrun a computer?
 
-## People and story
+The gap result is about predicting. A bolder claim would be that some real physical process produces, step by step in time, something no Turing machine could produce. That would break the Deutsch-Wolfram thesis directly.
 
-Toby Cubitt (then at UCL), David Perez-Garcia (Universidad Complutense de Madrid) and Michael Wolf (Technical University of Munich) published the gap result. [19] Wolf said it challenges the reductionist view, because the insurmountable difficulty "lies precisely in the derivation of macroscopic properties from a microscopic description". [19] Perez-Garcia stressed the upside: the same bizarre behaviour predicts new physics, such as one added particle changing a lump of matter's properties. [19]
+### A wave with an uncomputable future
 
-Marian Pour-El was a logician at the University of Minnesota who moved into computable analysis in the late 1970s. [7] Her "most famous and surprising result", with J. Ian Richards, is the wave-equation case, and she and Richards wrote a book, *Computability in Analysis and Physics*. [7] Penrose and Dyson both used the result for their own arguments. [7]
+The best-known candidate involves a standard equation that describes how waves spread through three-dimensional space. In 1981 the logician Marian Pour-El and her colleague J. Ian Richards found a starting shape for a wave that a computer can describe as accurately as you like, but whose later shape a computer can't work out. [4, 7] If such a wave could be set up, the thesis would be false. [6]
 
-Holger Bech Nielsen and Masao Ninomiya proved their theorem in 1981, and Daniel Friedan gave another proof in 1982. [9] Yigal Shamir extended it in 1993 to interacting theories. [10] David Kaplan and Martin Luscher then supplied the best-known routes around it, in 1992 and 1998, and Kaplan was still working on the problem in 2024. [11, 12, 14]
+The catch is in the starting shape. It isn't smooth, and the solutions belong to a broadened kind that mathematicians allow for rough waves. [4, 7] Whether nature can produce those starting conditions "is an open question". [6]
 
-Martin Davis, a logician, has campaigned against the idea that hypercomputation is a real field. [8]
+The physicist Roger Penrose used the result to test these ideas, and concluded that the roughness makes it implausible that any device could exploit the effect to beat ordinary computers. [7] Freeman Dyson used the same result to argue that analogue life, which works with continuously varying quantities, could outdo digital life. [7]
 
-## Existing media
+### Machines that would beat Turing
 
-I haven't watched or listened to anything for this page, and I opened no film, video or podcast. What I know about the one piece below comes from the page I read, which is not evidence.
+The hunt for a device that computes what no Turing machine can is called hypercomputation. To count as a working one, a system would need inputs you can set, outputs you can read and runs you can repeat, and it would have to be buildable and reliable. [5]
 
-UCL's 2016 news release, "Mind the gap – it's been proved unsolvable", is the plain-language account of the spectral gap paper, with quotes from all three authors. [19] It states the Yang-Mills link and the Clay prize, and it has Cubitt's caution that particular cases may still be solvable. [19]
+One design performs each step in half the time of the one before, so it gets through infinitely many steps in a finite time. There's no evidence such a machine can be built. [5] A version that builds ever smaller copies of itself is ruled out because matter is made of atoms and obeys quantum mechanics. [5]
 
-What I searched for and didn't find: a popular article or talk on the Nielsen-Ninomiya theorem and the Standard Model. The search returned lecture notes, papers and encyclopedia entries. I also found no piece that puts the gap theorem, Pour-El and Richards and fermion doubling side by side, which is what this page tries to do. I haven't searched video sites.
+Quantum computers don't help here. An ordinary computer can imitate any standard quantum computer, however slowly, so they add no new answerable questions. [8]
 
-Overdone, in my view: headlines that turn the gap theorem into "the universe can't be a simulation". The paper doesn't say that. For a 2025 case where a press release did go that far, see [AGN-4](agn-4-godel-proof.md).
+Randomness is a subtler case. If radioactive decay is truly random, the string of results it produces is almost certainly one that no Turing machine could generate. [5] But you can't use it to get the answer to a chosen question, so it does something a Turing machine can't without computing anything more. [5]
 
-## What would prove it wrong
+The logician Martin Davis has called hypercomputation "a myth". [8] His summary is that "if non-computable inputs are permitted, then non-computable outputs are attainable". [8] Put simply, a machine that gives out uncomputable things because you put uncomputable things in hasn't achieved much. The gap theorem is different on this point, since its difficulty arises even when the rule's numbers are computable. [6]
 
-### Already tried
+On the other side, the mathematician Robin Gandy argued in 1980 that any machine made of separate parts, behaving predictably, with a smallest part size and a top speed for signals, can't outdo a Turing machine. [6] Our world has a top speed. Whether it's built of separate parts is not known, so the argument doesn't close the case.
 
-- Look for a physical hypercomputer. The designs I read are notional or conflict with known physics. [5]
-- Check whether the Pour-El and Richards initial data can occur. The Stanford Encyclopedia says that's still open. [6]
-- Get around fermion doubling by changing the rules of the lattice: Wilson, staggered, Ginsparg-Wilson, domain-wall and overlap fermions. All work for non-chiral cases, and the chiral gauge case works in 2D. [11, 12, 15, 16]
+## Why a grid gives you an extra particle
 
-### Not yet run
+The third result has a different flavor. It concerns the most natural way to put physics into a computer: chop space into a grid and keep track of values only at the grid points. Physicists already do this for the force that holds atomic nuclei together, simulating tiny volumes of space. [18]
 
-- Test whether an undecidable model's finite-size behaviour appears in a real material. The authors say they are checking whether the results reach realistic quantum materials, and they wonder about quantum Hall systems. [1, 19]
-- A lattice construction of the full chiral Standard Model in four dimensions. Kaplan says it "can likely be achieved". [14] A working one would remove the lattice obstacle for chiral matter.
-- An experiment showing a physical process that beats every Turing machine, usable and repeatable. [My suggestion, following the usability tests in [5].] None is known.
-- A simulator-side test: which parts of physics could a Turing-machine host not run to any set accuracy? The Deutsch-Wolfram thesis says none. [6] A counterexample would be a real finding.
+Matter particles such as electrons and quarks are called fermions. They have a property called handedness. Very roughly, picture a particle spinning either clockwise or counterclockwise as you watch it fly away from you. (The picture is exact only for particles with no mass.) These are called right-handed and left-handed.
 
-## Rabbit holes
+Nature treats the two differently. The weak force, which drives some kinds of radioactive decay, acts on left-handed particles and not in the same way on right-handed ones. A theory with this lopsidedness is called chiral, from the Greek for hand, and the Standard Model, our theory of particles and forces, is chiral. [9]
 
-- The undecidability result needs an infinite lattice, and a finite lattice always has an answer. The distance between those is where the interesting physics sits. The authors show finite models whose gap looks closed, then opens at an uncomputable size. [1]
-- Pour-El and Richards ask whether the continuum is essential. A host that uses continuous real numbers would be a different machine from a digital one. [6] See [PHY-10](phy-10-digital-physics.md) on digital physics, where the grid is part of the claim.
-- Beane, Davoudi and Savage chose Wilson fermions because lattice QCD researchers began with them, then worked out what bounds that would put on a grid universe. [18] Their bound on the inverse spacing, about 10^11 GeV, comes from the highest-energy cosmic rays. [18] They also noted that chiral symmetry-preserving lattices would make some tests weaker. [18] My thought: the chirality obstacle may be the reason a grid host has to be clever, and cleverness leaves fewer fingerprints.
-- Symmetric mass generation is a route to chiral fermions with no doublers by giving the mirror partners a large mass through interactions. I read about it only in Wikipedia's list. [16]
-- [AGN-4](agn-4-godel-proof.md) covers a different Gödel-style argument made in 2025, and [AGN-2](agn-2-can-a-computer-simulate-physics.md) covers the cost of simulating physics. The undecidability results here are older, and narrower.
-- Hypothesis A, a language model driving organisms: no link that I could see.
+### Waves on a grid
 
-## Content kit
+In quantum physics a particle is also a wave, and a grid can only record a wave's height at its points. A wave that wiggles very fast, between the points, leaves exactly the same record as a slow one.
 
-### 60-second script
+![A row of grid points. A slow wave passes through them. Then a much faster wave is drawn that passes through exactly the same points.](agn-5-alias.svg "Two different waves, one set of readings. A grid can't tell them apart, so there is a limit to how short a wave it can hold. A simplified diagram.")
 
-Can maths prove physics can't be computed? Three famous results say yes, sort of.
+So on a grid, momentum (which for a wave means how tightly it wiggles) doesn't run on forever. Go far enough up and you arrive back where you started. The range of momenta is a loop.
 
-First, in 2015 three physicists showed that for a family of quantum models on a grid, no program can always tell whether the system has an energy gap. [3] It's the halting problem in physics clothes. But for any one model you can still look, and the proof lives in an infinitely large lattice. [1, 4]
+### The curve that has to come back
 
-Second, Pour-El and Richards found a wave-equation setup with a non-computable answer. Nobody knows if nature can make that setup. [6]
+Physicists plot a particle's energy against its momentum. In a smooth world with one space dimension, the curve for a massless right-moving particle is a straight line that rises through zero once. Where it crosses zero, you have your particle. In this bookkeeping the energy can go below zero, and in one dimension "handedness" is simply which way the particle moves: a rising crossing is a right-mover.
 
-Third, since 1981 we know you can't put a chiral fermion on a lattice naively. [9] Researchers found ways round it, and the full Standard Model on a lattice is the unfinished part. [14, 15]
+On a grid the momentum axis is a loop, so the curve has to end where it began. [16] A smooth curve that goes up through zero must somewhere come back down through zero. That second crossing behaves like another particle, moving the other way. [16]
 
-None of this says we're not simulated. It says some ways of computing physics have walls.
+![A graph of energy against momentum. A straight dashed line crosses zero once. A wavy solid curve for the grid rises through zero in the middle, then must fall back through zero at the edge, marking a second particle.](agn-5-doubling.svg "On a grid the curve must return to its starting height, so every upward crossing forces a downward one: an extra particle of the opposite handedness. A simplified one-dimensional diagram.")
 
-### Slide outline
+The extra particles are called doublers. The straightforward way of putting one kind of fermion on a four-dimensional grid (three of space and one of time) gives you 16 particles instead of one, because each of the four directions doubles the count: 2 × 2 × 2 × 2 = 16. That is the one you wanted and 15 doublers. [16]
 
-1. Title over the grid-and-gap picture
-2. What "undecidable" means: the halting problem [4]
-3. The spectral gap problem in one sentence [1, 3]
-4. The size-driven surprise: a gap that opens at an uncomputable size [1]
-5. What the theorem doesn't say [1, 4, 19]
-6. The physical Church-Turing thesis [6]
-7. Pour-El and Richards [6, 7]
-8. Hypercomputers, and why none is usable [5, 8]
-9. Fermion doubling in one picture [9]
-10. The workarounds and the open case [11, 12, 14, 15]
-11. Beane and colleagues: testing a grid [18]
-12. Rating: Contested, simulation link None
+In 1981 Holger Bech Nielsen and Masao Ninomiya proved this isn't bad luck with one formula. [9] It happens whenever the grid theory meets a short list of reasonable-looking conditions: the rule is the same everywhere, sites only influence nearby sites, energies come out as ordinary real numbers, and the relevant charge (a quantity that is counted in whole units, like electric charge) is exactly conserved. [9] Under those conditions, left-handed and right-handed fermions always come in equal numbers. [9]
 
-### Short quotes
+A chiral world needs unequal numbers, so the Standard Model can't be put on a grid in the straightforward way. [9] Daniel Friedan gave a second kind of proof in 1982, and a version of the theorem applies to other methods of making the calculation finite, not only grids. [9] In 1993 Yigal Shamir showed the problem persists on a regular grid when particles interact, given certain conditions. [10]
 
-Each is matched against its source by the page checker.
+## Getting around the doubling
 
-> "must necessarily conceal an infinite somewhere" [4]
+A theorem only binds you if you accept its conditions. So the way forward is to give one up, and physicists have found several ways to do it. [16]
 
-> "there exists no algorithm to determine whether an arbitrary model is gapped or gapless" [3]
+Wilson's method adds a term that removes the unwanted copies at the price of spoiling the left-right symmetry. [16] Another method, called staggered fermions, gives up the sameness of neighboring points and reduces the number of copies. [16]
 
-> "the threshold size itself is an uncomputable number" [1]
+In 1998 Martin Luscher showed that a rule proposed by Ginsparg and Wilson keeps an exact form of the left-right symmetry with no doublers. It escapes the theorem because the symmetry takes a different shape from the one the proof assumed. [11]
 
-> "it is an open question whether these initial conditions are physically possible" [6]
+David Kaplan proposed a stranger route in 1992: add an extra dimension. [12] A particle of one handedness then lives on a surface or defect inside the larger grid, and the doublers can be separated off. [12] You can picture two walls, with the particle you want on one and its mirror partner on the other, far away.
 
-> "if non-computable inputs are permitted, then non-computable outputs are attainable" [8]
+![A block representing a grid with one extra dimension. A left-handed particle sits on the near wall and its right-handed mirror partner sits on the far wall, separated by a wide gap.](agn-5-walls.svg "The extra-dimension idea: keep the wanted particle on one wall and push its mirror partner to the other. A simplified diagram.")
 
-> "A contradiction with the Nielsen-Ninomiya theorem is avoided" [11]
+Keeping the symmetry is one thing. Building the complete chiral theory, with its forces, is harder. A review by Shamir in 1995 said there was still no grid definition of the full Standard Model. [17]
 
-> "chiral gauge theories have not yet been successfully latticized" [18]
+In 2016 Dorota Grabowska and Kaplan proposed a version in which the mirror particles couple to the forces ever more weakly as the walls move apart, and which only works if a consistency condition on the particle types (called anomaly cancellation) holds. [13] In 2024 Kaplan showed how chiral fermions with exact force symmetry can appear on the boundary of a higher-dimensional space "without any light mirror partners", and wrote that this "can likely be achieved on a lattice". [14] Separately, in 2023, Berkowitz, Cherman and Jacobson posted a grid construction of a chiral theory in a simplified world with two dimensions. [15]
 
-> "a new paradigm for the lattice regularization of chiral gauge theories" [14]
+The full four-dimensional Standard Model on a grid hasn't been shown in any of this work. So the obstacle is real and narrowing, and the question is still open.
 
-### Visual ideas
+## Where the simulation idea comes in
 
-- The grid-and-gap picture at the top. Drawn for this project, so it's free to use.
-- A "recipe" panel: a pot, and the line "will it ever go quiet?". Needs drawing; uses [1].
-- A left-and-right counter on a lattice: every left-handed fermion has a right-handed twin. Needs drawing; uses [9].
-- A line showing the gap shrinking with lattice size, then jumping at the threshold. Needs drawing; uses [1].
-- Journal figures belong to their publishers. Ask before reusing.
+The [simulation hypothesis](phl-1-bostrom-multiverse.md) is the idea that our world, us included, is a computer simulation run by someone else. These three results are sometimes brought in against it. Each one bears on a different kind of simulator.
 
-## Sources and gaps
+A simulator that runs our rules forward doesn't need to decide anything about them. It computes one particular world, step by step, and never has to say whether every possible grid model is gapped. If the simulated world is finite, the undecidable questions don't arise for it at all. A simulator that wanted to skip the small steps and jump straight to large-scale behavior would be in a harder spot, because for some rules no general shortcut exists.
 
-What I couldn't open or settle:
+The wave result would matter more. If our world contained uncomputable starting conditions that affected what happens, no digital computer could reproduce it. But there's no evidence that it does. [6]
 
-- The Nature paper (doi 10.1038/nature16059) and a Nature news item didn't open, so I used the arXiv short and long versions. Only the 2022 long version's PDF text was read, and only the introduction and the main theorem. I didn't read the proof.
-- The Pour-El and Richards 1981 paper wasn't opened. Everything about it comes from the Stanford Encyclopedia, the 2025 review and Wikipedia. I don't know the exact conditions on the initial data.
-- The Nielsen-Ninomiya papers of 1981 weren't opened. I used Wikipedia for the statement of the theorem, and an abstract for Shamir.
-- Luscher, Kaplan 1992, Grabowska and Kaplan, Kaplan 2024 and Berkowitz and others were read as arXiv abstracts only. I haven't checked how the 2024 claim has been received, or whether a 4D chiral lattice gauge theory has been built since. That could be a gap in my search.
-- Wikipedia's fermion-doubling list says domain-wall fermions "explicitly violate chiral symmetry", which doesn't match Kaplan's abstract. I used Wikipedia only for the list of workarounds.
-- The 1995 Shamir review is 30 years old. I used it only for what was missing then.
-- Hypercomputation and Martin Davis come from Wikipedia and the Stanford Encyclopedia, not from Davis's papers.
-- I found no popular article on fermion doubling, and I opened no film, video or podcast.
-- Status for 2026: I found nothing newer than the 2025 review for undecidability and the 2024 Kaplan paper for chiral lattice theories.
+The grid result bears on a simulator that uses a grid and the simplest recipe for it. A simulator could use one of the workarounds, or some method that isn't a grid at all, and we know nothing about what it would choose.
+
+The strongest case for taking these results seriously is that they are some of the rare places where math puts firm limits on definite designs of simulator. A version of the idea that names its design can then be checked. In 2012 Silas Beane, Zohreh Davoudi and Martin Savage did this. They assumed our universe is a simulation on a cubic grid using Wilson's method, and worked out what we'd see. [18]
+
+The energies of the most powerful cosmic rays already observed mean that any such grid spacing must be smaller than about 10⁻²⁷ meters. [18] A grid also has preferred directions. If the grid is what caps the energy of those cosmic rays, they should arrive unevenly, in a pattern with the symmetry of a cube. [18] That is a limit on one design, not evidence for it or against simulation in general. Their calculation covered electromagnetism only, because chiral theories like the weak force "have not yet been successfully latticized", and they noted that better grid methods would weaken some of their other limits. [18]
+
+The strongest objection is that each result can be sidestepped by a different design. An idea that survives by switching designs whenever one is ruled out makes no prediction, so passing these tests counts for nothing in its favor. The same freedom means these theorems can't refute it.
+
+You may also meet the reverse argument: computers can be hidden inside physical rules, so physics must be computation. Grid models aren't the only example. Researchers have shown that frictionless billiard balls and certain equations of continuous change can also be made to carry out any computation. [4] This shows that some physical rules are rich enough to compute. It doesn't show that anything is computing them.
+
+## What could be tested
+
+Three findings would change the picture, and none of them has happened.
+
+The first is a physical process that beats every Turing machine in a usable, repeatable way. That would refute the Deutsch-Wolfram thesis, and with it the idea that a digital computer could reproduce our world. [6] A version of this test is to check whether the Pour-El and Richards starting conditions can actually occur, which is still unsettled. [6]
+
+The second is a real material that behaves like these models. The gap authors suggested it would be interesting to look at quantum Hall systems (electrons in a thin layer under a strong magnetic field), some of which have maps of phases with endlessly fine detail. [1] Finding it would be a striking physics result, though even then a finite sample would be computable. [4]
+
+The third is a working grid version of the full Standard Model in four dimensions. That would remove the grid obstacle for our kind of matter. [14] It would show that a grid simulator is possible, not that one exists.
+
+## What's settled and what isn't
+
+The mathematics is solid in two places. No program can decide, for every model in the Cubitt, Perez-Garcia and Wolf family, whether it has an energy gap. [1, 3] And a grid theory that meets the Nielsen-Ninomiya conditions gets equal numbers of left-handed and right-handed fermions. [9]
+
+Neither shows that nature does anything a computer can't. The one well-known candidate for that, the wave example, rests on starting conditions that may be impossible. [6, 7] Whether every finite physical system can be computed is open, and so is the full Standard Model on a grid. [6, 14]
+
+As evidence about whether we're simulated, all of this comes to nothing either way. The results tell you that certain ways of computing physics hit walls, and where the walls are. They don't tell you whether anyone is computing us, or how.
+
+| Year | Who | What they did | What they found |
+|---|---|---|---|
+| 1980 | Gandy [6] | Argument from basic assumptions about machines | Predictable machines of separate parts, with a size floor and speed limit, can't beat Turing machines |
+| 1981 | Nielsen and Ninomiya [9] | Mathematical proof | Grid fermions come in left and right pairs, under stated conditions |
+| 1981 | Pour-El and Richards [4, 6] | Mathematics of the wave equation | A computable starting wave with an uncomputable solution |
+| 1982 | Friedan [9] | Another proof of the Nielsen-Ninomiya theorem | Same conclusion by different methods |
+| 1992 | Kaplan [12] | Proposal using an extra dimension | A way to separate off the doublers |
+| 1993 | Shamir [10] | Proof covering interacting particles | The obstacle remains on a regular grid under three conditions |
+| 1998 | Luscher [11] | Mathematical proof | An exact form of the left-right symmetry without doublers |
+| 2012 | Beane, Davoudi and Savage [18] | Worked out what a grid universe would look like | Limits on one kind of grid |
+| 2015, 2022 | Cubitt, Perez-Garcia and Wolf [2, 3] | Proof linking the gap to the halting problem | No general method can decide the gap |
+| 2016 | Grabowska and Kaplan [13] | Proposal with two walls | A route to a chiral theory, with mirror particles that must meet a condition |
+| 2023 | Berkowitz, Cherman and Jacobson [15] | Grid construction | A chiral theory in two dimensions |
+| 2024 | Kaplan [14] | Theoretical demonstration | A route that can likely be put on a grid |
+| 2025 | Perales-Eceiza and others [4] | Review of undecidability in physics | Surveys the results, and ties undecidability to infinite idealizations |
+
+All of these are mathematics, arguments or proposals. None is a laboratory experiment.
+
+## Sources
+
+Most of these sources were read only in part, and several research papers only as summaries, so details of their arguments go no further than those summaries. The account of the Pour-El and Richards wave comes from later descriptions, not from the 1981 paper.
